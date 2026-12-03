@@ -276,7 +276,8 @@ def main():
     rows = con.execute("""select q.id,q.numero,q.situacao,q.gabarito,q.enunciado,q.alt_a,q.alt_b,q.alt_c,q.alt_d,q.alt_e,
         p.nome as prova,p.ano,p.instituicao,p.cargo,p.tipo_caderno,p.banca,p.carreira,
         cl.ponto_id,cl.ponto2_id,cl.detalhe,cl.tipo_cobranca,q.disciplina_id as disc_origem,p.gabarito_status,
-        co.texto as c_texto,co.pegadinha as c_peg,co.dispositivos as c_disp,co.pendente_confirmacao as c_pend
+        co.texto as c_texto,co.pegadinha as c_peg,co.dispositivos as c_disp,co.pendente_confirmacao as c_pend,
+        co.estado as c_estado,cl.revisada as cl_revisada
         from questoes q join provas p on p.id=q.prova_id join classificacao cl on cl.questao_id=q.id
         left join comentarios co on co.questao_id=q.id
         where cl.ponto_id is not null and """ + LE.clausula(esc, disc_id, "cl")[0] + " order by p.ano,p.instituicao,q.numero", LE.clausula(esc, disc_id, "cl")[1]).fetchall()
@@ -530,7 +531,9 @@ def main():
                     outros_b = sorted({sg for pid_ in (q["ponto_id"], q["ponto2_id"]) if pid_ for sg in blocos_pt.get(pid_, ())} - {own_bloco})
                     if outros_b:
                         marcas.append("também em " + "; ".join(tit_blocos.get(sg, sg) for sg in outros_b))
-                resp = {"marcas": marcas, "gab_prelim": LE.gabarito_preliminar(q["gabarito_status"]), "tipo": q["tipo_cobranca"], "catalogo_xml": cat_xml, "edital_xml": ed_xml, "detalhe": q["detalhe"] or "", "comentario": q["c_texto"] or "",
+                resp = {"marcas": marcas, "gab_prelim": LE.gabarito_preliminar(q["gabarito_status"]),
+                        "revisado": bool(q["cl_revisada"]) and q["c_estado"] == "conferido",   # tag de revisão humana: só quando classificação E comentário foram conferidos pelo usuário
+                        "tipo": q["tipo_cobranca"], "catalogo_xml": cat_xml, "edital_xml": ed_xml, "detalhe": q["detalhe"] or "", "comentario": q["c_texto"] or "",
                         "pegadinha": q["c_peg"] or "", "dispositivos": "; ".join(x.replace("|", ", ") for x in ds), "gab": gab}
                 X.append(L.cartao(COR, TINTA, rot, f"{q['ano']}  ·  {sig(q['instituicao'])}  ·  Questão {q['numero']}", sub,
                                   limpa(q["enunciado"]), [limpa(q[f"alt_{x}"]) for x in "abcde"], aviso="ANULADA" if q["situacao"] == "anulada" else ("TEXTO A CONFERIR" if q["situacao"] == "revisar_texto" else None), resp=resp, base=base_de(q, n_cap, rot)))

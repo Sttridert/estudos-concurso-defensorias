@@ -15,83 +15,83 @@
  ],
  "fora_do_edital": [
   {
-   "p": "AD15.02",
-   "motivo": "Orçamento, responsabilidade fiscal e atividade financeira não constam do programa; o item 9 cita só a gestão pública do Defensor Público Geral (AD15.01)."
-  },
-  {
-   "p": "CA01.03",
-   "motivo": "As regras e diretrizes da ONU de justiça juvenil (Beijing, Riad, Havana) não constam; o programa cita só o Estatuto, o Sinase e a Lei nº 13.431/2017."
+   "p": "AD16.02",
+   "motivo": "Orçamento, responsabilidade fiscal e atividade financeira não constam do programa; o item 9 cita só a gestão pública do Defensor Público Geral (AD16.01)."
   },
   {
    "p": "CA01.04",
    "motivo": "As Convenções de Haia (adoção e sequestro internacionais) não constam do programa."
   },
   {
+   "p": "CA06.01",
+   "motivo": "As regras e diretrizes da ONU de justiça juvenil (Beijing, Riad, Havana) não constam; o programa cita só o Estatuto, o Sinase e a Lei nº 13.431/2017."
+  },
+  {
    "p": "CO01.01",
    "motivo": "O programa não traz teoria da Constituição nem constitucionalismo; o item 1 já começa em direitos e garantias fundamentais."
   },
   {
-   "p": "CO01.02",
+   "p": "CO01.03",
    "motivo": "O programa não traz poder constituinte nem reforma da Constituição."
   },
   {
-   "p": "CO01.03",
-   "motivo": "O programa não traz eficácia e aplicabilidade das normas constitucionais como tema próprio (a aplicabilidade dos direitos fundamentais já está em CO03.01)."
+   "p": "CO01.05",
+   "motivo": "O programa não traz eficácia e aplicabilidade das normas constitucionais como tema próprio (a aplicabilidade dos direitos fundamentais já está em CO04.01)."
   },
   {
-   "p": "CO01.04",
+   "p": "CO01.07",
    "motivo": "O programa não traz hermenêutica constitucional."
   },
   {
-   "p": "CO02.01",
+   "p": "CO03.01",
    "motivo": "O Título I da Constituição (princípios fundamentais, arts. 1º a 4º) e o preâmbulo não constam do programa."
   },
   {
-   "p": "CO06.01",
+   "p": "CO09.01",
    "motivo": "A organização do Estado (federação e repartição de competências) não consta; o item 3 só trata de forma e sistema de governo."
   },
   {
-   "p": "CO06.02",
+   "p": "CO09.03",
    "motivo": "A organização do Estado (União, Estados, Municípios, DF) não consta do programa."
   },
   {
-   "p": "CO06.03",
+   "p": "CO09.07",
    "motivo": "A intervenção federal e estadual não consta do programa."
   },
   {
-   "p": "CO07.01",
+   "p": "CO10.01",
    "motivo": "Administração pública e servidores são matéria de Direito Administrativo (bloco próprio do edital), não do programa de Constitucional."
   },
   {
-   "p": "CO07.02",
+   "p": "CO10.03",
    "motivo": "Responsabilidade do Estado é matéria de Direito Administrativo (bloco próprio do edital)."
   },
   {
-   "p": "CO11.01",
-   "motivo": "O controle de constitucionalidade não consta do programa; só entram as competências do STF no item 5 (CO11.02 e CO11.03, como secundários de Poder Judiciário)."
+   "p": "CO15.01",
+   "motivo": "O controle de constitucionalidade não consta do programa; só entram as competências do STF no item 5 (CO15.02 e CO15.03, como secundários de Poder Judiciário)."
   },
   {
-   "p": "CO11.04",
+   "p": "CO15.04",
    "motivo": "Técnicas e efeitos das decisões, controle estadual e convencionalidade não constam do programa."
   },
   {
-   "p": "CO12.01",
+   "p": "CO16.01",
    "motivo": "Defesa do Estado e segurança pública não constam do programa."
   },
   {
-   "p": "CO13.01",
+   "p": "CO17.01",
    "motivo": "O sistema tributário não consta; Direito Tributário não está no programa deste cargo."
   },
   {
-   "p": "CO13.02",
+   "p": "CO17.02",
    "motivo": "Finanças públicas, orçamento e precatórios não constam do programa."
   },
   {
-   "p": "CO14.01",
+   "p": "CO18.01",
    "motivo": "A ordem econômica não consta; o item 4 trata só da ordem social."
   },
   {
-   "p": "CO14.02",
+   "p": "CO18.02",
    "motivo": "O sistema financeiro, a política urbana e a reforma agrária não constam; o item 4 trata só da ordem social."
   },
   {
@@ -119,98 +119,312 @@
    "motivo": "O programa não traz contratos em espécie; só os vícios redibitórios e a evicção (item 7), tratados em CV06.01."
   },
   {
-   "p": "CV07.05",
+   "p": "CV08.02",
    "motivo": "O programa não traz contratos em espécie; só os vícios redibitórios e a evicção (item 7), tratados em CV06.01."
   },
   {
-   "p": "CV07.06",
+   "p": "CV08.03",
    "motivo": "O programa não traz contratos em espécie; só os vícios redibitórios e a evicção (item 7), tratados em CV06.01."
   },
   {
-   "p": "CV07.07",
+   "p": "CV09.01",
    "motivo": "O programa não traz contratos em espécie; só os vícios redibitórios e a evicção (item 7), tratados em CV06.01."
   },
   {
-   "p": "CV07.08",
+   "p": "CV09.02",
    "motivo": "O programa não traz contratos em espécie; só os vícios redibitórios e a evicção (item 7), tratados em CV06.01."
   },
   {
-   "p": "CV07.09",
+   "p": "CV09.03",
    "motivo": "O programa não traz contratos em espécie; só os vícios redibitórios e a evicção (item 7), tratados em CV06.01."
   },
   {
-   "p": "CV07.10",
+   "p": "CV09.04",
    "motivo": "O programa não traz contratos em espécie; só os vícios redibitórios e a evicção (item 7), tratados em CV06.01."
   },
   {
-   "p": "CV07.11",
+   "p": "CV09.05",
    "motivo": "O programa não traz contratos em espécie; só os vícios redibitórios e a evicção (item 7), tratados em CV06.01."
   },
   {
-   "p": "CV07.12",
+   "p": "CV09.06",
    "motivo": "O programa não traz contratos em espécie; só os vícios redibitórios e a evicção (item 7), tratados em CV06.01."
   },
   {
-   "p": "CV07.13",
+   "p": "CV09.07",
    "motivo": "O programa não traz contratos em espécie; só os vícios redibitórios e a evicção (item 7), tratados em CV06.01."
   },
   {
-   "p": "CV07.14",
+   "p": "CV09.08",
    "motivo": "O programa não traz contratos em espécie; só os vícios redibitórios e a evicção (item 7), tratados em CV06.01."
   },
   {
-   "p": "CV07.15",
+   "p": "CV10.01",
    "motivo": "O programa não traz contratos em espécie; só os vícios redibitórios e a evicção (item 7), tratados em CV06.01."
   },
   {
-   "p": "CV07.16",
+   "p": "CV10.02",
    "motivo": "O programa não traz contratos em espécie; só os vícios redibitórios e a evicção (item 7), tratados em CV06.01."
   },
   {
-   "p": "CV07.17",
+   "p": "CV11.01",
    "motivo": "O programa não traz contratos em espécie; só os vícios redibitórios e a evicção (item 7), tratados em CV06.01."
   },
   {
-   "p": "CV07.18",
+   "p": "CV11.02",
    "motivo": "O programa não traz contratos em espécie; só os vícios redibitórios e a evicção (item 7), tratados em CV06.01."
   },
   {
-   "p": "CV12.01",
+   "p": "CV17.01",
    "motivo": "Registros públicos, parcelamento do solo e Estatuto da Cidade não constam do programa."
   },
   {
-   "p": "DH05.01",
-   "motivo": "O Direito Internacional Humanitário (Convenções de Genebra) não consta; o genocídio e o Estatuto de Roma, que o programa cita, estão em DH05.02."
+   "p": "DH07.01",
+   "motivo": "O Direito Internacional Humanitário (Convenções de Genebra) não consta; o genocídio e o Estatuto de Roma, que o programa cita, estão em DH07.02."
   },
   {
-   "p": "DH10.06",
+   "p": "DH17.02",
    "motivo": "Empresas e direitos humanos não constam do programa."
   },
   {
-   "p": "DH10.10",
+   "p": "DH17.05",
    "motivo": "Pandemia e direitos humanos não consta do programa."
   },
   {
-   "p": "PE14.12",
+   "p": "PE13.12",
    "motivo": "A lista de leis do item 9 é fechada (11 leis) e não inclui antiterrorismo, lavagem de dinheiro nem Torcedor. ECA e Estatuto do Idoso aparecem em outros blocos do edital, mas como estatutos, não como lei penal especial."
-  },
-  {
-   "p": "PI06.01",
-   "motivo": "O edital 2026 não lista o Código Penal nem os crimes contra a Administração (arts. 312 a 327). As provas de 2018 a 2023 listavam esse tema no mesmo bloco (Legislação da Defensoria)."
-  },
-  {
-   "p": "PI06.02",
-   "motivo": "O edital 2026 não lista a Lei de Improbidade Administrativa (Lei 8.429/1992); as provas de 2018 a 2023 listavam os arts. 1º a 12. O art. 37 da CF, que consta do edital 2026, trata da improbidade no § 4º (confirmar com o usuário se vale como cobertura)."
-  },
-  {
-   "p": "PI06.03",
-   "motivo": "O edital 2026 limita a Constituição Federal aos arts. 5º, 37 e 134; as provas de 2018 a 2023 listavam os arts. 1º ao 144."
   }
  ],
- "sem_julgamento": [],
+ "sem_julgamento": [
+  "AD01.03",
+  "AD02.03",
+  "AD02.04",
+  "AD03.02",
+  "AD03.03",
+  "AD04.02",
+  "AD04.05",
+  "AD06.02",
+  "AD06.03",
+  "AD06.04",
+  "AD07.02",
+  "AD07.04",
+  "AD07.05",
+  "AD07.07",
+  "AD08.02",
+  "AD08.04",
+  "AD09.02",
+  "AD09.04",
+  "AD10.02",
+  "AD10.03",
+  "AD11.02",
+  "AD12.03",
+  "AD12.04",
+  "AD12.05",
+  "AD13.02",
+  "AD14.02",
+  "AD15.03",
+  "CA01.02",
+  "CA03.04",
+  "CA05.02",
+  "CA05.04",
+  "CA06.05",
+  "CA07.03",
+  "CA08.02",
+  "CO01.02",
+  "CO01.04",
+  "CO01.06",
+  "CO02.02",
+  "CO03.02",
+  "CO03.04",
+  "CO04.03",
+  "CO05.04",
+  "CO06.02",
+  "CO07.03",
+  "CO08.02",
+  "CO08.04",
+  "CO09.02",
+  "CO09.04",
+  "CO09.05",
+  "CO09.06",
+  "CO10.02",
+  "CO10.04",
+  "CO11.02",
+  "CO11.03",
+  "CO11.05",
+  "CO11.07",
+  "CO12.02",
+  "CO12.03",
+  "CO13.02",
+  "CO13.03",
+  "CO14.02",
+  "CO15.05",
+  "CO15.06",
+  "CO16.02",
+  "CO16.03",
+  "CO17.03",
+  "CO18.03",
+  "CO18.04",
+  "CO19.02",
+  "CO19.03",
+  "CO20.02",
+  "CO20.03",
+  "CO21.01",
+  "CO21.02",
+  "CO21.03",
+  "CO22.02",
+  "CO22.03",
+  "CO22.04",
+  "CO22.05",
+  "CV02.02",
+  "CV02.05",
+  "CV03.02",
+  "CV04.02",
+  "CV04.03",
+  "CV04.06",
+  "CV05.02",
+  "CV05.04",
+  "CV05.06",
+  "CV05.07",
+  "CV06.02",
+  "CV06.03",
+  "CV06.04",
+  "CV12.02",
+  "CV12.03",
+  "CV12.04",
+  "CV13.03",
+  "CV13.06",
+  "CV13.08",
+  "CV14.03",
+  "CV14.04",
+  "CV15.02",
+  "CV15.03",
+  "CV15.05",
+  "CV15.08",
+  "CV16.02",
+  "CV16.04",
+  "CV16.06",
+  "CV17.02",
+  "CV17.04",
+  "CV17.05",
+  "CV17.06",
+  "DH01.02",
+  "DH01.04",
+  "DH06.02",
+  "DH08.02",
+  "DH10.03",
+  "DH11.02",
+  "DH13.03",
+  "DH13.07",
+  "DH14.02",
+  "DH16.05",
+  "LP03.02",
+  "LP04.02",
+  "LP04.05",
+  "LP06.02",
+  "LP06.04",
+  "LP07.04",
+  "PC01.02",
+  "PC02.02",
+  "PC02.04",
+  "PC02.05",
+  "PC03.02",
+  "PC04.02",
+  "PC04.03",
+  "PC04.05",
+  "PC05.02",
+  "PC05.03",
+  "PC05.05",
+  "PC06.02",
+  "PC06.03",
+  "PC07.02",
+  "PC07.04",
+  "PC07.05",
+  "PC08.02",
+  "PC08.04",
+  "PC09.02",
+  "PC09.03",
+  "PC10.03",
+  "PC10.05",
+  "PC10.06",
+  "PC11.02",
+  "PC11.03",
+  "PC11.04",
+  "PC11.05",
+  "PC12.02",
+  "PC13.01",
+  "PC13.02",
+  "PC14.02",
+  "PC14.05",
+  "PC14.06",
+  "PC14.07",
+  "PC15.02",
+  "PC15.03",
+  "PC16.02",
+  "PC16.03",
+  "PC16.04",
+  "PC17.02",
+  "PE01.02",
+  "PE02.04",
+  "PE03.02",
+  "PE03.03",
+  "PE04.01",
+  "PE04.03",
+  "PE04.04",
+  "PE06.03",
+  "PE07.02",
+  "PE08.04",
+  "PE08.05",
+  "PE10.02",
+  "PE10.04",
+  "PE13.13",
+  "PE13.14",
+  "PI02.03",
+  "PI02.06",
+  "PP01.02",
+  "PP01.04",
+  "PP02.02",
+  "PP02.03",
+  "PP03.02",
+  "PP03.03",
+  "PP04.01",
+  "PP04.03",
+  "PP04.04",
+  "PP05.01",
+  "PP05.02",
+  "PP05.03",
+  "PP06.02",
+  "PP06.03",
+  "PP07.02",
+  "PP07.03",
+  "PP07.04",
+  "PP08.02",
+  "PP08.03",
+  "PP09.02",
+  "PP09.03",
+  "PP09.04",
+  "PP09.06",
+  "PP09.07",
+  "PP10.02",
+  "PP10.03",
+  "PP11.02",
+  "PP12.02",
+  "PP13.02",
+  "PP14.02",
+  "PP14.03",
+  "PP14.04",
+  "PP15.02",
+  "PP15.03",
+  "PP16.02",
+  "PP16.03",
+  "PP16.04",
+  "PP16.05",
+  "PP16.07",
+  "PP16.08"
+ ],
  "estado": "rascunho da IA (a conferir pelo usuário)",
- "gerado_em": "2026-11-15",
+ "gerado_em": "2026-12-02",
  "gerado_por": "scripts/51_classificar_edital.py",
+ "versao_catalogo": "v2",
  "disciplinas": [
   {
    "codigo": "CONST",
@@ -226,67 +440,67 @@
        "texto": "Direitos e garantias fundamentais: direitos e deveres individuais e coletivos; direito à vida, à liberdade, à igualdade, à segurança e à propriedade; direitos sociais; nacionalidade; cidadania e direitos políticos; partidos políticos; garantias constitucionais individuais; garantias dos direitos coletivos, sociais e políticos.",
        "destinos": [
         {
-         "p": "CO03.01",
+         "p": "CO04.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "CO03.02",
+         "p": "CO04.02",
          "papel": "principal",
          "trecho": "direitos e deveres individuais e coletivos; direito à vida, à liberdade, à igualdade, à segurança e à propriedade",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "CO04.01",
+         "p": "CO07.01",
          "papel": "principal",
          "trecho": "direitos sociais",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "CO04.02",
+         "p": "CO07.02",
          "papel": "secundario",
          "trecho": "direitos sociais",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "CO05.01",
+         "p": "CO08.01",
          "papel": "principal",
          "trecho": "nacionalidade",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "CO05.02",
+         "p": "CO08.03",
          "papel": "principal",
          "trecho": "cidadania e direitos políticos; partidos políticos",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "CO03.03",
+         "p": "CO05.01",
          "papel": "principal",
          "trecho": "garantias constitucionais individuais; garantias dos direitos coletivos, sociais e políticos",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "CO03.04",
+         "p": "CO05.02",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
         },
         {
-         "p": "CO03.05",
-         "papel": "secundario",
-         "trecho": null,
-         "origem": "abrangência (decisão IA)"
-        },
-        {
-         "p": "CO03.06",
+         "p": "CO06.01",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
         },
         {
          "p": "CO05.03",
+         "papel": "secundario",
+         "trecho": null,
+         "origem": "abrangência (decisão IA)"
+        },
+        {
+         "p": "CO08.05",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
@@ -304,19 +518,19 @@
        "texto": "Poder Legislativo: fundamento, atribuições e garantias de independência.",
        "destinos": [
         {
-         "p": "CO08.01",
+         "p": "CO11.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
         },
         {
-         "p": "CO08.02",
+         "p": "CO11.04",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
         },
         {
-         "p": "CO08.03",
+         "p": "CO11.06",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
@@ -334,13 +548,13 @@
        "texto": "Poder Executivo: forma e sistema de governo; chefia de Estado e chefia de governo; atribuições e responsabilidades do presidente da República.",
        "destinos": [
         {
-         "p": "CO09.01",
+         "p": "CO12.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "CO01.05",
+         "p": "CO02.01",
          "papel": "principal",
          "trecho": "forma e sistema de governo; chefia de Estado e chefia de governo",
          "origem": "decisao IA (rascunho)"
@@ -358,19 +572,19 @@
        "texto": "Ordem social: base e objetivos da ordem social; seguridade social; educação, cultura e desporto; ciência e tecnologia; comunicação social; meio ambiente; família, criança, adolescente e idoso.",
        "destinos": [
         {
-         "p": "CO15.01",
+         "p": "CO19.01",
          "papel": "principal",
          "trecho": "base e objetivos da ordem social; seguridade social",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "CO15.02",
+         "p": "CO20.01",
          "papel": "principal",
          "trecho": "educação, cultura e desporto; ciência e tecnologia; comunicação social; meio ambiente",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "CO15.03",
+         "p": "CO22.01",
          "papel": "principal",
          "trecho": "família, criança, adolescente e idoso",
          "origem": "decisao IA (rascunho)"
@@ -388,19 +602,19 @@
        "texto": "Poder Judiciário: disposições gerais, tribunais superiores, Supremo Tribunal Federal, tribunais e juízes eleitorais.",
        "destinos": [
         {
-         "p": "CO10.01",
+         "p": "CO13.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "CO11.02",
+         "p": "CO15.02",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
         },
         {
-         "p": "CO11.03",
+         "p": "CO15.03",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
@@ -418,13 +632,13 @@
        "texto": "Das funções essenciais à Justiça – Da Defensoria Pública.",
        "destinos": [
         {
-         "p": "CO10.03",
+         "p": "CO14.03",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "CO10.02",
+         "p": "CO14.01",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -442,7 +656,7 @@
        "texto": "Ato das Disposições Constitucionais Transitórias.",
        "destinos": [
         {
-         "p": "CO02.02",
+         "p": "CO03.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -521,7 +735,7 @@
        "texto": "Administração pública.",
        "destinos": [
         {
-         "p": "AD01.03",
+         "p": "AD01.04",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -533,7 +747,7 @@
        "texto": "Conceito, organização e modelos.",
        "destinos": [
         {
-         "p": "AD01.03",
+         "p": "AD01.04",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -575,7 +789,7 @@
          "origem": "herdado do edital geral v1"
         },
         {
-         "p": "AD03.02",
+         "p": "AD03.04",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
@@ -593,7 +807,7 @@
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "AD03.03",
+         "p": "AD03.05",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -629,7 +843,7 @@
        "texto": "Transparência e acesso à informação no Poder Público.",
        "destinos": [
         {
-         "p": "AD14.04",
+         "p": "AD15.02",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -725,7 +939,7 @@
          "origem": "herdado do edital geral v1"
         },
         {
-         "p": "AD02.03",
+         "p": "AD02.05",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
@@ -785,7 +999,7 @@
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "AD04.02",
+         "p": "AD04.03",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
@@ -809,7 +1023,7 @@
        "texto": "Extinção, revogação, invalidação e convalidação.",
        "destinos": [
         {
-         "p": "AD04.03",
+         "p": "AD04.04",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -893,7 +1107,7 @@
        "texto": "Obrigatoriedade, dispensa e inexigibilidade.",
        "destinos": [
         {
-         "p": "AD06.02",
+         "p": "AD06.05",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -923,7 +1137,7 @@
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "AD04.03",
+         "p": "AD04.04",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -983,7 +1197,7 @@
        "texto": "Formalização, execução e inexecução.",
        "destinos": [
         {
-         "p": "AD07.02",
+         "p": "AD07.03",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -1001,7 +1215,7 @@
        "texto": "Duração, prorrogação, renovação e extinção.",
        "destinos": [
         {
-         "p": "AD07.02",
+         "p": "AD07.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -1013,7 +1227,7 @@
        "texto": "Revisão e rescisão.",
        "destinos": [
         {
-         "p": "AD07.02",
+         "p": "AD07.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -1025,7 +1239,7 @@
        "texto": "Convênios e consórcios.",
        "destinos": [
         {
-         "p": "AD07.03",
+         "p": "AD07.06",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -1103,7 +1317,7 @@
        "texto": "Atendimento Especializado ao Público no âmbito da Defensoria Pública.",
        "destinos": [
         {
-         "p": "AD15.01",
+         "p": "AD16.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -1121,7 +1335,7 @@
        "texto": "Formas de prestação e remuneração.",
        "destinos": [
         {
-         "p": "AD08.02",
+         "p": "AD08.03",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -1133,7 +1347,7 @@
        "texto": "Concessão, permissão, autorização e parceria público-privada.",
        "destinos": [
         {
-         "p": "AD08.02",
+         "p": "AD08.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -1187,7 +1401,7 @@
        "texto": "Utilização e regime jurídico.",
        "destinos": [
         {
-         "p": "AD09.02",
+         "p": "AD09.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -1211,7 +1425,7 @@
        "texto": "Gestão e alienação.",
        "destinos": [
         {
-         "p": "AD09.02",
+         "p": "AD09.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -1265,7 +1479,7 @@
        "texto": "Atribuições administrativas das Defensorias Públicas de 1.ª Instância e de 2.ª Instância; atividade de gestão pública de incumbência do Defensor Público Geral.",
        "destinos": [
         {
-         "p": "AD15.01",
+         "p": "AD16.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -1277,7 +1491,7 @@
        "texto": "Regime previdenciário.",
        "destinos": [
         {
-         "p": "AD10.02",
+         "p": "AD10.04",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -1355,7 +1569,7 @@
        "texto": "Reparação do dano e direito de regresso.",
        "destinos": [
         {
-         "p": "AD11.02",
+         "p": "AD11.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -1391,7 +1605,7 @@
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "AD14.02",
+         "p": "AD14.03",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -1607,7 +1821,7 @@
        "texto": "Súmulas vinculantes e demais instrumentos de controle judicial.",
        "destinos": [
         {
-         "p": "AD14.02",
+         "p": "AD14.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -1619,7 +1833,7 @@
        "texto": "Improbidade administrativa.",
        "destinos": [
         {
-         "p": "AD14.03",
+         "p": "AD15.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -1680,7 +1894,7 @@
        "texto": "Direitos da Personalidade.",
        "destinos": [
         {
-         "p": "CV02.02",
+         "p": "CV02.03",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -1698,7 +1912,7 @@
        "texto": "Da Pessoa Jurídica.",
        "destinos": [
         {
-         "p": "CV02.03",
+         "p": "CV02.04",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -1818,7 +2032,7 @@
          "origem": "herdado do edital geral v1"
         },
         {
-         "p": "CV04.03",
+         "p": "CV04.05",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
@@ -1842,13 +2056,13 @@
          "origem": "herdado do edital geral v1"
         },
         {
-         "p": "CV05.02",
+         "p": "CV05.03",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
         },
         {
-         "p": "CV05.03",
+         "p": "CV05.05",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
@@ -1884,13 +2098,13 @@
        "texto": "Da responsabilidade civil.",
        "destinos": [
         {
-         "p": "CV08.01",
+         "p": "CV12.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
         },
         {
-         "p": "CV04.02",
+         "p": "CV04.04",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
@@ -1908,7 +2122,7 @@
        "texto": "Direito das coisas.",
        "destinos": [
         {
-         "p": "CV09.02",
+         "p": "CV13.02",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -1920,7 +2134,7 @@
        "texto": "Posse.",
        "destinos": [
         {
-         "p": "CV09.01",
+         "p": "CV13.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -1932,7 +2146,7 @@
        "texto": "Teorias da posse.",
        "destinos": [
         {
-         "p": "CV09.01",
+         "p": "CV13.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -1944,7 +2158,7 @@
        "texto": "Conceito, classificação, aquisição, efeitos, proteção e perda da posse.",
        "destinos": [
         {
-         "p": "CV09.01",
+         "p": "CV13.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -1956,7 +2170,7 @@
        "texto": "Função social da posse.",
        "destinos": [
         {
-         "p": "CV09.01",
+         "p": "CV13.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -1968,7 +2182,7 @@
        "texto": "Teorias da função social da posse.",
        "destinos": [
         {
-         "p": "CV09.01",
+         "p": "CV13.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -1980,7 +2194,7 @@
        "texto": "Conceito, conteúdo e concretização da função social da posse.",
        "destinos": [
         {
-         "p": "CV09.01",
+         "p": "CV13.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -1992,7 +2206,7 @@
        "texto": "Função socioambiental da posse.",
        "destinos": [
         {
-         "p": "CV09.01",
+         "p": "CV13.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2010,7 +2224,7 @@
        "texto": "Direitos reais.",
        "destinos": [
         {
-         "p": "CV09.02",
+         "p": "CV13.02",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2022,7 +2236,7 @@
        "texto": "Propriedade.",
        "destinos": [
         {
-         "p": "CV09.02",
+         "p": "CV13.02",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2034,7 +2248,7 @@
        "texto": "Conceito, classificação, aquisição, proteção e perda da propriedade.",
        "destinos": [
         {
-         "p": "CV09.02",
+         "p": "CV13.02",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2046,7 +2260,7 @@
        "texto": "Função social da propriedade: conceito, conteúdo e concretização da função social da propriedade.",
        "destinos": [
         {
-         "p": "CV09.02",
+         "p": "CV13.02",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2064,7 +2278,7 @@
        "texto": "Direitos de vizinhança.",
        "destinos": [
         {
-         "p": "CV09.03",
+         "p": "CV13.04",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2076,7 +2290,7 @@
        "texto": "Condomínio geral.",
        "destinos": [
         {
-         "p": "CV09.03",
+         "p": "CV13.04",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2088,7 +2302,7 @@
        "texto": "Condomínio edilício.",
        "destinos": [
         {
-         "p": "CV09.03",
+         "p": "CV13.04",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2100,7 +2314,7 @@
        "texto": "Propriedade resolúvel.",
        "destinos": [
         {
-         "p": "CV09.02",
+         "p": "CV13.02",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2112,13 +2326,13 @@
        "texto": "Propriedade fiduciária.",
        "destinos": [
         {
-         "p": "CV09.05",
+         "p": "CV13.07",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "CV09.02",
+         "p": "CV13.02",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -2136,7 +2350,7 @@
        "texto": "Direitos reais sobre coisa alheia.",
        "destinos": [
         {
-         "p": "CV09.04",
+         "p": "CV13.05",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2148,7 +2362,7 @@
        "texto": "Superfície.",
        "destinos": [
         {
-         "p": "CV09.04",
+         "p": "CV13.05",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2160,7 +2374,7 @@
        "texto": "Servidões.",
        "destinos": [
         {
-         "p": "CV09.04",
+         "p": "CV13.05",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2172,7 +2386,7 @@
        "texto": "Uso.",
        "destinos": [
         {
-         "p": "CV09.04",
+         "p": "CV13.05",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -2184,7 +2398,7 @@
        "texto": "Usufruto.",
        "destinos": [
         {
-         "p": "CV09.04",
+         "p": "CV13.05",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2196,7 +2410,7 @@
        "texto": "Habitação.",
        "destinos": [
         {
-         "p": "CV09.04",
+         "p": "CV13.05",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2214,7 +2428,7 @@
        "texto": "Direito real à aquisição.",
        "destinos": [
         {
-         "p": "CV09.04",
+         "p": "CV13.05",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -2226,7 +2440,7 @@
        "texto": "Direito do promitente comprador.",
        "destinos": [
         {
-         "p": "CV09.04",
+         "p": "CV13.05",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -2238,7 +2452,7 @@
        "texto": "Compromisso de venda e compra.",
        "destinos": [
         {
-         "p": "CV09.04",
+         "p": "CV13.05",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -2250,7 +2464,7 @@
        "texto": "Adjudicação compulsória.",
        "destinos": [
         {
-         "p": "CV09.04",
+         "p": "CV13.05",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -2268,7 +2482,7 @@
        "texto": "Direitos reais em garantia.",
        "destinos": [
         {
-         "p": "CV09.05",
+         "p": "CV13.07",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2280,7 +2494,7 @@
        "texto": "Penhor.",
        "destinos": [
         {
-         "p": "CV09.05",
+         "p": "CV13.07",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2292,7 +2506,7 @@
        "texto": "Hipoteca.",
        "destinos": [
         {
-         "p": "CV09.05",
+         "p": "CV13.07",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2310,7 +2524,7 @@
        "texto": "Entidades familiares.",
        "destinos": [
         {
-         "p": "CV10.01",
+         "p": "CV14.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2322,7 +2536,7 @@
        "texto": "Origem e conceitos.",
        "destinos": [
         {
-         "p": "CV10.01",
+         "p": "CV14.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2334,7 +2548,7 @@
        "texto": "Relações familiares plurais.",
        "destinos": [
         {
-         "p": "CV10.01",
+         "p": "CV14.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2346,7 +2560,7 @@
        "texto": "Fundamentos da diversidade familiar e afetiva.",
        "destinos": [
         {
-         "p": "CV10.01",
+         "p": "CV14.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2358,7 +2572,7 @@
        "texto": "Diversidade sexual.",
        "destinos": [
         {
-         "p": "CV10.01",
+         "p": "CV14.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2370,7 +2584,7 @@
        "texto": "Família homoafetiva.",
        "destinos": [
         {
-         "p": "CV10.01",
+         "p": "CV14.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2382,7 +2596,7 @@
        "texto": "Princípios constitucionais da família.",
        "destinos": [
         {
-         "p": "CV10.01",
+         "p": "CV14.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2394,7 +2608,7 @@
        "texto": "Princípios constitucionais aplicáveis às relações familiares.",
        "destinos": [
         {
-         "p": "CV10.01",
+         "p": "CV14.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2406,7 +2620,7 @@
        "texto": "Planejamento familiar.",
        "destinos": [
         {
-         "p": "CV10.07",
+         "p": "CV15.07",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2418,19 +2632,19 @@
        "texto": "Violência doméstica.",
        "destinos": [
         {
-         "p": "PE14.02",
+         "p": "PE13.02",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH08.01",
+         "p": "DH13.02",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "CV10.01",
+         "p": "CV14.01",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -2448,7 +2662,7 @@
        "texto": "Esponsais.",
        "destinos": [
         {
-         "p": "CV10.02",
+         "p": "CV14.02",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2460,7 +2674,7 @@
        "texto": "Casamento heteroafetivo e homoafetivo: capacidade, impedimentos, causas suspensivas, habilitação, celebração, eficácia, direitos e deveres.",
        "destinos": [
         {
-         "p": "CV10.02",
+         "p": "CV14.02",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -2472,7 +2686,7 @@
        "texto": "Invalidade do casamento, separação e divórcio.",
        "destinos": [
         {
-         "p": "CV10.02",
+         "p": "CV14.02",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -2484,7 +2698,7 @@
        "texto": "Direito patrimonial.",
        "destinos": [
         {
-         "p": "CV10.02",
+         "p": "CV14.02",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -2496,7 +2710,7 @@
        "texto": "Regime de bens: espécies.",
        "destinos": [
         {
-         "p": "CV10.02",
+         "p": "CV14.02",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2508,7 +2722,7 @@
        "texto": "Pacto antenupcial.",
        "destinos": [
         {
-         "p": "CV10.02",
+         "p": "CV14.02",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2520,13 +2734,13 @@
        "texto": "Meação e sucessão do cônjuge.",
        "destinos": [
         {
-         "p": "CV10.02",
+         "p": "CV14.02",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "CV11.01",
+         "p": "CV16.01",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -2538,13 +2752,13 @@
        "texto": "Usufruto e administração de bens de filhos incapazes.",
        "destinos": [
         {
-         "p": "CV10.05",
+         "p": "CV15.04",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "CV09.04",
+         "p": "CV13.05",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -2574,7 +2788,7 @@
        "texto": "Relações de parentesco.",
        "destinos": [
         {
-         "p": "CV10.04",
+         "p": "CV15.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2586,7 +2800,7 @@
        "texto": "Vínculos de parentesco.",
        "destinos": [
         {
-         "p": "CV10.04",
+         "p": "CV15.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2598,7 +2812,7 @@
        "texto": "Multiparentalidade.",
        "destinos": [
         {
-         "p": "CV10.01",
+         "p": "CV14.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2610,7 +2824,7 @@
        "texto": "Homoparentalidade.",
        "destinos": [
         {
-         "p": "CV10.01",
+         "p": "CV14.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2622,7 +2836,7 @@
        "texto": "Paternidade e maternidade.",
        "destinos": [
         {
-         "p": "CV10.04",
+         "p": "CV15.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2634,7 +2848,7 @@
        "texto": "Filiação.",
        "destinos": [
         {
-         "p": "CV10.04",
+         "p": "CV15.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2646,7 +2860,7 @@
        "texto": "Princípios relativos à filiação.",
        "destinos": [
         {
-         "p": "CV10.04",
+         "p": "CV15.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2658,7 +2872,7 @@
        "texto": "Espécies de filiação.",
        "destinos": [
         {
-         "p": "CV10.04",
+         "p": "CV15.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2670,7 +2884,7 @@
        "texto": "Reconhecimento de filhos.",
        "destinos": [
         {
-         "p": "CV10.04",
+         "p": "CV15.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2682,13 +2896,13 @@
        "texto": "Socioafetividade.",
        "destinos": [
         {
-         "p": "CV10.04",
+         "p": "CV15.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "CV10.01",
+         "p": "CV14.01",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -2700,7 +2914,7 @@
        "texto": "Adoção.",
        "destinos": [
         {
-         "p": "CV10.04",
+         "p": "CV15.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2718,7 +2932,7 @@
        "texto": "Proteção da pessoa dos filhos.",
        "destinos": [
         {
-         "p": "CV10.05",
+         "p": "CV15.04",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2730,7 +2944,7 @@
        "texto": "Convivência familiar.",
        "destinos": [
         {
-         "p": "CV10.05",
+         "p": "CV15.04",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2742,7 +2956,7 @@
        "texto": "Poder familiar.",
        "destinos": [
         {
-         "p": "CV10.05",
+         "p": "CV15.04",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2754,7 +2968,7 @@
        "texto": "Guarda.",
        "destinos": [
         {
-         "p": "CV10.05",
+         "p": "CV15.04",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2766,7 +2980,7 @@
        "texto": "Direito de visitas.",
        "destinos": [
         {
-         "p": "CV10.05",
+         "p": "CV15.04",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2778,7 +2992,7 @@
        "texto": "Alienação Parental.",
        "destinos": [
         {
-         "p": "CV10.04",
+         "p": "CV15.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2796,7 +3010,7 @@
        "texto": "União estável heteorafetiva e homoafetiva.",
        "destinos": [
         {
-         "p": "CV10.03",
+         "p": "CV14.05",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2808,7 +3022,7 @@
        "texto": "Aspectos constitucionais.",
        "destinos": [
         {
-         "p": "CV10.03",
+         "p": "CV14.05",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -2820,7 +3034,7 @@
        "texto": "Características, estado, impedimentos, direitos, deveres e efeitos patrimoniais.",
        "destinos": [
         {
-         "p": "CV10.03",
+         "p": "CV14.05",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -2832,19 +3046,19 @@
        "texto": "Regime de bens, meação e sucessão do companheiro.",
        "destinos": [
         {
-         "p": "CV10.03",
+         "p": "CV14.05",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "CV10.02",
+         "p": "CV14.02",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "CV11.01",
+         "p": "CV16.01",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -2856,7 +3070,7 @@
        "texto": "Uniões estáveis concomitantes.",
        "destinos": [
         {
-         "p": "CV10.03",
+         "p": "CV14.05",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2868,7 +3082,7 @@
        "texto": "Concubinato.",
        "destinos": [
         {
-         "p": "CV10.03",
+         "p": "CV14.05",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2886,7 +3100,7 @@
        "texto": "Alimentos.",
        "destinos": [
         {
-         "p": "CV10.06",
+         "p": "CV15.06",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2898,7 +3112,7 @@
        "texto": "Princípios informativos do direito alimentar.",
        "destinos": [
         {
-         "p": "CV10.06",
+         "p": "CV15.06",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2910,7 +3124,7 @@
        "texto": "Conceito.",
        "destinos": [
         {
-         "p": "CV10.06",
+         "p": "CV15.06",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -2922,7 +3136,7 @@
        "texto": "Natureza.",
        "destinos": [
         {
-         "p": "CV10.06",
+         "p": "CV15.06",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -2934,7 +3148,7 @@
        "texto": "Classificação dos alimentos.",
        "destinos": [
         {
-         "p": "CV10.06",
+         "p": "CV15.06",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2946,7 +3160,7 @@
        "texto": "Características do direito alimentar.",
        "destinos": [
         {
-         "p": "CV10.06",
+         "p": "CV15.06",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2958,7 +3172,7 @@
        "texto": "Características da obrigação alimentar.",
        "destinos": [
         {
-         "p": "CV10.06",
+         "p": "CV15.06",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2970,7 +3184,7 @@
        "texto": "Origens e sujeitos das obrigações alimentares.",
        "destinos": [
         {
-         "p": "CV10.06",
+         "p": "CV15.06",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -2982,7 +3196,7 @@
        "texto": "Alimentos Gravídicos.",
        "destinos": [
         {
-         "p": "CV10.06",
+         "p": "CV15.06",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -2994,7 +3208,7 @@
        "texto": "Tutela, curatela e tomada de decisão apoiada.",
        "destinos": [
         {
-         "p": "CV10.07",
+         "p": "CV15.07",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -3018,7 +3232,7 @@
        "texto": "Sucessão.",
        "destinos": [
         {
-         "p": "CV11.01",
+         "p": "CV16.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3030,7 +3244,7 @@
        "texto": "Disposições gerais.",
        "destinos": [
         {
-         "p": "CV11.01",
+         "p": "CV16.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -3042,7 +3256,7 @@
        "texto": "Herança.",
        "destinos": [
         {
-         "p": "CV11.01",
+         "p": "CV16.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3054,7 +3268,7 @@
        "texto": "Vocação hereditária.",
        "destinos": [
         {
-         "p": "CV11.01",
+         "p": "CV16.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3066,7 +3280,7 @@
        "texto": "Aceitação e renúncia.",
        "destinos": [
         {
-         "p": "CV11.01",
+         "p": "CV16.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3078,7 +3292,7 @@
        "texto": "Exclusão da sucessão.",
        "destinos": [
         {
-         "p": "CV11.01",
+         "p": "CV16.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3090,7 +3304,7 @@
        "texto": "Herança jacente.",
        "destinos": [
         {
-         "p": "CV11.01",
+         "p": "CV16.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3102,7 +3316,7 @@
        "texto": "Herança vacante.",
        "destinos": [
         {
-         "p": "CV11.01",
+         "p": "CV16.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3114,7 +3328,7 @@
        "texto": "Sucessão legítima e sucessão testamentária.",
        "destinos": [
         {
-         "p": "CV11.02",
+         "p": "CV16.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3126,7 +3340,7 @@
        "texto": "Inventário e partilha.",
        "destinos": [
         {
-         "p": "CV11.03",
+         "p": "CV16.05",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3138,7 +3352,7 @@
        "texto": "Arrolamentos.",
        "destinos": [
         {
-         "p": "CV11.03",
+         "p": "CV16.05",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3150,7 +3364,7 @@
        "texto": "Alvarás judiciais.",
        "destinos": [
         {
-         "p": "CV11.03",
+         "p": "CV16.05",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3162,7 +3376,7 @@
        "texto": "Partilha de bens e direitos.",
        "destinos": [
         {
-         "p": "CV11.03",
+         "p": "CV16.05",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3235,7 +3449,7 @@
        "texto": "Princípios constitucionais no processo civil.",
        "destinos": [
         {
-         "p": "PC01.02",
+         "p": "PC01.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3271,7 +3485,7 @@
        "texto": "Conteúdo jurídico do direito de defesa.",
        "destinos": [
         {
-         "p": "PC01.02",
+         "p": "PC01.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3289,7 +3503,7 @@
        "texto": "Direitos fundamentais e processo.",
        "destinos": [
         {
-         "p": "PC01.02",
+         "p": "PC01.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3349,7 +3563,7 @@
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PC01.02",
+         "p": "PC01.03",
          "papel": "principal",
          "trecho": "princípios processuais civis",
          "origem": "decisao IA (rascunho)"
@@ -3361,7 +3575,7 @@
        "texto": "Princípios infraconstitucionais do processo civil.",
        "destinos": [
         {
-         "p": "PC01.02",
+         "p": "PC01.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3385,7 +3599,7 @@
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PC01.02",
+         "p": "PC01.03",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -3403,7 +3617,7 @@
        "texto": "Meios alternativos de solução de conflitos: autotutela, autocomposição (conciliação e mediação), arbitragem e tribunais administrativos.",
        "destinos": [
         {
-         "p": "PC02.03",
+         "p": "PC03.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3439,7 +3653,7 @@
        "texto": "Ação: teorias, classificação, elementos e cumulação.",
        "destinos": [
         {
-         "p": "PC02.02",
+         "p": "PC02.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3457,19 +3671,19 @@
        "texto": "Processo: pressupostos processuais, atos processuais, vícios dos atos processuais, lugar, tempo e forma dos atos processuais, comunicação dos atos processuais.",
        "destinos": [
         {
-         "p": "PC04.01",
+         "p": "PC05.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PC02.02",
+         "p": "PC02.03",
          "papel": "principal",
          "trecho": "pressupostos processuais",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PC04.02",
+         "p": "PC05.04",
          "papel": "principal",
          "trecho": "vícios dos atos processuais",
          "origem": "decisao IA (rascunho)"
@@ -3481,7 +3695,7 @@
        "texto": "Preclusão.",
        "destinos": [
         {
-         "p": "PC04.02",
+         "p": "PC05.04",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3499,7 +3713,7 @@
        "texto": "Sujeitos do processo: partes, capacidade, deveres e responsabilidade por dano processual, substituição, sucessão.",
        "destinos": [
         {
-         "p": "PC03.01",
+         "p": "PC04.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3511,7 +3725,7 @@
        "texto": "Litisconsórcio.",
        "destinos": [
         {
-         "p": "PC03.01",
+         "p": "PC04.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3523,7 +3737,7 @@
        "texto": "Assistência.",
        "destinos": [
         {
-         "p": "PC03.01",
+         "p": "PC04.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3535,7 +3749,7 @@
        "texto": "Intervenção de terceiros: típicas e atípicas.",
        "destinos": [
         {
-         "p": "PC03.01",
+         "p": "PC04.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3547,7 +3761,7 @@
        "texto": "Amicus curiae.",
        "destinos": [
         {
-         "p": "PC03.01",
+         "p": "PC04.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3559,7 +3773,7 @@
        "texto": "Juiz e auxiliares da justiça.",
        "destinos": [
         {
-         "p": "PC03.02",
+         "p": "PC04.04",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3571,7 +3785,7 @@
        "texto": "Ministério Público.",
        "destinos": [
         {
-         "p": "PC03.03",
+         "p": "PC04.06",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3583,7 +3797,7 @@
        "texto": "Advocacia Pública.",
        "destinos": [
         {
-         "p": "PC03.03",
+         "p": "PC04.06",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3595,7 +3809,7 @@
        "texto": "Defensoria Pública.",
        "destinos": [
         {
-         "p": "PC03.03",
+         "p": "PC04.06",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3613,7 +3827,7 @@
        "texto": "Da tutela provisória.",
        "destinos": [
         {
-         "p": "PC05.01",
+         "p": "PC06.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3625,7 +3839,7 @@
        "texto": "Tutela de urgência e tutela da evidência.",
        "destinos": [
         {
-         "p": "PC05.01",
+         "p": "PC06.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3637,7 +3851,7 @@
        "texto": "Tutela antecedente e incidente.",
        "destinos": [
         {
-         "p": "PC05.01",
+         "p": "PC06.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3649,7 +3863,7 @@
        "texto": "Estabilização da tutela provisória.",
        "destinos": [
         {
-         "p": "PC05.01",
+         "p": "PC06.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3667,49 +3881,49 @@
        "texto": "Procedimento comum: petição inicial, indeferimento da petição inicial, improcedência liminar do pedido, conversão da ação individual em ação coletiva, audiência de conciliação ou mediação, respostas do réu, revelia, providências preliminares e saneamento, julgamento conforme o estado do processo, audiência de instrução e julgamento, provas, sentença e coisa julgada.",
        "destinos": [
         {
-         "p": "PC06.01",
+         "p": "PC07.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PC10.01",
+         "p": "PC15.01",
          "papel": "principal",
          "trecho": "conversão da ação individual em ação coletiva",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PC06.01",
+         "p": "PC07.01",
          "papel": "principal",
          "trecho": "audiência de conciliação ou mediação",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PC02.03",
+         "p": "PC03.01",
          "papel": "secundario",
          "trecho": "audiência de conciliação ou mediação",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PC06.02",
+         "p": "PC07.03",
          "papel": "principal",
          "trecho": "respostas do réu, revelia",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PC06.03",
+         "p": "PC08.01",
          "papel": "principal",
          "trecho": "providências preliminares e saneamento, julgamento conforme o estado do processo",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PC06.04",
+         "p": "PC08.03",
          "papel": "principal",
          "trecho": "audiência de instrução e julgamento, provas",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PC06.05",
+         "p": "PC09.01",
          "papel": "principal",
          "trecho": "sentença e coisa julgada",
          "origem": "decisao IA (rascunho)"
@@ -3727,13 +3941,13 @@
        "texto": "Do cumprimento de sentença.",
        "destinos": [
         {
-         "p": "PC07.01",
+         "p": "PC10.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PC06.05",
+         "p": "PC09.01",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -3751,7 +3965,7 @@
        "texto": "Do procedimento.",
        "destinos": [
         {
-         "p": "PC06.01",
+         "p": "PC07.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3763,7 +3977,7 @@
        "texto": "Teoria geral do procedimento.",
        "destinos": [
         {
-         "p": "PC06.01",
+         "p": "PC07.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3775,7 +3989,7 @@
        "texto": "Procedimentos especiais e procedimentos de jurisdição voluntária.",
        "destinos": [
         {
-         "p": "PC09.01",
+         "p": "PC14.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3793,7 +4007,7 @@
        "texto": "Provas.",
        "destinos": [
         {
-         "p": "PC06.04",
+         "p": "PC08.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3805,7 +4019,7 @@
        "texto": "Objeto, fonte e meios.",
        "destinos": [
         {
-         "p": "PC06.04",
+         "p": "PC08.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3817,7 +4031,7 @@
        "texto": "Admissibilidade.",
        "destinos": [
         {
-         "p": "PC06.04",
+         "p": "PC08.03",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -3829,7 +4043,7 @@
        "texto": "Provas típicas e atípicas.",
        "destinos": [
         {
-         "p": "PC06.04",
+         "p": "PC08.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3841,7 +4055,7 @@
        "texto": "Provas ilícitas.",
        "destinos": [
         {
-         "p": "PC06.04",
+         "p": "PC08.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3853,7 +4067,7 @@
        "texto": "Ônus da prova.",
        "destinos": [
         {
-         "p": "PC06.04",
+         "p": "PC08.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3865,7 +4079,7 @@
        "texto": "Provas em espécie e sua produção.",
        "destinos": [
         {
-         "p": "PC06.04",
+         "p": "PC08.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3883,7 +4097,7 @@
        "texto": "Tutelas declaratórias, condenatórias, mandamentais, cominatórias e específicas.",
        "destinos": [
         {
-         "p": "PC05.01",
+         "p": "PC06.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3901,7 +4115,7 @@
        "texto": "Processo de execução: espécies, procedimentos, execução provisória e definitiva.",
        "destinos": [
         {
-         "p": "PC07.02",
+         "p": "PC10.02",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -3913,19 +4127,19 @@
        "texto": "Execução para entrega de coisa, execução de obrigações de fazer ou de não fazer, execução por quantia certa, execução contra a fazenda pública, execução de alimentos.",
        "destinos": [
         {
-         "p": "PC07.02",
+         "p": "PC10.02",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PC03.04",
+         "p": "PC04.07",
          "papel": "principal",
          "trecho": "execução contra a fazenda pública",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PC07.04",
+         "p": "PC10.07",
          "papel": "principal",
          "trecho": "execução de alimentos",
          "origem": "decisao IA (rascunho)"
@@ -3937,7 +4151,7 @@
        "texto": "Defesas do devedor e de terceiros na execução.",
        "destinos": [
         {
-         "p": "PC07.03",
+         "p": "PC10.04",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3949,7 +4163,7 @@
        "texto": "Ações prejudiciais à execução.",
        "destinos": [
         {
-         "p": "PC07.03",
+         "p": "PC10.04",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -3961,7 +4175,7 @@
        "texto": "Embargos à execução.",
        "destinos": [
         {
-         "p": "PC07.03",
+         "p": "PC10.04",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -3973,13 +4187,13 @@
        "texto": "Suspensão e extinção do processo de execução.",
        "destinos": [
         {
-         "p": "PC07.03",
+         "p": "PC10.04",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PC07.02",
+         "p": "PC10.02",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -3997,7 +4211,7 @@
        "texto": "Processo nos tribunais e meios de impugnação das decisões judiciais: ordem dos processos nos tribunais e processos de competência originária dos tribunais: incidente de assunção de competência, homologação de decisão estrangeira e concessão do exequatur à carta rogatória, ação rescisória, incidente de resolução de demandas repetitivas e reclamação.",
        "destinos": [
         {
-         "p": "PC08.02",
+         "p": "PC12.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -4015,7 +4229,7 @@
        "texto": "Recursos e meios de impugnação.",
        "destinos": [
         {
-         "p": "PC08.01",
+         "p": "PC11.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -4027,7 +4241,7 @@
        "texto": "Admissibilidade e efeitos.",
        "destinos": [
         {
-         "p": "PC08.01",
+         "p": "PC11.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4039,7 +4253,7 @@
        "texto": "Princípios.",
        "destinos": [
         {
-         "p": "PC08.01",
+         "p": "PC11.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -4051,25 +4265,25 @@
        "texto": "Apelação, agravos, embargos de declaração, embargos de divergência, duplo grau obrigatório, ação rescisória, mandado de segurança contra ato judicial, ação declaratória de inexistência de ato processual e querela nullitatis.",
        "destinos": [
         {
-         "p": "PC08.01",
+         "p": "PC11.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PC08.02",
+         "p": "PC12.01",
          "papel": "principal",
          "trecho": "ação rescisória",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PC11.01",
+         "p": "PC16.01",
          "papel": "principal",
          "trecho": "mandado de segurança contra ato judicial",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PC04.02",
+         "p": "PC05.04",
          "papel": "principal",
          "trecho": "ação declaratória de inexistência de ato processual e querela nullitatis",
          "origem": "decisao IA (rascunho)"
@@ -4081,13 +4295,13 @@
        "texto": "Recursos nos Tribunais Superiores.",
        "destinos": [
         {
-         "p": "PC08.03",
+         "p": "PC12.03",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PC08.01",
+         "p": "PC11.01",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -4099,7 +4313,7 @@
        "texto": "Repercussão Geral.",
        "destinos": [
         {
-         "p": "PC08.03",
+         "p": "PC12.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4111,7 +4325,7 @@
        "texto": "Súmula.",
        "destinos": [
         {
-         "p": "PC08.03",
+         "p": "PC12.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4123,7 +4337,7 @@
        "texto": "Súmula Vinculante.",
        "destinos": [
         {
-         "p": "PC08.03",
+         "p": "PC12.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4135,7 +4349,7 @@
        "texto": "Precedentes: teoria geral, distinguishing e overrulling.",
        "destinos": [
         {
-         "p": "PC08.03",
+         "p": "PC12.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4153,7 +4367,7 @@
        "texto": "Prerrogativas processuais da Defensoria Pública.",
        "destinos": [
         {
-         "p": "PC03.03",
+         "p": "PC04.06",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4171,7 +4385,7 @@
        "texto": "A Fazenda Pública como parte no processo: polos ativo e passivo.",
        "destinos": [
         {
-         "p": "PC03.04",
+         "p": "PC04.07",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4183,7 +4397,7 @@
        "texto": "Prerrogativas.",
        "destinos": [
         {
-         "p": "PC03.04",
+         "p": "PC04.07",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -4195,13 +4409,13 @@
        "texto": "Tutela provisória e tutela específica.",
        "destinos": [
         {
-         "p": "PC03.04",
+         "p": "PC04.07",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PC05.01",
+         "p": "PC06.01",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -4213,13 +4427,13 @@
        "texto": "Ação de conhecimento e execução.",
        "destinos": [
         {
-         "p": "PC03.04",
+         "p": "PC04.07",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PC07.02",
+         "p": "PC10.02",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -4231,13 +4445,13 @@
        "texto": "A Fazenda nos procedimentos especiais.",
        "destinos": [
         {
-         "p": "PC03.04",
+         "p": "PC04.07",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PC09.01",
+         "p": "PC14.01",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -4249,13 +4463,13 @@
        "texto": "Juizados Especiais da Fazenda Pública Estadual.",
        "destinos": [
         {
-         "p": "PC12.01",
+         "p": "PC17.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PC03.04",
+         "p": "PC04.07",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -4273,7 +4487,7 @@
        "texto": "Ação de usucapião.",
        "destinos": [
         {
-         "p": "PC09.03",
+         "p": "PC14.04",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4285,7 +4499,7 @@
        "texto": "Usucapião como matéria de defesa.",
        "destinos": [
         {
-         "p": "PC09.03",
+         "p": "PC14.04",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4303,7 +4517,7 @@
        "texto": "Processo coletivo.",
        "destinos": [
         {
-         "p": "PC10.01",
+         "p": "PC15.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -4315,7 +4529,7 @@
        "texto": "Ação civil pública.",
        "destinos": [
         {
-         "p": "PC10.01",
+         "p": "PC15.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4333,7 +4547,7 @@
        "texto": "Habeas Corpus, Habeas Data e Mandado de Injunção.",
        "destinos": [
         {
-         "p": "PC11.01",
+         "p": "PC16.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4351,7 +4565,7 @@
        "texto": "Reclamação.",
        "destinos": [
         {
-         "p": "PC08.02",
+         "p": "PC12.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4369,7 +4583,7 @@
        "texto": "Ação popular.",
        "destinos": [
         {
-         "p": "PC10.01",
+         "p": "PC15.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4387,7 +4601,7 @@
        "texto": "Mandado de segurança individual e coletivo.",
        "destinos": [
         {
-         "p": "PC11.01",
+         "p": "PC16.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4405,13 +4619,13 @@
        "texto": "Ações da Lei de Locação dos Imóveis Urbanos: despejo, consignatória de aluguel e acessórios, renovatória e revisional.",
        "destinos": [
         {
-         "p": "PC09.03",
+         "p": "PC14.04",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
         },
         {
-         "p": "CV07.04",
+         "p": "CV08.01",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
@@ -4423,7 +4637,7 @@
        "texto": "Postulação e defesa.",
        "destinos": [
         {
-         "p": "PC09.03",
+         "p": "PC14.04",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -4441,7 +4655,7 @@
        "texto": "Ações possessórias e petitórias.",
        "destinos": [
         {
-         "p": "PC09.03",
+         "p": "PC14.04",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4459,7 +4673,7 @@
        "texto": "Ações de alimentos.",
        "destinos": [
         {
-         "p": "PC09.02",
+         "p": "PC14.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4471,13 +4685,13 @@
        "texto": "Execução de alimentos.",
        "destinos": [
         {
-         "p": "PC07.04",
+         "p": "PC10.07",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PC09.02",
+         "p": "PC14.03",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -4489,13 +4703,13 @@
        "texto": "Lei de Alimentos e disposições do Código de Processo Civil.",
        "destinos": [
         {
-         "p": "PC09.02",
+         "p": "PC14.03",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PC07.04",
+         "p": "PC10.07",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -4513,13 +4727,13 @@
        "texto": "Inventário judicial e extrajudicial.",
        "destinos": [
         {
-         "p": "PC09.01",
+         "p": "PC14.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "CV11.03",
+         "p": "CV16.05",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -4531,13 +4745,13 @@
        "texto": "Arrolamento.",
        "destinos": [
         {
-         "p": "PC09.01",
+         "p": "PC14.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "CV11.03",
+         "p": "CV16.05",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -4549,13 +4763,13 @@
        "texto": "Alvará.",
        "destinos": [
         {
-         "p": "PC09.01",
+         "p": "PC14.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "CV11.03",
+         "p": "CV16.05",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -4573,7 +4787,7 @@
        "texto": "Juizados Especiais Cíveis.",
        "destinos": [
         {
-         "p": "PC12.01",
+         "p": "PC17.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -4610,7 +4824,7 @@
        "texto": "Princípios penais.",
        "destinos": [
         {
-         "p": "PE01.02",
+         "p": "PE01.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4622,7 +4836,7 @@
        "texto": "Direito penal e poder punitivo.",
        "destinos": [
         {
-         "p": "PE01.03",
+         "p": "PE01.04",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4682,7 +4896,7 @@
        "texto": "História do processo de criminalização no Brasil.",
        "destinos": [
         {
-         "p": "PE02.02",
+         "p": "CR03.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -4706,7 +4920,7 @@
        "texto": "Política criminal e penitenciária no Brasil.",
        "destinos": [
         {
-         "p": "PE02.04",
+         "p": "CR05.02",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4718,7 +4932,7 @@
        "texto": "As escolas criminológicas.",
        "destinos": [
         {
-         "p": "PE02.01",
+         "p": "CR02.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4730,7 +4944,7 @@
        "texto": "Sistema penal e controle social.",
        "destinos": [
         {
-         "p": "PE02.02",
+         "p": "CR03.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4742,7 +4956,7 @@
        "texto": "Processo de criminalização.",
        "destinos": [
         {
-         "p": "PE02.02",
+         "p": "CR03.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4754,7 +4968,7 @@
        "texto": "Vitimologia e vitimização.",
        "destinos": [
         {
-         "p": "PE02.03",
+         "p": "CR04.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4766,7 +4980,7 @@
        "texto": "Polícia e Sistema Penal.",
        "destinos": [
         {
-         "p": "PE02.02",
+         "p": "CR03.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4778,7 +4992,7 @@
        "texto": "O encarceramento no Brasil: dados e perspectivas.",
        "destinos": [
         {
-         "p": "PE02.04",
+         "p": "CR05.02",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4790,7 +5004,7 @@
        "texto": "O sistema penal brasileiro.",
        "destinos": [
         {
-         "p": "PE02.02",
+         "p": "CR03.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4802,13 +5016,13 @@
        "texto": "Modernas tendências do pensamento criminológico e de política criminal.",
        "destinos": [
         {
-         "p": "PE02.01",
+         "p": "CR02.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PE02.04",
+         "p": "CR05.02",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -4820,7 +5034,7 @@
        "texto": "Mídia e sistema penal.",
        "destinos": [
         {
-         "p": "PE02.02",
+         "p": "CR03.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4832,7 +5046,7 @@
        "texto": "Prisão: prisonização e relações de poder penitenciárias.",
        "destinos": [
         {
-         "p": "PE02.04",
+         "p": "CR05.02",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4844,7 +5058,7 @@
        "texto": "Análises criminológicas concretas.",
        "destinos": [
         {
-         "p": "PE02.01",
+         "p": "CR02.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4862,7 +5076,7 @@
        "texto": "Constituição e Direito Penal.",
        "destinos": [
         {
-         "p": "PE01.03",
+         "p": "PE01.04",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4874,7 +5088,7 @@
        "texto": "O Direito Penal e o Estado Democrático de Direito.",
        "destinos": [
         {
-         "p": "PE01.03",
+         "p": "PE01.04",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4886,7 +5100,7 @@
        "texto": "Direito Penal e Direitos Humanos.",
        "destinos": [
         {
-         "p": "PE01.03",
+         "p": "PE01.04",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4898,13 +5112,13 @@
        "texto": "Direitos humanos e processo de criminalização.",
        "destinos": [
         {
-         "p": "PE01.03",
+         "p": "PE01.04",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PE02.02",
+         "p": "CR03.01",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -4916,19 +5130,19 @@
        "texto": "Aplicação e interpretação da lei penal.",
        "destinos": [
         {
-         "p": "PE03.01",
+         "p": "PE02.01",
          "papel": "principal",
          "trecho": "Aplicação",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PE03.02",
+         "p": "PE02.02",
          "papel": "secundario",
          "trecho": "Aplicação",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PE03.03",
+         "p": "PE02.03",
          "papel": "principal",
          "trecho": "interpretação da lei penal",
          "origem": "decisao IA (rascunho)"
@@ -4946,7 +5160,7 @@
        "texto": "Teoria do delito: evolução histórica, elementos do crime.",
        "destinos": [
         {
-         "p": "PE04.01",
+         "p": "PE03.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4958,7 +5172,7 @@
        "texto": "Bem jurídico-penal.",
        "destinos": [
         {
-         "p": "PE04.01",
+         "p": "PE03.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4970,7 +5184,7 @@
        "texto": "Modernas tendências da teoria do delito.",
        "destinos": [
         {
-         "p": "PE04.01",
+         "p": "PE03.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -4994,7 +5208,7 @@
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PE04.01",
+         "p": "PE03.01",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -5006,7 +5220,7 @@
        "texto": "Iter criminis.",
        "destinos": [
         {
-         "p": "PE04.04",
+         "p": "PE04.07",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -5018,7 +5232,7 @@
        "texto": "Desistência voluntária e arrependimento eficaz.",
        "destinos": [
         {
-         "p": "PE04.05",
+         "p": "PE04.08",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -5030,7 +5244,7 @@
        "texto": "Dolo.",
        "destinos": [
         {
-         "p": "PE04.03",
+         "p": "PE04.05",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -5042,7 +5256,7 @@
        "texto": "Culpa.",
        "destinos": [
         {
-         "p": "PE04.03",
+         "p": "PE04.05",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -5222,7 +5436,7 @@
        "texto": "Inexigibilidade de conduta diversa.",
        "destinos": [
         {
-         "p": "PE06.03",
+         "p": "PE06.04",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -5234,7 +5448,7 @@
        "texto": "Excludentes da culpabilidade.",
        "destinos": [
         {
-         "p": "PE06.03",
+         "p": "PE06.04",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -5258,7 +5472,7 @@
        "texto": "Arrependimento posterior.",
        "destinos": [
         {
-         "p": "PE07.01",
+         "p": "PE04.10",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -5270,7 +5484,7 @@
        "texto": "Crime impossível.",
        "destinos": [
         {
-         "p": "PE07.02",
+         "p": "PE04.09",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -5282,7 +5496,7 @@
        "texto": "Concurso de agentes.",
        "destinos": [
         {
-         "p": "PE07.03",
+         "p": "PE07.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -5294,7 +5508,7 @@
        "texto": "Erro no Direito Penal.",
        "destinos": [
         {
-         "p": "PE06.04",
+         "p": "PE04.06",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -5306,13 +5520,13 @@
        "texto": "Punibilidade.",
        "destinos": [
         {
-         "p": "PE09.01",
+         "p": "PE11.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PE09.02",
+         "p": "PE11.02",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -5324,7 +5538,7 @@
        "texto": "Concurso de crimes.",
        "destinos": [
         {
-         "p": "PE07.04",
+         "p": "PE09.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -5348,13 +5562,13 @@
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PE08.05",
+         "p": "PE08.03",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PE08.07",
+         "p": "PE10.03",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -5390,7 +5604,7 @@
        "texto": "Circunstâncias Judiciais.",
        "destinos": [
         {
-         "p": "PE08.03",
+         "p": "PE09.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -5400,48 +5614,6 @@
       {
        "id": "PENAL-058",
        "texto": "Agravantes e Atenuantes.",
-       "destinos": [
-        {
-         "p": "PE08.03",
-         "papel": "principal",
-         "trecho": null,
-         "origem": "decisao IA (rascunho)"
-        },
-        {
-         "p": "PE08.04",
-         "papel": "secundario",
-         "trecho": null,
-         "origem": "decisao IA (rascunho)"
-        }
-       ]
-      },
-      {
-       "id": "PENAL-059",
-       "texto": "Causas de Aumento e de Diminuição.",
-       "destinos": [
-        {
-         "p": "PE08.03",
-         "papel": "principal",
-         "trecho": null,
-         "origem": "herdado do edital geral v1"
-        }
-       ]
-      },
-      {
-       "id": "PENAL-060",
-       "texto": "Cálculo da Pena.",
-       "destinos": [
-        {
-         "p": "PE08.03",
-         "papel": "principal",
-         "trecho": null,
-         "origem": "herdado do edital geral v1"
-        }
-       ]
-      },
-      {
-       "id": "PENAL-061",
-       "texto": "Extinção da punibilidade.",
        "destinos": [
         {
          "p": "PE09.01",
@@ -5458,11 +5630,11 @@
        ]
       },
       {
-       "id": "PENAL-062",
-       "texto": "Suspensão condicional da pena.",
+       "id": "PENAL-059",
+       "texto": "Causas de Aumento e de Diminuição.",
        "destinos": [
         {
-         "p": "PE08.06",
+         "p": "PE09.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -5470,11 +5642,11 @@
        ]
       },
       {
-       "id": "PENAL-063",
-       "texto": "Reabilitação.",
+       "id": "PENAL-060",
+       "texto": "Cálculo da Pena.",
        "destinos": [
         {
-         "p": "PE08.06",
+         "p": "PE09.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -5482,62 +5654,8 @@
        ]
       },
       {
-       "id": "PENAL-064",
-       "texto": "Crimes em espécie.",
-       "destinos": [
-        {
-         "p": "PE10.01",
-         "papel": "principal",
-         "trecho": null,
-         "origem": "decisao IA (rascunho)"
-        },
-        {
-         "p": "PE11.01",
-         "papel": "secundario",
-         "trecho": null,
-         "origem": "decisao IA (rascunho)"
-        },
-        {
-         "p": "PE12.01",
-         "papel": "secundario",
-         "trecho": null,
-         "origem": "decisao IA (rascunho)"
-        },
-        {
-         "p": "PE13.01",
-         "papel": "secundario",
-         "trecho": null,
-         "origem": "decisao IA (rascunho)"
-        },
-        {
-         "p": "PE13.03",
-         "papel": "secundario",
-         "trecho": null,
-         "origem": "decisao IA (rascunho)"
-        }
-       ]
-      },
-      {
-       "id": "PENAL-065",
-       "texto": "Crimes contra a pessoa.",
-       "destinos": [
-        {
-         "p": "PE10.01",
-         "papel": "principal",
-         "trecho": null,
-         "origem": "decisao IA (rascunho)"
-        },
-        {
-         "p": "PE10.02",
-         "papel": "secundario",
-         "trecho": null,
-         "origem": "decisao IA (rascunho)"
-        }
-       ]
-      },
-      {
-       "id": "PENAL-066",
-       "texto": "Crimes contra o patrimônio.",
+       "id": "PENAL-061",
+       "texto": "Extinção da punibilidade.",
        "destinos": [
         {
          "p": "PE11.01",
@@ -5554,8 +5672,32 @@
        ]
       },
       {
-       "id": "PENAL-067",
-       "texto": "Crimes contra a dignidade sexual.",
+       "id": "PENAL-062",
+       "texto": "Suspensão condicional da pena.",
+       "destinos": [
+        {
+         "p": "PE10.01",
+         "papel": "principal",
+         "trecho": null,
+         "origem": "herdado do edital geral v1"
+        }
+       ]
+      },
+      {
+       "id": "PENAL-063",
+       "texto": "Reabilitação.",
+       "destinos": [
+        {
+         "p": "PE10.01",
+         "papel": "principal",
+         "trecho": null,
+         "origem": "herdado do edital geral v1"
+        }
+       ]
+      },
+      {
+       "id": "PENAL-064",
+       "texto": "Crimes em espécie.",
        "destinos": [
         {
          "p": "PE12.01",
@@ -5568,6 +5710,60 @@
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
+        },
+        {
+         "p": "PE12.03",
+         "papel": "secundario",
+         "trecho": null,
+         "origem": "decisao IA (rascunho)"
+        },
+        {
+         "p": "PE12.04",
+         "papel": "secundario",
+         "trecho": null,
+         "origem": "decisao IA (rascunho)"
+        },
+        {
+         "p": "PE12.06",
+         "papel": "secundario",
+         "trecho": null,
+         "origem": "decisao IA (rascunho)"
+        }
+       ]
+      },
+      {
+       "id": "PENAL-065",
+       "texto": "Crimes contra a pessoa.",
+       "destinos": [
+        {
+         "p": "PE12.01",
+         "papel": "principal",
+         "trecho": null,
+         "origem": "decisao IA (rascunho)"
+        }
+       ]
+      },
+      {
+       "id": "PENAL-066",
+       "texto": "Crimes contra o patrimônio.",
+       "destinos": [
+        {
+         "p": "PE12.02",
+         "papel": "principal",
+         "trecho": null,
+         "origem": "decisao IA (rascunho)"
+        }
+       ]
+      },
+      {
+       "id": "PENAL-067",
+       "texto": "Crimes contra a dignidade sexual.",
+       "destinos": [
+        {
+         "p": "PE12.03",
+         "papel": "principal",
+         "trecho": null,
+         "origem": "decisao IA (rascunho)"
         }
        ]
       },
@@ -5576,7 +5772,7 @@
        "texto": "Crimes contra a administração pública.",
        "destinos": [
         {
-         "p": "PE13.01",
+         "p": "PE12.04",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -5588,7 +5784,7 @@
        "texto": "Crimes contra o Estado Democrático de Direito.",
        "destinos": [
         {
-         "p": "PE13.02",
+         "p": "PE12.05",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -5600,67 +5796,67 @@
        "texto": "Legislação Penal Especial: Estatuto do Desarmamento (Lei nº 10.826/03 e Decreto n. 9.847/19), Crimes Hediondos (Lei nº 8.072/90), Lei de Drogas (Lei nº 15.343/06), Violência Doméstica (Lei nº 11.340/06), Crime Organizado (Lei nº 12.850/13), Crimes de Trânsito (Lei nº 9.503/97), Lei de Tortura (Lei nº 9.455/97), Crimes Ambientais (Lei nº 9.605/98), Crimes resultantes de Preconceito de Raça ou de Cor (Lei nº 7.716/89), Abuso de Autoridade (Lei nº 16.869/2019), e Lei das Contravenções Penais (Decreto-Lei nº 3688/41).",
        "destinos": [
         {
-         "p": "PE14.04",
+         "p": "PE13.04",
          "papel": "principal",
          "trecho": "Estatuto do Desarmamento (Lei nº 10.826/03 e Decreto n. 9.847/19)",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PE14.03",
+         "p": "PE13.03",
          "papel": "principal",
          "trecho": "Crimes Hediondos (Lei nº 8.072/90)",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PE14.01",
+         "p": "PE13.01",
          "papel": "principal",
          "trecho": "Lei de Drogas (Lei nº 15.343/06)",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PE14.02",
+         "p": "PE13.02",
          "papel": "principal",
          "trecho": "Violência Doméstica (Lei nº 11.340/06)",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PE14.05",
+         "p": "PE13.05",
          "papel": "principal",
          "trecho": "Crime Organizado (Lei nº 12.850/13)",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PE14.06",
+         "p": "PE13.06",
          "papel": "principal",
          "trecho": "Crimes de Trânsito (Lei nº 9.503/97)",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PE14.07",
+         "p": "PE13.07",
          "papel": "principal",
          "trecho": "Lei de Tortura (Lei nº 9.455/97)",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PE14.08",
+         "p": "PE13.08",
          "papel": "principal",
          "trecho": "Crimes Ambientais (Lei nº 9.605/98)",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PE14.09",
+         "p": "PE13.09",
          "papel": "principal",
          "trecho": "Crimes resultantes de Preconceito de Raça ou de Cor (Lei nº 7.716/89)",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PE14.10",
+         "p": "PE13.10",
          "papel": "principal",
          "trecho": "Abuso de Autoridade (Lei nº 16.869/2019)",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PE14.11",
+         "p": "PE13.11",
          "papel": "principal",
          "trecho": "Lei das Contravenções Penais (Decreto-Lei nº 3688/41)",
          "origem": "decisao IA (rascunho)"
@@ -5685,7 +5881,7 @@
        "texto": "Princípios que regem o processo penal.",
        "destinos": [
         {
-         "p": "PP01.02",
+         "p": "PP01.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -5703,7 +5899,7 @@
        "texto": "Direitos e garantias aplicáveis ao processo penal na Constituição Federal.",
        "destinos": [
         {
-         "p": "PP01.02",
+         "p": "PP01.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -5721,7 +5917,7 @@
        "texto": "Direitos e garantias aplicáveis ao processo penal nos tratados e convenções internacionais ratificados pelo Brasil.",
        "destinos": [
         {
-         "p": "PP01.02",
+         "p": "PP01.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -5739,7 +5935,7 @@
        "texto": "Conceito e características do devido processo penal.",
        "destinos": [
         {
-         "p": "PP01.02",
+         "p": "PP01.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -5871,7 +6067,7 @@
        "texto": "Meios de obtenção de prova na persecução criminal.",
        "destinos": [
         {
-         "p": "PP04.03",
+         "p": "PP08.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -5883,7 +6079,7 @@
        "texto": "Busca e apreensão.",
        "destinos": [
         {
-         "p": "PP04.03",
+         "p": "PP08.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -5895,7 +6091,7 @@
        "texto": "Interceptação telefônica.",
        "destinos": [
         {
-         "p": "PP04.03",
+         "p": "PP08.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -5907,7 +6103,7 @@
        "texto": "Quebra de sigilo telefônico, bancário e fiscal.",
        "destinos": [
         {
-         "p": "PP04.03",
+         "p": "PP08.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -5919,7 +6115,7 @@
        "texto": "Delação premiada.",
        "destinos": [
         {
-         "p": "PP04.03",
+         "p": "PP08.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -5979,7 +6175,7 @@
        "texto": "Garantias do processo penal.",
        "destinos": [
         {
-         "p": "PP01.02",
+         "p": "PP01.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6015,7 +6211,7 @@
        "texto": "O papel da vítima no processo penal.",
        "destinos": [
         {
-         "p": "PP03.03",
+         "p": "PP05.04",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6033,7 +6229,7 @@
        "texto": "Jurisdição e competência.",
        "destinos": [
         {
-         "p": "PP03.02",
+         "p": "PP04.02",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6051,7 +6247,7 @@
        "texto": "Sujeitos processuais.",
        "destinos": [
         {
-         "p": "PP03.03",
+         "p": "PP05.04",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6069,7 +6265,7 @@
        "texto": "O direito de defesa.",
        "destinos": [
         {
-         "p": "PP03.04",
+         "p": "PP05.05",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6081,7 +6277,7 @@
        "texto": "Autodefesa e defesa técnica.",
        "destinos": [
         {
-         "p": "PP03.04",
+         "p": "PP05.05",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6099,7 +6295,7 @@
        "texto": "Interrogatório.",
        "destinos": [
         {
-         "p": "PP04.02",
+         "p": "PP07.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6117,7 +6313,7 @@
        "texto": "Questões e processos incidentes.",
        "destinos": [
         {
-         "p": "PP06.03",
+         "p": "PP11.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6135,7 +6331,7 @@
        "texto": "Prova.",
        "destinos": [
         {
-         "p": "PP04.01",
+         "p": "PP06.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6147,7 +6343,7 @@
        "texto": "Ônus da prova.",
        "destinos": [
         {
-         "p": "PP04.01",
+         "p": "PP06.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6159,7 +6355,7 @@
        "texto": "Procedimento probatório.",
        "destinos": [
         {
-         "p": "PP04.01",
+         "p": "PP06.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6171,13 +6367,13 @@
        "texto": "Garantias aplicáveis à proposição, produção e valoração da prova.",
        "destinos": [
         {
-         "p": "PP04.01",
+         "p": "PP06.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PP01.02",
+         "p": "PP01.03",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -6189,13 +6385,13 @@
        "texto": "Meios de prova.",
        "destinos": [
         {
-         "p": "PP04.02",
+         "p": "PP07.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PP04.01",
+         "p": "PP06.01",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -6213,7 +6409,7 @@
        "texto": "Indícios no processo penal.",
        "destinos": [
         {
-         "p": "PP04.01",
+         "p": "PP06.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6231,7 +6427,7 @@
        "texto": "Prisão em flagrante.",
        "destinos": [
         {
-         "p": "PP05.01",
+         "p": "PP09.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6243,7 +6439,7 @@
        "texto": "Prisão preventiva.",
        "destinos": [
         {
-         "p": "PP05.01",
+         "p": "PP09.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6255,7 +6451,7 @@
        "texto": "Prisão temporária.",
        "destinos": [
         {
-         "p": "PP05.01",
+         "p": "PP09.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6267,7 +6463,7 @@
        "texto": "Prisão domiciliar.",
        "destinos": [
         {
-         "p": "PP05.01",
+         "p": "PP09.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6279,7 +6475,7 @@
        "texto": "Relaxamento e liberdade provisória.",
        "destinos": [
         {
-         "p": "PP05.02",
+         "p": "PP09.05",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6291,7 +6487,7 @@
        "texto": "Medidas cautelares diversas da prisão.",
        "destinos": [
         {
-         "p": "PP05.02",
+         "p": "PP09.05",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6303,7 +6499,7 @@
        "texto": "A implantação das audiências de custódia.",
        "destinos": [
         {
-         "p": "PP05.01",
+         "p": "PP09.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6321,7 +6517,7 @@
        "texto": "Medidas assecuratórias.",
        "destinos": [
         {
-         "p": "PP05.02",
+         "p": "PP09.05",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6339,7 +6535,7 @@
        "texto": "Citação, notificação e intimação.",
        "destinos": [
         {
-         "p": "PP06.01",
+         "p": "PP10.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6357,13 +6553,13 @@
        "texto": "Revelia e suspensão condicional do processo.",
        "destinos": [
         {
-         "p": "PP06.01",
+         "p": "PP10.01",
          "papel": "principal",
          "trecho": "Revelia",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PP07.03",
+         "p": "PP14.01",
          "papel": "principal",
          "trecho": "suspensão condicional do processo",
          "origem": "decisao IA (rascunho)"
@@ -6381,7 +6577,7 @@
        "texto": "Aplicação provisória de interdições e medida de segurança.",
        "destinos": [
         {
-         "p": "PP05.02",
+         "p": "PP09.05",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6399,7 +6595,7 @@
        "texto": "Sentença penal, motivação das decisões e coisa julgada.",
        "destinos": [
         {
-         "p": "PP08.01",
+         "p": "PP15.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6417,7 +6613,7 @@
        "texto": "Emendatio libelli e mutatio libelli.",
        "destinos": [
         {
-         "p": "PP07.01",
+         "p": "PP12.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6435,7 +6631,7 @@
        "texto": "Processo e procedimento.",
        "destinos": [
         {
-         "p": "PP07.01",
+         "p": "PP12.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6447,7 +6643,7 @@
        "texto": "Pressupostos processuais.",
        "destinos": [
         {
-         "p": "PP07.01",
+         "p": "PP12.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -6459,13 +6655,13 @@
        "texto": "Procedimento comum e especial.",
        "destinos": [
         {
-         "p": "PP07.01",
+         "p": "PP12.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PP07.03",
+         "p": "PP14.01",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -6483,7 +6679,7 @@
        "texto": "Rito ordinário.",
        "destinos": [
         {
-         "p": "PP07.01",
+         "p": "PP12.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6495,7 +6691,7 @@
        "texto": "Rito sumário.",
        "destinos": [
         {
-         "p": "PP07.01",
+         "p": "PP12.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6507,7 +6703,7 @@
        "texto": "Rito sumaríssimo.",
        "destinos": [
         {
-         "p": "PP07.01",
+         "p": "PP12.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6525,7 +6721,7 @@
        "texto": "Juizados Especiais Criminais.",
        "destinos": [
         {
-         "p": "PP07.03",
+         "p": "PP14.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -6543,7 +6739,7 @@
        "texto": "Procedimento relativo ao Tribunal do Júri.",
        "destinos": [
         {
-         "p": "PP07.02",
+         "p": "PP13.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6561,7 +6757,7 @@
        "texto": "Procedimentos especiais.",
        "destinos": [
         {
-         "p": "PP07.03",
+         "p": "PP14.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6579,7 +6775,7 @@
        "texto": "Nulidades.",
        "destinos": [
         {
-         "p": "PP06.02",
+         "p": "PP11.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6597,7 +6793,7 @@
        "texto": "Recursos.",
        "destinos": [
         {
-         "p": "PP09.01",
+         "p": "PP16.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6615,7 +6811,7 @@
        "texto": "Ações de impugnação.",
        "destinos": [
         {
-         "p": "PP09.02",
+         "p": "PP16.06",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6627,7 +6823,7 @@
        "texto": "Revisão criminal.",
        "destinos": [
         {
-         "p": "PP09.02",
+         "p": "PP16.06",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6639,7 +6835,7 @@
        "texto": "Habeas corpus.",
        "destinos": [
         {
-         "p": "PP09.02",
+         "p": "PP16.06",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6651,7 +6847,7 @@
        "texto": "Mandado de segurança contra ato jurisdicional penal.",
        "destinos": [
         {
-         "p": "PP09.02",
+         "p": "PP16.06",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6675,13 +6871,13 @@
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "EX01.02",
+         "p": "EX01.03",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
         },
         {
-         "p": "EX01.03",
+         "p": "EX01.04",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
@@ -6705,12 +6901,6 @@
          "origem": "abrangência (decisão IA)"
         },
         {
-         "p": "EX03.02",
-         "papel": "secundario",
-         "trecho": null,
-         "origem": "abrangência (decisão IA)"
-        },
-        {
          "p": "EX03.03",
          "papel": "secundario",
          "trecho": null,
@@ -6723,25 +6913,25 @@
          "origem": "abrangência (decisão IA)"
         },
         {
+         "p": "EX03.05",
+         "papel": "secundario",
+         "trecho": null,
+         "origem": "abrangência (decisão IA)"
+        },
+        {
          "p": "EX04.01",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
         },
         {
-         "p": "EX04.02",
+         "p": "EX04.03",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
         },
         {
          "p": "EX05.01",
-         "papel": "secundario",
-         "trecho": null,
-         "origem": "abrangência (decisão IA)"
-        },
-        {
-         "p": "EX05.02",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
@@ -6765,19 +6955,7 @@
          "origem": "abrangência (decisão IA)"
         },
         {
-         "p": "EX05.06",
-         "papel": "secundario",
-         "trecho": null,
-         "origem": "abrangência (decisão IA)"
-        },
-        {
          "p": "EX05.07",
-         "papel": "secundario",
-         "trecho": null,
-         "origem": "abrangência (decisão IA)"
-        },
-        {
-         "p": "EX05.08",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
@@ -6801,37 +6979,13 @@
          "origem": "abrangência (decisão IA)"
         },
         {
-         "p": "EX07.02",
-         "papel": "secundario",
-         "trecho": null,
-         "origem": "abrangência (decisão IA)"
-        },
-        {
-         "p": "EX07.03",
-         "papel": "secundario",
-         "trecho": null,
-         "origem": "abrangência (decisão IA)"
-        },
-        {
          "p": "EX08.01",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
         },
         {
-         "p": "EX08.02",
-         "papel": "secundario",
-         "trecho": null,
-         "origem": "abrangência (decisão IA)"
-        },
-        {
          "p": "EX08.03",
-         "papel": "secundario",
-         "trecho": null,
-         "origem": "abrangência (decisão IA)"
-        },
-        {
-         "p": "EX08.04",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
@@ -6855,13 +7009,55 @@
          "origem": "abrangência (decisão IA)"
         },
         {
-         "p": "EX09.04",
+         "p": "EX10.01",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
         },
         {
-         "p": "EX09.05",
+         "p": "EX10.03",
+         "papel": "secundario",
+         "trecho": null,
+         "origem": "abrangência (decisão IA)"
+        },
+        {
+         "p": "EX10.04",
+         "papel": "secundario",
+         "trecho": null,
+         "origem": "abrangência (decisão IA)"
+        },
+        {
+         "p": "EX11.01",
+         "papel": "secundario",
+         "trecho": null,
+         "origem": "abrangência (decisão IA)"
+        },
+        {
+         "p": "EX12.01",
+         "papel": "secundario",
+         "trecho": null,
+         "origem": "abrangência (decisão IA)"
+        },
+        {
+         "p": "EX12.02",
+         "papel": "secundario",
+         "trecho": null,
+         "origem": "abrangência (decisão IA)"
+        },
+        {
+         "p": "EX12.03",
+         "papel": "secundario",
+         "trecho": null,
+         "origem": "abrangência (decisão IA)"
+        },
+        {
+         "p": "EX13.01",
+         "papel": "secundario",
+         "trecho": null,
+         "origem": "abrangência (decisão IA)"
+        },
+        {
+         "p": "EX13.02",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
@@ -6873,13 +7069,13 @@
        "texto": "Legislação federal e legislação estadual pertinente.",
        "destinos": [
         {
-         "p": "EX01.03",
+         "p": "EX01.04",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "EX09.05",
+         "p": "EX13.02",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -6897,7 +7093,7 @@
        "texto": "Aspectos processuais da legislação penal especial: abuso de autoridade; crimes hediondos; organização criminosa; tortura; crimes de menor potencial ofensivo; proteção a vítimas e a testemunhas; desarmamento; lei de drogas; violência doméstica e familiar contra a mulher; trânsito; meio ambiente; crimes de preconceito; crimes contra as relações de consumo; estatuto do idoso.",
        "destinos": [
         {
-         "p": "PP07.04",
+         "p": "PP14.05",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -6915,7 +7111,7 @@
        "texto": "Prerrogativas e garantias dos defensores públicos relacionadas com o processo penal.",
        "destinos": [
         {
-         "p": "PP03.03",
+         "p": "PP05.04",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -6933,7 +7129,7 @@
        "texto": "Assistência jurídica integral e gratuita: aspectos processuais.",
        "destinos": [
         {
-         "p": "PP03.03",
+         "p": "PP05.04",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6976,7 +7172,7 @@
        "texto": "A sacralidade da pessoa e a dignidade humana.",
        "destinos": [
         {
-         "p": "DH01.02",
+         "p": "DH01.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -6994,7 +7190,7 @@
        "texto": "Os fundamentos filosóficos dos Direitos Humanos.",
        "destinos": [
         {
-         "p": "DH01.02",
+         "p": "DH01.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -7006,7 +7202,7 @@
        "texto": "Os direitos naturais do jusnaturalismo racional e do contratualismo moderno.",
        "destinos": [
         {
-         "p": "DH01.02",
+         "p": "DH01.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -7018,7 +7214,7 @@
        "texto": "Os direitos fundamentais do juspositivismo.",
        "destinos": [
         {
-         "p": "DH01.02",
+         "p": "DH01.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -7030,7 +7226,7 @@
        "texto": "Teoria crítica dos Direitos Humanos.",
        "destinos": [
         {
-         "p": "DH01.04",
+         "p": "DH01.06",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -7042,7 +7238,7 @@
        "texto": "A denúncia da mistificação ideológica dos direitos humanos abstratos.",
        "destinos": [
         {
-         "p": "DH01.04",
+         "p": "DH01.06",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -7054,13 +7250,13 @@
        "texto": "A dificuldade de reconstrução dos direitos humanos na era da biopolítica: os limites da cidadania como direito a ter direitos, estado de exceção e campo de concentração como paradigmas políticos modernos.",
        "destinos": [
         {
-         "p": "DH01.05",
+         "p": "DH01.07",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH01.04",
+         "p": "DH01.06",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -7072,7 +7268,7 @@
        "texto": "Encantos e desencantos dos Direitos Humanos: entre dominação e emancipação.",
        "destinos": [
         {
-         "p": "DH01.04",
+         "p": "DH01.06",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -7084,7 +7280,7 @@
        "texto": "Perspectivas pós-violatórias, estatais e monistas X pré-violatórias, existenciais e pluralistas para a proteção dos Direitos Humanos.",
        "destinos": [
         {
-         "p": "DH01.04",
+         "p": "DH01.06",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -7096,13 +7292,13 @@
        "texto": "Efeito encantatório e usos políticos dos Direitos Humanos: intervenções humanitárias e imperialismo dos Direitos Humanos (universalismo, relativismo e hermenêutica diatópica).",
        "destinos": [
         {
-         "p": "DH01.05",
+         "p": "DH01.07",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH01.03",
+         "p": "DH01.05",
          "papel": "principal",
          "trecho": "universalismo, relativismo e hermenêutica diatópica",
          "origem": "decisao IA (rascunho)"
@@ -7114,7 +7310,7 @@
        "texto": "As tensões da Modernidade ocidental e as tensões dos Direitos Humanos: da colonialidade à descolonialidade.",
        "destinos": [
         {
-         "p": "DH01.04",
+         "p": "DH01.06",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -7126,7 +7322,7 @@
        "texto": "Os Direitos Humanos na zona de contato entre globalizações rivais.",
        "destinos": [
         {
-         "p": "DH01.04",
+         "p": "DH01.06",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -7138,13 +7334,13 @@
        "texto": "Os Direitos Humanos como bandeiras de lutas dos movimentos sociais.",
        "destinos": [
         {
-         "p": "DH01.04",
+         "p": "DH01.06",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
         },
         {
-         "p": "DH07.05",
+         "p": "DH10.04",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
@@ -7156,7 +7352,7 @@
        "texto": "A reconstrução contra-hegemônica dos Direitos Humanos: Direitos Humanos interculturais, pós-imperiais e descoloniais no horizonte pós-capitalista.",
        "destinos": [
         {
-         "p": "DH01.04",
+         "p": "DH01.06",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -7270,7 +7466,7 @@
        "texto": "A incorporação dos tratados internacionais de proteção de direitos humanos ao direito brasileiro.",
        "destinos": [
         {
-         "p": "DH06.01",
+         "p": "DH09.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -7282,7 +7478,7 @@
        "texto": "A posição hierárquica dos tratados internacionais de Direitos Humanos em face da Constituição da República do Brasil.",
        "destinos": [
         {
-         "p": "DH06.01",
+         "p": "DH09.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -7294,7 +7490,7 @@
        "texto": "O controle de convencionalidade.",
        "destinos": [
         {
-         "p": "DH06.02",
+         "p": "DH09.02",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -7306,13 +7502,13 @@
        "texto": "O direito da autodiscriminação: discriminação direta e indireta e ações afirmativas.",
        "destinos": [
         {
-         "p": "DH08.11",
+         "p": "DH13.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH08.02",
+         "p": "DH13.04",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -7324,7 +7520,7 @@
        "texto": "A execução de decisões oriundas de tribunais internacionais de Direitos Humanos no Brasil.",
        "destinos": [
         {
-         "p": "DH06.04",
+         "p": "DH09.04",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -7402,7 +7598,7 @@
          "origem": "herdado do edital geral v1"
         },
         {
-         "p": "DH09.04",
+         "p": "DH15.05",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
@@ -7450,13 +7646,13 @@
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH10.11",
+         "p": "DH16.06",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH10.03",
+         "p": "DH16.03",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
@@ -7486,7 +7682,7 @@
        "texto": "Convenção para a Prevenção e Punição ao crime de genocídio.",
        "destinos": [
         {
-         "p": "DH05.02",
+         "p": "DH07.02",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -7498,7 +7694,7 @@
        "texto": "Convenção Relativa ao Estatuto dos Refugiados.",
        "destinos": [
         {
-         "p": "DH05.03",
+         "p": "DH08.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -7510,7 +7706,7 @@
        "texto": "Protocolo sobre o Estatuto dos Refugiados.",
        "destinos": [
         {
-         "p": "DH05.03",
+         "p": "DH08.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -7522,13 +7718,13 @@
        "texto": "Convenção sobre a eliminação de todas as formas de discriminação racial.",
        "destinos": [
         {
-         "p": "DH08.02",
+         "p": "DH13.04",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH08.11",
+         "p": "DH13.01",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -7540,13 +7736,13 @@
        "texto": "Convenção sobre a eliminação de todas as formas de discriminação contra a mulher.",
        "destinos": [
         {
-         "p": "DH08.01",
+         "p": "DH13.02",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH08.11",
+         "p": "DH13.01",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -7558,7 +7754,7 @@
        "texto": "Protocolo Facultativo à Convenção sobre a Eliminação de todas as Formas de Discriminação contra a Mulher.",
        "destinos": [
         {
-         "p": "DH08.01",
+         "p": "DH13.02",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -7576,7 +7772,7 @@
        "texto": "Convenção contra a tortura e outros tratamentos ou penas cruéis, desumanos ou degradantes.",
        "destinos": [
         {
-         "p": "DH09.01",
+         "p": "DH15.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -7588,13 +7784,13 @@
        "texto": "Protocolo Facultativo à Convenção contra a Tortura e outros Tratamentos ou Penas Cruéis, Desumanos ou Degradantes.",
        "destinos": [
         {
-         "p": "DH09.02",
+         "p": "DH15.02",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH09.03",
+         "p": "DH15.03",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
@@ -7606,13 +7802,13 @@
        "texto": "Convenção sobre os direitos da criança.",
        "destinos": [
         {
-         "p": "DH08.07",
+         "p": "DH14.06",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
         },
         {
-         "p": "CA01.02",
+         "p": "CA01.03",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
@@ -7624,13 +7820,13 @@
        "texto": "Protocolos Opcionais à Convenção dos Direitos da Criança.",
        "destinos": [
         {
-         "p": "DH08.07",
+         "p": "DH14.06",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
         },
         {
-         "p": "CA01.02",
+         "p": "CA01.03",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
@@ -7642,7 +7838,7 @@
        "texto": "Estatuto de Roma sobre Tribunal Penal Internacional.",
        "destinos": [
         {
-         "p": "DH05.02",
+         "p": "DH07.02",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -7654,7 +7850,7 @@
        "texto": "Convenção sobre os direitos da pessoa com deficiência.",
        "destinos": [
         {
-         "p": "DH08.04",
+         "p": "DH14.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -7666,7 +7862,7 @@
        "texto": "Protocolo Facultativo à Convenção sobre os Direitos da Pessoa com Deficiência.",
        "destinos": [
         {
-         "p": "DH08.04",
+         "p": "DH14.03",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -7684,7 +7880,7 @@
        "texto": "Convenção Internacional sobre a Proteção dos Direitos de Todos os Trabalhadores Migrantes e dos Membros das suas Famílias.",
        "destinos": [
         {
-         "p": "DH08.09",
+         "p": "DH08.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -7696,7 +7892,7 @@
        "texto": "Convenção Internacional para a Proteção de Todas as Pessoas Contra o Desaparecimento Forçado.",
        "destinos": [
         {
-         "p": "DH10.08",
+         "p": "DH15.04",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -7708,7 +7904,7 @@
        "texto": "Convenção relativa à proteção do patrimônio mundial, cultural e natural – “Declaração de Estocolmo”.",
        "destinos": [
         {
-         "p": "DH10.05",
+         "p": "DH17.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -7720,7 +7916,7 @@
        "texto": "Carta Africana de Direitos Humanos e dos povos.",
        "destinos": [
         {
-         "p": "DH04.09",
+         "p": "DH06.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -7732,7 +7928,7 @@
        "texto": "Declaração das Nações Unidas sobre os direitos dos povos indígenas.",
        "destinos": [
         {
-         "p": "DH08.03",
+         "p": "DH14.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -7744,13 +7940,13 @@
        "texto": "Convenção sobre a diversidade biológica.",
        "destinos": [
         {
-         "p": "DH10.05",
+         "p": "DH17.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
         },
         {
-         "p": "DH10.09",
+         "p": "DH17.04",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
@@ -7786,19 +7982,19 @@
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH04.08",
+         "p": "DH05.05",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH04.07",
+         "p": "DH05.04",
          "papel": "principal",
          "trecho": "jurisprudência (contenciosa e consultiva da Corte Interamericana de Direitos Humanos)",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH04.06",
+         "p": "DH05.03",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
@@ -7828,7 +8024,7 @@
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH10.07",
+         "p": "DH17.03",
          "papel": "principal",
          "trecho": "relatoria para a liberdade de expressão",
          "origem": "decisao IA (rascunho)"
@@ -7852,7 +8048,7 @@
        "texto": "Declaração Americana dos Direitos e Deveres do Homem.",
        "destinos": [
         {
-         "p": "DH04.04",
+         "p": "DH05.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -7864,13 +8060,13 @@
        "texto": "Convenção Americana de Direitos Humanos.",
        "destinos": [
         {
-         "p": "DH04.04",
+         "p": "DH05.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
         },
         {
-         "p": "DH09.04",
+         "p": "DH15.05",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
@@ -7882,13 +8078,13 @@
        "texto": "Protocolo adicional à Convenção Americana sobre Direitos Humanos em matéria de direitos econômicos, sociais e culturais – “Protocolo de San Salvador”.",
        "destinos": [
         {
-         "p": "DH04.05",
+         "p": "DH05.02",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH10.11",
+         "p": "DH16.06",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -7900,13 +8096,13 @@
        "texto": "Convenção Interamericana para prevenir e punir a tortura.",
        "destinos": [
         {
-         "p": "DH04.08",
+         "p": "DH05.05",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH09.01",
+         "p": "DH15.01",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -7918,7 +8114,7 @@
        "texto": "Protocolo à Convenção Americana sobre direitos humanos relativo à abolição da pena de morte.",
        "destinos": [
         {
-         "p": "DH04.05",
+         "p": "DH05.02",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -7930,13 +8126,13 @@
        "texto": "Convenção Interamericana para prevenir, punir e erradicar a violência contra mulher.",
        "destinos": [
         {
-         "p": "DH04.08",
+         "p": "DH05.05",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH08.01",
+         "p": "DH13.02",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -7948,13 +8144,13 @@
        "texto": "Convenção Interamericana sobre o desaparecimento forçado de pessoas.",
        "destinos": [
         {
-         "p": "DH04.08",
+         "p": "DH05.05",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH10.08",
+         "p": "DH15.04",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -7966,13 +8162,13 @@
        "texto": "Convenção Interamericana sobre a eliminação de todas as formas de discriminação contra pessoas com deficiência.",
        "destinos": [
         {
-         "p": "DH04.08",
+         "p": "DH05.05",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH08.04",
+         "p": "DH14.03",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -7990,7 +8186,7 @@
        "texto": "Direitos Humanos e acesso à justiça: o dever dos Estados de promover o acesso à justiça, 100 Regras de Brasília e desenvolvimentos no âmbito da Organização dos Estados Americanos relacionados à Defensoria Pública.",
        "destinos": [
         {
-         "p": "DH07.03",
+         "p": "DH12.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8014,13 +8210,13 @@
        "texto": "Mecanismos de proteção aos direitos humanos na Constituição da República do Brasil.",
        "destinos": [
         {
-         "p": "DH07.04",
+         "p": "DH12.02",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH06.01",
+         "p": "DH09.01",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8032,7 +8228,7 @@
        "texto": "Federalização de crimes contra os Direitos Humanos.",
        "destinos": [
         {
-         "p": "DH06.03",
+         "p": "DH09.03",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -8044,7 +8240,7 @@
        "texto": "Remédios constitucionais.",
        "destinos": [
         {
-         "p": "DH07.04",
+         "p": "DH12.02",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -8062,7 +8258,7 @@
        "texto": "Reflexos do Direito Internacional dos Direitos Humanos no direito brasileiro.",
        "destinos": [
         {
-         "p": "DH06.01",
+         "p": "DH09.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8080,7 +8276,7 @@
        "texto": "Programa Nacional de Direitos Humanos I, II e III.",
        "destinos": [
         {
-         "p": "DH07.01",
+         "p": "DH10.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -8092,7 +8288,7 @@
        "texto": "Comissão Nacional da Verdade: histórico, atribuições, legislação, audiências públicas e relatórios.",
        "destinos": [
         {
-         "p": "DH07.02",
+         "p": "DH11.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8110,7 +8306,7 @@
        "texto": "Direitos Humanos em espécie e grupos vulneráveis.",
        "destinos": [
         {
-         "p": "DH08.11",
+         "p": "DH13.01",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -8122,79 +8318,79 @@
        "texto": "Direitos Humanos das minorias e de vítimas de injustiças históricas: Mulher, Negro, Criança e Adolescente, Idoso, Pessoa com Deficiência, Pessoas em situação de rua, Povos Indígenas, LGBT (lésbicas, gays, bissexuais, travestis, transexuais e transgêneros), Quilombolas, Sem-teto, Sem-terra, Imigrantes e Refugiados.",
        "destinos": [
         {
-         "p": "DH08.11",
+         "p": "DH13.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH08.01",
+         "p": "DH13.02",
          "papel": "principal",
          "trecho": "Mulher",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH08.02",
+         "p": "DH13.04",
          "papel": "principal",
          "trecho": "Negro",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH08.07",
+         "p": "DH14.06",
          "papel": "principal",
          "trecho": "Criança e Adolescente",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH08.06",
+         "p": "DH14.05",
          "papel": "principal",
          "trecho": "Idoso",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH08.04",
+         "p": "DH14.03",
          "papel": "principal",
          "trecho": "Pessoa com Deficiência",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH08.10",
+         "p": "DH14.07",
          "papel": "principal",
          "trecho": "Pessoas em situação de rua",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH08.03",
+         "p": "DH14.01",
          "papel": "principal",
          "trecho": "Povos Indígenas",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH08.08",
+         "p": "DH13.05",
          "papel": "principal",
          "trecho": "LGBT (lésbicas, gays, bissexuais, travestis, transexuais e transgêneros)",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH08.03",
+         "p": "DH14.01",
          "papel": "principal",
          "trecho": "Quilombolas",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH10.02",
+         "p": "DH16.02",
          "papel": "principal",
          "trecho": "Sem-teto, Sem-terra",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH08.09",
+         "p": "DH08.03",
          "papel": "principal",
          "trecho": "Imigrantes e Refugiados",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH05.03",
+         "p": "DH08.01",
          "papel": "secundario",
          "trecho": "Imigrantes e Refugiados",
          "origem": "decisao IA (rascunho)"
@@ -8212,13 +8408,13 @@
        "texto": "Educação em direitos.",
        "destinos": [
         {
-         "p": "DH11.01",
+         "p": "DH10.02",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH10.04",
+         "p": "DH16.04",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8309,13 +8505,13 @@
          "origem": "abrangência (decisão IA)"
         },
         {
-         "p": "CA03.04",
+         "p": "CA03.05",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
         },
         {
-         "p": "CA03.05",
+         "p": "CA03.06",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
@@ -8351,13 +8547,7 @@
          "origem": "abrangência (decisão IA)"
         },
         {
-         "p": "CA05.02",
-         "papel": "secundario",
-         "trecho": null,
-         "origem": "abrangência (decisão IA)"
-        },
-        {
-         "p": "CA06.01",
+         "p": "CA05.03",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
@@ -8381,6 +8571,12 @@
          "origem": "abrangência (decisão IA)"
         },
         {
+         "p": "CA06.06",
+         "papel": "secundario",
+         "trecho": null,
+         "origem": "abrangência (decisão IA)"
+        },
+        {
          "p": "CA07.01",
          "papel": "secundario",
          "trecho": null,
@@ -8393,7 +8589,7 @@
          "origem": "abrangência (decisão IA)"
         },
         {
-         "p": "CA07.03",
+         "p": "CA07.04",
          "papel": "secundario",
          "trecho": null,
          "origem": "abrangência (decisão IA)"
@@ -8411,7 +8607,7 @@
        "texto": "Lei do Sinase (Lei nº 12.594/2012).",
        "destinos": [
         {
-         "p": "CA06.04",
+         "p": "CA06.06",
          "papel": "principal",
          "trecho": null,
          "origem": "herdado do edital geral v1"
@@ -8423,7 +8619,7 @@
        "texto": "Sistema de garantia de direitos da criança e do adolescente vítima ou testemunha de violência (Lei nº 13.431/2017).",
        "destinos": [
         {
-         "p": "CA05.02",
+         "p": "CA05.03",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8441,7 +8637,7 @@
        "texto": "Idoso.",
        "destinos": [
         {
-         "p": "DH08.06",
+         "p": "DH14.05",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8453,7 +8649,7 @@
        "texto": "Política Nacional do Idoso.",
        "destinos": [
         {
-         "p": "DH08.06",
+         "p": "DH14.05",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8465,13 +8661,13 @@
        "texto": "Estatuto do Idoso.",
        "destinos": [
         {
-         "p": "DH08.06",
+         "p": "DH14.05",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "CV12.02",
+         "p": "CV17.03",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8483,13 +8679,13 @@
        "texto": "Lei nº 10.741, de 1º de outubro de 2003.",
        "destinos": [
         {
-         "p": "DH08.06",
+         "p": "DH14.05",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "CV12.02",
+         "p": "CV17.03",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8501,7 +8697,7 @@
        "texto": "Legislação e princípios institucionais da Defensoria Pública aplicáveis ao direito do idoso.",
        "destinos": [
         {
-         "p": "DH08.06",
+         "p": "DH14.05",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8513,7 +8709,7 @@
        "texto": "Legislação estadual de proteção ao idoso.",
        "destinos": [
         {
-         "p": "DH08.06",
+         "p": "DH14.05",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8525,7 +8721,7 @@
        "texto": "Pessoa com deficiência.",
        "destinos": [
         {
-         "p": "DH08.04",
+         "p": "DH14.03",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8537,7 +8733,7 @@
        "texto": "Convenção dos direitos das pessoas com deficiência e Lei Federal nº 7.853, de 24 de outubro de 1989.",
        "destinos": [
         {
-         "p": "DH08.04",
+         "p": "DH14.03",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8549,7 +8745,7 @@
        "texto": "Estatuto da Pessoa com Deficiência (Lei nº 13.146/2015).",
        "destinos": [
         {
-         "p": "DH08.04",
+         "p": "DH14.03",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8561,7 +8757,7 @@
        "texto": "Inclusão social.",
        "destinos": [
         {
-         "p": "DH08.04",
+         "p": "DH14.03",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8573,13 +8769,13 @@
        "texto": "Saúde Pública.",
        "destinos": [
         {
-         "p": "DH08.04",
+         "p": "DH14.03",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH10.01",
+         "p": "DH16.01",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8591,7 +8787,7 @@
        "texto": "Assistência Social.",
        "destinos": [
         {
-         "p": "DH08.04",
+         "p": "DH14.03",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8609,7 +8805,7 @@
        "texto": "Educação.",
        "destinos": [
         {
-         "p": "DH08.04",
+         "p": "DH14.03",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8627,7 +8823,7 @@
        "texto": "Serviços de relevância pública.",
        "destinos": [
         {
-         "p": "DH08.04",
+         "p": "DH14.03",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8639,7 +8835,7 @@
        "texto": "Acessibilidade.",
        "destinos": [
         {
-         "p": "DH08.04",
+         "p": "DH14.03",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8651,13 +8847,13 @@
        "texto": "Pessoas portadoras de transtornos mentais.",
        "destinos": [
         {
-         "p": "DH08.05",
+         "p": "DH14.04",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH08.04",
+         "p": "DH14.03",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8669,7 +8865,7 @@
        "texto": "Mulher.",
        "destinos": [
         {
-         "p": "DH08.01",
+         "p": "DH13.02",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8681,13 +8877,13 @@
        "texto": "Lei Maria da Penha (Lei nº 11.340/2006).",
        "destinos": [
         {
-         "p": "PE14.02",
+         "p": "PE13.02",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH08.01",
+         "p": "DH13.02",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8699,7 +8895,7 @@
        "texto": "Gênero; violência de gênero; violência contra as mulheres.",
        "destinos": [
         {
-         "p": "DH08.01",
+         "p": "DH13.02",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8711,13 +8907,13 @@
        "texto": "Formas de violência doméstica e familiar contra a mulher.",
        "destinos": [
         {
-         "p": "PE14.02",
+         "p": "PE13.02",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH08.01",
+         "p": "DH13.02",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8729,13 +8925,13 @@
        "texto": "Medidas protetivas às vítimas de violência doméstica e familiar.",
        "destinos": [
         {
-         "p": "PE14.02",
+         "p": "PE13.02",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH08.01",
+         "p": "DH13.02",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8747,7 +8943,7 @@
        "texto": "Atendimento obrigatório e integral de pessoas em situação de violência sexual (Lei nº 12.845/2013).",
        "destinos": [
         {
-         "p": "DH08.01",
+         "p": "DH13.02",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8759,13 +8955,13 @@
        "texto": "Violência Obstétrica.",
        "destinos": [
         {
-         "p": "DH08.01",
+         "p": "DH13.02",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "DH08.12",
+         "p": "DH13.06",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8777,7 +8973,7 @@
        "texto": "Diretrizes Nacionais para o Abrigamento de Mulheres em Situação de Risco e de Violência.",
        "destinos": [
         {
-         "p": "DH08.01",
+         "p": "DH13.02",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8789,7 +8985,7 @@
        "texto": "Rede de Enfrentamento à Violência contra as Mulheres e Rede de Atendimento à Mulher em Situação de Violência.",
        "destinos": [
         {
-         "p": "DH08.01",
+         "p": "DH13.02",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8801,7 +8997,7 @@
        "texto": "Política Nacional de Enfrentamento à Violência contra as Mulheres.",
        "destinos": [
         {
-         "p": "DH08.01",
+         "p": "DH13.02",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8838,7 +9034,7 @@
        "texto": "Emprego do sinal indicativo de crase.",
        "destinos": [
         {
-         "p": "LP03.02",
+         "p": "LP03.03",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8874,7 +9070,7 @@
        "texto": "Denotação e conotação.",
        "destinos": [
         {
-         "p": "LP01.03",
+         "p": "LP02.01",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8886,7 +9082,7 @@
        "texto": "Discurso direto, discurso indireto e discurso indireto livre.",
        "destinos": [
         {
-         "p": "LP01.04",
+         "p": "LP01.03",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8910,7 +9106,7 @@
        "texto": "Figuras de linguagem.",
        "destinos": [
         {
-         "p": "LP02.01",
+         "p": "LP02.03",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8946,7 +9142,7 @@
        "texto": "Sinonímia e antonímia.",
        "destinos": [
         {
-         "p": "LP01.05",
+         "p": "LP02.02",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8958,7 +9154,7 @@
        "texto": "Pontuação.",
        "destinos": [
         {
-         "p": "LP08.01",
+         "p": "LP05.04",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8970,7 +9166,7 @@
        "texto": "Pronomes.",
        "destinos": [
         {
-         "p": "LP04.02",
+         "p": "LP04.03",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -8994,7 +9190,7 @@
        "texto": "Flexão nominal e flexão verbal.",
        "destinos": [
         {
-         "p": "LP04.03",
+         "p": "LP04.04",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -9006,7 +9202,7 @@
        "texto": "Vozes do verbo.",
        "destinos": [
         {
-         "p": "LP04.04",
+         "p": "LP04.06",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -9018,7 +9214,7 @@
        "texto": "Correlação de tempos e modos verbais.",
        "destinos": [
         {
-         "p": "LP04.05",
+         "p": "LP04.07",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -9030,7 +9226,7 @@
        "texto": "Regência nominal e regência verbal.",
        "destinos": [
         {
-         "p": "LP07.01",
+         "p": "LP06.03",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -9066,19 +9262,19 @@
        "texto": "Redação (confronto e reconhecimento de frases corretas e incorretas; organização e reorganização de orações e períodos; equivalência e transformação de estruturas).",
        "destinos": [
         {
-         "p": "LP09.02",
+         "p": "LP07.02",
          "papel": "principal",
          "trecho": "confronto e reconhecimento de frases corretas e incorretas",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "LP09.03",
+         "p": "LP07.03",
          "papel": "principal",
          "trecho": "organização e reorganização de orações e períodos",
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "LP09.01",
+         "p": "LP07.01",
          "papel": "principal",
          "trecho": "equivalência e transformação de estruturas",
          "origem": "decisao IA (rascunho)"
@@ -9145,13 +9341,13 @@
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PI02.03",
+         "p": "PI02.04",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PI02.04",
+         "p": "PI02.05",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -9235,7 +9431,7 @@
        "texto": "Lei n.º 4.077/2014 e suas alterações.",
        "destinos": [
         {
-         "p": "PI03.04",
+         "p": "PI03.03",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -9247,7 +9443,7 @@
        "texto": "Demais normas estaduais pertinentes à organização da DPE-AM.",
        "destinos": [
         {
-         "p": "PI03.05",
+         "p": "PI03.04",
          "papel": "principal",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -9307,7 +9503,7 @@
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PI03.05",
+         "p": "PI03.04",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -9319,7 +9515,7 @@
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PI02.03",
+         "p": "PI02.04",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"
@@ -9373,7 +9569,7 @@
          "origem": "decisao IA (rascunho)"
         },
         {
-         "p": "PI02.04",
+         "p": "PI02.05",
          "papel": "secundario",
          "trecho": null,
          "origem": "decisao IA (rascunho)"

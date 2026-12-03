@@ -261,7 +261,8 @@ def cartao(cor, tinta, rot, titulo_txt, sub_txt, enunciado, alternativas, aviso=
         # a linha pode quebrar entre paginas (sem espacos em branco), mas o ultimo paragrafo fica junto do gabarito
         c = "".join(p(x, after=a_, keep_next=(n == len(partes) - 1), keep_lines=(n == len(partes) - 1)) for n, (x, a_) in enumerate(partes))
         c += p(r("GABARITO  ", b=True, color=LIGHT, sz=14) + r(resp.get("gab") or "—", color=LIGHT, sz=15)
-              + (r(" " * 6, sz=15) + chip("gabarito preliminar", AMBER) if resp.get("gab_prelim") else ""), before=40, after=0)   # o espaço PRECISA estar num run (texto solto fora de run some)
+              + (r(" " * 6, sz=15) + chip("gabarito preliminar", AMBER) if resp.get("gab_prelim") else "")
+              + (r(" " * 6, sz=15) + (chip("revisado por humano", GREEN) if resp.get("revisado") else chip("pendente de revisão humana", GREY))), before=40, after=0)   # o espaço PRECISA estar num run (texto solto fora de run some)
         linhas += tr(tc(c, LARGURA, fill=BG, span=2, mar=(90, 140, 90, 140)), nao_quebrar=False)
     linhas += tr(tc(p(r("MEU RESULTADO   ", b=True, color=GREY, sz=15) + r("☐ Acertei      ☐ Errei", color=GREY, sz=18), after=0), LARGURA, fill=BG, span=2, mar=(50, 140, 50, 140)))
     return tbl([6838, 2800], linhas)
