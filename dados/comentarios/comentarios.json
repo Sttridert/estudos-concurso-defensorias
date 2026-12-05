@@ -8409,6 +8409,86 @@
   "atualizado_em": "2026-11-12",
   "fontes": []
  },
+ "2021 - DPE-BA - Defensor Público|49": {
+  "c": "B é a certa pelo gabarito: nos planos individuais, o último reajuste por faixa etária ocorre antes dos 60 anos, pois o Estatuto veda discriminar o idoso pela cobrança de valores diferenciados em razão da idade; o reajuste por faixa precisa de previsão contratual e respeito às normas reguladoras (Tema 952 do STJ; a regra da última faixa aos 59 anos vem da norma da ANS, não conferida: confirmar). A erra: a reserva é de pelo menos 3%. C: as medidas de proteção do Estatuto não são taxativas. D: a responsabilidade do banco por fraude é objetiva (Súmula 479). E: a obrigação alimentar é solidária e o idoso escolhe de quem cobrar.",
+  "p": "Alimentos ao idoso: escolhe o filho; não precisa acionar todos.",
+  "d": [
+   "STJ|Tema 952",
+   "Estatuto da Pessoa Idosa|art. 38, I",
+   "STJ|Súmula 479",
+   "Estatuto da Pessoa Idosa|art. 12",
+   "Estatuto da Pessoa Idosa|art. 45"
+  ],
+  "estado": "rascunho",
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-05",
+  "fontes": [
+   {
+    "dispositivo": "STJ|Tema 952",
+    "trecho": "STJ Tema 952 [Trânsito em Julgado] (REsp 1568244/RJ): TESE: O reajuste de mensalidade de plano de saúde individual ou familiar fundado na mudança de faixa etária do beneficiário é válido desde que (i) haja previsão contratual, (ii) sejam observadas as normas expedidas pelos órgãos governamentais reguladores e (iii) não sejam aplicados percentuais desarrazoados ou aleatórios que, concretamente e sem base atuarial idônea, onerem excessivamente o consumidor ou discriminem o idoso.",
+    "arquivo": "dados/fontes/stj_temas_repetitivos.txt",
+    "url": "dados/fontes/stj_temas_repetitivos.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Estatuto da Pessoa Idosa|art. 38, I",
+    "trecho": "reserva de pelo menos 3% (três por cento) das unidades",
+    "arquivo": "dados/fontes/lei_10741_2003_estatuto_pessoa_idosa.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STJ|Súmula 479",
+    "trecho": "STJ Súmula 479: As instituições financeiras respondem objetivamente pelos danos gerados por fortuito interno relativo a fraudes e delitos praticados por terceiros no âmbito de operações bancárias.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Estatuto da Pessoa Idosa|art. 12",
+    "trecho": "podendo a pessoa idosa optar entre os prestadores",
+    "arquivo": "dados/fontes/lei_10741_2003_estatuto_pessoa_idosa.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Estatuto da Pessoa Idosa|art. 45",
+    "trecho": "poderá determinar, dentre outras, as\nseguintes medidas",
+    "arquivo": "dados/fontes/lei_10741_2003_estatuto_pessoa_idosa.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2021 - DPE-BA - Defensor Público|61": {
+  "c": "B é a certa: o Estado pede posse com base em domínio, o que mistura discussão de propriedade na ação possessória, e ainda contraria o direito constitucional dos quilombolas à propriedade das terras que ocupam, cujos títulos o próprio Estado deve emitir. A inventa desapropriação e concessão de uso; C trata como usucapião; D ignora o peso do direito constitucional; E esquece que não se discute usucapião, e sim propriedade reconhecida pela Constituição.",
+  "p": "O Estado é quem deve titular; não pode retirar a comunidade alegando que a área é dele.",
+  "d": [
+   "Estatuto da Igualdade Racial|art. 31",
+   "CPC|art. 557"
+  ],
+  "estado": "rascunho",
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-05",
+  "fontes": [
+   {
+    "dispositivo": "Estatuto da Igualdade Racial|art. 31",
+    "trecho": "é reconhecida a propriedade definitiva, devendo o Estado emitir-lhes os títulos respectivos",
+    "arquivo": "dados/fontes/lei_12288_2010_igualdade_racial.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12288.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPC|art. 557",
+    "trecho": "Na pendência de ação possessória é vedado, tanto ao autor quanto ao réu, propor ação de reconhecimento do domínio",
+    "arquivo": "dados/fontes/lei_13105_2015_cpc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
  "2021 - DPE-GO - Defensor Público|11": {
   "c": "A transferência compulsória dos alunos sem transporte viola o direito à educação. Esgotada a via interna, cabe petição individual à Comissão Interamericana por violação do Protocolo de San Salvador, que admite esse caminho para violações do direito à educação (art. 19, §6º). Petição ao Comitê DESC depende de o Estado ter aceito o Protocolo Facultativo ao PIDESC (veja o comentário sobre esse Protocolo no capítulo de sistema global); relatório ao Alto Comissariado, relatoria e federalização não são a via adequada.",
   "p": "Escolher o mecanismo adequado para direito social (Comitê DESC, Comissão, relatorias).",
@@ -8832,6 +8912,50 @@
   "autor": "IA (Claude)",
   "atualizado_em": "2026-11-12",
   "fontes": []
+ },
+ "2021 - DPE-SC - Defensor Público|62": {
+  "c": "C é a certa: famílias quilombolas inscritas no CadÚnico têm desconto na energia até o limite de 50 kWh por mês (a lei trata das condições; o benefício de prestação continuada citado no enunciado e as alterações posteriores da lei devem ser conferidos). B erra: o estudo é obrigatório em escolas públicas e privadas. D troca propriedade definitiva por posse definitiva. E: a capoeira é reconhecida como desporto, e não como patrimônio religioso. A: não localizei a isenção de IPTU nas fontes (confirmar).",
+  "p": "Quilombolas têm propriedade, não só posse.",
+  "d": [
+   "Lei 12.212/2010|art. 2º, §4º",
+   "Estatuto da Igualdade Racial|art. 11",
+   "Estatuto da Igualdade Racial|art. 31",
+   "Estatuto da Igualdade Racial|art. 22"
+  ],
+  "estado": "rascunho",
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-05",
+  "fontes": [
+   {
+    "dispositivo": "Lei 12.212/2010|art. 2º, §4º",
+    "trecho": "quilombolas inscritas no CadÚnico que atendam ao disposto",
+    "arquivo": "dados/fontes/lei_12212_2010_tarifa_social.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12212.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Estatuto da Igualdade Racial|art. 11",
+    "trecho": "públicos e privados, é obrigatório o estudo da história geral da África",
+    "arquivo": "dados/fontes/lei_12288_2010_igualdade_racial.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12288.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Estatuto da Igualdade Racial|art. 31",
+    "trecho": "é reconhecida a propriedade definitiva",
+    "arquivo": "dados/fontes/lei_12288_2010_igualdade_racial.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12288.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Estatuto da Igualdade Racial|art. 22",
+    "trecho": "A capoeira é reconhecida como desporto de criação nacional",
+    "arquivo": "dados/fontes/lei_12288_2010_igualdade_racial.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/lei/l12288.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
  },
  "2022 - DPE-AM - Analista Jurídico|1": {
   "c": "A crônica gira em torno de um fato: Castellinho condena uma crônica e, depois, sem se lembrar, a elogia. O núcleo é a disparidade de juízos despertados pelo mesmo objeto em momentos diferentes (C). A e B falam de rigor literário e de inconstância dos escritores; D, da influência do cronista sobre o gosto do leitor; E, do descaso do leitor comum: nenhum deles é o centro do texto.",
@@ -13113,6 +13237,46 @@
     "arquivo": "dados/fontes/lei_13105_2015_cpc.txt",
     "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm",
     "consultado_em": "2026-12-04"
+   }
+  ]
+ },
+ "2022 - DPE-PB - Defensor Público|5": {
+  "c": "A é a certa: as medidas de proteção do Estatuto são exemplificativas ('dentre outras'), e a Defensoria pode pedir o afastamento do filho agressor mesmo sem previsão expressa dessa medida, além das ações cíveis e criminais. B erra ao dar exclusividade ao Ministério Público; C diz que o rol é taxativo; D propõe retirar o próprio idoso de casa; E nega a medida.",
+  "p": "Rol aberto: 'dentre outras'.",
+  "d": [
+   "Estatuto da Pessoa Idosa|art. 45"
+  ],
+  "estado": "rascunho",
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-05",
+  "fontes": [
+   {
+    "dispositivo": "Estatuto da Pessoa Idosa|art. 45",
+    "trecho": "poderá determinar, dentre outras, as\nseguintes medidas",
+    "arquivo": "dados/fontes/lei_10741_2003_estatuto_pessoa_idosa.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PB - Defensor Público|10": {
+  "c": "C é a certa: a pessoa transgênero pode alterar nome e sexo direto no cartório, bastando a manifestação de vontade, sem cirurgia, hormônios ou perícia (ADI 4275; mesma orientação no Tema 761 do STF). As demais exigem via judicial ou requisitos que o STF afastou.",
+  "p": "Só a vontade basta.",
+  "d": [
+   "STF|Tema 761"
+  ],
+  "estado": "rascunho",
+  "pend": 0,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-05",
+  "fontes": [
+   {
+    "dispositivo": "STF|Tema 761",
+    "trecho": "STF Tema 761 [Trânsito em Julgado; RG: Há] (RE 670422): TESE: I) O transgênero tem direito fundamental subjetivo à alteração de seu prenome e de sua classificação de gênero no registro civil, não se exigindo, para tanto, nada além da manifestação de vontade do indivíduo, o qual poderá exercer tal faculdade tanto pela via judicial como diretamente pela via administrativa; II) Essa alteração deve ser averbada à margem do assento de nascimento, vedada a inclusão do termo 'transgênero'; III) Nas certidões do registro não constará nenhuma observação sobre a origem do ato, vedada a expedição de certidão de inteiro teor, salvo a requerimento do próprio interessado ou por determinação judicial; IV) Efetuando-se o procedimento pela via judicial, caberá ao magistrado determinar de ofício ou a requerimento do interessado a expedição de mandados específicos para a alteração dos demais registros nos órgãos públicos ou privados pertinentes, os quais deverão preservar o sigilo sobre a origem dos atos.",
+    "arquivo": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "url": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "consultado_em": "2026-12-05"
    }
   ]
  },
@@ -26495,6 +26659,62 @@
     "arquivo": "dados/fontes/lc_80_1994_defensoria.txt",
     "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp80.htm",
     "consultado_em": "2026-12-04"
+   }
+  ]
+ },
+ "2023 - DPE-SP - Defensor Público|51": {
+  "c": "C é a certa: a violência obstétrica pode causar dano moral mesmo sem erro médico, e a Defensoria pode pedir a indenização (confirmar a jurisprudência). A erra ao incluir o momento de amamentar: a vedação de algemas cobre os atos preparatórios, o parto e o puerpério imediato. B: a deficiência não autoriza a família a decidir; a esterilização compulsória é vedada. D: no feto anencéfalo não é preciso pedir autorização judicial (decisão do STF na ADPF 54; confirmar). E: a lei revogou a exigência de consentimento do cônjuge para a esterilização e ela não cabe para o DIU.",
+  "p": "Anencefalia dispensa o pedido ao juiz.",
+  "d": [
+   "CPP|art. 292, parágrafo único",
+   "Lei 13.146/2015|art. 6º, IV",
+   "Lei 9.263/1996|art. 10, §5º"
+  ],
+  "estado": "rascunho",
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-05",
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 292, parágrafo único",
+    "trecho": "É vedado o uso de algemas em\nmulheres grávidas durante os atos médico-hospitalares preparatórios para a\nrealização do parto e durante o trabalho de parto, bem como em mulheres durante",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 13.146/2015|art. 6º, IV",
+    "trecho": "vedada a esterilização compulsória",
+    "arquivo": "dados/fontes/lei_13146_2015_lbi.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 9.263/1996|art. 10, §5º",
+    "trecho": "a esterilização depende do consentimento expresso de ambos os cônjuges.        Revogado pela Lei nº 14.443",
+    "arquivo": "dados/fontes/lei_9263_1996_planejamento_familiar.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9263.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-SP - Defensor Público|54": {
+  "c": "B é a certa pelo gabarito: o hospital pode recusar a doação com base na conduta de risco (relações sem proteção), desde que não trate o grupo como perigoso por sua orientação (leitura da decisão do STF na ADI 5543; confirmar). A erra no 'em qualquer situação': a certidão de inteiro teor pode ser expedida a pedido da própria pessoa ou por ordem judicial (Tema 761). C: o STF admite o sacrifício ritual de animais (confirmar). D: a criminalização da homotransfobia convive com a liberdade religiosa, mas não protege discurso de ódio (ADO 26; confirmar). E: não é obrigatório combinar critérios raciais e socioeconômicos.",
+  "p": "Critério é a conduta, não a orientação sexual.",
+  "d": [
+   "STF|Tema 761"
+  ],
+  "estado": "rascunho",
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-05",
+  "fontes": [
+   {
+    "dispositivo": "STF|Tema 761",
+    "trecho": "STF Tema 761 [Trânsito em Julgado; RG: Há] (RE 670422): TESE: I) O transgênero tem direito fundamental subjetivo à alteração de seu prenome e de sua classificação de gênero no registro civil, não se exigindo, para tanto, nada além da manifestação de vontade do indivíduo, o qual poderá exercer tal faculdade tanto pela via judicial como diretamente pela via administrativa; II) Essa alteração deve ser averbada à margem do assento de nascimento, vedada a inclusão do termo 'transgênero'; III) Nas certidões do registro não constará nenhuma observação sobre a origem do ato, vedada a expedição de certidão de inteiro teor, salvo a requerimento do próprio interessado ou por determinação judicial; IV) Efetuando-se o procedimento pela via judicial, caberá ao magistrado determinar de ofício ou a requerimento do interessado a expedição de mandados específicos para a alteração dos demais registros nos órgãos públicos ou privados pertinentes, os quais deverão preservar o sigilo sobre a origem dos atos.",
+    "arquivo": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "url": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "consultado_em": "2026-12-05"
    }
   ]
  },

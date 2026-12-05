@@ -1,4 +1,4 @@
-# perfil.toml: perfil do concurso (fonte do perfil; a tabela `perfis` do banco é só cópia). Plano 06, Etapa 2b.
+# perfil.toml: perfil do concurso (ÚNICA fonte do perfil; a tabela `perfis` do banco foi aposentada). Plano 06, Etapa 2b.
 # ATENÇÃO: mudar banca, cargo, órgão, edital, universo, pesos, meia-vida, disciplina ou bloco invalida a confirmação
 # (o motor e o gerador recusam). Depois de mostrar ao usuário e ter o "sim" dele: scripts/72_perfil.py confirmar.
 
@@ -21,6 +21,8 @@ filtro = {  }
 id = 1
 disciplina = "Direitos Humanos"
 nome = "Direitos Humanos · Defensor Público · FCC (estudo geral)"
-confirmado_em = "2026-11-12"
+confirmado_em = "2026-12-05"
 confirmado_hash = "9b9697033ec59ffc"
+confirmado_catalogo = "25395c666fe28d90"
+confirmado_edital = "-"
 observacoes = "Piloto do fluxo novo; informado pelo usuário no chat em 12/11/2026."
