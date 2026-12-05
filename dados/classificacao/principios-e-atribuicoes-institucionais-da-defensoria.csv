@@ -1,11 +1,35 @@
 prova;numero;ponto;ponto2;tipo_cobranca;detalhe;confianca;origem;revisada;assunto_provisorio;atualizado_em
 2018 - DPE-AM - Analista Jurídico;17;PI03.02;;lei_seca;Membros natos do Conselho Superior;media;IA (rascunho) 15/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2018 - DPE-AM - Analista Jurídico;18;PI01.03;;lei_seca;Exceções constitucionais expressas aos incisos do art. 5º;media;IA (rascunho) 15/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
+2018 - DPE-PE - Defensor Público;16;PI01.02;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2018 - DPE-PE - Defensor Público;51;PI01.02;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2018 - DPE-PE - Defensor Público;52;PI02.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2018 - DPE-PE - Defensor Público;53;PI04.01;PP05.03;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2018 - DPE-PE - Defensor Público;54;PI01.03;PC04.06;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2018 - DPE-PE - Defensor Público;55;PI02.04;;lei_seca;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2019 - DPE-AM - Analista Jurídico;13;PI03.02;;lei_seca;Critérios de substituição dos membros;media;IA (rascunho) 15/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2019 - DPE-AM - Analista Jurídico;14;PI02.02;;lei_seca;Atribuições da Corregedoria-Geral;media;IA (rascunho) 15/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2019 - DPE-AM - Analista Jurídico;17;PI03.01;;lei_seca;Atribuições previstas na Constituição do Amazonas;media;IA (rascunho) 15/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2019 - DPE-AM - Analista Jurídico;19;PI03.02;;lei_seca;Licença considerada de efetivo exercício;media;IA (rascunho) 15/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2019 - DPE-AM - Analista Jurídico;20;PI03.03;;lei_seca;Vedação à evolução funcional do servidor;baixa;IA (rascunho) 15/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
+2019 - DPE-DF - Defensor Público;18;PI01.02;;lei_seca;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;19;PI02.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;24;PI01.03;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;49;PI02.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;124;PI04.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;141;PI04.01;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;167;PI01.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;168;PI01.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;169;PI02.02;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;170;PI01.02;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;171;PI01.02;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;172;PI01.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;173;PI02.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;174;PI01.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;175;PI02.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;178;PI04.02;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;179;PI02.02;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;180;PI02.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2021 - DPE-AM - Defensor Público;86;PI04.01;;lei_seca;Qualidade e eficiência do atendimento (direito do assistido);alta;IA (rascunho) 20/11/2026 | grupo C;0;;2026-11-20T18:49:10
 2021 - DPE-AM - Defensor Público;87;PI01.03;;caso_concreto;Atendimento de réu em crime: critérios de hipossuficiência;media;IA (rascunho) 20/11/2026 | grupo C;0;;2026-11-20T18:49:10
 2021 - DPE-AM - Defensor Público;88;PI04.01;PC15.01;caso_concreto;Ação civil pública pela Defensoria em defesa de consumidores;media;IA (rascunho) 20/11/2026 | grupo C;0;;2026-11-20T18:49:10
@@ -90,17 +114,65 @@ prova;numero;ponto;ponto2;tipo_cobranca;detalhe;confianca;origem;revisada;assunt
 2022 - DPE-MT - Defensor Público;98;PI02.04;;jurisprudencia;ADI 4.608: requisitos do Ouvidor-Geral;media;IA (rascunho) 20/11/2026 | grupo C;0;;2026-11-20T18:49:10
 2022 - DPE-MT - Defensor Público;99;PI04.03;PI03.04;lei_seca;Resolução 109/2019 do MT sobre mídias sociais;alta;IA (rascunho) 20/11/2026 | grupo C;0;;2026-11-20T18:49:10
 2022 - DPE-MT - Defensor Público;100;PI04.02;;caso_concreto;Atuação extrajudicial prioritária em questão ambiental;alta;IA (rascunho) 20/11/2026 | grupo C;0;;2026-11-20T18:49:10
+2022 - DPE-PA - Defensor Público;3;PI04.01;PC15.01;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PA - Defensor Público;6;PI04.01;PP03.01;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PA - Defensor Público;96;PI02.06;AD05.02;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PA - Defensor Público;98;PI02.05;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PA - Defensor Público;99;PI01.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PA - Defensor Público;100;PI01.03;PC04.06;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2022 - DPE-PB - Defensor Público;32;PI01.02;;lei_seca;EC 45/2004;alta;IA (rascunho) 20/11/2026 | grupo C;0;;2026-11-20T18:49:10
 2022 - DPE-PB - Defensor Público;33;PI02.06;PI03.02;lei_seca;Deveres dos membros na PB;alta;IA (rascunho) 20/11/2026 | grupo C;0;;2026-11-20T18:49:10
 2022 - DPE-PB - Defensor Público;34;PI01.01;PI04.01;caso_concreto;Defesa dos direitos fundamentais dos presos como função institucional;media;IA (rascunho) 20/11/2026 | grupo C;0;;2026-11-20T18:49:10
 2022 - DPE-PB - Defensor Público;35;PI02.04;PI03.02;lei_seca;Núcleo Especial da PB como órgão de atuação;alta;IA (rascunho) 20/11/2026 | grupo C;0;;2026-11-20T18:49:10
 2022 - DPE-PB - Defensor Público;36;PI04.01;PC04.06;jurisprudencia;Curadoria especial e preparo recursal;media;IA (rascunho) 20/11/2026 | grupo C;0;;2026-11-20T18:49:10
+2022 - DPE-PI - Defensor Público;6;PI01.01;CO14.03;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PI - Defensor Público;9;PI01.02;CO17.02;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PI - Defensor Público;71;PI03.02;;lei_seca;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PI - Defensor Público;72;PI03.02;PI02.05;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PI - Defensor Público;73;PI02.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PI - Defensor Público;74;PI02.02;PI03.02;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PI - Defensor Público;75;PI02.05;PI02.06;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;185;PI02.04;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;186;PI04.01;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;187;PI02.04;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;188;PI02.04;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;189;PI01.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;190;PI04.01;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;191;PI01.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;192;PI04.01;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;193;PI01.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;194;PI01.03;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;195;PI01.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;196;PI04.01;;caso_concreto;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;197;PI01.02;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;198;PI02.02;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;199;PI02.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;200;PI03.02;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;46;PI04.01;PC15.01;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;93;PI02.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;94;PI02.05;;jurisprudencia;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;96;PI01.01;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;97;PI03.02;PI02.05;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;98;PI03.02;PI01.02;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;99;PI03.02;PI02.01;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;100;PI02.01;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-TO - Defensor Público Substituto;60;PI04.01;PC15.01;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-TO - Defensor Público Substituto;69;PI03.02;PI02.02;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-TO - Defensor Público Substituto;71;PI02.03;PI03.04;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-TO - Defensor Público Substituto;72;PI04.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2023 - DPE-AM - Analista Jurídico;15;PI03.03;;lei_seca;Duração e critérios do estágio probatório;media;IA (rascunho) 15/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2023 - DPE-AM - Analista Jurídico;16;PI02.02;;lei_seca;Competência da Corregedoria-Geral;media;IA (rascunho) 15/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2023 - DPE-AM - Analista Jurídico;17;PI01.02;;lei_seca;Autonomia da Defensoria e emendas constitucionais;media;IA (rascunho) 15/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2023 - DPE-AM - Analista Jurídico;19;PI02.04;;lei_seca;Natureza dos Núcleos da Defensoria;media;IA (rascunho) 15/11/2026;0;;2026-11-15 22:47:50
 2023 - DPE-AM - Analista Jurídico;20;PI03.01;PI02.05;lei_seca;Garantia do Defensor na Constituição do Amazonas;media;IA (rascunho) 15/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2023 - DPE-AM - Assistente Técnico Administrativo;20;PI01.03;PI03.02;lei_seca;Conceito de necessitado na lei estadual do AM;alta;IA (rascunho) 20/11/2026 | grupo C;0;;2026-11-20T18:49:10
+2023 - DPE-RO - Defensor Público Substituto;6;PI01.02;PI02.03;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2023 - DPE-RO - Defensor Público Substituto;86;PI04.01;PC15.03;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2023 - DPE-RO - Defensor Público Substituto;96;PI02.02;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2023 - DPE-RO - Defensor Público Substituto;97;PI02.01;PI02.05;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2023 - DPE-RO - Defensor Público Substituto;98;PI02.05;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2023 - DPE-RO - Defensor Público Substituto;99;PI02.05;PC05.02;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2023 - DPE-RO - Defensor Público Substituto;100;PI01.02;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2023 - DPE-SP - Defensor Público;73;PI03.02;PI02.06;lei_seca;Afastamento de membros na LC 988/06 de SP;alta;IA (rascunho) 20/11/2026 | grupo C;0;;2026-11-20T18:49:10
 2023 - DPE-SP - Defensor Público;74;PI02.05;PI02.06;jurisprudencia;RE 1.240.999 e ADI 4.636: inscrição na OAB;media;IA (rascunho) 20/11/2026 | grupo C;0;;2026-11-20T18:49:10
 2023 - DPE-SP - Defensor Público;75;PI04.03;PI03.04;lei_seca;Política de prevenção ao assédio na DPE-SP;media;IA (rascunho) 20/11/2026 | grupo C;0;;2026-11-20T18:49:10
@@ -109,6 +181,24 @@ prova;numero;ponto;ponto2;tipo_cobranca;detalhe;confianca;origem;revisada;assunt
 2023 - DPE-SP - Defensor Público;78;PI04.01;PC04.06;caso_concreto;Curadoria especial do réu incapaz;media;IA (rascunho) 20/11/2026 | grupo C;0;;2026-11-20T18:49:10
 2023 - DPE-SP - Defensor Público;79;PI01.03;DH13.03;caso_concreto;Atendimento de mulher em violência doméstica e vulnerabilidade organizacional;media;IA (rascunho) 20/11/2026 | grupo C;0;;2026-11-20T18:49:10
 2023 - DPE-SP - Defensor Público;80;PI04.01;PC04.06;jurisprudencia;Súmula 421 do STJ e honorários à Defensoria;media;IA (rascunho) 20/11/2026 | grupo C;0;;2026-11-20T18:49:10
+2024 - DPE-AC - Defensor Público;39;PI01.02;PI03.02;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;40;PI02.06;PI02.05;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;85;PI01.01;PI01.02;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;86;PI01.01;PI01.02;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;87;PI01.02;PC04.06;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;88;PI02.01;PI02.05;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;89;PI02.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;90;PI01.01;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;91;PI03.02;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;92;PI03.02;PI02.06;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;93;PI02.01;PI01.03;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;94;PI03.04;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;95;PI03.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;96;PI03.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;97;PI03.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;98;PI03.03;AD05.02;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;99;PI03.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;100;PI03.03;AD05.02;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2025 - DPE-AM - Defensor Público;86;PI04.01;DH17.01;doutrina;Atuação em vulnerabilidade climática e ambiental;media;IA (rascunho) 20/11/2026 | grupo C;0;;2026-11-20T18:49:10
 2025 - DPE-AM - Defensor Público;87;PI04.01;PI03.04;lei_seca;Custos vulnerabilis em resolução do AM;alta;IA (rascunho) 20/11/2026 | grupo C;0;;2026-11-20T18:49:10
 2025 - DPE-AM - Defensor Público;88;PI02.02;PI03.02;lei_seca;Competência do Defensor Público-Geral do AM;alta;IA (rascunho) 20/11/2026 | grupo C;0;;2026-11-20T18:49:10

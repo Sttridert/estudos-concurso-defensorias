@@ -101,7 +101,7 @@
    "codigo": "CA02.03",
    "assunto": "CA02",
    "texto": "Direito à educação, cultura, esporte e lazer",
-   "descricao": "Inclui educação inclusiva. [Tema compartilhado com Direitos Humanos (pessoas com deficiência)]",
+   "descricao": "Inclui educação inclusiva. [Tema compartilhado com Direitos Humanos (pessoas com deficiência), Direitos Difusos e Coletivos]",
    "origem": "edital geral v1 (14/11/2026)",
    "ativo": 1,
    "criado_em": "2026-11-14"
@@ -326,7 +326,7 @@
    "codigo": "CA07.03",
    "assunto": "CA07",
    "texto": "Defensoria Pública e tutela coletiva",
-   "descricao": "Atuação individual e coletiva da Defensoria. [Tema compartilhado com Princípios e Atribuições Institucionais da Defensoria]",
+   "descricao": "Atuação individual e coletiva da Defensoria. [Tema compartilhado com Princípios e Atribuições Institucionais da Defensoria, Direitos Difusos e Coletivos]",
    "origem": "rascunho v2 (IA, esqueleto do Estatuto; confirmar)",
    "ativo": 1,
    "criado_em": "2026-11-20"

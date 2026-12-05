@@ -1,23 +1,19 @@
-FONTE: https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12594.htm | consultado em 2026-11-20 | texto copiado da página oficial
-L12594
-Presidência da República
+FONTE: https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12594.htm | consultado em 2026-12-04 | texto copiado da página oficial
+
+L12594 Presidência da República
 Casa Civil
 Subchefia para Assuntos Jurídicos
 LEI Nº 12.594, DE 18 DE JANEIRO DE 2012.
-Mensagem de veto
-Vigência
+Mensagem de veto Vigência
 Institui o Sistema Nacional de Atendimento Socioeducativo (Sinase), regulamenta a execução das medidas socioeducativas destinadas a adolescente que pratique ato infracional; e altera as Leis nºs 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente); 7.560, de 19 de dezembro de 1986, 7.998, de 11 de janeiro de 1990, 5.537, de 21 de novembro de 1968, 8.315, de 23 de dezembro de 1991, 8.706, de 14 de setembro de 1993, os Decretos-Leis nºs 4.048, de 22 de janeiro de 1942, 8.621, de 10 de janeiro de 1946, e a Consolidação das Leis do Trabalho (CLT), aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943.
-A PRESIDENTA DA REPÚBLICA
-Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
+A PRESIDENTA DA REPÚBLICA Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:
 TÍTULO I
 DO SISTEMA NACIONAL DE ATENDIMENTO SOCIOEDUCATIVO (Sinase)
 CAPÍTULO I
 DISPOSIÇÕES GERAIS
 Art. 1º Esta Lei institui o Sistema Nacional de Atendimento Socioeducativo (Sinase) e regulamenta a execução das medidas destinadas a adolescente que pratique ato infracional.
 § 1º Entende-se por Sinase o conjunto ordenado de princípios, regras e critérios que envolvem a execução de medidas socioeducativas, incluindo-se nele, por adesão, os sistemas estaduais, distrital e municipais, bem como todos os planos, políticas e programas específicos de atendimento a adolescente em conflito com a lei.
-§ 2º Entendem-se por medidas socioeducativas as previstas no
-art. 112 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente),
-as quais têm por objetivos:
+§ 2º Entendem-se por medidas socioeducativas as previstas no art. 112 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), as quais têm por objetivos:
 I - a responsabilização do adolescente quanto às consequências lesivas do ato infracional, sempre que possível incentivando a sua reparação;
 II - a integração social do adolescente e a garantia de seus direitos individuais e sociais, por meio do cumprimento de seu plano individual de atendimento; e
 III - a desaprovação da conduta infracional, efetivando as disposições da sentença como parâmetro máximo de privação de liberdade ou restrição de direitos, observados os limites previstos em lei.
@@ -38,12 +34,8 @@ VII - instituir e manter processo de avaliação dos Sistemas de Atendimento Soc
 VIII - financiar, com os demais entes federados, a execução de programas e serviços do Sinase; e
 IX - garantir a publicidade de informações sobre repasses de recursos aos gestores estaduais, distrital e municipais, para financiamento de programas de atendimento socioeducativo.
 § 1º São vedados à União o desenvolvimento e a oferta de programas próprios de atendimento.
-§ 2º Ao Conselho Nacional dos Direitos da Criança e do Adolescente (Conanda) competem as funções normativa, deliberativa, de avaliação e de fiscalização do Sinase, nos termos previstos na
-Lei nº 8.242, de 12 de outubro de 1991,
-que cria o referido Conselho.
-§ 3º O Plano de que trata o inciso II do
-caput
-deste artigo será submetido à deliberação do Conanda.
+§ 2º Ao Conselho Nacional dos Direitos da Criança e do Adolescente (Conanda) competem as funções normativa, deliberativa, de avaliação e de fiscalização do Sinase, nos termos previstos na Lei nº 8.242, de 12 de outubro de 1991, que cria o referido Conselho.
+§ 3º O Plano de que trata o inciso II do caput deste artigo será submetido à deliberação do Conanda.
 § 4º À Secretaria de Direitos Humanos da Presidência da República (SDH/PR) competem as funções executiva e de gestão do Sinase.
 Art. 4º Compete aos Estados:
 I - formular, instituir, coordenar e manter Sistema Estadual de Atendimento Socioeducativo, respeitadas as diretrizes fixadas pela União;
@@ -52,20 +44,13 @@ III - criar, desenvolver e manter programas para a execução das medidas socioe
 IV - editar normas complementares para a organização e funcionamento do seu sistema de atendimento e dos sistemas municipais;
 V - estabelecer com os Municípios formas de colaboração para o atendimento socioeducativo em meio aberto;
 VI - prestar assessoria técnica e suplementação financeira aos Municípios para a oferta regular de programas de meio aberto;
-VII - garantir o pleno funcionamento do plantão interinstitucional, nos termos previstos no
-inciso V do art. 88 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente) ;
+VII - garantir o pleno funcionamento do plantão interinstitucional, nos termos previstos no inciso V do art. 88 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente) ;
 VIII - garantir defesa técnica do adolescente a quem se atribua prática de ato infracional;
 IX - cadastrar-se no Sistema Nacional de Informações sobre o Atendimento Socioeducativo e fornecer regularmente os dados necessários ao povoamento e à atualização do Sistema; e
 X - cofinanciar, com os demais entes federados, a execução de programas e ações destinados ao atendimento inicial de adolescente apreendido para apuração de ato infracional, bem como aqueles destinados a adolescente a quem foi aplicada medida socioeducativa privativa de liberdade.
-§ 1º Ao Conselho Estadual dos Direitos da Criança e do Adolescente competem as funções deliberativas e de controle do Sistema Estadual de Atendimento Socioeducativo, nos termos previstos no
-inciso II do art. 88 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente),
-bem como outras definidas na legislação estadual ou distrital.
-§ 2º O Plano de que trata o inciso II do
-caput
-deste artigo será submetido à deliberação do Conselho Estadual dos Direitos da Criança e do Adolescente.
-§ 3º Competem ao órgão a ser designado no Plano de que trata o inciso II do
-caput
-deste artigo as funções executiva e de gestão do Sistema Estadual de Atendimento Socioeducativo.
+§ 1º Ao Conselho Estadual dos Direitos da Criança e do Adolescente competem as funções deliberativas e de controle do Sistema Estadual de Atendimento Socioeducativo, nos termos previstos no inciso II do art. 88 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), bem como outras definidas na legislação estadual ou distrital.
+§ 2º O Plano de que trata o inciso II do caput deste artigo será submetido à deliberação do Conselho Estadual dos Direitos da Criança e do Adolescente.
+§ 3º Competem ao órgão a ser designado no Plano de que trata o inciso II do caput deste artigo as funções executiva e de gestão do Sistema Estadual de Atendimento Socioeducativo.
 Art. 5º Compete aos Municípios:
 I - formular, instituir, coordenar e manter o Sistema Municipal de Atendimento Socioeducativo, respeitadas as diretrizes fixadas pela União e pelo respectivo Estado;
 II - elaborar o Plano Municipal de Atendimento Socioeducativo, em conformidade com o Plano Nacional e o respectivo Plano Estadual;
@@ -74,24 +59,16 @@ IV - editar normas complementares para a organização e funcionamento dos progr
 V - cadastrar-se no Sistema Nacional de Informações sobre o Atendimento Socioeducativo e fornecer regularmente os dados necessários ao povoamento e à atualização do Sistema; e
 VI - cofinanciar, conjuntamente com os demais entes federados, a execução de programas e ações destinados ao atendimento inicial de adolescente apreendido para apuração de ato infracional, bem como aqueles destinados a adolescente a quem foi aplicada medida socioeducativa em meio aberto.
 § 1º Para garantir a oferta de programa de atendimento socioeducativo de meio aberto, os Municípios podem instituir os consórcios dos quais trata a Lei nº 11.107, de 6 de abril de 2005, que dispõe sobre normas gerais de contratação de consórcios públicos e dá outras providências, ou qualquer outro instrumento jurídico adequado, como forma de compartilhar responsabilidades.
-§ 2º Ao Conselho Municipal dos Direitos da Criança e do Adolescente competem as funções deliberativas e de controle do Sistema Municipal de Atendimento Socioeducativo, nos termos previstos no
-inciso II do art. 88 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente),
-bem como outras definidas na legislação municipal.
-§ 3º O Plano de que trata o inciso II do
-caput
-deste artigo será submetido à deliberação do Conselho Municipal dos Direitos da Criança e do Adolescente.
-§ 4º Competem ao órgão a ser designado no Plano de que trata o inciso II do
-caput
-deste artigo as funções executiva e de gestão do Sistema Municipal de Atendimento Socioeducativo.
+§ 2º Ao Conselho Municipal dos Direitos da Criança e do Adolescente competem as funções deliberativas e de controle do Sistema Municipal de Atendimento Socioeducativo, nos termos previstos no inciso II do art. 88 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), bem como outras definidas na legislação municipal.
+§ 3º O Plano de que trata o inciso II do caput deste artigo será submetido à deliberação do Conselho Municipal dos Direitos da Criança e do Adolescente.
+§ 4º Competem ao órgão a ser designado no Plano de que trata o inciso II do caput deste artigo as funções executiva e de gestão do Sistema Municipal de Atendimento Socioeducativo.
 Art. 6º Ao Distrito Federal cabem, cumulativamente, as competências dos Estados e dos Municípios.
 CAPÍTULO III
 DOS PLANOS DE ATENDIMENTO SOCIOEDUCATIVO
-Art. 7º O Plano de que trata o inciso II do art. 3º desta Lei deverá incluir um diagnóstico da situação do Sinase, as diretrizes, os objetivos, as metas, as prioridades e as formas de financiamento e gestão das ações de atendimento para os 10 (dez) anos seguintes, em sintonia com os princípios elencados na
-Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente).
+Art. 7º O Plano de que trata o inciso II do art. 3º desta Lei deverá incluir um diagnóstico da situação do Sinase, as diretrizes, os objetivos, as metas, as prioridades e as formas de financiamento e gestão das ações de atendimento para os 10 (dez) anos seguintes, em sintonia com os princípios elencados na Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente).
 § 1º As normas nacionais de referência para o atendimento socioeducativo devem constituir anexo ao Plano de que trata o inciso II do art. 3º desta Lei.
 § 2º Os Estados, o Distrito Federal e os Municípios deverão, com base no Plano Nacional de Atendimento Socioeducativo, elaborar seus planos decenais correspondentes, em até 360 (trezentos e sessenta) dias a partir da aprovação do Plano Nacional.
-Art. 8º Os Planos de Atendimento Socioeducativo deverão, obrigatoriamente, prever ações articuladas nas áreas de educação, saúde, assistência social, cultura, capacitação para o trabalho e esporte, para os adolescentes atendidos, em conformidade com os princípios elencados na
-Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente).
+Art. 8º Os Planos de Atendimento Socioeducativo deverão, obrigatoriamente, prever ações articuladas nas áreas de educação, saúde, assistência social, cultura, capacitação para o trabalho e esporte, para os adolescentes atendidos, em conformidade com os princípios elencados na Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente).
 Parágrafo único. Os Poderes Legislativos federal, estaduais, distrital e municipais, por meio de suas comissões temáticas pertinentes, acompanharão a execução dos Planos de Atendimento Socioeducativo dos respectivos entes federados.
 CAPÍTULO IV
 DOS PROGRAMAS DE ATENDIMENTO
@@ -110,13 +87,11 @@ IV - a política de formação dos recursos humanos;
 V - a previsão das ações de acompanhamento do adolescente após o cumprimento de medida socioeducativa;
 VI - a indicação da equipe técnica, cuja quantidade e formação devem estar em conformidade com as normas de referência do sistema e dos conselhos profissionais e com o atendimento socioeducativo a ser realizado; e
 VII - a adesão ao Sistema de Informações sobre o Atendimento Socioeducativo, bem como sua operação efetiva.
-Parágrafo único. O não cumprimento do previsto neste artigo sujeita as entidades de atendimento, os órgãos gestores, seus dirigentes ou prepostos à aplicação das medidas previstas no
-art. 97 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente).
+Parágrafo único. O não cumprimento do previsto neste artigo sujeita as entidades de atendimento, os órgãos gestores, seus dirigentes ou prepostos à aplicação das medidas previstas no art. 97 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente).
 Art. 12. A composição da equipe técnica do programa de atendimento deverá ser interdisciplinar, compreendendo, no mínimo, profissionais das áreas de saúde, educação e assistência social, de acordo com as normas de referência.
 § 1º Outros profissionais podem ser acrescentados às equipes para atender necessidades específicas do programa.
 § 2º Regimento interno deve discriminar as atribuições de cada profissional, sendo proibida a sobreposição dessas atribuições na entidade de atendimento.
-§ 3º O não cumprimento do previsto neste artigo sujeita as entidades de atendimento, seus dirigentes ou prepostos à aplicação das medidas previstas no
-art. 97 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente).
+§ 3º O não cumprimento do previsto neste artigo sujeita as entidades de atendimento, seus dirigentes ou prepostos à aplicação das medidas previstas no art. 97 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente).
 Seção II
 Dos Programas de Meio Aberto
 Art. 13. Compete à direção do programa de prestação de serviços à comunidade ou de liberdade assistida:
@@ -127,9 +102,7 @@ IV - supervisionar o desenvolvimento da medida; e
 V - avaliar, com o orientador, a evolução do cumprimento da medida e, se necessário, propor à autoridade judiciária sua substituição, suspensão ou extinção.
 Parágrafo único. O rol de orientadores credenciados deverá ser comunicado, semestralmente, à autoridade judiciária e ao Ministério Público.
 Art. 14. Incumbe ainda à direção do programa de medida de prestação de serviços à comunidade selecionar e credenciar entidades assistenciais, hospitais, escolas ou outros estabelecimentos congêneres, bem como os programas comunitários ou governamentais, de acordo com o perfil do socioeducando e o ambiente no qual a medida será cumprida.
-Parágrafo único. Se o Ministério Público impugnar o credenciamento, ou a autoridade judiciária considerá-lo inadequado, instaurará incidente de impugnação, com a aplicação subsidiária do procedimento de apuração de irregularidade em entidade de atendimento regulamentado na
-Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente),
-devendo citar o dirigente do programa e a direção da entidade ou órgão credenciado.
+Parágrafo único. Se o Ministério Público impugnar o credenciamento, ou a autoridade judiciária considerá-lo inadequado, instaurará incidente de impugnação, com a aplicação subsidiária do procedimento de apuração de irregularidade em entidade de atendimento regulamentado na Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), devendo citar o dirigente do programa e a direção da entidade ou órgão credenciado.
 Seção III
 Dos Programas de Privação da Liberdade
 Art. 15. São requisitos específicos para a inscrição de programas de regime de semiliberdade ou internação:
@@ -187,15 +160,7 @@ VI - o planejamento e a autoavaliação quanto aos processos, resultados, efici�
 VII - as políticas de atendimento para os adolescentes e suas famílias;
 VIII - a atenção integral à saúde dos adolescentes em conformidade com as diretrizes do art. 60 desta Lei; e
 IX - a sustentabilidade financeira.
-Art. 24. A avaliação dos programas terá por objetivo verificar, no mínimo, o atendimento ao que determinam os
-arts. 94,
-100,
-117,
-119,
-120,
-123
-e
-124 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente).
+Art. 24. A avaliação dos programas terá por objetivo verificar, no mínimo, o atendimento ao que determinam os arts. 94, 100, 117, 119, 120, 123 e 124 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente).
 Art. 25. A avaliação dos resultados da execução de medida socioeducativa terá por objetivo, no mínimo:
 I - verificar a situação do adolescente após cumprimento da medida socioeducativa, tomando por base suas perspectivas educacionais, sociais, profissionais e familiares; e
 II - verificar reincidência de prática de ato infracional.
@@ -206,37 +171,15 @@ III - adequação dos objetivos e da natureza do atendimento socioeducativo pres
 IV - celebração de instrumentos de cooperação com vistas à correção de problemas diagnosticados na avaliação;
 V - reforço de financiamento para fortalecer a rede de atendimento socioeducativo;
 VI - melhorar e ampliar a capacitação dos operadores do Sistema de Atendimento Socioeducativo; e
-VII - os efeitos do
-art. 95 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente).
+VII - os efeitos do art. 95 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente).
 Parágrafo único. As recomendações originadas da avaliação deverão indicar prazo para seu cumprimento por parte das entidades de atendimento e dos gestores avaliados, ao fim do qual estarão sujeitos às medidas previstas no art. 28 desta Lei.
 Art. 27. As informações produzidas a partir do Sistema Nacional de Informações sobre Atendimento Socioeducativo serão utilizadas para subsidiar a avaliação, o acompanhamento, a gestão e o financiamento dos Sistemas Nacional, Distrital, Estaduais e Municipais de Atendimento Socioeducativo.
 CAPÍTULO VI
 DA RESPONSABILIZAÇÃO DOS GESTORES, OPERADORES E ENTIDADES DE ATENDIMENTO
 Art. 28. No caso do desrespeito, mesmo que parcial, ou do não cumprimento integral às diretrizes e determinações desta Lei, em todas as esferas, são sujeitos:
-I - gestores, operadores e seus prepostos e entidades governamentais às medidas previstas no
-inciso I
-e no
-§ 1º do art. 97 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente) ;
-e
-II - entidades não governamentais, seus gestores, operadores e prepostos às medidas previstas no
-inciso II
-e no
-§ 1º do art. 97 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente).
-Parágrafo único. A aplicação das medidas previstas neste artigo dar-se-á a partir da análise de relatório circunstanciado elaborado após as avaliações, sem prejuízo do que determinam os
-arts. 191
-a
-197,
-225
-a
-227,
-230
-a
-236,
-243
-e
-245
-a
-247 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente).
+I - gestores, operadores e seus prepostos e entidades governamentais às medidas previstas no inciso I e no § 1º do art. 97 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente) ; e
+II - entidades não governamentais, seus gestores, operadores e prepostos às medidas previstas no inciso II e no § 1º do art. 97 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente).
+Parágrafo único. A aplicação das medidas previstas neste artigo dar-se-á a partir da análise de relatório circunstanciado elaborado após as avaliações, sem prejuízo do que determinam os arts. 191 a 197, 225 a 227, 230 a 236, 243 e 245 a 247 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente).
 Art. 29. Àqueles que, mesmo não sendo agentes públicos, induzam ou concorram, sob qualquer forma, direta ou indireta, para o não cumprimento desta Lei, aplicam-se, no que couber, as penalidades dispostas na Lei nº 8.429, de 2 de junho de 1992, que dispõe sobre as sanções aplicáveis aos agentes públicos nos casos de enriquecimento ilícito no exercício de mandato, cargo, emprego ou função na administração pública direta, indireta ou fundacional e dá outras providências (Lei de Improbidade Administrativa).
 CAPÍTULO VII
 DO FINANCIAMENTO E DAS PRIORIDADES
@@ -246,37 +189,23 @@ Art. 30. O Sinase será cofinanciado com recursos dos orçamentos fiscal e da se
 § 3º Os entes federados beneficiados com recursos dos orçamentos dos órgãos responsáveis pelas políticas integrantes do Sinase, ou de outras fontes, estão sujeitos às normas e procedimentos de monitoramento estabelecidos pelas instâncias dos órgãos das políticas setoriais envolvidas, sem prejuízo do disposto nos incisos IX e X do art. 4º , nos incisos V e VI do art. 5º e no art. 6º desta Lei.
 Art. 31. Os Conselhos de Direitos, nas 3 (três) esferas de governo, definirão, anualmente, o percentual de recursos dos Fundos dos Direitos da Criança e do Adolescente a serem aplicados no financiamento das ações previstas nesta Lei, em especial para capacitação, sistemas de informação e de avaliação.
 Parágrafo único. Os entes federados beneficiados com recursos do Fundo dos Direitos da Criança e do Adolescente para ações de atendimento socioeducativo prestarão informações sobre o desempenho dessas ações por meio do Sistema de Informações sobre Atendimento Socioeducativo.
-Art. 32. A
-Lei nº 7.560, de 19 de dezembro de 1986,
-passa a vigorar com as seguintes alterações:
-“
-Art. 5º
-Os recursos do Funad serão destinados:
+Art. 32. A Lei nº 7.560, de 19 de dezembro de 1986, passa a vigorar com as seguintes alterações:
+“ Art. 5º Os recursos do Funad serão destinados:
 .............................................................................................
-X -
-às entidades governamentais e não governamentais integrantes do Sistema Nacional de Atendimento Socioeducativo (Sinase).
+X - às entidades governamentais e não governamentais integrantes do Sistema Nacional de Atendimento Socioeducativo (Sinase).
 ...................................................................................” (NR)
-“
-Art. 5º-A.
-A Secretaria Nacional de Políticas sobre Drogas (Senad), órgão gestor do Fundo Nacional Antidrogas (Funad), poderá financiar projetos das entidades do Sinase desde que:
+“ Art. 5º-A. A Secretaria Nacional de Políticas sobre Drogas (Senad), órgão gestor do Fundo Nacional Antidrogas (Funad), poderá financiar projetos das entidades do Sinase desde que:
 I - o ente federado de vinculação da entidade que solicita o recurso possua o respectivo Plano de Atendimento Socioeducativo aprovado;
 II - as entidades governamentais e não governamentais integrantes do Sinase que solicitem recursos tenham participado da avaliação nacional do atendimento socioeducativo;
 III - o projeto apresentado esteja de acordo com os pressupostos da Política Nacional sobre Drogas e legislação específica.”
-Art. 33. A
-Lei nº 7.998, de 11 de janeiro de 1990,
-passa a vigorar acrescida do seguinte art. 19-A:
-“
-Art. 19-A.
-O Codefat poderá priorizar projetos das entidades integrantes do Sistema Nacional de Atendimento Socioeducativo (Sinase) desde que:
+Art. 33. A Lei nº 7.998, de 11 de janeiro de 1990, passa a vigorar acrescida do seguinte art. 19-A:
+“ Art. 19-A. O Codefat poderá priorizar projetos das entidades integrantes do Sistema Nacional de Atendimento Socioeducativo (Sinase) desde que:
 I - o ente federado de vinculação da entidade que solicita o recurso possua o respectivo Plano de Atendimento Socioeducativo aprovado;
 II - as entidades governamentais e não governamentais integrantes do Sinase que solicitem recursos tenham se submetido à avaliação nacional do atendimento socioeducativo.”
-Art. 34. O art. 2º da
-Lei nº 5.537, de 21 de novembro de 1968,
-passa a vigorar acrescido do seguinte § 3º :
+Art. 34. O art. 2º da Lei nº 5.537, de 21 de novembro de 1968, passa a vigorar acrescido do seguinte § 3º :
 “Art. 2º .......................................................................
 .............................................................................................
-§ 3º
-O fundo de que trata o art. 1º poderá financiar, na forma das resoluções de seu conselho deliberativo, programas e projetos de educação básica relativos ao Sistema Nacional de Atendimento Socioeducativo (Sinase) desde que:
+§ 3º O fundo de que trata o art. 1º poderá financiar, na forma das resoluções de seu conselho deliberativo, programas e projetos de educação básica relativos ao Sistema Nacional de Atendimento Socioeducativo (Sinase) desde que:
 I - o ente federado que solicitar o recurso possua o respectivo Plano de Atendimento Socioeducativo aprovado;
 II - as entidades de atendimento vinculadas ao ente federado que solicitar o recurso tenham se submetido à avaliação nacional do atendimento socioeducativo; e
 III - o ente federado tenha assinado o Plano de Metas Compromisso Todos pela Educação e elaborado o respectivo Plano de Ações Articuladas (PAR).” (NR)
@@ -289,30 +218,17 @@ I - legalidade, não podendo o adolescente receber tratamento mais gravoso do qu
 II - excepcionalidade da intervenção judicial e da imposição de medidas, favorecendo-se meios de autocomposição de conflitos;
 III - prioridade a práticas ou medidas que sejam restaurativas e, sempre que possível, atendam às necessidades das vítimas;
 IV - proporcionalidade em relação à ofensa cometida;
-V - brevidade da medida em resposta ao ato cometido, em especial o respeito ao que dispõe o
-art. 122 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente) ;
+V - brevidade da medida em resposta ao ato cometido, em especial o respeito ao que dispõe o art. 122 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente) ;
 VI - individualização, considerando-se a idade, capacidades e circunstâncias pessoais do adolescente;
 VII - mínima intervenção, restrita ao necessário para a realização dos objetivos da medida;
-VIII - não discriminação do adolescente, notadamente em razão de etnia, gênero, nacionalidade, classe social, orientação religiosa, política ou sexual, ou associação ou pertencimento a qualquer minoria ou
-status ;
-e
+VIII - não discriminação do adolescente, notadamente em razão de etnia, gênero, nacionalidade, classe social, orientação religiosa, política ou sexual, ou associação ou pertencimento a qualquer minoria ou status ; e
 IX - fortalecimento dos vínculos familiares e comunitários no processo socioeducativo.
 CAPÍTULO II
 DOS PROCEDIMENTOS
-Art. 36. A competência para jurisdicionar a execução das medidas socioeducativas segue o determinado pelo
-art. 146 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente).
-Art. 37. A defesa e o Ministério Público intervirão, sob pena de nulidade, no procedimento judicial de execução de medida socioeducativa, asseguradas aos seus membros as prerrogativas previstas na
-Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente),
-podendo requerer as providências necessárias para adequar a execução aos ditames legais e regulamentares.
-Art. 38. As medidas de proteção, de advertência e de reparação do dano, quando aplicadas de forma isolada, serão executadas nos próprios autos do processo de conhecimento, respeitado o disposto nos
-arts. 143
-e
-144 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente).
-Art. 39. Para aplicação das medidas socioeducativas de prestação de serviços à comunidade, liberdade assistida, semiliberdade ou internação, será constituído processo de execução para cada adolescente, respeitado o disposto nos
-arts. 143
-e
-144 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente),
-e com autuação das seguintes peças:
+Art. 36. A competência para jurisdicionar a execução das medidas socioeducativas segue o determinado pelo art. 146 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente).
+Art. 37. A defesa e o Ministério Público intervirão, sob pena de nulidade, no procedimento judicial de execução de medida socioeducativa, asseguradas aos seus membros as prerrogativas previstas na Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), podendo requerer as providências necessárias para adequar a execução aos ditames legais e regulamentares.
+Art. 38. As medidas de proteção, de advertência e de reparação do dano, quando aplicadas de forma isolada, serão executadas nos próprios autos do processo de conhecimento, respeitado o disposto nos arts. 143 e 144 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente).
+Art. 39. Para aplicação das medidas socioeducativas de prestação de serviços à comunidade, liberdade assistida, semiliberdade ou internação, será constituído processo de execução para cada adolescente, respeitado o disposto nos arts. 143 e 144 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), e com autuação das seguintes peças:
 I - documentos de caráter pessoal do adolescente existentes no processo de conhecimento, especialmente os que comprovem sua idade; e
 II - as indicadas pela autoridade judiciária, sempre que houver necessidade e, obrigatoriamente:
 a) cópia da representação;
@@ -338,17 +254,13 @@ II - a inadaptação do adolescente ao programa e o reiterado descumprimento das
 III - a necessidade de modificação das atividades do plano individual que importem em maior restrição da liberdade do adolescente.
 § 2º A autoridade judiciária poderá indeferir o pedido, de pronto, se entender insuficiente a motivação.
 § 3º Admitido o processamento do pedido, a autoridade judiciária, se necessário, designará audiência, observando o princípio do § 1º do art. 42 desta Lei.
-§ 4º A substituição por medida mais gravosa somente ocorrerá em situações excepcionais, após o devido processo legal, inclusive na hipótese do
-inciso III do art. 122 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente),
-e deve ser:
+§ 4º A substituição por medida mais gravosa somente ocorrerá em situações excepcionais, após o devido processo legal, inclusive na hipótese do inciso III do art. 122 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), e deve ser:
 I - fundamentada em parecer técnico;
 II - precedida de prévia audiência, e nos termos do § 1º do art. 42 desta Lei.
 Art. 44. Na hipótese de substituição da medida ou modificação das atividades do plano individual, a autoridade judiciária remeterá o inteiro teor da decisão à direção do programa de atendimento, assim como as peças que entender relevantes à nova situação jurídica do adolescente.
 Parágrafo único. No caso de a substituição da medida importar em vinculação do adolescente a outro programa de atendimento, o plano individual e o histórico do cumprimento da medida deverão acompanhar a transferência.
 Art. 45. Se, no transcurso da execução, sobrevier sentença de aplicação de nova medida, a autoridade judiciária procederá à unificação, ouvidos, previamente, o Ministério Público e o defensor, no prazo de 3 (três) dias sucessivos, decidindo-se em igual prazo.
-§ 1º É vedado à autoridade judiciária determinar reinício de cumprimento de medida socioeducativa, ou deixar de considerar os prazos máximos, e de liberação compulsória previstos na
-Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente),
-excetuada a hipótese de medida aplicada por ato infracional praticado durante a execução.
+§ 1º É vedado à autoridade judiciária determinar reinício de cumprimento de medida socioeducativa, ou deixar de considerar os prazos máximos, e de liberação compulsória previstos na Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), excetuada a hipótese de medida aplicada por ato infracional praticado durante a execução.
 § 2º É vedado à autoridade judiciária aplicar nova medida de internação, por atos infracionais praticados anteriormente, a adolescente que já tenha concluído cumprimento de medida socioeducativa dessa natureza, ou que tenha sido transferido para cumprimento de medida menos rigorosa, sendo tais atos absorvidos por aqueles aos quais se impôs a medida socioeducativa extrema.
 Art. 46. A medida socioeducativa será declarada extinta:
 I - pela morte do adolescente;
@@ -373,20 +285,14 @@ V - ser informado, inclusive por escrito, das normas de organização e funciona
 VI - receber, sempre que solicitar, informações sobre a evolução de seu plano individual, participando, obrigatoriamente, de sua elaboração e, se for o caso, reavaliação;
 VII - receber assistência integral à sua saúde, conforme o disposto no art. 60 desta Lei; e
 VIII - ter atendimento garantido em creche e pré-escola aos filhos de 0 (zero) a 5 (cinco) anos.
-§ 1º As garantias processuais destinadas a adolescente autor de ato infracional previstas na
-Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente),
-aplicam-se integralmente na execução das medidas socioeducativas, inclusive no âmbito administrativo.
+§ 1º As garantias processuais destinadas a adolescente autor de ato infracional previstas na Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), aplicam-se integralmente na execução das medidas socioeducativas, inclusive no âmbito administrativo.
 § 2º A oferta irregular de programas de atendimento socioeducativo em meio aberto não poderá ser invocada como motivo para aplicação ou manutenção de medida de privação da liberdade.
-Art. 50. Sem prejuízo do disposto no
-§ 1º do art. 121 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente),
-a direção do programa de execução de medida de privação da liberdade poderá autorizar a saída, monitorada, do adolescente nos casos de tratamento médico, doença grave ou falecimento, devidamente comprovados, de pai, mãe, filho, cônjuge, companheiro ou irmão, com imediata comunicação ao juízo competente.
+Art. 50. Sem prejuízo do disposto no § 1º do art. 121 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), a direção do programa de execução de medida de privação da liberdade poderá autorizar a saída, monitorada, do adolescente nos casos de tratamento médico, doença grave ou falecimento, devidamente comprovados, de pai, mãe, filho, cônjuge, companheiro ou irmão, com imediata comunicação ao juízo competente.
 Art. 51. A decisão judicial relativa à execução de medida socioeducativa será proferida após manifestação do defensor e do Ministério Público.
 CAPÍTULO IV
 DO PLANO INDIVIDUAL DE ATENDIMENTO (PIA)
 Art. 52. O cumprimento das medidas socioeducativas, em regime de prestação de serviços à comunidade, liberdade assistida, semiliberdade ou internação, dependerá de Plano Individual de Atendimento (PIA), instrumento de previsão, registro e gestão das atividades a serem desenvolvidas com o adolescente.
-Parágrafo único. O PIA deverá contemplar a participação dos pais ou responsáveis, os quais têm o dever de contribuir com o processo ressocializador do adolescente, sendo esses passíveis de responsabilização administrativa, nos termos do
-art. 249 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente),
-civil e criminal.
+Parágrafo único. O PIA deverá contemplar a participação dos pais ou responsáveis, os quais têm o dever de contribuir com o processo ressocializador do adolescente, sendo esses passíveis de responsabilização administrativa, nos termos do art. 249 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), civil e criminal.
 Art. 53. O PIA será elaborado sob a responsabilidade da equipe técnica do respectivo programa de atendimento, com a participação efetiva do adolescente e de sua família, representada por seus pais ou responsável.
 Art. 54. Constarão do plano individual, no mínimo:
 I - os resultados da avaliação interdisciplinar;
@@ -402,10 +308,7 @@ III - a fixação das metas para o alcance de desenvolvimento de atividades exte
 Parágrafo único. O PIA será elaborado no prazo de até 45 (quarenta e cinco) dias da data do ingresso do adolescente no programa de atendimento.
 Art. 56. Para o cumprimento das medidas de prestação de serviços à comunidade e de liberdade assistida, o PIA será elaborado no prazo de até 15 (quinze) dias do ingresso do adolescente no programa de atendimento.
 Art. 57. Para a elaboração do PIA, a direção do respectivo programa de atendimento, pessoalmente ou por meio de membro da equipe técnica, terá acesso aos autos do procedimento de apuração do ato infracional e aos dos procedimentos de apuração de outros atos infracionais atribuídos ao mesmo adolescente.
-§ 1º O acesso aos documentos de que trata o
-caput
-deverá ser realizado por funcionário da entidade de atendimento, devidamente credenciado para tal atividade, ou por membro da direção, em conformidade com as normas a serem definidas pelo Poder Judiciário, de forma a preservar o que determinam os
-arts. 143 e 144 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente).
+§ 1º O acesso aos documentos de que trata o caput deverá ser realizado por funcionário da entidade de atendimento, devidamente credenciado para tal atividade, ou por membro da direção, em conformidade com as normas a serem definidas pelo Poder Judiciário, de forma a preservar o que determinam os arts. 143 e 144 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente).
 § 2º A direção poderá requisitar, ainda:
 I - ao estabelecimento de ensino, o histórico escolar do adolescente e as anotações sobre o seu aproveitamento;
 II - os dados sobre o resultado de medida anteriormente aplicada e cumprida em outro programa de atendimento; e
@@ -428,28 +331,18 @@ VIII - estruturação das unidades de internação conforme as normas de referê
 Art. 61. As entidades que ofereçam programas de atendimento socioeducativo em meio aberto e de semiliberdade deverão prestar orientações aos socioeducandos sobre o acesso aos serviços e às unidades do SUS.
 Art. 62. As entidades que ofereçam programas de privação de liberdade deverão contar com uma equipe mínima de profissionais de saúde cuja composição esteja em conformidade com as normas de referência do SUS.
 Art. 63. (VETADO).
-§ 1º O filho de adolescente nascido nos estabelecimentos referidos no
-caput
-deste artigo não terá tal informação lançada em seu registro de nascimento.
+§ 1º O filho de adolescente nascido nos estabelecimentos referidos no caput deste artigo não terá tal informação lançada em seu registro de nascimento.
 § 2º Serão asseguradas as condições necessárias para que a adolescente submetida à execução de medida socioeducativa de privação de liberdade permaneça com o seu filho durante o período de amamentação.
 Seção II
 Do Atendimento a Adolescente com Transtorno Mental e com Dependência de Álcool e de Substância Psicoativa
 Art 64. O adolescente em cumprimento de medida socioeducativa que apresente indícios de transtorno mental, de deficiência mental, ou associadas, deverá ser avaliado por equipe técnica multidisciplinar e multissetorial.
-§ 1º As competências, a composição e a atuação da equipe técnica de que trata o
-caput
-deverão seguir, conjuntamente, as normas de referência do SUS e do Sinase, na forma do regulamento.
-§ 2º A avaliação de que trata o
-caput
-subsidiará a elaboração e execução da terapêutica a ser adotada, a qual será incluída no PIA do adolescente, prevendo, se necessário, ações voltadas para a família.
-§ 3º As informações produzidas na avaliação de que trata o
-caput
-são consideradas sigilosas.
+§ 1º As competências, a composição e a atuação da equipe técnica de que trata o caput deverão seguir, conjuntamente, as normas de referência do SUS e do Sinase, na forma do regulamento.
+§ 2º A avaliação de que trata o caput subsidiará a elaboração e execução da terapêutica a ser adotada, a qual será incluída no PIA do adolescente, prevendo, se necessário, ações voltadas para a família.
+§ 3º As informações produzidas na avaliação de que trata o caput são consideradas sigilosas.
 § 4º Excepcionalmente, o juiz poderá suspender a execução da medida socioeducativa, ouvidos o defensor e o Ministério Público, com vistas a incluir o adolescente em programa de atenção integral à saúde mental que melhor atenda aos objetivos terapêuticos estabelecidos para o seu caso específico.
 § 5º Suspensa a execução da medida socioeducativa, o juiz designará o responsável por acompanhar e informar sobre a evolução do atendimento ao adolescente.
 § 6º A suspensão da execução da medida socioeducativa será avaliada, no mínimo, a cada 6 (seis) meses.
-§ 7º O tratamento a que se submeterá o adolescente deverá observar o previsto na
-Lei nº 10.216, de 6 de abril de 2001,
-que dispõe sobre a proteção e os direitos das pessoas portadoras de transtornos mentais e redireciona o modelo assistencial em saúde mental.
+§ 7º O tratamento a que se submeterá o adolescente deverá observar o previsto na Lei nº 10.216, de 6 de abril de 2001, que dispõe sobre a proteção e os direitos das pessoas portadoras de transtornos mentais e redireciona o modelo assistencial em saúde mental.
 § 8º (VETADO).
 Art. 65. Enquanto não cessada a jurisdição da Infância e Juventude, a autoridade judiciária, nas hipóteses tratadas no art. 64, poderá remeter cópia dos autos ao Ministério Público para eventual propositura de interdição e outras providências pertinentes.
 Art. 66. (VETADO).
@@ -480,41 +373,24 @@ I - por coação irresistível ou por motivo de força maior;
 II - em legítima defesa, própria ou de outrem.
 CAPÍTULO VIII
 DA CAPACITAÇÃO PARA O TRABALHO
-Art. 76. O art. 2º do
-Decreto-Lei nº 4.048, de 22 de janeiro de 1942,
-passa a vigorar acrescido do seguinte § 1º , renumerando-se o atual parágrafo único para § 2º :
+Art. 76. O art. 2º do Decreto-Lei nº 4.048, de 22 de janeiro de 1942, passa a vigorar acrescido do seguinte § 1º , renumerando-se o atual parágrafo único para § 2º :
 “Art. 2º .........................................................................
-§ 1º
-As escolas do Senai poderão ofertar vagas aos usuários do Sistema Nacional de Atendimento Socioeducativo (Sinase) nas condições a serem dispostas em instrumentos de cooperação celebrados entre os operadores do Senai e os gestores dos Sistemas de Atendimento Socioeducativo locais.
+§ 1º As escolas do Senai poderão ofertar vagas aos usuários do Sistema Nacional de Atendimento Socioeducativo (Sinase) nas condições a serem dispostas em instrumentos de cooperação celebrados entre os operadores do Senai e os gestores dos Sistemas de Atendimento Socioeducativo locais.
 § 2º ...................................................................... ” (NR)
-Art. 77. O art. 3º do
-Decreto-Lei nº 8.621, de 10 de janeiro de 1946,
-passa a vigorar acrescido do seguinte § 1º , renumerando-se o atual parágrafo único para § 2º :
+Art. 77. O art. 3º do Decreto-Lei nº 8.621, de 10 de janeiro de 1946, passa a vigorar acrescido do seguinte § 1º , renumerando-se o atual parágrafo único para § 2º :
 “Art. 3º .........................................................................
-§ 1º
-As escolas do Senac poderão ofertar vagas aos usuários do Sistema Nacional de Atendimento Socioeducativo (Sinase) nas condições a serem dispostas em instrumentos de cooperação celebrados entre os operadores do Senac e os gestores dos Sistemas de Atendimento Socioeducativo locais.
+§ 1º As escolas do Senac poderão ofertar vagas aos usuários do Sistema Nacional de Atendimento Socioeducativo (Sinase) nas condições a serem dispostas em instrumentos de cooperação celebrados entre os operadores do Senac e os gestores dos Sistemas de Atendimento Socioeducativo locais.
 § 2º . ..................................................................... ” (NR)
-Art. 78. O art. 1º da
-Lei nº 8.315, de 23 de dezembro de 1991,
-passa a vigorar acrescido do seguinte parágrafo único:
+Art. 78. O art. 1º da Lei nº 8.315, de 23 de dezembro de 1991, passa a vigorar acrescido do seguinte parágrafo único:
 “Art. 1º .........................................................................
-Parágrafo único.
-Os programas de formação profissional rural do Senar poderão ofertar vagas aos usuários do Sistema Nacional de Atendimento Socioeducativo (Sinase) nas condições a serem dispostas em instrumentos de cooperação celebrados entre os operadores do Senar e os gestores dos Sistemas de Atendimento Socioeducativo locais.” (NR)
-Art. 79. O art. 3º da
-Lei nº 8.706, de 14 de setembro de 1993,
-passa a vigorar acrescido do seguinte parágrafo único:
+Parágrafo único. Os programas de formação profissional rural do Senar poderão ofertar vagas aos usuários do Sistema Nacional de Atendimento Socioeducativo (Sinase) nas condições a serem dispostas em instrumentos de cooperação celebrados entre os operadores do Senar e os gestores dos Sistemas de Atendimento Socioeducativo locais.” (NR)
+Art. 79. O art. 3º da Lei nº 8.706, de 14 de setembro de 1993, passa a vigorar acrescido do seguinte parágrafo único:
 “Art. 3º .........................................................................
-Parágrafo único.
-Os programas de formação profissional do Senat poderão ofertar vagas aos usuários do Sistema Nacional de Atendimento Socioeducativo (Sinase) nas condições a serem dispostas em instrumentos de cooperação celebrados entre os operadores do Senat e os gestores dos Sistemas de Atendimento Socioeducativo locais.” (NR)
-Art. 80. O art. 429 do
-Decreto-Lei nº 5.452, de 1º de maio de 1943,
-passa a vigorar acrescido do seguinte § 2º :
+Parágrafo único. Os programas de formação profissional do Senat poderão ofertar vagas aos usuários do Sistema Nacional de Atendimento Socioeducativo (Sinase) nas condições a serem dispostas em instrumentos de cooperação celebrados entre os operadores do Senat e os gestores dos Sistemas de Atendimento Socioeducativo locais.” (NR)
+Art. 80. O art. 429 do Decreto-Lei nº 5.452, de 1º de maio de 1943, passa a vigorar acrescido do seguinte § 2º :
 “Art. 429. .....................................................................
 .............................................................................................
-§ 2º
-Os estabelecimentos de que trata o
-caput
-ofertarão vagas de aprendizes a adolescentes usuários do Sistema Nacional de Atendimento Socioeducativo (Sinase) nas condições a serem dispostas em instrumentos de cooperação celebrados entre os estabelecimentos e os gestores dos Sistemas de Atendimento Socioeducativo locais.” (NR)
+§ 2º Os estabelecimentos de que trata o caput ofertarão vagas de aprendizes a adolescentes usuários do Sistema Nacional de Atendimento Socioeducativo (Sinase) nas condições a serem dispostas em instrumentos de cooperação celebrados entre os estabelecimentos e os gestores dos Sistemas de Atendimento Socioeducativo locais.” (NR)
 TÍTULO III
 DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 Art. 81. As entidades que mantenham programas de atendimento têm o prazo de até 6 (seis) meses após a publicação desta Lei para encaminhar ao respectivo Conselho Estadual ou Municipal dos Direitos da Criança e do Adolescente proposta de adequação da sua inscrição, sob pena de interdição.
@@ -522,77 +398,45 @@ Art. 82. Os Conselhos dos Direitos da Criança e do Adolescente, em todos os ní
 Art. 83. Os programas de atendimento socioeducativo sob a responsabilidade do Poder Judiciário serão, obrigatoriamente, transferidos ao Poder Executivo no prazo máximo de 1 (um) ano a partir da publicação desta Lei e de acordo com a política de oferta dos programas aqui definidos.
 Art. 84. Os programas de internação e semiliberdade sob a responsabilidade dos Municípios serão, obrigatoriamente, transferidos para o Poder Executivo do respectivo Estado no prazo máximo de 1 (um) ano a partir da publicação desta Lei e de acordo com a política de oferta dos programas aqui definidos.
 Art. 85. A não transferência de programas de atendimento para os devidos entes responsáveis, no prazo determinado nesta Lei, importará na interdição do programa e caracterizará ato de improbidade administrativa do agente responsável, vedada, ademais, ao Poder Judiciário e ao Poder Executivo municipal, ao final do referido prazo, a realização de despesas para a sua manutenção.
-Art. 86. Os arts.
-90, 97, 121, 122, 198 e 208 da
-Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente),
-passam a vigorar com a seguinte redação:
+Art. 86. Os arts. 90, 97, 121, 122, 198 e 208 da Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), passam a vigorar com a seguinte redação:
 “Art. 90. ......................................................................
 .............................................................................................
-V -
-prestação de serviços à comunidade;
+V - prestação de serviços à comunidade;
 VI - liberdade assistida;
 VII - semiliberdade; e
 VIII - internação.
-.
-...................................................................................” (NR)
+. ...................................................................................” (NR)
 “Art. 97. (VETADO)”
 “Art. 121. ................................. ............
 .............................................................................................
-§ 7º
-A determinação judicial mencionada no § 1º poderá ser revista a qualquer tempo pela autoridade judiciária.” (NR)
+§ 7º A determinação judicial mencionada no § 1º poderá ser revista a qualquer tempo pela autoridade judiciária.” (NR)
 “Art. 122. .....................................................................
 .............................................................................................
-§ 1º
-O prazo de internação na hipótese do inciso III deste artigo não poderá ser superior a 3 (três) meses, devendo ser decretada judicialmente após o devido processo legal.
+§ 1º O prazo de internação na hipótese do inciso III deste artigo não poderá ser superior a 3 (três) meses, devendo ser decretada judicialmente após o devido processo legal.
 ...................................................................................” (NR)
-“
-Art. 198.
-Nos procedimentos afetos à Justiça da Infância e da Juventude, inclusive os relativos à execução das medidas socioeducativas, adotar-se-á o sistema recursal da
-Lei nº 5.869, de 11 de janeiro de 1973 (Código de Processo Civil),
-com as seguintes adaptações:
+“ Art. 198. Nos procedimentos afetos à Justiça da Infância e da Juventude, inclusive os relativos à execução das medidas socioeducativas, adotar-se-á o sistema recursal da Lei nº 5.869, de 11 de janeiro de 1973 (Código de Processo Civil), com as seguintes adaptações:
 .............................................................................................
-II -
-em todos os recursos, salvo nos embargos de declaração, o prazo para o Ministério Público e para a defesa será sempre de 10 (dez) dias;
+II - em todos os recursos, salvo nos embargos de declaração, o prazo para o Ministério Público e para a defesa será sempre de 10 (dez) dias;
 ...................................................................................” (NR)
 “Art. 208. .....................................................................
 .............................................................................................
-X -
-de programas de atendimento para a execução das medidas socioeducativas e aplicação de medidas de proteção.
+X - de programas de atendimento para a execução das medidas socioeducativas e aplicação de medidas de proteção.
 ...................................................................................” (NR)
-Art. 87. A
-Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente),
-passa a vigorar com as seguintes alterações:
-“
-Art. 260.
-Os contribuintes poderão efetuar doações aos Fundos dos Direitos da Criança e do Adolescente nacional, distrital, estaduais ou municipais, devidamente comprovadas, sendo essas integralmente deduzidas do imposto de renda, obedecidos os seguintes limites:
+Art. 87. A Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), passa a vigorar com as seguintes alterações:
+“ Art. 260. Os contribuintes poderão efetuar doações aos Fundos dos Direitos da Criança e do Adolescente nacional, distrital, estaduais ou municipais, devidamente comprovadas, sendo essas integralmente deduzidas do imposto de renda, obedecidos os seguintes limites:
 I - 1% (um por cento) do imposto sobre a renda devido apurado pelas pessoas jurídicas tributadas com base no lucro real; e
-II - 6% (seis por cento) do imposto sobre a renda apurado pelas pessoas físicas na Declaração de Ajuste Anual, observado o disposto no
-art. 22 da Lei nº 9.532, de 10 de dezembro de 1997.
+II - 6% (seis por cento) do imposto sobre a renda apurado pelas pessoas físicas na Declaração de Ajuste Anual, observado o disposto no art. 22 da Lei nº 9.532, de 10 de dezembro de 1997.
 .............................................................................................
-§ 5º
-Observado o disposto no
-§ 4º do art. 3º da Lei nº 9.249, de 26 de dezembro de 1995,
-a dedução de que trata o inciso I do
-caput :
+§ 5º Observado o disposto no § 4º do art. 3º da Lei nº 9.249, de 26 de dezembro de 1995, a dedução de que trata o inciso I do caput :
 I - será considerada isoladamente, não se submetendo a limite em conjunto com outras deduções do imposto; e
-II - não poderá ser computada como despesa operacional na apuração do lucro real.”
-(NR)
-“
-Art. 260-A.
-A partir do exercício de 2010, ano-calendário de 2009, a pessoa física poderá optar pela doação de que trata o inciso II do
-caput
-do art. 260 diretamente em sua Declaração de Ajuste Anual.
-§ 1º A doação de que trata o
-caput
-poderá ser deduzida até os seguintes percentuais aplicados sobre o imposto apurado na declaração:
+II - não poderá ser computada como despesa operacional na apuração do lucro real.” (NR)
+“ Art. 260-A. A partir do exercício de 2010, ano-calendário de 2009, a pessoa física poderá optar pela doação de que trata o inciso II do caput do art. 260 diretamente em sua Declaração de Ajuste Anual.
+§ 1º A doação de que trata o caput poderá ser deduzida até os seguintes percentuais aplicados sobre o imposto apurado na declaração:
 I - (VETADO);
 II - (VETADO);
 III - 3% (três por cento) a partir do exercício de 2012.
-§ 2º A dedução de que trata o
-caput :
-I - está sujeita ao limite de 6% (seis por cento) do imposto sobre a renda apurado na declaração de que trata o inciso II do
-caput
-do art. 260;
+§ 2º A dedução de que trata o caput :
+I - está sujeita ao limite de 6% (seis por cento) do imposto sobre a renda apurado na declaração de que trata o inciso II do caput do art. 260;
 II - não se aplica à pessoa física que:
 a) utilizar o desconto simplificado;
 b) apresentar declaração em formulário; ou
@@ -601,84 +445,50 @@ III - só se aplica às doações em espécie; e
 IV - não exclui ou reduz outros benefícios ou deduções em vigor.
 § 3º O pagamento da doação deve ser efetuado até a data de vencimento da primeira quota ou quota única do imposto, observadas instruções específicas da Secretaria da Receita Federal do Brasil.
 § 4º O não pagamento da doação no prazo estabelecido no § 3º implica a glosa definitiva desta parcela de dedução, ficando a pessoa física obrigada ao recolhimento da diferença de imposto devido apurado na Declaração de Ajuste Anual com os acréscimos legais previstos na legislação.
-§ 5º A pessoa física poderá deduzir do imposto apurado na Declaração de Ajuste Anual as doações feitas, no respectivo ano-calendário, aos fundos controlados pelos Conselhos dos Direitos da Criança e do Adolescente municipais, distrital, estaduais e nacional concomitantemente com a opção de que trata o
-caput,
-respeitado o limite previsto no inciso II do art. 260.”
-“
-Art. 260-B.
-A doação de que trata o inciso I do art. 260 poderá ser deduzida:
+§ 5º A pessoa física poderá deduzir do imposto apurado na Declaração de Ajuste Anual as doações feitas, no respectivo ano-calendário, aos fundos controlados pelos Conselhos dos Direitos da Criança e do Adolescente municipais, distrital, estaduais e nacional concomitantemente com a opção de que trata o caput, respeitado o limite previsto no inciso II do art. 260.”
+“ Art. 260-B. A doação de que trata o inciso I do art. 260 poderá ser deduzida:
 I - do imposto devido no trimestre, para as pessoas jurídicas que apuram o imposto trimestralmente; e
 II - do imposto devido mensalmente e no ajuste anual, para as pessoas jurídicas que apuram o imposto anualmente.
 Parágrafo único. A doação deverá ser efetuada dentro do período a que se refere a apuração do imposto.”
-“
-Art. 260-C.
-As doações de que trata o art. 260 desta Lei podem ser efetuadas em espécie ou em bens.
+“ Art. 260-C. As doações de que trata o art. 260 desta Lei podem ser efetuadas em espécie ou em bens.
 Parágrafo único. As doações efetuadas em espécie devem ser depositadas em conta específica, em instituição financeira pública, vinculadas aos respectivos fundos de que trata o art. 260.”
-“
-Art. 260-D.
-Os órgãos responsáveis pela administração das contas dos Fundos dos Direitos da Criança e do Adolescente nacional, estaduais, distrital e municipais devem emitir recibo em favor do doador, assinado por pessoa competente e pelo presidente do Conselho correspondente, especificando:
+“ Art. 260-D. Os órgãos responsáveis pela administração das contas dos Fundos dos Direitos da Criança e do Adolescente nacional, estaduais, distrital e municipais devem emitir recibo em favor do doador, assinado por pessoa competente e pelo presidente do Conselho correspondente, especificando:
 I - número de ordem;
 II - nome, Cadastro Nacional da Pessoa Jurídica (CNPJ) e endereço do emitente;
 III - nome, CNPJ ou Cadastro de Pessoas Físicas (CPF) do doador;
 IV - data da doação e valor efetivamente recebido; e
 V - ano-calendário a que se refere a doação.
-§ 1º O comprovante de que trata o
-caput
-deste artigo pode ser emitido anualmente, desde que discrimine os valores doados mês a mês.
+§ 1º O comprovante de que trata o caput deste artigo pode ser emitido anualmente, desde que discrimine os valores doados mês a mês.
 § 2º No caso de doação em bens, o comprovante deve conter a identificação dos bens, mediante descrição em campo próprio ou em relação anexa ao comprovante, informando também se houve avaliação, o nome, CPF ou CNPJ e endereço dos avaliadores.”
-“
-Art. 260-E.
-Na hipótese da doação em bens, o doador deverá:
+“ Art. 260-E. Na hipótese da doação em bens, o doador deverá:
 I - comprovar a propriedade dos bens, mediante documentação hábil;
 II - baixar os bens doados na declaração de bens e direitos, quando se tratar de pessoa física, e na escrituração, no caso de pessoa jurídica; e
 III - considerar como valor dos bens doados:
 a) para as pessoas físicas, o valor constante da última declaração do imposto de renda, desde que não exceda o valor de mercado;
 b) para as pessoas jurídicas, o valor contábil dos bens.
 Parágrafo único. O preço obtido em caso de leilão não será considerado na determinação do valor dos bens doados, exceto se o leilão for determinado por autoridade judiciária.”
-“
-Art. 260-F.
-Os documentos a que se referem os arts. 260-D e 260-E devem ser mantidos pelo contribuinte por um prazo de 5 (cinco) anos para fins de comprovação da dedução perante a Receita Federal do Brasil.”
-“
-Art. 260-G.
-Os órgãos responsáveis pela administração das contas dos Fundos dos Direitos da Criança e do Adolescente nacional, estaduais, distrital e municipais devem:
+“ Art. 260-F. Os documentos a que se referem os arts. 260-D e 260-E devem ser mantidos pelo contribuinte por um prazo de 5 (cinco) anos para fins de comprovação da dedução perante a Receita Federal do Brasil.”
+“ Art. 260-G. Os órgãos responsáveis pela administração das contas dos Fundos dos Direitos da Criança e do Adolescente nacional, estaduais, distrital e municipais devem:
 I - manter conta bancária específica destinada exclusivamente a gerir os recursos do Fundo;
 II - manter controle das doações recebidas; e
 III - informar anualmente à Secretaria da Receita Federal do Brasil as doações recebidas mês a mês, identificando os seguintes dados por doador:
 a) nome, CNPJ ou CPF;
 b) valor doado, especificando se a doação foi em espécie ou em bens.”
-“
-Art. 260-H.
-Em caso de descumprimento das obrigações previstas no art. 260-G, a Secretaria da Receita Federal do Brasil dará conhecimento do fato ao Ministério Público.”
-“
-Art. 260-I.
-Os Conselhos dos Direitos da Criança e do Adolescente nacional, estaduais, distrital e municipais divulgarão amplamente à comunidade:
+“ Art. 260-H. Em caso de descumprimento das obrigações previstas no art. 260-G, a Secretaria da Receita Federal do Brasil dará conhecimento do fato ao Ministério Público.”
+“ Art. 260-I. Os Conselhos dos Direitos da Criança e do Adolescente nacional, estaduais, distrital e municipais divulgarão amplamente à comunidade:
 I - o calendário de suas reuniões;
 II - as ações prioritárias para aplicação das políticas de atendimento à criança e ao adolescente;
 III - os requisitos para a apresentação de projetos a serem beneficiados com recursos dos Fundos dos Direitos da Criança e do Adolescente nacional, estaduais, distrital ou municipais;
 IV - a relação dos projetos aprovados em cada ano-calendário e o valor dos recursos previstos para implementação das ações, por projeto;
 V - o total dos recursos recebidos e a respectiva destinação, por projeto atendido, inclusive com cadastramento na base de dados do Sistema de Informações sobre a Infância e a Adolescência; e
 VI - a avaliação dos resultados dos projetos beneficiados com recursos dos Fundos dos Direitos da Criança e do Adolescente nacional, estaduais, distrital e municipais.”
-“
-Art. 260-J.
-O Ministério Público determinará, em cada Comarca, a forma de fiscalização da aplicação dos incentivos fiscais referidos no art. 260 desta Lei.
+“ Art. 260-J. O Ministério Público determinará, em cada Comarca, a forma de fiscalização da aplicação dos incentivos fiscais referidos no art. 260 desta Lei.
 Parágrafo único. O descumprimento do disposto nos arts. 260-G e 260-I sujeitará os infratores a responder por ação judicial proposta pelo Ministério Público, que poderá atuar de ofício, a requerimento ou representação de qualquer cidadão.”
-“
-Art. 260-K.
-A Secretaria de Direitos Humanos da Presidência da República (SDH/PR) encaminhará à Secretaria da Receita Federal do Brasil, até 31 de outubro de cada ano, arquivo eletrônico contendo a relação atualizada dos Fundos dos Direitos da Criança e do Adolescente nacional, distrital, estaduais e municipais, com a indicação dos respectivos números de inscrição no CNPJ e das contas bancárias específicas mantidas em instituições financeiras públicas, destinadas exclusivamente a gerir os recursos dos Fundos.”
-“
-Art. 260-L.
-A Secretaria da Receita Federal do Brasil expedirá as instruções necessárias à aplicação do disposto nos arts.
-260 a 260-K.”
-Art. 88.
-O parágrafo único do art. 3º da
-Lei nº 12.213, de 20 de janeiro de 2010,
-passa a vigorar com a seguinte redação:
+“ Art. 260-K. A Secretaria de Direitos Humanos da Presidência da República (SDH/PR) encaminhará à Secretaria da Receita Federal do Brasil, até 31 de outubro de cada ano, arquivo eletrônico contendo a relação atualizada dos Fundos dos Direitos da Criança e do Adolescente nacional, distrital, estaduais e municipais, com a indicação dos respectivos números de inscrição no CNPJ e das contas bancárias específicas mantidas em instituições financeiras públicas, destinadas exclusivamente a gerir os recursos dos Fundos.”
+“ Art. 260-L. A Secretaria da Receita Federal do Brasil expedirá as instruções necessárias à aplicação do disposto nos arts. 260 a 260-K.”
+Art. 88. O parágrafo único do art. 3º da Lei nº 12.213, de 20 de janeiro de 2010, passa a vigorar com a seguinte redação:
 “Art. 3º ..........................................................................
-Parágrafo único.
-A dedução a que se refere o
-caput
-deste artigo não poderá ultrapassar 1% (um por cento) do imposto devido.”
-(NR)
+Parágrafo único. A dedução a que se refere o caput deste artigo não poderá ultrapassar 1% (um por cento) do imposto devido.” (NR)
 Art. 89. (VETADO).
 Art. 90. Esta Lei entra em vigor após decorridos 90 (noventa) dias de sua publicação oficial.
 Brasília, 18 de janeiro de 2012; 191º da Independência e 124º da República.
@@ -688,6 +498,5 @@ Guido Mantega
 Alexandre Rocha Santos Padilha
 Miriam Belchior
 Maria do Rosário Nunes
-Este texto não substitui o publicado no DOU de 19.1.2012
-retificado em 20.1.2012
+Este texto não substitui o publicado no DOU de 19.1.2012 retificado em 20.1.2012
 *

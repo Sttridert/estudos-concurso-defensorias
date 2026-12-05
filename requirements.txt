@@ -9,6 +9,8 @@
 #                                    `tessdata` da instalação. Conferir com `tesseract --list-langs` (deve listar `por`).
 #   Poppler (pdftotext e pdftoppm) . testado com Poppler 26.02 (build para Windows). `pdftotext -layout` e `pdftoppm -r 300`
 #                                    são usados para ler PDF de prova e edital; `pdftotext` e `pdftoppm` têm de estar no PATH.
+#                                    `lib_cebraspe.py` (provas da Cebraspe, em duas colunas) usa também `pdftotext -bbox` e o recorte `-x -y -W -H`, que só o Poppler tem:
+#                                    no Git Bash o primeiro `pdftotext` do PATH pode ser o Xpdf (sem recorte); o módulo procura o do Poppler em %LOCALAPPDATA%\Programs\poppler*.
 #   curl ........................... já vem no Windows 10 e 11; usado por `coletar_gabaritos.py baixar-fcc`.
 #   LibreOffice (opcional) ......... só para numerar as páginas do sumário da apostila (`24_gerar_apostila.py` procura
 #                                    `C:\Program Files\LibreOffice\program\soffice.exe`; sem ele a apostila sai sem os números).

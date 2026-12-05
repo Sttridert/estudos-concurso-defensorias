@@ -1,0 +1,8103 @@
+{
+ "edital": {
+  "slug": "dpern2026_defensor",
+  "pasta": "2026 - DPE-RN - Defensor Público (edital, sem prova)",
+  "arquivo": "provas/2026 - DPE-RN - Defensor Público (edital, sem prova)/1. edital.pdf",
+  "banca": "Cebraspe",
+  "orgao": "DPE-RN",
+  "cargo": "Defensor Público Substituto",
+  "ano": 2026
+ },
+ "disciplinas": [
+  {
+   "codigo": "CONST",
+   "disciplina_banco": "Direito Constitucional",
+   "titulo_no_edital": "DIREITO CONSTITUCIONAL",
+   "avisos": [],
+   "itens": [
+    {
+     "ordem": 1,
+     "rotulo": "1",
+     "frases": [
+      {
+       "id": "CONST-001",
+       "texto": "Constitucionalismo."
+      },
+      {
+       "id": "CONST-002",
+       "texto": "História das Constituições: origens, origens, documentos históricos constitucionais."
+      },
+      {
+       "id": "CONST-003",
+       "texto": "Neoconstitucionalismos."
+      },
+      {
+       "id": "CONST-004",
+       "texto": "Constitucionalismo latino-americano e de(s)colonização."
+      },
+      {
+       "id": "CONST-005",
+       "texto": "Plurinacionalidade e pluralismo jurídico."
+      },
+      {
+       "id": "CONST-006",
+       "texto": "Teorias da Justiça."
+      }
+     ]
+    },
+    {
+     "ordem": 2,
+     "rotulo": "2",
+     "frases": [
+      {
+       "id": "CONST-007",
+       "texto": "Aportes teóricos do Direito Constitucional: conceito, origem, objeto, conteúdo, métodos, abordagens, fontes e constitucionalização do Direito."
+      },
+      {
+       "id": "CONST-008",
+       "texto": "Direito Público, Teoria Geral do Estado e Teorias Constitucionais."
+      },
+      {
+       "id": "CONST-009",
+       "texto": "Direito e Políticas Públicas."
+      },
+      {
+       "id": "CONST-010",
+       "texto": "Direito Constitucional Transnacional."
+      },
+      {
+       "id": "CONST-011",
+       "texto": "Supraconstitucionalidade."
+      },
+      {
+       "id": "CONST-012",
+       "texto": "Constitucionalismo multinível."
+      },
+      {
+       "id": "CONST-013",
+       "texto": "Sistemas de governo, formas de governo e formas de Estado."
+      }
+     ]
+    },
+    {
+     "ordem": 3,
+     "rotulo": "3",
+     "frases": [
+      {
+       "id": "CONST-014",
+       "texto": "Formação da Constituição e Poder Constituinte: natureza, espécies, atuação, limitações."
+      },
+      {
+       "id": "CONST-015",
+       "texto": "Evolução histórica das constituições brasileiras."
+      },
+      {
+       "id": "CONST-016",
+       "texto": "Constituição: conceito, sentidos sociológico, político e jurídico, concepções, fontes, classificações e elementos."
+      },
+      {
+       "id": "CONST-017",
+       "texto": "Normatividade."
+      }
+     ]
+    },
+    {
+     "ordem": 4,
+     "rotulo": "4",
+     "frases": [
+      {
+       "id": "CONST-018",
+       "texto": "Normas constitucionais: conceito, conteúdo, finalidade, estrutura lógica, interpretação, integração, aplicação no tempo e espaço, eficácia e aplicabilidade."
+      },
+      {
+       "id": "CONST-019",
+       "texto": "Interpretação constitucional: métodos, classificações, técnicas e conceitos aplicados à interpretação."
+      },
+      {
+       "id": "CONST-020",
+       "texto": "Princípios de interpretação constitucional."
+      },
+      {
+       "id": "CONST-021",
+       "texto": "Ativismo judicial e concretização da constituição."
+      },
+      {
+       "id": "CONST-022",
+       "texto": "Bloco de constitucionalidade."
+      }
+     ]
+    },
+    {
+     "ordem": 5,
+     "rotulo": "5",
+     "frases": [
+      {
+       "id": "CONST-023",
+       "texto": "Controle de constitucionalidade."
+      },
+      {
+       "id": "CONST-024",
+       "texto": "Supremacia da Constituição Federal."
+      },
+      {
+       "id": "CONST-025",
+       "texto": "Teoria da inconstitucionalidade."
+      },
+      {
+       "id": "CONST-026",
+       "texto": "Teoria da recepção."
+      },
+      {
+       "id": "CONST-027",
+       "texto": "O controle difuso, incidental ou concreto da constitucionalidade."
+      },
+      {
+       "id": "CONST-028",
+       "texto": "O controle concentrado, geral ou abstrato da constitucionalidade (ADI, ADC, ADO, ADPF)."
+      },
+      {
+       "id": "CONST-029",
+       "texto": "Técnicas de decisões nos tribunais constitucionais."
+      },
+      {
+       "id": "CONST-030",
+       "texto": "Parâmetros."
+      },
+      {
+       "id": "CONST-031",
+       "texto": "Representação interventiva."
+      },
+      {
+       "id": "CONST-032",
+       "texto": "Reclamação constitucional."
+      },
+      {
+       "id": "CONST-033",
+       "texto": "Mandado de injunção."
+      },
+      {
+       "id": "CONST-034",
+       "texto": "Controle de constitucionalidade do direito estadual e do direito municipal."
+      },
+      {
+       "id": "CONST-035",
+       "texto": "Efeitos e estabilidade das decisões no controle de constitucionalidade."
+      }
+     ]
+    },
+    {
+     "ordem": 6,
+     "rotulo": "6",
+     "frases": [
+      {
+       "id": "CONST-036",
+       "texto": "Modificação formal da Constituição: poder reformador e suas limitações."
+      },
+      {
+       "id": "CONST-037",
+       "texto": "Modificação informal da Constituição: mutações constitucionais."
+      }
+     ]
+    },
+    {
+     "ordem": 7,
+     "rotulo": "7",
+     "frases": [
+      {
+       "id": "CONST-038",
+       "texto": "Sistema e princípios constitucionais: conceitos, natureza jurídica e função."
+      },
+      {
+       "id": "CONST-039",
+       "texto": "Interpretação: razoabilidade e proporcionalidade."
+      },
+      {
+       "id": "CONST-040",
+       "texto": "Princípios constitucionais fundamentais: preâmbulo da Constituição, soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa, pluralismo político, república, federação, estado democrático de direito e separação de poderes."
+      },
+      {
+       "id": "CONST-041",
+       "texto": "Princípio da igualdade: igualdade formal, proibição de discriminação, direito à diferença, políticas de distribuição e reconhecimento, igualdade material, discriminação positiva e ações afirmativas, justiça, solidariedade e desenvolvimento sustentável."
+      },
+      {
+       "id": "CONST-042",
+       "texto": "Objetivos e fundamentos do Estado Brasileiro."
+      },
+      {
+       "id": "CONST-043",
+       "texto": "Princípios reitores das relações internacionais do País."
+      },
+      {
+       "id": "CONST-044",
+       "texto": "Valores constitucionais."
+      }
+     ]
+    },
+    {
+     "ordem": 8,
+     "rotulo": "8",
+     "frases": [
+      {
+       "id": "CONST-045",
+       "texto": "Direitos e garantias fundamentais: conceito, evolução, características, classificações, titularidade e destinatários, eficácia, restrições, conflitos, colisões e interpretação."
+      },
+      {
+       "id": "CONST-046",
+       "texto": "Teoria geral dos direitos fundamentais."
+      },
+      {
+       "id": "CONST-047",
+       "texto": "Concepções, gerações, dimensões, características, funções, limitações."
+      },
+      {
+       "id": "CONST-048",
+       "texto": "Restrições de direitos fundamentais em prol do interesse coletivo."
+      }
+     ]
+    },
+    {
+     "ordem": 9,
+     "rotulo": "9",
+     "frases": [
+      {
+       "id": "CONST-049",
+       "texto": "Direitos, deveres e garantias individuais e coletivos em espécie."
+      },
+      {
+       "id": "CONST-050",
+       "texto": "Liberdades fundamentais, direitos civis e políticos."
+      },
+      {
+       "id": "CONST-051",
+       "texto": "Direitos dos Trabalhadores."
+      },
+      {
+       "id": "CONST-052",
+       "texto": "Direitos Sociais."
+      },
+      {
+       "id": "CONST-053",
+       "texto": "Teoria geral dos direitos sociais."
+      },
+      {
+       "id": "CONST-054",
+       "texto": "Direitos Sociais em espécie."
+      },
+      {
+       "id": "CONST-055",
+       "texto": "Justiciabilidade e efetividade."
+      },
+      {
+       "id": "CONST-056",
+       "texto": "Políticas Públicas e Direito."
+      },
+      {
+       "id": "CONST-057",
+       "texto": "Direito constitucional antidiscriminatório, feminista e inclusivo, igualdade formal e material."
+      },
+      {
+       "id": "CONST-058",
+       "texto": "Proteção judicial dos direitos fundamentais: as ações constitucionais e processos constitucionais."
+      },
+      {
+       "id": "CONST-059",
+       "texto": "Proteção não judicial dos direitos fundamentais: direito de resistência, desobediência civil, manifestações e direito de petição a quaisquer órgãos públicos."
+      },
+      {
+       "id": "CONST-060",
+       "texto": "Direitos de nacionalidade."
+      },
+      {
+       "id": "CONST-061",
+       "texto": "Condição jurídica do estrangeiro no Brasil."
+      },
+      {
+       "id": "CONST-062",
+       "texto": "Extradição."
+      },
+      {
+       "id": "CONST-063",
+       "texto": "Condição jurídica dos migrantes no Brasil."
+      }
+     ]
+    },
+    {
+     "ordem": 10,
+     "rotulo": "10",
+     "frases": [
+      {
+       "id": "CONST-064",
+       "texto": "Direitos políticos e direitos de cidadania."
+      },
+      {
+       "id": "CONST-065",
+       "texto": "República e Democracia: teorias democráticas, democracia antiga e moderna, democracia direta, indireta ou representativa e democracia participativa."
+      },
+      {
+       "id": "CONST-066",
+       "texto": "Participação social e democrática."
+      },
+      {
+       "id": "CONST-067",
+       "texto": "Mecanismos constitucionais de participação popular: plebiscito, referendo e iniciativa popular e demais formas de participação popular nos demais Poderes."
+      },
+      {
+       "id": "CONST-068",
+       "texto": "Experiências Brasileiras de participação e gestão democráticas: Conselhos de Direitos, Conselhos Gestores de Políticas Públicas, Conferências, Orçamento Participativo, Audiências Públicas e Consultas Públicas."
+      },
+      {
+       "id": "CONST-069",
+       "texto": "Controladorias, Ouvidorias e Auditorias."
+      },
+      {
+       "id": "CONST-070",
+       "texto": "Direito à voz e direito a ser ouvido."
+      },
+      {
+       "id": "CONST-071",
+       "texto": "Participação no Poder Legislativo: comissões parlamentares de participação social."
+      },
+      {
+       "id": "CONST-072",
+       "texto": "Sistemas eleitorais."
+      },
+      {
+       "id": "CONST-073",
+       "texto": "Partidos políticos: concepções, financiamento, participação, mandato coletivo, gabinete compartilhado, coligações e federações."
+      },
+      {
+       "id": "CONST-074",
+       "texto": "Participação política das mulheres."
+      },
+      {
+       "id": "CONST-075",
+       "texto": "Lobby, grupo de pressão, controle social e accountability."
+      },
+      {
+       "id": "CONST-076",
+       "texto": "Representação, representatividade, lugar de fala e direito ao discurso."
+      },
+      {
+       "id": "CONST-077",
+       "texto": "Movimentos Sociais."
+      },
+      {
+       "id": "CONST-078",
+       "texto": "Mídia."
+      }
+     ]
+    },
+    {
+     "ordem": 11,
+     "rotulo": "11",
+     "frases": [
+      {
+       "id": "CONST-079",
+       "texto": "Direito Constitucional e Direito Internacional dos Direitos Humanos."
+      },
+      {
+       "id": "CONST-080",
+       "texto": "Convenções e tratados internacionais ratificados na forma do artigo 5º, § 3º, da Constituição Federal."
+      },
+      {
+       "id": "CONST-081",
+       "texto": "Federalização dos crimes graves contra os direitos humanos."
+      },
+      {
+       "id": "CONST-082",
+       "texto": "Incidente de deslocamento de competência (IDC)."
+      },
+      {
+       "id": "CONST-083",
+       "texto": "Supralegalidade e controle de convencionalidade."
+      },
+      {
+       "id": "CONST-084",
+       "texto": "Efeitos de decisões e sentenças internacionais condenatórias em face do Brasil."
+      },
+      {
+       "id": "CONST-085",
+       "texto": "Supremo Tribunal Federal e o uso de jurisprudência estrangeira e internacional."
+      },
+      {
+       "id": "CONST-086",
+       "texto": "Execução de sentenças internacionais de direitos humanos."
+      },
+      {
+       "id": "CONST-087",
+       "texto": "Papel do Conselho Nacional de Justiça."
+      }
+     ]
+    },
+    {
+     "ordem": 12,
+     "rotulo": "12",
+     "frases": [
+      {
+       "id": "CONST-088",
+       "texto": "Organização política do Estado: formação, fundamentos, desenvolvimento, evolução, soberania, globalização, comunidades internacionais, tipos, funções e diferenças."
+      },
+      {
+       "id": "CONST-089",
+       "texto": "Federalismos e Estado Federal: conceito, surgimento, evolução, tipologia e características."
+      },
+      {
+       "id": "CONST-090",
+       "texto": "Federações latino-americanas."
+      },
+      {
+       "id": "CONST-091",
+       "texto": "Federação brasileira: componentes, repartição de competências e intervenção."
+      },
+      {
+       "id": "CONST-092",
+       "texto": "União: natureza jurídica, competências e bens."
+      },
+      {
+       "id": "CONST-093",
+       "texto": "Estados federados: natureza jurídica, competências, autonomia, capacidade de auto-organização e seus limites."
+      },
+      {
+       "id": "CONST-094",
+       "texto": "Organização regional."
+      },
+      {
+       "id": "CONST-095",
+       "texto": "Municípios: natureza jurídica, criação, competências, autonomia, capacidade de auto-organização e seus limites, lei orgânica e seus elementos, regiões metropolitanas, aglomerações urbanas e microrregiões."
+      },
+      {
+       "id": "CONST-096",
+       "texto": "Distrito Federal e Territórios."
+      },
+      {
+       "id": "CONST-097",
+       "texto": "Regiões."
+      }
+     ]
+    },
+    {
+     "ordem": 13,
+     "rotulo": "13",
+     "frases": [
+      {
+       "id": "CONST-098",
+       "texto": "Organização administrativa do Estado."
+      },
+      {
+       "id": "CONST-099",
+       "texto": "Administração Pública: noção, princípios, normas e organização."
+      },
+      {
+       "id": "CONST-100",
+       "texto": "Servidores públicos civis e militares: regime jurídico constitucional."
+      },
+      {
+       "id": "CONST-101",
+       "texto": "Responsabilidade civil."
+      },
+      {
+       "id": "CONST-102",
+       "texto": "Teoria dos atos jurídicos de direito público."
+      }
+     ]
+    },
+    {
+     "ordem": 14,
+     "rotulo": "14",
+     "frases": [
+      {
+       "id": "CONST-103",
+       "texto": "Organização funcional do Estado."
+      },
+      {
+       "id": "CONST-104",
+       "texto": "Princípio da separação dos poderes: essência, evolução, teorias, significado e atualidade."
+      },
+      {
+       "id": "CONST-105",
+       "texto": "Controles interorgânicos e funções típicas e atípicas de cada poder."
+      }
+     ]
+    },
+    {
+     "ordem": 15,
+     "rotulo": "15",
+     "frases": [
+      {
+       "id": "CONST-106",
+       "texto": "Poder Legislativo: funções, organização, estrutura, atribuições e funcionamento."
+      },
+      {
+       "id": "CONST-107",
+       "texto": "Atos parlamentares."
+      },
+      {
+       "id": "CONST-108",
+       "texto": "Espécies normativas."
+      },
+      {
+       "id": "CONST-109",
+       "texto": "Processo legislativo, fases e espécies normativas."
+      },
+      {
+       "id": "CONST-110",
+       "texto": "Estatuto dos congressistas, imunidades e limites."
+      },
+      {
+       "id": "CONST-111",
+       "texto": "Regimentos parlamentares."
+      },
+      {
+       "id": "CONST-112",
+       "texto": "Tribunal de Contas: da União, dos Estados e dos Municípios."
+      },
+      {
+       "id": "CONST-113",
+       "texto": "Reuniões e Comissões Parlamentares."
+      }
+     ]
+    },
+    {
+     "ordem": 16,
+     "rotulo": "16",
+     "frases": [
+      {
+       "id": "CONST-114",
+       "texto": "Poder Executivo: sistemas de governo: presidencialismos e parlamentarismos e suas características."
+      },
+      {
+       "id": "CONST-115",
+       "texto": "Presidente da República, Governadores e Prefeitos: eleição, reeleição, mandato, perda do mandato, impedimento, substituição, sucessão, vacância, imunidades, responsabilidade e atribuições."
+      },
+      {
+       "id": "CONST-116",
+       "texto": "Ministros de Estado, Conselho da República e Conselho de Defesa Nacional."
+      },
+      {
+       "id": "CONST-117",
+       "texto": "Edição de medidas provisórias."
+      },
+      {
+       "id": "CONST-118",
+       "texto": "Poder de polícia."
+      },
+      {
+       "id": "CONST-119",
+       "texto": "Poder regulamentar."
+      }
+     ]
+    },
+    {
+     "ordem": 17,
+     "rotulo": "17",
+     "frases": [
+      {
+       "id": "CONST-120",
+       "texto": "Poder Judiciário: funções, organização, competências e funcionamento."
+      },
+      {
+       "id": "CONST-121",
+       "texto": "Garantias institucionais da função judicial."
+      },
+      {
+       "id": "CONST-122",
+       "texto": "Jurisdição constitucional do Supremo Tribunal Federal."
+      },
+      {
+       "id": "CONST-123",
+       "texto": "Súmula vinculante."
+      },
+      {
+       "id": "CONST-124",
+       "texto": "Repercussão geral."
+      },
+      {
+       "id": "CONST-125",
+       "texto": "Conselho Nacional de Justiça."
+      },
+      {
+       "id": "CONST-126",
+       "texto": "Amicus Curiae."
+      }
+     ]
+    },
+    {
+     "ordem": 18,
+     "rotulo": "18",
+     "frases": [
+      {
+       "id": "CONST-127",
+       "texto": "Funções essenciais à Justiça: Ministério Público, Defensoria Pública, Advocacia Pública e Advocacia Privada."
+      },
+      {
+       "id": "CONST-128",
+       "texto": "Regimes jurídicos."
+      },
+      {
+       "id": "CONST-129",
+       "texto": "Conselho Nacional do Ministério Público."
+      },
+      {
+       "id": "CONST-130",
+       "texto": "Defensoria Pública: enquadramento constitucional, autonomia, princípios, garantias institucionais e funcionais."
+      },
+      {
+       "id": "CONST-131",
+       "texto": "Dever do Estado."
+      }
+     ]
+    },
+    {
+     "ordem": 19,
+     "rotulo": "19",
+     "frases": [
+      {
+       "id": "CONST-132",
+       "texto": "Defesa do Estado e das Instituições Democráticas: estado de defesa, estado de sítio, intervenção."
+      },
+      {
+       "id": "CONST-133",
+       "texto": "Forças armadas e defesa da soberania."
+      },
+      {
+       "id": "CONST-134",
+       "texto": "Segurança pública, política penitenciária e direito à segurança."
+      }
+     ]
+    },
+    {
+     "ordem": 20,
+     "rotulo": "20",
+     "frases": [
+      {
+       "id": "CONST-135",
+       "texto": "Sistema tributário nacional."
+      },
+      {
+       "id": "CONST-136",
+       "texto": "Princípios constitucionais tributários."
+      },
+      {
+       "id": "CONST-137",
+       "texto": "Limitações constitucionais ao poder de tributar."
+      },
+      {
+       "id": "CONST-138",
+       "texto": "Espécies tributárias."
+      },
+      {
+       "id": "CONST-139",
+       "texto": "Imunidades tributárias."
+      },
+      {
+       "id": "CONST-140",
+       "texto": "Repartição de competências e receitas tributárias."
+      }
+     ]
+    },
+    {
+     "ordem": 21,
+     "rotulo": "21",
+     "frases": [
+      {
+       "id": "CONST-141",
+       "texto": "Finanças públicas."
+      },
+      {
+       "id": "CONST-142",
+       "texto": "Normas gerais."
+      },
+      {
+       "id": "CONST-143",
+       "texto": "Orçamentos."
+      }
+     ]
+    },
+    {
+     "ordem": 22,
+     "rotulo": "22",
+     "frases": [
+      {
+       "id": "CONST-144",
+       "texto": "Ordem econômica e financeira."
+      },
+      {
+       "id": "CONST-145",
+       "texto": "Princípios gerais da atividade econômica."
+      }
+     ]
+    },
+    {
+     "ordem": 23,
+     "rotulo": "23",
+     "frases": [
+      {
+       "id": "CONST-146",
+       "texto": "Política urbana e conflitos urbanos: bases, diretrizes e instrumentos constitucionais do direito urbanístico e do direito das cidades."
+      },
+      {
+       "id": "CONST-147",
+       "texto": "Política agrícola e fundiária e da reforma agrária: bases, diretrizes e instrumentos constitucionais do direito agrário."
+      },
+      {
+       "id": "CONST-148",
+       "texto": "Direitos dos povos e das comunidades tradicionais."
+      }
+     ]
+    },
+    {
+     "ordem": 24,
+     "rotulo": "24",
+     "frases": [
+      {
+       "id": "CONST-149",
+       "texto": "Sistema financeiro nacional: papeis, órgãos, competências e ações."
+      }
+     ]
+    },
+    {
+     "ordem": 25,
+     "rotulo": "25",
+     "frases": [
+      {
+       "id": "CONST-150",
+       "texto": "Ordem social: fundamento e objetivos."
+      },
+      {
+       "id": "CONST-151",
+       "texto": "Justiça social, inclusão social e participação: políticas públicas voltadas à equidade de raça e gênero, população LGBTQIAPN+ e pessoas com deficiência."
+      }
+     ]
+    },
+    {
+     "ordem": 26,
+     "rotulo": "26",
+     "frases": [
+      {
+       "id": "CONST-152",
+       "texto": "Seguridade social."
+      },
+      {
+       "id": "CONST-153",
+       "texto": "Previdência: regime geral e regime especial."
+      }
+     ]
+    },
+    {
+     "ordem": 27,
+     "rotulo": "27",
+     "frases": [
+      {
+       "id": "CONST-154",
+       "texto": "Saúde: bases, diretrizes e instrumentos constitucionais do direito sanitário."
+      },
+      {
+       "id": "CONST-155",
+       "texto": "Defesa dos direitos das pessoas com transtorno mental."
+      }
+     ]
+    },
+    {
+     "ordem": 28,
+     "rotulo": "28",
+     "frases": [
+      {
+       "id": "CONST-156",
+       "texto": "Assistência, Desenvolvimento e Promoção social: bases, diretrizes e instrumentos constitucionais do direito socioassistencial."
+      },
+      {
+       "id": "CONST-157",
+       "texto": "Direito à alimentação adequada e segurança alimentar."
+      }
+     ]
+    },
+    {
+     "ordem": 29,
+     "rotulo": "29",
+     "frases": [
+      {
+       "id": "CONST-158",
+       "texto": "Educação: bases, diretrizes e instrumentos constitucionais do direito educacional."
+      }
+     ]
+    },
+    {
+     "ordem": 30,
+     "rotulo": "30",
+     "frases": [
+      {
+       "id": "CONST-159",
+       "texto": "Cultura: bases, diretrizes e instrumentos constitucionais do direito à cultura."
+      }
+     ]
+    },
+    {
+     "ordem": 31,
+     "rotulo": "31",
+     "frases": [
+      {
+       "id": "CONST-160",
+       "texto": "Desporto: bases, diretrizes e instrumentos constitucionais do direito desportivo."
+      }
+     ]
+    },
+    {
+     "ordem": 32,
+     "rotulo": "32",
+     "frases": [
+      {
+       "id": "CONST-161",
+       "texto": "Ciência, tecnologia e inovação: bases, diretrizes e instrumentos constitucionais do direito tecnológico e da inovação."
+      }
+     ]
+    },
+    {
+     "ordem": 33,
+     "rotulo": "33",
+     "frases": [
+      {
+       "id": "CONST-162",
+       "texto": "Comunicação social: meios, propriedade, liberdades de expressão e opinião, regulação constitucional da mídia e mecanismos de participação."
+      }
+     ]
+    },
+    {
+     "ordem": 34,
+     "rotulo": "34",
+     "frases": [
+      {
+       "id": "CONST-163",
+       "texto": "Meio ambiente, conflitos socioambientais, recursos naturais e saneamento: bases, diretrizes e instrumentos constitucionais do direito ambiental."
+      }
+     ]
+    },
+    {
+     "ordem": 35,
+     "rotulo": "35",
+     "frases": [
+      {
+       "id": "CONST-164",
+       "texto": "Defesa do Consumidor: bases, diretrizes e instrumentos constitucionais do direito consumerista."
+      }
+     ]
+    },
+    {
+     "ordem": 36,
+     "rotulo": "36",
+     "frases": [
+      {
+       "id": "CONST-165",
+       "texto": "Família: bases e diretrizes constitucionais do direito das famílias e dos direitos para a diversidade sexual."
+      },
+      {
+       "id": "CONST-166",
+       "texto": "Criança, Adolescente e Juventude: bases, diretrizes e instrumentos constitucionais do direito da criança e do adolescente e juventudes."
+      },
+      {
+       "id": "CONST-167",
+       "texto": "Pessoa Idosa: bases, diretrizes e instrumentos constitucionais do direito intergeracional e da pessoa idosa."
+      }
+     ]
+    },
+    {
+     "ordem": 37,
+     "rotulo": "37",
+     "frases": [
+      {
+       "id": "CONST-168",
+       "texto": "Povos tradicionais: bases, diretrizes e instrumentos constitucionais para proteção dos povos indígenas, comunidades quilombolas, povos ciganos, população ribeirinha, comunidade de terreiro, pescadores artesanais e outros grupos tradicionais e originários."
+      }
+     ]
+    },
+    {
+     "ordem": 38,
+     "rotulo": "38",
+     "frases": [
+      {
+       "id": "CONST-169",
+       "texto": "Pessoas em situação de rua: bases, diretrizes e instrumentos constitucionais."
+      }
+     ]
+    },
+    {
+     "ordem": 39,
+     "rotulo": "39",
+     "frases": [
+      {
+       "id": "CONST-170",
+       "texto": "Direito Constitucional e Justiça de Transição."
+      },
+      {
+       "id": "CONST-171",
+       "texto": "Direito à memória e direito à verdade."
+      },
+      {
+       "id": "CONST-172",
+       "texto": "Anistia, controle de convencionalidade, direito à reparação e ao reconhecimento."
+      },
+      {
+       "id": "CONST-173",
+       "texto": "Responsabilidade civil do Estado, responsabilização criminal, reparação e prescrição."
+      },
+      {
+       "id": "CONST-174",
+       "texto": "Espaços, atos normativos e mecanismos administrativos e documentos produzidos relacionados ao reconhecimento da violação de direitos (Comissão Nacional da Verdade, Comissão Especial sobre Mortos e Desaparecidos Políticos)."
+      }
+     ]
+    },
+    {
+     "ordem": 40,
+     "rotulo": "40",
+     "frases": [
+      {
+       "id": "CONST-175",
+       "texto": "Disposições constitucionais gerais e ato das disposições constitucionais transitórias."
+      }
+     ]
+    },
+    {
+     "ordem": 41,
+     "rotulo": "41",
+     "frases": [
+      {
+       "id": "CONST-176",
+       "texto": "Constituição da República Federativa do Brasil de 1988 (e emendas aprovadas até a data de publicação do edital)."
+      },
+      {
+       "id": "CONST-177",
+       "texto": "Constituição do Estado do Rio Grande do Norte (e emendas aprovadas até a data de publicação do edital)."
+      },
+      {
+       "id": "CONST-178",
+       "texto": "Legislação regulamentadora."
+      }
+     ]
+    },
+    {
+     "ordem": 42,
+     "rotulo": "42",
+     "frases": [
+      {
+       "id": "CONST-179",
+       "texto": "Jurisprudência do STJ e do STF em matéria constitucional relativa ao presente edital."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "ADM",
+   "disciplina_banco": "Direito Administrativo",
+   "titulo_no_edital": "DIREITO ADMINISTRATIVO",
+   "avisos": [],
+   "itens": [
+    {
+     "ordem": 1,
+     "rotulo": "1",
+     "frases": [
+      {
+       "id": "ADM-001",
+       "texto": "Direito administrativo."
+      },
+      {
+       "id": "ADM-002",
+       "texto": "Origem."
+      },
+      {
+       "id": "ADM-003",
+       "texto": "Princípios informativos."
+      },
+      {
+       "id": "ADM-004",
+       "texto": "Conceito."
+      },
+      {
+       "id": "ADM-005",
+       "texto": "Objeto."
+      },
+      {
+       "id": "ADM-006",
+       "texto": "Fontes."
+      }
+     ]
+    },
+    {
+     "ordem": 2,
+     "rotulo": "2",
+     "frases": [
+      {
+       "id": "ADM-007",
+       "texto": "Administração pública."
+      },
+      {
+       "id": "ADM-008",
+       "texto": "Conceito, organização e modelos."
+      },
+      {
+       "id": "ADM-009",
+       "texto": "Órgãos públicos."
+      },
+      {
+       "id": "ADM-010",
+       "texto": "Hierarquia administrativa."
+      }
+     ]
+    },
+    {
+     "ordem": 3,
+     "rotulo": "3",
+     "frases": [
+      {
+       "id": "ADM-011",
+       "texto": "Regimes público e privado na administração pública."
+      },
+      {
+       "id": "ADM-012",
+       "texto": "Regime jurídico administrativo."
+      },
+      {
+       "id": "ADM-013",
+       "texto": "Princípios expressos e reconhecidos."
+      },
+      {
+       "id": "ADM-014",
+       "texto": "Poderes da Administração Pública."
+      },
+      {
+       "id": "ADM-015",
+       "texto": "Poderes e deveres dos administradores públicos."
+      },
+      {
+       "id": "ADM-016",
+       "texto": "Uso e abuso do poder."
+      },
+      {
+       "id": "ADM-017",
+       "texto": "Controle da Administração Pública no Brasil."
+      },
+      {
+       "id": "ADM-018",
+       "texto": "Transparência e acesso à informação no Poder Público."
+      },
+      {
+       "id": "ADM-019",
+       "texto": "Lei nº 13709, de 14 de agosto de 2018 Lei 12.527, de 18 de novembro de 2011."
+      }
+     ]
+    },
+    {
+     "ordem": 4,
+     "rotulo": "4",
+     "frases": [
+      {
+       "id": "ADM-020",
+       "texto": "Ato administrativo."
+      },
+      {
+       "id": "ADM-021",
+       "texto": "Conceito, características e atributos."
+      },
+      {
+       "id": "ADM-022",
+       "texto": "Elementos, requisitos de validade e eficácia."
+      },
+      {
+       "id": "ADM-023",
+       "texto": "Classificação e espécies."
+      },
+      {
+       "id": "ADM-024",
+       "texto": "Formação e efeitos."
+      },
+      {
+       "id": "ADM-025",
+       "texto": "Exteriorização do ato administrativo."
+      },
+      {
+       "id": "ADM-026",
+       "texto": "Mérito, discricionariedade e vinculação."
+      },
+      {
+       "id": "ADM-027",
+       "texto": "Extinção, revogação, invalidação e convalidação."
+      },
+      {
+       "id": "ADM-028",
+       "texto": "Controle do ato administrativo."
+      },
+      {
+       "id": "ADM-029",
+       "texto": "Teoria das nulidades no direito administrativo."
+      },
+      {
+       "id": "ADM-030",
+       "texto": "Teoria dos motivos determinantes."
+      },
+      {
+       "id": "ADM-031",
+       "texto": "Procedimento administrativo."
+      },
+      {
+       "id": "ADM-032",
+       "texto": "Princípios do Processo Administrativo."
+      },
+      {
+       "id": "ADM-033",
+       "texto": "Tipologia."
+      },
+      {
+       "id": "ADM-034",
+       "texto": "Fases."
+      },
+      {
+       "id": "ADM-035",
+       "texto": "Coisa julgada administrativa."
+      }
+     ]
+    },
+    {
+     "ordem": 5,
+     "rotulo": "5",
+     "frases": [
+      {
+       "id": "ADM-036",
+       "texto": "Poder Regulamentar e de Polícia."
+      },
+      {
+       "id": "ADM-037",
+       "texto": "Limites e Fundamentos."
+      },
+      {
+       "id": "ADM-038",
+       "texto": "Adoção de mecanismos consensuais no exercício do poder de polícia."
+      },
+      {
+       "id": "ADM-039",
+       "texto": "Termos de ajuste de conduta administrativos."
+      },
+      {
+       "id": "ADM-040",
+       "texto": "Termos substitutivos de sanção."
+      },
+      {
+       "id": "ADM-041",
+       "texto": "Limites à delegabilidade do poder de polícia."
+      }
+     ]
+    },
+    {
+     "ordem": 6,
+     "rotulo": "6",
+     "frases": [
+      {
+       "id": "ADM-042",
+       "texto": "Agentes públicos."
+      },
+      {
+       "id": "ADM-043",
+       "texto": "Conceito e classificação."
+      },
+      {
+       "id": "ADM-044",
+       "texto": "Uso e abuso de poder."
+      },
+      {
+       "id": "ADM-045",
+       "texto": "Prerrogativas."
+      },
+      {
+       "id": "ADM-046",
+       "texto": "Deveres."
+      },
+      {
+       "id": "ADM-047",
+       "texto": "Classificação."
+      },
+      {
+       "id": "ADM-048",
+       "texto": "Limites de gasto com pessoal."
+      },
+      {
+       "id": "ADM-049",
+       "texto": "Cargo público."
+      },
+      {
+       "id": "ADM-050",
+       "texto": "Criação e transformação."
+      },
+      {
+       "id": "ADM-051",
+       "texto": "Conceito, provimento, acumulação, vacância desnecessidade, extinção."
+      },
+      {
+       "id": "ADM-052",
+       "texto": "Classificação."
+      },
+      {
+       "id": "ADM-053",
+       "texto": "Organização e regime jurídico funcional."
+      },
+      {
+       "id": "ADM-054",
+       "texto": "Estágio probatório."
+      },
+      {
+       "id": "ADM-055",
+       "texto": "Servidor ocupante de cargo em comissão."
+      },
+      {
+       "id": "ADM-056",
+       "texto": "Responsabilidade administrativa, civil e criminal."
+      },
+      {
+       "id": "ADM-057",
+       "texto": "Processo Administrativo."
+      },
+      {
+       "id": "ADM-058",
+       "texto": "Procedimento Administrativo Disciplinar."
+      },
+      {
+       "id": "ADM-059",
+       "texto": "Espécies."
+      },
+      {
+       "id": "ADM-060",
+       "texto": "Transgressões Disciplinares, Penalidades e Extinção de Punibilidade."
+      },
+      {
+       "id": "ADM-061",
+       "texto": "Violação dos Valores, Deveres e Disciplina."
+      },
+      {
+       "id": "ADM-062",
+       "texto": "Sanções Administrativas Disciplinares."
+      },
+      {
+       "id": "ADM-063",
+       "texto": "Recolhimento Disciplinar e Procedimento Disciplinar."
+      },
+      {
+       "id": "ADM-064",
+       "texto": "Competência."
+      },
+      {
+       "id": "ADM-065",
+       "texto": "Julgamento, Aplicação e Cumprimento das Sanções Disciplinares e dos Recursos."
+      },
+      {
+       "id": "ADM-066",
+       "texto": "Termo de Ajustamento de Conduta Disciplinar e outros meios alternativos de solução de conflitos no âmbito disciplinar."
+      }
+     ]
+    },
+    {
+     "ordem": 7,
+     "rotulo": "7",
+     "frases": [
+      {
+       "id": "ADM-067",
+       "texto": "Serviços públicos."
+      },
+      {
+       "id": "ADM-068",
+       "texto": "Conceito, características e classificação."
+      },
+      {
+       "id": "ADM-069",
+       "texto": "Competência, regulamentação e controle."
+      },
+      {
+       "id": "ADM-070",
+       "texto": "Princípios."
+      },
+      {
+       "id": "ADM-071",
+       "texto": "Direitos e deveres dos usuários."
+      },
+      {
+       "id": "ADM-072",
+       "texto": "Serviços públicos e serviços sociais."
+      },
+      {
+       "id": "ADM-073",
+       "texto": "Serviços públicos e atividade econômica."
+      },
+      {
+       "id": "ADM-074",
+       "texto": "Remuneração dos serviços públicos."
+      },
+      {
+       "id": "ADM-075",
+       "texto": "Direito dos usuários."
+      },
+      {
+       "id": "ADM-076",
+       "texto": "Deveres dos usuários."
+      },
+      {
+       "id": "ADM-077",
+       "texto": "Suspensão da prestação."
+      },
+      {
+       "id": "ADM-078",
+       "texto": "Greve."
+      },
+      {
+       "id": "ADM-079",
+       "texto": "Execução dos serviços públicos."
+      },
+      {
+       "id": "ADM-080",
+       "texto": "Lei nº 13.460, de 26 de junho de 2017."
+      }
+     ]
+    },
+    {
+     "ordem": 8,
+     "rotulo": "8",
+     "frases": [
+      {
+       "id": "ADM-081",
+       "texto": "Administração Direta e Indireta."
+      },
+      {
+       "id": "ADM-082",
+       "texto": "Aspectos gerais da Administração Direta."
+      },
+      {
+       "id": "ADM-083",
+       "texto": "Autarquias."
+      },
+      {
+       "id": "ADM-084",
+       "texto": "Empresas públicas, sociedades de economia mista e fundação privada."
+      },
+      {
+       "id": "ADM-085",
+       "texto": "Consórcios públicos."
+      },
+      {
+       "id": "ADM-086",
+       "texto": "Fundações públicas."
+      },
+      {
+       "id": "ADM-087",
+       "texto": "Agências Executivas."
+      },
+      {
+       "id": "ADM-088",
+       "texto": "Agências Reguladoras."
+      },
+      {
+       "id": "ADM-089",
+       "texto": "Concessão, permissão, autorização e parceria público-privada."
+      },
+      {
+       "id": "ADM-090",
+       "texto": "Entidades de cooperação."
+      },
+      {
+       "id": "ADM-091",
+       "texto": "Pessoas jurídicas vinculadas ao Estado."
+      }
+     ]
+    },
+    {
+     "ordem": 9,
+     "rotulo": "9",
+     "frases": [
+      {
+       "id": "ADM-092",
+       "texto": "Licitação."
+      },
+      {
+       "id": "ADM-093",
+       "texto": "Conceito, natureza jurídica, objeto e finalidade."
+      },
+      {
+       "id": "ADM-094",
+       "texto": "Princípios básicos e correlatos."
+      },
+      {
+       "id": "ADM-095",
+       "texto": "Modalidades."
+      },
+      {
+       "id": "ADM-096",
+       "texto": "Obrigatoriedade, dispensa e inexigibilidade."
+      },
+      {
+       "id": "ADM-097",
+       "texto": "Processo de Contratação Direta."
+      },
+      {
+       "id": "ADM-098",
+       "texto": "Procedimento licitatório."
+      },
+      {
+       "id": "ADM-099",
+       "texto": "Fases."
+      },
+      {
+       "id": "ADM-100",
+       "texto": "Revogação, invalidação e desistência da licitação."
+      },
+      {
+       "id": "ADM-101",
+       "texto": "Controle."
+      },
+      {
+       "id": "ADM-102",
+       "texto": "Critérios de Julgamento."
+      },
+      {
+       "id": "ADM-103",
+       "texto": "Anulação, revogação e recursos."
+      },
+      {
+       "id": "ADM-104",
+       "texto": "Nova lei de Licitações e convivência de normas."
+      },
+      {
+       "id": "ADM-105",
+       "texto": "Fase de transição legal."
+      },
+      {
+       "id": "ADM-106",
+       "texto": "Procedimento administrativo sancionatório."
+      }
+     ]
+    },
+    {
+     "ordem": 10,
+     "rotulo": "10",
+     "frases": [
+      {
+       "id": "ADM-107",
+       "texto": "Negócios Jurídicos da Administração."
+      },
+      {
+       "id": "ADM-108",
+       "texto": "Contrato administrativo."
+      },
+      {
+       "id": "ADM-109",
+       "texto": "Conceito, principais características e espécies."
+      },
+      {
+       "id": "ADM-110",
+       "texto": "Formalização, execução e inexecução."
+      },
+      {
+       "id": "ADM-111",
+       "texto": "Duração, prorrogação, renovação e hipóteses de extinção."
+      },
+      {
+       "id": "ADM-112",
+       "texto": "Garantias."
+      },
+      {
+       "id": "ADM-113",
+       "texto": "Nulidades."
+      },
+      {
+       "id": "ADM-114",
+       "texto": "Revisão e alterações."
+      },
+      {
+       "id": "ADM-115",
+       "texto": "Inexecução do contrato."
+      },
+      {
+       "id": "ADM-116",
+       "texto": "Arbitragem e outros meios alternativos de resolução de controvérsias."
+      },
+      {
+       "id": "ADM-117",
+       "texto": "Cláusula de privilégio."
+      },
+      {
+       "id": "ADM-118",
+       "texto": "Equação Econômico-Financeira."
+      },
+      {
+       "id": "ADM-119",
+       "texto": "Cláusulas exorbitantes."
+      },
+      {
+       "id": "ADM-120",
+       "texto": "Contratos em espécie."
+      },
+      {
+       "id": "ADM-121",
+       "texto": "Responsabilidade pela não execução do contrato e respectivos encargos."
+      },
+      {
+       "id": "ADM-122",
+       "texto": "Políticas de fomento por meio das contratações públicas."
+      }
+     ]
+    },
+    {
+     "ordem": 11,
+     "rotulo": "11",
+     "frases": [
+      {
+       "id": "ADM-123",
+       "texto": "Bens públicos."
+      },
+      {
+       "id": "ADM-124",
+       "texto": "Conceito, elementos e classificação."
+      },
+      {
+       "id": "ADM-125",
+       "texto": "Bens públicos em espécie."
+      },
+      {
+       "id": "ADM-126",
+       "texto": "Aquisição e espécies."
+      },
+      {
+       "id": "ADM-127",
+       "texto": "Utilização e regime jurídico."
+      },
+      {
+       "id": "ADM-128",
+       "texto": "Diferentes tipos de uso."
+      },
+      {
+       "id": "ADM-129",
+       "texto": "Uso privativo pelo particular."
+      },
+      {
+       "id": "ADM-130",
+       "texto": "Alienação."
+      },
+      {
+       "id": "ADM-131",
+       "texto": "Afetação e desafetação."
+      },
+      {
+       "id": "ADM-132",
+       "texto": "Concessão, permissão e autorização de uso."
+      },
+      {
+       "id": "ADM-133",
+       "texto": "Concessão de direito real de uso."
+      }
+     ]
+    },
+    {
+     "ordem": 12,
+     "rotulo": "12",
+     "frases": [
+      {
+       "id": "ADM-134",
+       "texto": "Intervenção do Estado na propriedade."
+      },
+      {
+       "id": "ADM-135",
+       "texto": "Fundamentos, competência e controle judicial."
+      },
+      {
+       "id": "ADM-136",
+       "texto": "Desapropriação."
+      },
+      {
+       "id": "ADM-137",
+       "texto": "Servidão administrativa."
+      },
+      {
+       "id": "ADM-138",
+       "texto": "Requisição."
+      },
+      {
+       "id": "ADM-139",
+       "texto": "Ocupação temporária."
+      },
+      {
+       "id": "ADM-140",
+       "texto": "Limitações administrativas."
+      },
+      {
+       "id": "ADM-141",
+       "texto": "Formas de intervenção previstas no Estatuto da Cidade."
+      }
+     ]
+    },
+    {
+     "ordem": 13,
+     "rotulo": "13",
+     "frases": [
+      {
+       "id": "ADM-142",
+       "texto": "Responsabilidade Civil do Estado."
+      },
+      {
+       "id": "ADM-143",
+       "texto": "Noções gerais sobre a responsabilidade extracontratual do Estado."
+      },
+      {
+       "id": "ADM-144",
+       "texto": "Panorama teórico e evolutivo da responsabilidade civil do Estado."
+      },
+      {
+       "id": "ADM-145",
+       "texto": "Responsabilidade objetiva na Constituição."
+      },
+      {
+       "id": "ADM-146",
+       "texto": "Causas excludentes e atenuantes."
+      },
+      {
+       "id": "ADM-147",
+       "texto": "Teorias sobre a responsabilidade e a irresponsabilidade do Estado."
+      },
+      {
+       "id": "ADM-148",
+       "texto": "Responsabilidade por atos administrativos, legislativos e judiciais."
+      },
+      {
+       "id": "ADM-149",
+       "texto": "Reparação do dano e direito de regresso."
+      }
+     ]
+    },
+    {
+     "ordem": 14,
+     "rotulo": "14",
+     "frases": [
+      {
+       "id": "ADM-150",
+       "texto": "Controle da Administração Pública."
+      },
+      {
+       "id": "ADM-151",
+       "texto": "Controle legislativo, jurisdicional e administrativo."
+      },
+      {
+       "id": "ADM-152",
+       "texto": "Conceito, fundamentos, natureza jurídica, objetivo e classificação."
+      },
+      {
+       "id": "ADM-153",
+       "texto": "Controle e processo administrativo."
+      },
+      {
+       "id": "ADM-154",
+       "texto": "Controle legislativo e Tribunal de Contas."
+      },
+      {
+       "id": "ADM-155",
+       "texto": "Improbidade Administrativa."
+      },
+      {
+       "id": "ADM-156",
+       "texto": "Súmulas vinculantes e demais instrumentos de controle judicial."
+      }
+     ]
+    },
+    {
+     "ordem": 15,
+     "rotulo": "15",
+     "frases": [
+      {
+       "id": "ADM-157",
+       "texto": "Jurisprudência do STJ e STF sobre o direito administrativo."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "CIV",
+   "disciplina_banco": "Direito Civil",
+   "titulo_no_edital": "DIREITO CIVIL",
+   "avisos": [],
+   "itens": [
+    {
+     "ordem": 1,
+     "rotulo": "1",
+     "frases": [
+      {
+       "id": "CIV-001",
+       "texto": "Ordenamento jurídico e conceito de sistemas."
+      },
+      {
+       "id": "CIV-002",
+       "texto": "Estrutura e função do Direito."
+      }
+     ]
+    },
+    {
+     "ordem": 2,
+     "rotulo": "2",
+     "frases": [
+      {
+       "id": "CIV-003",
+       "texto": "Evolução do Direito Privado no Brasil."
+      },
+      {
+       "id": "CIV-004",
+       "texto": "Dicotomia entre Direito Público e Direito Privado."
+      },
+      {
+       "id": "CIV-005",
+       "texto": "Direitos subjetivos."
+      },
+      {
+       "id": "CIV-006",
+       "texto": "Codificação, completude e formalismo jurídico."
+      }
+     ]
+    },
+    {
+     "ordem": 3,
+     "rotulo": "3",
+     "frases": [
+      {
+       "id": "CIV-007",
+       "texto": "Constitucionalização do Direito Civil."
+      },
+      {
+       "id": "CIV-008",
+       "texto": "Princípios de interpretação constitucional."
+      },
+      {
+       "id": "CIV-009",
+       "texto": "Aplicação direta da Constituição nas relações privadas."
+      },
+      {
+       "id": "CIV-010",
+       "texto": "Proteção dos grupos sociais vulneráveis no âmbito do Direito Privado."
+      }
+     ]
+    },
+    {
+     "ordem": 4,
+     "rotulo": "4",
+     "frases": [
+      {
+       "id": "CIV-011",
+       "texto": "Teoria Tridimensional do Direito."
+      },
+      {
+       "id": "CIV-012",
+       "texto": "Fontes e modelos de Direito."
+      },
+      {
+       "id": "CIV-013",
+       "texto": "Princípios informativos do Código Civil de 2002."
+      }
+     ]
+    },
+    {
+     "ordem": 5,
+     "rotulo": "5",
+     "frases": [
+      {
+       "id": "CIV-014",
+       "texto": "Cláusulas gerais: conceito, cara e funções."
+      },
+      {
+       "id": "CIV-015",
+       "texto": "Cláusulas gerais no Código Civil de 2002."
+      }
+     ]
+    },
+    {
+     "ordem": 6,
+     "rotulo": "6",
+     "frases": [
+      {
+       "id": "CIV-016",
+       "texto": "Boa-fé."
+      },
+      {
+       "id": "CIV-017",
+       "texto": "Conceito, espécies, funções e aplicabilidade nas relações privadas."
+      }
+     ]
+    },
+    {
+     "ordem": 7,
+     "rotulo": "7",
+     "frases": [
+      {
+       "id": "CIV-018",
+       "texto": "Função social."
+      },
+      {
+       "id": "CIV-019",
+       "texto": "Conceito, espécies e aplicabilidade nas relações privadas."
+      }
+     ]
+    },
+    {
+     "ordem": 8,
+     "rotulo": "8",
+     "frases": [
+      {
+       "id": "CIV-020",
+       "texto": "Lei de Introdução às normas do Direito Brasileiro (Decreto lei nº 4.657/1942)."
+      }
+     ]
+    },
+    {
+     "ordem": 9,
+     "rotulo": "9",
+     "frases": [
+      {
+       "id": "CIV-021",
+       "texto": "Pessoa natural."
+      },
+      {
+       "id": "CIV-022",
+       "texto": "Aquisição e extinção da personalidade."
+      },
+      {
+       "id": "CIV-023",
+       "texto": "Direitos da personalidade."
+      },
+      {
+       "id": "CIV-024",
+       "texto": "Nascituro."
+      },
+      {
+       "id": "CIV-025",
+       "texto": "Embrião excedentário."
+      },
+      {
+       "id": "CIV-026",
+       "texto": "Nome."
+      },
+      {
+       "id": "CIV-027",
+       "texto": "Nome social."
+      },
+      {
+       "id": "CIV-028",
+       "texto": "Estado."
+      },
+      {
+       "id": "CIV-029",
+       "texto": "Registro das pessoas naturais."
+      },
+      {
+       "id": "CIV-030",
+       "texto": "Transexualidade."
+      },
+      {
+       "id": "CIV-031",
+       "texto": "Capacidade e emancipação."
+      },
+      {
+       "id": "CIV-032",
+       "texto": "Incapacidade."
+      },
+      {
+       "id": "CIV-033",
+       "texto": "Suprimento da incapacidade."
+      },
+      {
+       "id": "CIV-034",
+       "texto": "Internação psiquiátrica involuntária."
+      },
+      {
+       "id": "CIV-035",
+       "texto": "Ausência."
+      },
+      {
+       "id": "CIV-036",
+       "texto": "Administração de bens e direitos de incapazes."
+      },
+      {
+       "id": "CIV-037",
+       "texto": "Domicílio e residência."
+      }
+     ]
+    },
+    {
+     "ordem": 10,
+     "rotulo": "10",
+     "frases": [
+      {
+       "id": "CIV-038",
+       "texto": "Pessoas jurídicas."
+      },
+      {
+       "id": "CIV-039",
+       "texto": "Definição e natureza."
+      },
+      {
+       "id": "CIV-040",
+       "texto": "Classificações."
+      },
+      {
+       "id": "CIV-041",
+       "texto": "Registro."
+      },
+      {
+       "id": "CIV-042",
+       "texto": "Nome."
+      },
+      {
+       "id": "CIV-043",
+       "texto": "Domicílio."
+      },
+      {
+       "id": "CIV-044",
+       "texto": "Prova."
+      },
+      {
+       "id": "CIV-045",
+       "texto": "Teoria da desconsideração da personalidade jurídica."
+      },
+      {
+       "id": "CIV-046",
+       "texto": "Pessoas Jurídicas como titulares de direitos fundamentais."
+      },
+      {
+       "id": "CIV-047",
+       "texto": "Fundações."
+      },
+      {
+       "id": "CIV-048",
+       "texto": "Associações."
+      },
+      {
+       "id": "CIV-049",
+       "texto": "Organizações sociais."
+      }
+     ]
+    },
+    {
+     "ordem": 11,
+     "rotulo": "11",
+     "frases": [
+      {
+       "id": "CIV-050",
+       "texto": "Dos bens."
+      },
+      {
+       "id": "CIV-051",
+       "texto": "Bens considerados em si mesmos."
+      },
+      {
+       "id": "CIV-052",
+       "texto": "Bens imóveis."
+      },
+      {
+       "id": "CIV-053",
+       "texto": "Bens móveis."
+      },
+      {
+       "id": "CIV-054",
+       "texto": "Bens fungíveis e consumíveis."
+      },
+      {
+       "id": "CIV-055",
+       "texto": "Bens divisíveis."
+      },
+      {
+       "id": "CIV-056",
+       "texto": "Bens singulares e coletivos."
+      },
+      {
+       "id": "CIV-057",
+       "texto": "Bens reciprocamente considerados."
+      },
+      {
+       "id": "CIV-058",
+       "texto": "Bens públicos."
+      }
+     ]
+    },
+    {
+     "ordem": 12,
+     "rotulo": "12",
+     "frases": [
+      {
+       "id": "CIV-059",
+       "texto": "Fatos jurídicos."
+      },
+      {
+       "id": "CIV-060",
+       "texto": "Fatos e fatos juridicamente qualificados."
+      },
+      {
+       "id": "CIV-061",
+       "texto": "Classificação."
+      },
+      {
+       "id": "CIV-062",
+       "texto": "Aquisição, modificação e extinção de situações jurídicas."
+      },
+      {
+       "id": "CIV-063",
+       "texto": "Atos jurídicos."
+      },
+      {
+       "id": "CIV-064",
+       "texto": "Autonomia privada."
+      },
+      {
+       "id": "CIV-065",
+       "texto": "Conceito, elementos e modalidades."
+      },
+      {
+       "id": "CIV-066",
+       "texto": "Negócio jurídico."
+      },
+      {
+       "id": "CIV-067",
+       "texto": "Conceito e classificação."
+      },
+      {
+       "id": "CIV-068",
+       "texto": "Vontade e autonomia privada."
+      },
+      {
+       "id": "CIV-069",
+       "texto": "Existência, validade e eficácia."
+      },
+      {
+       "id": "CIV-070",
+       "texto": "Defeitos dos negócios jurídicos."
+      },
+      {
+       "id": "CIV-071",
+       "texto": "Modificação, conservação e extinção dos negócios jurídicos."
+      }
+     ]
+    },
+    {
+     "ordem": 13,
+     "rotulo": "13",
+     "frases": [
+      {
+       "id": "CIV-072",
+       "texto": "Ato ilícito extracontratual."
+      },
+      {
+       "id": "CIV-073",
+       "texto": "Causas excludentes de ilicitude."
+      }
+     ]
+    },
+    {
+     "ordem": 14,
+     "rotulo": "14",
+     "frases": [
+      {
+       "id": "CIV-074",
+       "texto": "Abuso do direito."
+      },
+      {
+       "id": "CIV-075",
+       "texto": "Conceito, natureza, requisitos e efeitos."
+      },
+      {
+       "id": "CIV-076",
+       "texto": "Modalidades de abuso do direito."
+      },
+      {
+       "id": "CIV-077",
+       "texto": "Aplicabilidade nas relações de Direito Público e Privado."
+      }
+     ]
+    },
+    {
+     "ordem": 15,
+     "rotulo": "15",
+     "frases": [
+      {
+       "id": "CIV-078",
+       "texto": "Prescrição e decadência."
+      }
+     ]
+    },
+    {
+     "ordem": 16,
+     "rotulo": "16",
+     "frases": [
+      {
+       "id": "CIV-079",
+       "texto": "Da prova."
+      }
+     ]
+    },
+    {
+     "ordem": 17,
+     "rotulo": "17",
+     "frases": [
+      {
+       "id": "CIV-080",
+       "texto": "Direito das obrigações."
+      },
+      {
+       "id": "CIV-081",
+       "texto": "Obrigação complexa."
+      },
+      {
+       "id": "CIV-082",
+       "texto": "Conceito, elementos, fontes e classificação."
+      },
+      {
+       "id": "CIV-083",
+       "texto": "Modalidades."
+      },
+      {
+       "id": "CIV-084",
+       "texto": "Obrigações solidárias."
+      },
+      {
+       "id": "CIV-085",
+       "texto": "Transmissão das obrigações: Cessão de crédito e assunção de dívida."
+      },
+      {
+       "id": "CIV-086",
+       "texto": "Adimplemento das obrigações: sujeitos, objeto, prova, lugar lugar e tempo do pagamento."
+      },
+      {
+       "id": "CIV-087",
+       "texto": "Extinção das obrigações: Pagamento, pagamento em consignação, pagamento com sub-rogação, imputação do pagamento, dação em pagamento, novação, compensação; remissão; confusão."
+      },
+      {
+       "id": "CIV-088",
+       "texto": "Inadimplemento das Obrigações."
+      },
+      {
+       "id": "CIV-089",
+       "texto": "Inadimplemento absoluto e mora."
+      },
+      {
+       "id": "CIV-090",
+       "texto": "Perdas e danos."
+      },
+      {
+       "id": "CIV-091",
+       "texto": "Juros."
+      },
+      {
+       "id": "CIV-092",
+       "texto": "Correção monetária."
+      },
+      {
+       "id": "CIV-093",
+       "texto": "Cláusula penal."
+      },
+      {
+       "id": "CIV-094",
+       "texto": "Arras."
+      },
+      {
+       "id": "CIV-095",
+       "texto": "Prisão Civil."
+      }
+     ]
+    },
+    {
+     "ordem": 18,
+     "rotulo": "18",
+     "frases": [
+      {
+       "id": "CIV-096",
+       "texto": "Contratos."
+      },
+      {
+       "id": "CIV-097",
+       "texto": "Conceito, classificação e generalidades."
+      },
+      {
+       "id": "CIV-098",
+       "texto": "Funções e efeitos da boa-fé nas relações contratuais."
+      },
+      {
+       "id": "CIV-099",
+       "texto": "Função social dos contratos."
+      },
+      {
+       "id": "CIV-100",
+       "texto": "Princípio da equivalência material."
+      },
+      {
+       "id": "CIV-101",
+       "texto": "Formação dos contratos."
+      },
+      {
+       "id": "CIV-102",
+       "texto": "Estipulação em favor de terceiro."
+      },
+      {
+       "id": "CIV-103",
+       "texto": "Promessa de fato de terceiro."
+      },
+      {
+       "id": "CIV-104",
+       "texto": "Vícios redibitórios."
+      },
+      {
+       "id": "CIV-105",
+       "texto": "Evicção."
+      },
+      {
+       "id": "CIV-106",
+       "texto": "Contratos aleatórios."
+      },
+      {
+       "id": "CIV-107",
+       "texto": "Contrato preliminar."
+      },
+      {
+       "id": "CIV-108",
+       "texto": "Contrato com pessoa a Com pessoa declarar."
+      },
+      {
+       "id": "CIV-109",
+       "texto": "Extinção dos contratos."
+      },
+      {
+       "id": "CIV-110",
+       "texto": "Distrato."
+      },
+      {
+       "id": "CIV-111",
+       "texto": "Cláusula resolutiva."
+      },
+      {
+       "id": "CIV-112",
+       "texto": "Exceção de contrato não cumprido."
+      },
+      {
+       "id": "CIV-113",
+       "texto": "Teoria da imprevisão."
+      },
+      {
+       "id": "CIV-114",
+       "texto": "Teoria da resolução por onerosidade excessiva."
+      },
+      {
+       "id": "CIV-115",
+       "texto": "Teoria da base objetiva do negócio jurídico."
+      },
+      {
+       "id": "CIV-116",
+       "texto": "Teoria do adimplemento substancial."
+      }
+     ]
+    },
+    {
+     "ordem": 19,
+     "rotulo": "19",
+     "frases": [
+      {
+       "id": "CIV-117",
+       "texto": "Contratos em espécie."
+      },
+      {
+       "id": "CIV-118",
+       "texto": "Compra e venda."
+      },
+      {
+       "id": "CIV-119",
+       "texto": "Troca."
+      },
+      {
+       "id": "CIV-120",
+       "texto": "Venda com reserva de domínio."
+      },
+      {
+       "id": "CIV-121",
+       "texto": "Doação."
+      },
+      {
+       "id": "CIV-122",
+       "texto": "Locação de coisas."
+      },
+      {
+       "id": "CIV-123",
+       "texto": "Empréstimo, comodato e mútuo."
+      },
+      {
+       "id": "CIV-124",
+       "texto": "Prestação de serviço."
+      },
+      {
+       "id": "CIV-125",
+       "texto": "Empreitada."
+      },
+      {
+       "id": "CIV-126",
+       "texto": "Depósito."
+      },
+      {
+       "id": "CIV-127",
+       "texto": "Mandato."
+      },
+      {
+       "id": "CIV-128",
+       "texto": "Comissão."
+      },
+      {
+       "id": "CIV-129",
+       "texto": "Agência e distribuição."
+      },
+      {
+       "id": "CIV-130",
+       "texto": "Corretagem."
+      },
+      {
+       "id": "CIV-131",
+       "texto": "Transporte."
+      },
+      {
+       "id": "CIV-132",
+       "texto": "Seguro."
+      },
+      {
+       "id": "CIV-133",
+       "texto": "Fiança."
+      },
+      {
+       "id": "CIV-134",
+       "texto": "Planos e seguros privados de assistência à saúde."
+      },
+      {
+       "id": "CIV-135",
+       "texto": "Empréstimo consignado em folha de pagamento."
+      },
+      {
+       "id": "CIV-136",
+       "texto": "Alienação fiduciária em garantia."
+      }
+     ]
+    },
+    {
+     "ordem": 20,
+     "rotulo": "20",
+     "frases": [
+      {
+       "id": "CIV-137",
+       "texto": "Dos atos unilaterais."
+      },
+      {
+       "id": "CIV-138",
+       "texto": "Promessa de recompensa."
+      },
+      {
+       "id": "CIV-139",
+       "texto": "Gestão de negócios."
+      },
+      {
+       "id": "CIV-140",
+       "texto": "Pagamento indevido."
+      },
+      {
+       "id": "CIV-141",
+       "texto": "Enriquecimento sem causa."
+      }
+     ]
+    },
+    {
+     "ordem": 21,
+     "rotulo": "21",
+     "frases": [
+      {
+       "id": "CIV-142",
+       "texto": "Responsabilidade civil."
+      },
+      {
+       "id": "CIV-143",
+       "texto": "Conceito e princípios."
+      },
+      {
+       "id": "CIV-144",
+       "texto": "Evolução da responsabilidade civil no Direito brasileiro."
+      },
+      {
+       "id": "CIV-145",
+       "texto": "Funções da responsabilidade civil contemporânea."
+      },
+      {
+       "id": "CIV-146",
+       "texto": "Responsabilidade civil extracontratual, pré-contratual e contratual."
+      },
+      {
+       "id": "CIV-147",
+       "texto": "Teorias da responsabilidade civil: conceito, espécies, requisitos e aplicabilidade."
+      },
+      {
+       "id": "CIV-148",
+       "texto": "Espécies de responsabilidade civil."
+      },
+      {
+       "id": "CIV-149",
+       "texto": "Causas excludentes da responsabilidade civil."
+      },
+      {
+       "id": "CIV-150",
+       "texto": "Obrigação de indenizar."
+      },
+      {
+       "id": "CIV-151",
+       "texto": "Indenização Indenização e compensação de danos."
+      },
+      {
+       "id": "CIV-152",
+       "texto": "Securitização."
+      }
+     ]
+    },
+    {
+     "ordem": 22,
+     "rotulo": "22",
+     "frases": [
+      {
+       "id": "CIV-153",
+       "texto": "Preferências e privilégios creditórios."
+      }
+     ]
+    },
+    {
+     "ordem": 23,
+     "rotulo": "23",
+     "frases": [
+      {
+       "id": "CIV-154",
+       "texto": "Direito de empresa."
+      },
+      {
+       "id": "CIV-155",
+       "texto": "O Direito de Empresa no Código Civil."
+      },
+      {
+       "id": "CIV-156",
+       "texto": "Da Empresa e Do Empresário."
+      },
+      {
+       "id": "CIV-157",
+       "texto": "Ato empresarial."
+      },
+      {
+       "id": "CIV-158",
+       "texto": "Da Sociedade Empresarial."
+      },
+      {
+       "id": "CIV-159",
+       "texto": "Sociedade não personificada."
+      },
+      {
+       "id": "CIV-160",
+       "texto": "Sociedade Personificada."
+      },
+      {
+       "id": "CIV-161",
+       "texto": "Sociedade Simples."
+      },
+      {
+       "id": "CIV-162",
+       "texto": "Sociedade em nome coletivo."
+      },
+      {
+       "id": "CIV-163",
+       "texto": "Sociedade em comandita simples."
+      },
+      {
+       "id": "CIV-164",
+       "texto": "Sociedade Limitada."
+      },
+      {
+       "id": "CIV-165",
+       "texto": "Sociedade Cooperativa."
+      },
+      {
+       "id": "CIV-166",
+       "texto": "Sociedades Coligadas."
+      },
+      {
+       "id": "CIV-167",
+       "texto": "Registro das sociedades."
+      },
+      {
+       "id": "CIV-168",
+       "texto": "Transformação, incorporação, fusão e liquidação."
+      },
+      {
+       "id": "CIV-169",
+       "texto": "Do Estabelecimento."
+      },
+      {
+       "id": "CIV-170",
+       "texto": "Nome Empresarial."
+      },
+      {
+       "id": "CIV-171",
+       "texto": "Dos Prepostos."
+      },
+      {
+       "id": "CIV-172",
+       "texto": "Desconsideração da personalidade jurídica."
+      }
+     ]
+    },
+    {
+     "ordem": 24,
+     "rotulo": "24",
+     "frases": [
+      {
+       "id": "CIV-173",
+       "texto": "Direito das coisas."
+      },
+      {
+       "id": "CIV-174",
+       "texto": "Posse."
+      },
+      {
+       "id": "CIV-175",
+       "texto": "Teorias rias da posse."
+      },
+      {
+       "id": "CIV-176",
+       "texto": "Posse."
+      },
+      {
+       "id": "CIV-177",
+       "texto": "Conceito, classificação, aquisição, efeitos."
+      },
+      {
+       "id": "CIV-178",
+       "texto": "Proteção e perda da posse."
+      },
+      {
+       "id": "CIV-179",
+       "texto": "Função social da posse."
+      },
+      {
+       "id": "CIV-180",
+       "texto": "Teorias da função social da posse."
+      },
+      {
+       "id": "CIV-181",
+       "texto": "Conceito, conteúdo e concretização da função social da posse."
+      },
+      {
+       "id": "CIV-182",
+       "texto": "Função socioambiental da posse."
+      }
+     ]
+    },
+    {
+     "ordem": 25,
+     "rotulo": "25",
+     "frases": [
+      {
+       "id": "CIV-183",
+       "texto": "Direitos reais."
+      },
+      {
+       "id": "CIV-184",
+       "texto": "Propriedade."
+      },
+      {
+       "id": "CIV-185",
+       "texto": "Conceito."
+      },
+      {
+       "id": "CIV-186",
+       "texto": "Classificação, aquisição, proteção e perda da propriedade."
+      },
+      {
+       "id": "CIV-187",
+       "texto": "Evolução da propriedade no Direito brasileiro."
+      },
+      {
+       "id": "CIV-188",
+       "texto": "Lei de Terras (Lei nº 601/1850)."
+      },
+      {
+       "id": "CIV-189",
+       "texto": "Disciplina constitucional da propriedade."
+      },
+      {
+       "id": "CIV-190",
+       "texto": "Função social da propriedade: conceito, conteúdo e concretização da função social da propriedade."
+      },
+      {
+       "id": "CIV-191",
+       "texto": "Função socioambiental da propriedade."
+      },
+      {
+       "id": "CIV-192",
+       "texto": "Parcelamento do solo urbano."
+      },
+      {
+       "id": "CIV-193",
+       "texto": "Regularização fundiária de assentamentos localizados em áreas urbana e rural."
+      }
+     ]
+    },
+    {
+     "ordem": 26,
+     "rotulo": "26",
+     "frases": [
+      {
+       "id": "CIV-194",
+       "texto": "Direitos de vizinhança."
+      },
+      {
+       "id": "CIV-195",
+       "texto": "Condomínio geral."
+      },
+      {
+       "id": "CIV-196",
+       "texto": "Condomínio edilício."
+      },
+      {
+       "id": "CIV-197",
+       "texto": "Propriedade resolúvel."
+      },
+      {
+       "id": "CIV-198",
+       "texto": "Propriedade fiduciária."
+      }
+     ]
+    },
+    {
+     "ordem": 27,
+     "rotulo": "27",
+     "frases": [
+      {
+       "id": "CIV-199",
+       "texto": "Direitos reais sobre coisa alheia."
+      },
+      {
+       "id": "CIV-200",
+       "texto": "Superfície."
+      },
+      {
+       "id": "CIV-201",
+       "texto": "Direito de Sobrelevarão."
+      },
+      {
+       "id": "CIV-202",
+       "texto": "Servidões."
+      },
+      {
+       "id": "CIV-203",
+       "texto": "Uso."
+      },
+      {
+       "id": "CIV-204",
+       "texto": "Usufruto."
+      },
+      {
+       "id": "CIV-205",
+       "texto": "Habitação."
+      }
+     ]
+    },
+    {
+     "ordem": 28,
+     "rotulo": "28",
+     "frases": [
+      {
+       "id": "CIV-206",
+       "texto": "Direito real à aquisição."
+      },
+      {
+       "id": "CIV-207",
+       "texto": "Direito do promitente comprador."
+      },
+      {
+       "id": "CIV-208",
+       "texto": "Compromisso de venda e compra."
+      },
+      {
+       "id": "CIV-209",
+       "texto": "Adjudicação compulsória."
+      }
+     ]
+    },
+    {
+     "ordem": 29,
+     "rotulo": "29",
+     "frases": [
+      {
+       "id": "CIV-210",
+       "texto": "Direitos reais em garantia."
+      },
+      {
+       "id": "CIV-211",
+       "texto": "Penhor."
+      },
+      {
+       "id": "CIV-212",
+       "texto": "Hipoteca."
+      }
+     ]
+    },
+    {
+     "ordem": 30,
+     "rotulo": "30",
+     "frases": [
+      {
+       "id": "CIV-213",
+       "texto": "Entidades familiares."
+      },
+      {
+       "id": "CIV-214",
+       "texto": "Origem e conceitos."
+      },
+      {
+       "id": "CIV-215",
+       "texto": "Relações familiares plurais."
+      },
+      {
+       "id": "CIV-216",
+       "texto": "Fundamentos da diversidade familiar e afetiva."
+      },
+      {
+       "id": "CIV-217",
+       "texto": "Diversidade sexual."
+      },
+      {
+       "id": "CIV-218",
+       "texto": "Família homoafetiva."
+      },
+      {
+       "id": "CIV-219",
+       "texto": "Princípios constitucionais da família."
+      },
+      {
+       "id": "CIV-220",
+       "texto": "Princípios constitucionais aplicáveis às relações familiares."
+      },
+      {
+       "id": "CIV-221",
+       "texto": "Planejamento familiar."
+      },
+      {
+       "id": "CIV-222",
+       "texto": "Violência doméstica."
+      },
+      {
+       "id": "CIV-223",
+       "texto": "Homofobia."
+      },
+      {
+       "id": "CIV-224",
+       "texto": "Discriminação em razão de orientação sexual."
+      }
+     ]
+    },
+    {
+     "ordem": 31,
+     "rotulo": "31",
+     "frases": [
+      {
+       "id": "CIV-225",
+       "texto": "Esponsais."
+      },
+      {
+       "id": "CIV-226",
+       "texto": "Casamento heteroafetivo e homoafetivo: capacidade, impedimentos, causas suspensivas, habilitação, celebração, eficácia, direitos e deveres."
+      },
+      {
+       "id": "CIV-227",
+       "texto": "Invalidade do casamento, separação e divórcio."
+      },
+      {
+       "id": "CIV-228",
+       "texto": "Direito patrimonial."
+      },
+      {
+       "id": "CIV-229",
+       "texto": "Regime de bens: espécies."
+      },
+      {
+       "id": "CIV-230",
+       "texto": "Pacto antenupcial."
+      },
+      {
+       "id": "CIV-231",
+       "texto": "Meação e sucessão do cônjuge."
+      },
+      {
+       "id": "CIV-232",
+       "texto": "Usufruto e administração de bens de filhos incapazes."
+      },
+      {
+       "id": "CIV-233",
+       "texto": "Bem de família."
+      }
+     ]
+    },
+    {
+     "ordem": 32,
+     "rotulo": "32",
+     "frases": [
+      {
+       "id": "CIV-234",
+       "texto": "Relações de parentesco."
+      },
+      {
+       "id": "CIV-235",
+       "texto": "Vínculos de parentesco."
+      },
+      {
+       "id": "CIV-236",
+       "texto": "Multiparentalidade."
+      },
+      {
+       "id": "CIV-237",
+       "texto": "Ascendência genética."
+      },
+      {
+       "id": "CIV-238",
+       "texto": "Homoparentalidade."
+      },
+      {
+       "id": "CIV-239",
+       "texto": "Paternidade e maternidade."
+      },
+      {
+       "id": "CIV-240",
+       "texto": "Filiação."
+      },
+      {
+       "id": "CIV-241",
+       "texto": "Princípios relativos à filiação."
+      },
+      {
+       "id": "CIV-242",
+       "texto": "Espécies de filiação."
+      },
+      {
+       "id": "CIV-243",
+       "texto": "Origem genética."
+      },
+      {
+       "id": "CIV-244",
+       "texto": "Reprodução assistida."
+      },
+      {
+       "id": "CIV-245",
+       "texto": "Reconhecimento de filhos."
+      },
+      {
+       "id": "CIV-246",
+       "texto": "Socioafetividade."
+      },
+      {
+       "id": "CIV-247",
+       "texto": "Adoção."
+      }
+     ]
+    },
+    {
+     "ordem": 33,
+     "rotulo": "33",
+     "frases": [
+      {
+       "id": "CIV-248",
+       "texto": "Proteção da pessoa dos filhos."
+      },
+      {
+       "id": "CIV-249",
+       "texto": "Convivência familiar."
+      },
+      {
+       "id": "CIV-250",
+       "texto": "Poder familiar."
+      },
+      {
+       "id": "CIV-251",
+       "texto": "Guarda."
+      },
+      {
+       "id": "CIV-252",
+       "texto": "Direito de visitas."
+      },
+      {
+       "id": "CIV-253",
+       "texto": "Alienação Parental."
+      }
+     ]
+    },
+    {
+     "ordem": 34,
+     "rotulo": "34",
+     "frases": [
+      {
+       "id": "CIV-254",
+       "texto": "União estável heteroafetiva e homoafetiva."
+      },
+      {
+       "id": "CIV-255",
+       "texto": "Aspectos constitucionais."
+      },
+      {
+       "id": "CIV-256",
+       "texto": "Características, estado, impedimentos, direitos, deveres e efeitos patrimoniais."
+      },
+      {
+       "id": "CIV-257",
+       "texto": "Regime de bens, meação e sucessão do companheiro."
+      },
+      {
+       "id": "CIV-258",
+       "texto": "Uniões estáveis concomitantes."
+      },
+      {
+       "id": "CIV-259",
+       "texto": "Concubinato."
+      }
+     ]
+    },
+    {
+     "ordem": 35,
+     "rotulo": "35",
+     "frases": [
+      {
+       "id": "CIV-260",
+       "texto": "Alimentos Princípios informativos do direito alimentar."
+      },
+      {
+       "id": "CIV-261",
+       "texto": "Conceito."
+      },
+      {
+       "id": "CIV-262",
+       "texto": "Natureza."
+      },
+      {
+       "id": "CIV-263",
+       "texto": "Classificação dos alimentos."
+      },
+      {
+       "id": "CIV-264",
+       "texto": "Características do direito alimentar."
+      },
+      {
+       "id": "CIV-265",
+       "texto": "Características da obrigação alimentar."
+      },
+      {
+       "id": "CIV-266",
+       "texto": "Origens e sujeitos das obrigações alimentares."
+      },
+      {
+       "id": "CIV-267",
+       "texto": "Alimentos Gravídicos."
+      },
+      {
+       "id": "CIV-268",
+       "texto": "Tutela, curatela e tomada de decisão apoiada."
+      }
+     ]
+    },
+    {
+     "ordem": 36,
+     "rotulo": "36",
+     "frases": [
+      {
+       "id": "CIV-269",
+       "texto": "Sucessão."
+      },
+      {
+       "id": "CIV-270",
+       "texto": "Disposições gerais."
+      },
+      {
+       "id": "CIV-271",
+       "texto": "Herança."
+      },
+      {
+       "id": "CIV-272",
+       "texto": "Vocação hereditária."
+      },
+      {
+       "id": "CIV-273",
+       "texto": "Aceitação e renúncia."
+      },
+      {
+       "id": "CIV-274",
+       "texto": "Exclusão da sucessão."
+      },
+      {
+       "id": "CIV-275",
+       "texto": "Herança jacente."
+      },
+      {
+       "id": "CIV-276",
+       "texto": "Herança vacante."
+      },
+      {
+       "id": "CIV-277",
+       "texto": "Sucessão legítima e sucessão testamentária."
+      },
+      {
+       "id": "CIV-278",
+       "texto": "Inventário e partilha."
+      },
+      {
+       "id": "CIV-279",
+       "texto": "Arrolamentos."
+      },
+      {
+       "id": "CIV-280",
+       "texto": "Alvarás judiciais."
+      },
+      {
+       "id": "CIV-281",
+       "texto": "Partilha de bens e direitos."
+      },
+      {
+       "id": "CIV-282",
+       "texto": "ITCMD."
+      }
+     ]
+    },
+    {
+     "ordem": 37,
+     "rotulo": "37",
+     "frases": [
+      {
+       "id": "CIV-283",
+       "texto": "Registros Públicos (Lei Federal nº 6.015/1973)."
+      }
+     ]
+    },
+    {
+     "ordem": 38,
+     "rotulo": "38",
+     "frases": [
+      {
+       "id": "CIV-284",
+       "texto": "Lei de Locações (Lei Federal nº 8.245/1991)."
+      }
+     ]
+    },
+    {
+     "ordem": 39,
+     "rotulo": "39",
+     "frases": [
+      {
+       "id": "CIV-285",
+       "texto": "Estatuto da Cidade (Lei Federal nº 10.257/2001)."
+      }
+     ]
+    },
+    {
+     "ordem": 40,
+     "rotulo": "40",
+     "frases": [
+      {
+       "id": "CIV-286",
+       "texto": "Lei de violência doméstica (Lei nº 11.340/2006)."
+      }
+     ]
+    },
+    {
+     "ordem": 41,
+     "rotulo": "41",
+     "frases": [
+      {
+       "id": "CIV-287",
+       "texto": "Bem de Família (Lei Federal nº 8.009/1990)."
+      }
+     ]
+    },
+    {
+     "ordem": 42,
+     "rotulo": "42",
+     "frases": [
+      {
+       "id": "CIV-288",
+       "texto": "Alimentos (Lei Federal nº 5.478/1968)."
+      }
+     ]
+    },
+    {
+     "ordem": 43,
+     "rotulo": "43",
+     "frases": [
+      {
+       "id": "CIV-289",
+       "texto": "Alimentos gravídicos (Lei nº 11.804/2008)."
+      }
+     ]
+    },
+    {
+     "ordem": 44,
+     "rotulo": "44",
+     "frases": [
+      {
+       "id": "CIV-290",
+       "texto": "Parcelamento do solo (Lei Federal nº 6.766/79)."
+      }
+     ]
+    },
+    {
+     "ordem": 45,
+     "rotulo": "45",
+     "frases": [
+      {
+       "id": "CIV-291",
+       "texto": "Lei da Liberdade Econômica (Lei nº 13.874/19)."
+      }
+     ]
+    },
+    {
+     "ordem": 46,
+     "rotulo": "46",
+     "frases": [
+      {
+       "id": "CIV-292",
+       "texto": "Lei Geral de Proteção de Dados Pessoais (LGPD -Lei nº 13.709/18)."
+      }
+     ]
+    },
+    {
+     "ordem": 47,
+     "rotulo": "47",
+     "frases": [
+      {
+       "id": "CIV-293",
+       "texto": "Jurisprudência do STJ e STF sobre a matéria."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "PCIV",
+   "disciplina_banco": "Direito Processual Civil",
+   "titulo_no_edital": "DIREITO PROCESSUAL CIVIL",
+   "avisos": [],
+   "itens": [
+    {
+     "ordem": 1,
+     "rotulo": "1",
+     "frases": [
+      {
+       "id": "PCIV-001",
+       "texto": "Código de Processo Civil (Lei nº 13.105, de 16 de março de 2015)."
+      }
+     ]
+    },
+    {
+     "ordem": 2,
+     "rotulo": "2",
+     "frases": [
+      {
+       "id": "PCIV-002",
+       "texto": "Constituição e Processo."
+      }
+     ]
+    },
+    {
+     "ordem": 3,
+     "rotulo": "2.1",
+     "frases": [
+      {
+       "id": "PCIV-003",
+       "texto": "A Constitucionalização do processo."
+      },
+      {
+       "id": "PCIV-004",
+       "texto": "Princípios constitucionais no processo civil."
+      }
+     ]
+    },
+    {
+     "ordem": 4,
+     "rotulo": "2.2",
+     "frases": [
+      {
+       "id": "PCIV-005",
+       "texto": "Conteúdo jurídico do direito de acesso à tutela jurisdicional do Estado."
+      }
+     ]
+    },
+    {
+     "ordem": 5,
+     "rotulo": "2.3",
+     "frases": [
+      {
+       "id": "PCIV-006",
+       "texto": "Conteúdo jurídico do direito de defesa."
+      }
+     ]
+    },
+    {
+     "ordem": 6,
+     "rotulo": "2.4",
+     "frases": [
+      {
+       "id": "PCIV-007",
+       "texto": "Direitos fundamentais e processo."
+      }
+     ]
+    },
+    {
+     "ordem": 7,
+     "rotulo": "3",
+     "frases": [
+      {
+       "id": "PCIV-008",
+       "texto": "Normas de Direito Processual Civil: natureza jurídica, fontes, princípios processuais civis, interpretação e Direito Processual intertemporal."
+      },
+      {
+       "id": "PCIV-009",
+       "texto": "Princípios infraconstitucionais do processo civil."
+      }
+     ]
+    },
+    {
+     "ordem": 8,
+     "rotulo": "4",
+     "frases": [
+      {
+       "id": "PCIV-010",
+       "texto": "Jurisdição: conceito, características, princípios e espécies."
+      }
+     ]
+    },
+    {
+     "ordem": 9,
+     "rotulo": "4.1",
+     "frases": [
+      {
+       "id": "PCIV-011",
+       "texto": "Meios adequados de solução de conflitos: autotutela, autocomposição (conciliação e mediação), arbitragem e tribunais administrativos."
+      },
+      {
+       "id": "PCIV-012",
+       "texto": "Lei de Mediação (Lei nº 13.140/2015)."
+      }
+     ]
+    },
+    {
+     "ordem": 10,
+     "rotulo": "4.2",
+     "frases": [
+      {
+       "id": "PCIV-013",
+       "texto": "Competência."
+      }
+     ]
+    },
+    {
+     "ordem": 11,
+     "rotulo": "5",
+     "frases": [
+      {
+       "id": "PCIV-014",
+       "texto": "Ação: teorias, classificação, elementos e cumulação."
+      },
+      {
+       "id": "PCIV-015",
+       "texto": "Teoria da asserção."
+      }
+     ]
+    },
+    {
+     "ordem": 12,
+     "rotulo": "6",
+     "frases": [
+      {
+       "id": "PCIV-016",
+       "texto": "Processo: pressupostos processuais, atos processuais, vícios dos atos processuais, lugar, tempo e forma dos atos processuais, comunicação dos atos processuais."
+      },
+      {
+       "id": "PCIV-017",
+       "texto": "Preclusão."
+      }
+     ]
+    },
+    {
+     "ordem": 13,
+     "rotulo": "7",
+     "frases": [
+      {
+       "id": "PCIV-018",
+       "texto": "Sujeitos do processo: partes, capacidade, deveres e responsabilidade por dano processual, substituição, sucessão."
+      },
+      {
+       "id": "PCIV-019",
+       "texto": "Litisconsórcio."
+      },
+      {
+       "id": "PCIV-020",
+       "texto": "Assistência."
+      },
+      {
+       "id": "PCIV-021",
+       "texto": "Intervenção de terceiros: típicas e atípicas."
+      },
+      {
+       "id": "PCIV-022",
+       "texto": "Amicus curiae."
+      },
+      {
+       "id": "PCIV-023",
+       "texto": "Juiz e auxiliares da justiça."
+      },
+      {
+       "id": "PCIV-024",
+       "texto": "Ministério Público."
+      },
+      {
+       "id": "PCIV-025",
+       "texto": "Advocacia Pública."
+      },
+      {
+       "id": "PCIV-026",
+       "texto": "Defensoria Pública."
+      },
+      {
+       "id": "PCIV-027",
+       "texto": "A intervenção da Defensoria Pública como custos vulnerabilis."
+      }
+     ]
+    },
+    {
+     "ordem": 14,
+     "rotulo": "8",
+     "frases": [
+      {
+       "id": "PCIV-028",
+       "texto": "Da tutela provisória."
+      },
+      {
+       "id": "PCIV-029",
+       "texto": "Tutela de urgência e tutela da evidência."
+      },
+      {
+       "id": "PCIV-030",
+       "texto": "Tutela antecedente e incidente."
+      },
+      {
+       "id": "PCIV-031",
+       "texto": "Estabilização da tutela provisória."
+      }
+     ]
+    },
+    {
+     "ordem": 15,
+     "rotulo": "9",
+     "frases": [
+      {
+       "id": "PCIV-032",
+       "texto": "Do procedimento."
+      },
+      {
+       "id": "PCIV-033",
+       "texto": "Teoriaria geral do procedimento."
+      },
+      {
+       "id": "PCIV-034",
+       "texto": "Procedimentos especiais e procedimentos de jurisdição voluntária."
+      },
+      {
+       "id": "PCIV-035",
+       "texto": "Procedimento comum: petição inicial, indeferimento da petição inicial, improcedência liminar do pedido, audiência de conciliação ou mediação, respostas do réu, revelia, providências preliminares e saneamento, julgamento conforme o estado do processo, audiência de instrução e julgamento, provas, sentença e coisa julgada."
+      }
+     ]
+    },
+    {
+     "ordem": 16,
+     "rotulo": "10",
+     "frases": [
+      {
+       "id": "PCIV-036",
+       "texto": "Do cumprimento de sentença."
+      }
+     ]
+    },
+    {
+     "ordem": 17,
+     "rotulo": "11",
+     "frases": [
+      {
+       "id": "PCIV-037",
+       "texto": "Provas."
+      },
+      {
+       "id": "PCIV-038",
+       "texto": "Objeto, fonte e meios."
+      },
+      {
+       "id": "PCIV-039",
+       "texto": "Admissibilidade."
+      },
+      {
+       "id": "PCIV-040",
+       "texto": "Provas típicas e atípicas."
+      },
+      {
+       "id": "PCIV-041",
+       "texto": "Provas ilícitas."
+      },
+      {
+       "id": "PCIV-042",
+       "texto": "Ônus da prova."
+      },
+      {
+       "id": "PCIV-043",
+       "texto": "Provas em espécie e sua produção."
+      }
+     ]
+    },
+    {
+     "ordem": 18,
+     "rotulo": "12",
+     "frases": [
+      {
+       "id": "PCIV-044",
+       "texto": "Normas processuais civis e medidas tutelares."
+      }
+     ]
+    },
+    {
+     "ordem": 19,
+     "rotulo": "12.1",
+     "frases": [
+      {
+       "id": "PCIV-045",
+       "texto": "No Estatuto da Criança e Adolescente."
+      }
+     ]
+    },
+    {
+     "ordem": 20,
+     "rotulo": "12.2",
+     "frases": [
+      {
+       "id": "PCIV-046",
+       "texto": "No Estatuto do da pessoa idosa."
+      }
+     ]
+    },
+    {
+     "ordem": 21,
+     "rotulo": "12.3",
+     "frases": [
+      {
+       "id": "PCIV-047",
+       "texto": "No Estatuto das Cidades."
+      }
+     ]
+    },
+    {
+     "ordem": 22,
+     "rotulo": "12.4",
+     "frases": [
+      {
+       "id": "PCIV-048",
+       "texto": "Na Lei Brasileira de Inclusão."
+      }
+     ]
+    },
+    {
+     "ordem": 23,
+     "rotulo": "12.5",
+     "frases": [
+      {
+       "id": "PCIV-049",
+       "texto": "No Código de Defesa aos Consumidores."
+      }
+     ]
+    },
+    {
+     "ordem": 24,
+     "rotulo": "12.6",
+     "frases": [
+      {
+       "id": "PCIV-050",
+       "texto": "Na Lei de violência doméstica."
+      }
+     ]
+    },
+    {
+     "ordem": 25,
+     "rotulo": "13",
+     "frases": [
+      {
+       "id": "PCIV-051",
+       "texto": "Tutelas declaratórias, condenatórias, mandamentais."
+      },
+      {
+       "id": "PCIV-052",
+       "texto": "Cominatórias e específicas."
+      }
+     ]
+    },
+    {
+     "ordem": 26,
+     "rotulo": "14",
+     "frases": [
+      {
+       "id": "PCIV-053",
+       "texto": "Processo de execução: espécies, procedimentos, execução provisória e definitiva."
+      },
+      {
+       "id": "PCIV-054",
+       "texto": "Execução para entrega de coisa, execução de obrigações de fazer ou de não fazer, fazer, execução por quantia certa, execução contra a fazenda pública, execução de alimentos."
+      },
+      {
+       "id": "PCIV-055",
+       "texto": "Defesas do devedor e de terceiros na execução."
+      },
+      {
+       "id": "PCIV-056",
+       "texto": "Ações prejudiciais à execução."
+      },
+      {
+       "id": "PCIV-057",
+       "texto": "Embargos à execução."
+      },
+      {
+       "id": "PCIV-058",
+       "texto": "Suspensão e extinção do processo de execução."
+      }
+     ]
+    },
+    {
+     "ordem": 27,
+     "rotulo": "15",
+     "frases": [
+      {
+       "id": "PCIV-059",
+       "texto": "Processo nos tribunais e meios de impugnação das decisões judiciais: ordem dos processos nos tribunais e processos de competência originária dos tribunais: incidente de assunção de competência, incidente de arguição de inconstitucionalidade, conflito de competência, homologação de decisão estrangeira e concessão do exequatur à carta rogatória, ação rescisória, incidente de resolução de demandas repetitivas e reclamação."
+      }
+     ]
+    },
+    {
+     "ordem": 28,
+     "rotulo": "16",
+     "frases": [
+      {
+       "id": "PCIV-060",
+       "texto": "Recursos e meios de impugnação."
+      },
+      {
+       "id": "PCIV-061",
+       "texto": "Admissibilidade e efeitos."
+      },
+      {
+       "id": "PCIV-062",
+       "texto": "Princípios."
+      },
+      {
+       "id": "PCIV-063",
+       "texto": "Apelação, agravos, embargos de declaração, embargos de divergência, duplo grau obrigatório, ação rescisória, mandado de segurança contra ato judicial, ação declaratória de inexistência de ato processual e querela nullitatis."
+      },
+      {
+       "id": "PCIV-064",
+       "texto": "Recursos nos Tribunais Superiores."
+      },
+      {
+       "id": "PCIV-065",
+       "texto": "Incidente de resolução de recursos repetitivos."
+      },
+      {
+       "id": "PCIV-066",
+       "texto": "Repercussão Geral."
+      },
+      {
+       "id": "PCIV-067",
+       "texto": "Súmula."
+      },
+      {
+       "id": "PCIV-068",
+       "texto": "Súmula Vinculante."
+      },
+      {
+       "id": "PCIV-069",
+       "texto": "Lei Federal nº 11.417/06 Precedentes: teoria geral, distinguishing e overhulling."
+      }
+     ]
+    },
+    {
+     "ordem": 29,
+     "rotulo": "17",
+     "frases": [
+      {
+       "id": "PCIV-070",
+       "texto": "Prerrogativas processuais da Defensoria Pública."
+      }
+     ]
+    },
+    {
+     "ordem": 30,
+     "rotulo": "18",
+     "frases": [
+      {
+       "id": "PCIV-071",
+       "texto": "A Fazenda Pública como parte no processo: pólos ativo e passivo."
+      },
+      {
+       "id": "PCIV-072",
+       "texto": "Prerrogativas."
+      },
+      {
+       "id": "PCIV-073",
+       "texto": "Tutela provisória e tutela específica."
+      },
+      {
+       "id": "PCIV-074",
+       "texto": "Ação de conhecimento e execução."
+      },
+      {
+       "id": "PCIV-075",
+       "texto": "A Fazenda nos procedimentos especiais."
+      },
+      {
+       "id": "PCIV-076",
+       "texto": "Juizados Especiais da Fazenda Pública Estadual."
+      }
+     ]
+    },
+    {
+     "ordem": 31,
+     "rotulo": "19",
+     "frases": [
+      {
+       "id": "PCIV-077",
+       "texto": "Ação de usucapião."
+      },
+      {
+       "id": "PCIV-078",
+       "texto": "Usucapião como matéria de defesa."
+      }
+     ]
+    },
+    {
+     "ordem": 32,
+     "rotulo": "20",
+     "frases": [
+      {
+       "id": "PCIV-079",
+       "texto": "Processo coletivo."
+      },
+      {
+       "id": "PCIV-080",
+       "texto": "Microssistema de tutela coletiva."
+      },
+      {
+       "id": "PCIV-081",
+       "texto": "Ação civil pública e demais instrumentos de proteção transindividual."
+      }
+     ]
+    },
+    {
+     "ordem": 33,
+     "rotulo": "21",
+     "frases": [
+      {
+       "id": "PCIV-082",
+       "texto": "Ação direta de inconstitucionalidade e ação declaratória de constitucionalidade."
+      },
+      {
+       "id": "PCIV-083",
+       "texto": "Ação de descumprimento de preceito constitucional."
+      }
+     ]
+    },
+    {
+     "ordem": 34,
+     "rotulo": "22",
+     "frases": [
+      {
+       "id": "PCIV-084",
+       "texto": "Habeas Corpus, Habeas Data e Mandado de Injunção."
+      }
+     ]
+    },
+    {
+     "ordem": 35,
+     "rotulo": "23",
+     "frases": [
+      {
+       "id": "PCIV-085",
+       "texto": "Reclamação."
+      }
+     ]
+    },
+    {
+     "ordem": 36,
+     "rotulo": "24",
+     "frases": [
+      {
+       "id": "PCIV-086",
+       "texto": "Ação popular."
+      }
+     ]
+    },
+    {
+     "ordem": 37,
+     "rotulo": "25",
+     "frases": [
+      {
+       "id": "PCIV-087",
+       "texto": "Mandado de segurança individual e coletivo."
+      }
+     ]
+    },
+    {
+     "ordem": 38,
+     "rotulo": "26",
+     "frases": [
+      {
+       "id": "PCIV-088",
+       "texto": "Ações da Lei de Locação dos Imóveis Urbanos: despejo, consignatória de aluguel e acessórios, renovatória e revisional."
+      },
+      {
+       "id": "PCIV-089",
+       "texto": "Postulação e defesa."
+      }
+     ]
+    },
+    {
+     "ordem": 39,
+     "rotulo": "27",
+     "frases": [
+      {
+       "id": "PCIV-090",
+       "texto": "Ações possessórias e petitórias."
+      }
+     ]
+    },
+    {
+     "ordem": 40,
+     "rotulo": "28",
+     "frases": [
+      {
+       "id": "PCIV-091",
+       "texto": "Ações de alimentos."
+      },
+      {
+       "id": "PCIV-092",
+       "texto": "Execução de alimentos."
+      },
+      {
+       "id": "PCIV-093",
+       "texto": "Lei de Alimentos e disposições do Código de Processo Civil."
+      }
+     ]
+    },
+    {
+     "ordem": 41,
+     "rotulo": "29",
+     "frases": [
+      {
+       "id": "PCIV-094",
+       "texto": "Ações declaratória e negatória de vínculo parental (em vida e póstuma)."
+      }
+     ]
+    },
+    {
+     "ordem": 42,
+     "rotulo": "30",
+     "frases": [
+      {
+       "id": "PCIV-095",
+       "texto": "Separação, divórcio direto e mediante conversão."
+      },
+      {
+       "id": "PCIV-096",
+       "texto": "Declaratória de união estável (em vida e póstuma)."
+      },
+      {
+       "id": "PCIV-097",
+       "texto": "Separação e divórcio extrajudiciais."
+      }
+     ]
+    },
+    {
+     "ordem": 43,
+     "rotulo": "31",
+     "frases": [
+      {
+       "id": "PCIV-098",
+       "texto": "Inventário judicial e extrajudicial."
+      },
+      {
+       "id": "PCIV-099",
+       "texto": "Arrolamento."
+      },
+      {
+       "id": "PCIV-100",
+       "texto": "Alvará."
+      }
+     ]
+    },
+    {
+     "ordem": 44,
+     "rotulo": "32",
+     "frases": [
+      {
+       "id": "PCIV-101",
+       "texto": "Juizados Especiais Cíveis."
+      }
+     ]
+    },
+    {
+     "ordem": 45,
+     "rotulo": "33",
+     "frases": [
+      {
+       "id": "PCIV-102",
+       "texto": "Assistência Judiciária: aspectos processuais."
+      }
+     ]
+    },
+    {
+     "ordem": 46,
+     "rotulo": "34",
+     "frases": [
+      {
+       "id": "PCIV-103",
+       "texto": "Processo eletrônico."
+      },
+      {
+       "id": "PCIV-104",
+       "texto": "Lei nº 11.419/2006."
+      }
+     ]
+    },
+    {
+     "ordem": 47,
+     "rotulo": "35",
+     "frases": [
+      {
+       "id": "PCIV-105",
+       "texto": "Jurisprudência do STJ e STF sobre a matéria."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "PENAL",
+   "disciplina_banco": "Direito Penal",
+   "titulo_no_edital": "DIREITO PENAL",
+   "avisos": [],
+   "itens": [
+    {
+     "ordem": 1,
+     "rotulo": "1",
+     "frases": [
+      {
+       "id": "PENAL-001",
+       "texto": "Direito Penal: conceito, objeto e conteúdo."
+      },
+      {
+       "id": "PENAL-002",
+       "texto": "Direito Penal e poder punitivo."
+      },
+      {
+       "id": "PENAL-003",
+       "texto": "Metodologia jurídico-penal."
+      },
+      {
+       "id": "PENAL-004",
+       "texto": "Características e fontes do direito penal."
+      },
+      {
+       "id": "PENAL-005",
+       "texto": "Interpretação e aplicação do Direito Penal."
+      },
+      {
+       "id": "PENAL-006",
+       "texto": "Fundamentos do Direito Penal moderno."
+      }
+     ]
+    },
+    {
+     "ordem": 2,
+     "rotulo": "2",
+     "frases": [
+      {
+       "id": "PENAL-007",
+       "texto": "Teoria da lei penal: conceito, fontes, objetivos."
+      },
+      {
+       "id": "PENAL-008",
+       "texto": "Princípios de Direito Penal."
+      },
+      {
+       "id": "PENAL-009",
+       "texto": "Lei penal no espaço."
+      },
+      {
+       "id": "PENAL-010",
+       "texto": "Lei penal no tempo."
+      },
+      {
+       "id": "PENAL-011",
+       "texto": "Lei penal em relação às pessoas."
+      },
+      {
+       "id": "PENAL-012",
+       "texto": "Garantismo penal."
+      }
+     ]
+    },
+    {
+     "ordem": 3,
+     "rotulo": "3",
+     "frases": [
+      {
+       "id": "PENAL-013",
+       "texto": "Evolução histórica do Direito Penal."
+      },
+      {
+       "id": "PENAL-014",
+       "texto": "His tória do processo de criminalização no Brasil."
+      },
+      {
+       "id": "PENAL-015",
+       "texto": "Direito Penal e escravidão."
+      },
+      {
+       "id": "PENAL-016",
+       "texto": "Direito Penal e ditadura."
+      },
+      {
+       "id": "PENAL-017",
+       "texto": "Direito penal e Estado Democrático de Direito."
+      },
+      {
+       "id": "PENAL-018",
+       "texto": "Direito Penal e Estado de Exceção."
+      },
+      {
+       "id": "PENAL-019",
+       "texto": "Colonialismo e Direito Penal."
+      },
+      {
+       "id": "PENAL-020",
+       "texto": "Prisão e polícia em perspectiva histórica."
+      }
+     ]
+    },
+    {
+     "ordem": 4,
+     "rotulo": "4",
+     "frases": [
+      {
+       "id": "PENAL-021",
+       "texto": "Evolução epistemológica do Direito Penal."
+      },
+      {
+       "id": "PENAL-022",
+       "texto": "As escolas penais."
+      },
+      {
+       "id": "PENAL-023",
+       "texto": "Modernas tendências do pensamento penal."
+      },
+      {
+       "id": "PENAL-024",
+       "texto": "O pensamento penal brasileiro e latino-americano."
+      },
+      {
+       "id": "PENAL-025",
+       "texto": "Dogmática penal: características, desenvolvimento e crítica."
+      }
+     ]
+    },
+    {
+     "ordem": 5,
+     "rotulo": "5",
+     "frases": [
+      {
+       "id": "PENAL-026",
+       "texto": "Constituição e Direito Penal."
+      },
+      {
+       "id": "PENAL-027",
+       "texto": "Direito Penal e Direitos Humanos."
+      },
+      {
+       "id": "PENAL-028",
+       "texto": "Direitos humanos e processo de criminalização."
+      },
+      {
+       "id": "PENAL-029",
+       "texto": "Aplicação e interpretação da lei penal a luz dos direitos humanos."
+      },
+      {
+       "id": "PENAL-030",
+       "texto": "Tratados Internacionais de Direitos Humanos e Direito Penal."
+      }
+     ]
+    },
+    {
+     "ordem": 6,
+     "rotulo": "6",
+     "frases": [
+      {
+       "id": "PENAL-031",
+       "texto": "Teoria do delito: função e estrutura."
+      },
+      {
+       "id": "PENAL-032",
+       "texto": "A teoria do delito no Brasil."
+      },
+      {
+       "id": "PENAL-033",
+       "texto": "Conceitos de crime."
+      },
+      {
+       "id": "PENAL-034",
+       "texto": "Classificação dos crimes."
+      },
+      {
+       "id": "PENAL-035",
+       "texto": "A ação."
+      },
+      {
+       "id": "PENAL-036",
+       "texto": "Os modelos de conduta."
+      },
+      {
+       "id": "PENAL-037",
+       "texto": "A ausência de ação."
+      },
+      {
+       "id": "PENAL-038",
+       "texto": "A omissão."
+      }
+     ]
+    },
+    {
+     "ordem": 7,
+     "rotulo": "7",
+     "frases": [
+      {
+       "id": "PENAL-039",
+       "texto": "O tipo e a tipicidade."
+      },
+      {
+       "id": "PENAL-040",
+       "texto": "A estrutura do tipo."
+      },
+      {
+       "id": "PENAL-041",
+       "texto": "Resultado."
+      },
+      {
+       "id": "PENAL-042",
+       "texto": "O processo de imputação."
+      },
+      {
+       "id": "PENAL-043",
+       "texto": "A imputação objetiva."
+      },
+      {
+       "id": "PENAL-044",
+       "texto": "Causalidade."
+      },
+      {
+       "id": "PENAL-045",
+       "texto": "Imputação normativa."
+      },
+      {
+       "id": "PENAL-046",
+       "texto": "A imputação subjetiva."
+      },
+      {
+       "id": "PENAL-047",
+       "texto": "Dolo."
+      },
+      {
+       "id": "PENAL-048",
+       "texto": "Elementos subjetivos especiais."
+      },
+      {
+       "id": "PENAL-049",
+       "texto": "Culpa."
+      },
+      {
+       "id": "PENAL-050",
+       "texto": "Condições objetivas de punibilidade."
+      },
+      {
+       "id": "PENAL-051",
+       "texto": "Omissão pena."
+      },
+      {
+       "id": "PENAL-052",
+       "texto": "Tipo omissivo."
+      },
+      {
+       "id": "PENAL-053",
+       "texto": "Elementos do tipo penal."
+      },
+      {
+       "id": "PENAL-054",
+       "texto": "Bem jurídico-penal."
+      }
+     ]
+    },
+    {
+     "ordem": 8,
+     "rotulo": "8",
+     "frases": [
+      {
+       "id": "PENAL-055",
+       "texto": "Antijuridicidade."
+      },
+      {
+       "id": "PENAL-056",
+       "texto": "Causas legais e supralegais de justificação."
+      },
+      {
+       "id": "PENAL-057",
+       "texto": "O injusto penal."
+      }
+     ]
+    },
+    {
+     "ordem": 9,
+     "rotulo": "9",
+     "frases": [
+      {
+       "id": "PENAL-058",
+       "texto": "Culpabilidade."
+      },
+      {
+       "id": "PENAL-059",
+       "texto": "Elementos e estrutura da culpabilidade."
+      },
+      {
+       "id": "PENAL-060",
+       "texto": "Causas de exculpação."
+      },
+      {
+       "id": "PENAL-061",
+       "texto": "Culpabilidade e responsabilidade."
+      },
+      {
+       "id": "PENAL-062",
+       "texto": "Princípio da culpabilidade."
+      },
+      {
+       "id": "PENAL-063",
+       "texto": "Culpabilidade e liberdade."
+      },
+      {
+       "id": "PENAL-064",
+       "texto": "Culpabilidade e periculosidade."
+      },
+      {
+       "id": "PENAL-065",
+       "texto": "Culpabilidade e vulnerabilidade."
+      },
+      {
+       "id": "PENAL-066",
+       "texto": "Direito Penal do fato e Direito Penal do autor."
+      }
+     ]
+    },
+    {
+     "ordem": 10,
+     "rotulo": "10",
+     "frases": [
+      {
+       "id": "PENAL-067",
+       "texto": "Iter criminis."
+      },
+      {
+       "id": "PENAL-068",
+       "texto": "Desistência voluntária e arrependimento eficaz."
+      },
+      {
+       "id": "PENAL-069",
+       "texto": "Arrependimento posterior."
+      },
+      {
+       "id": "PENAL-070",
+       "texto": "Crime impossível."
+      },
+      {
+       "id": "PENAL-071",
+       "texto": "Concurso de agentes."
+      },
+      {
+       "id": "PENAL-072",
+       "texto": "Erro no Direito Penal."
+      },
+      {
+       "id": "PENAL-073",
+       "texto": "Punibilidade."
+      },
+      {
+       "id": "PENAL-074",
+       "texto": "Concurso de crimes."
+      }
+     ]
+    },
+    {
+     "ordem": 11,
+     "rotulo": "11",
+     "frases": [
+      {
+       "id": "PENAL-075",
+       "texto": "Penologia."
+      },
+      {
+       "id": "PENAL-076",
+       "texto": "Fundamentos do poder de punir."
+      },
+      {
+       "id": "PENAL-077",
+       "texto": "Teorias da pena."
+      },
+      {
+       "id": "PENAL-078",
+       "texto": "Pena e Constituição."
+      },
+      {
+       "id": "PENAL-079",
+       "texto": "Pena e Direitos Humanos."
+      },
+      {
+       "id": "PENAL-080",
+       "texto": "Pena em perspectiva histórica."
+      },
+      {
+       "id": "PENAL-081",
+       "texto": "A economia política da pena."
+      }
+     ]
+    },
+    {
+     "ordem": 12,
+     "rotulo": "12",
+     "frases": [
+      {
+       "id": "PENAL-082",
+       "texto": "Dogmática da aplicação da pena."
+      },
+      {
+       "id": "PENAL-083",
+       "texto": "Espécies de pena."
+      },
+      {
+       "id": "PENAL-084",
+       "texto": "Aplicação da pena."
+      },
+      {
+       "id": "PENAL-085",
+       "texto": "Circunstâncias Judiciais."
+      },
+      {
+       "id": "PENAL-086",
+       "texto": "Agravantes e Atenuantes."
+      },
+      {
+       "id": "PENAL-087",
+       "texto": "Causas de Aumento e de Diminuição."
+      },
+      {
+       "id": "PENAL-088",
+       "texto": "Cálculo da Pena."
+      },
+      {
+       "id": "PENAL-089",
+       "texto": "Suspensão condicional da pena."
+      }
+     ]
+    },
+    {
+     "ordem": 13,
+     "rotulo": "13",
+     "frases": [
+      {
+       "id": "PENAL-090",
+       "texto": "Direito Penal e saúde mental."
+      },
+      {
+       "id": "PENAL-091",
+       "texto": "Medidas de segurança: evolução histórica, conceito, espécies, execução."
+      },
+      {
+       "id": "PENAL-092",
+       "texto": "Lei nº 10.216/01 Reforma psiquiátrica."
+      },
+      {
+       "id": "PENAL-093",
+       "texto": "A antipsiquiatria."
+      },
+      {
+       "id": "PENAL-094",
+       "texto": "Lei nº 13.146/15."
+      }
+     ]
+    },
+    {
+     "ordem": 14,
+     "rotulo": "14",
+     "frases": [
+      {
+       "id": "PENAL-095",
+       "texto": "Efeitos da condenação."
+      },
+      {
+       "id": "PENAL-096",
+       "texto": "Reabilitação."
+      },
+      {
+       "id": "PENAL-097",
+       "texto": "Extinção da punibilidade."
+      }
+     ]
+    },
+    {
+     "ordem": 15,
+     "rotulo": "15",
+     "frases": [
+      {
+       "id": "PENAL-098",
+       "texto": "Crimes contra a pessoa."
+      },
+      {
+       "id": "PENAL-099",
+       "texto": "Crimes contra o patrimônio."
+      },
+      {
+       "id": "PENAL-100",
+       "texto": "Crimes contra a propriedade imaterial."
+      },
+      {
+       "id": "PENAL-101",
+       "texto": "Crimes contra a organização do trabalho."
+      },
+      {
+       "id": "PENAL-102",
+       "texto": "Crimes contra o sentimento religioso e contra o respeito aos mortos."
+      },
+      {
+       "id": "PENAL-103",
+       "texto": "Crimes contra a dignidade sexual."
+      },
+      {
+       "id": "PENAL-104",
+       "texto": "Crimes contra a família."
+      },
+      {
+       "id": "PENAL-105",
+       "texto": "Crimes contra a incolumidade pública."
+      },
+      {
+       "id": "PENAL-106",
+       "texto": "Crimes contra a paz pública."
+      },
+      {
+       "id": "PENAL-107",
+       "texto": "Crimes contra a fé pública."
+      },
+      {
+       "id": "PENAL-108",
+       "texto": "Crimes contra a administração pública."
+      },
+      {
+       "id": "PENAL-109",
+       "texto": "Crimes contra o Estado Democrático de Direito."
+      }
+     ]
+    },
+    {
+     "ordem": 16,
+     "rotulo": "16",
+     "frases": [
+      {
+       "id": "PENAL-110",
+       "texto": "Legislação penal especial: crime organizado (Lei Federal nº 12.850/2013), crimes de trânsito (Lei Federal nº 9.503/1997), crimes ambientais (Lei Federal nº 9.605/1998), estatuto do desarmamento (Lei Federal nº 10.826/2003 e Decreto nº 9.847/19 e suas alterações ), crimes hediondos (Lei Federal n 18.072/1990), crimes falenciais (Lei Federal nº 11.101/2005), Lei de drogas (Lei Federal nº 11.343/2006), crimes contra o consumidor (Lei Federal nº 8.078/1990), crimes contra a economia popular (Lei Federal nº 1.521/1951), crimes contra a ordem tributária (Leis Federais nº 8.137/1990, 9249/1995, 9.430/1996 e 10.684/2003), lavagem de dinheiro (Lei Federal nº 9.613/1998), crimes resultantes de preconceito de raça ou de cor (Lei Federal nº 7.716/1989), estatuto do índio (Lei nº 6.001/73), crimes de abuso de autoridade (Lei Federal nº 13.869/2019), crimes de licitação (Lei Federal nº 14.133/2021), estatuto da Pessoa Idosa (Lei Federal nº 10.741/2003), crimes contra o parcelamento do solo urbano (Leis Federais nº 6.766/1979 e 10.932/2004), violência doméstica (Lei Federal nº 11.340/2006), crimes previstos no Estatuto da Criança e do Adolescente (Lei Federal nº 8069/1990), Lei Henry Borel (Lei Federal nº 14.344/2022), Lei das contravenções penais (Decreto-Lei nº 3688/1941)."
+      }
+     ]
+    },
+    {
+     "ordem": 17,
+     "rotulo": "16",
+     "frases": [
+      {
+       "id": "PENAL-111",
+       "texto": "Crimes de Tortura."
+      },
+      {
+       "id": "PENAL-112",
+       "texto": "(Lei Federal nº 9.455/1997)."
+      },
+      {
+       "id": "PENAL-113",
+       "texto": "Protocolo de Istambul."
+      },
+      {
+       "id": "PENAL-114",
+       "texto": "Resolução 414/2021 do CNJ."
+      },
+      {
+       "id": "PENAL-115",
+       "texto": "Convenção Contra a Tortura e Outros Tratamentos ou Penas Cruéis, Desumanas ou Degradantes."
+      },
+      {
+       "id": "PENAL-116",
+       "texto": "Convenção Interamericana para Prevenir e Punir a Tortura."
+      },
+      {
+       "id": "PENAL-117",
+       "texto": "Lei Federal nº 12.847/2013."
+      }
+     ]
+    },
+    {
+     "ordem": 18,
+     "rotulo": "17",
+     "frases": [
+      {
+       "id": "PENAL-118",
+       "texto": "Jurisprudência do STJ e do STF sobre a matéria."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "PPEN",
+   "disciplina_banco": "Direito Processual Penal",
+   "titulo_no_edital": "DIREITO PROCESSUAL PENAL",
+   "avisos": [],
+   "itens": [
+    {
+     "ordem": 1,
+     "rotulo": "1",
+     "frases": [
+      {
+       "id": "PPEN-001",
+       "texto": "Processo penal e Estado Democrático."
+      },
+      {
+       "id": "PPEN-002",
+       "texto": "Princípios processuais penais."
+      },
+      {
+       "id": "PPEN-003",
+       "texto": "Direito processual constitucional."
+      },
+      {
+       "id": "PPEN-004",
+       "texto": "Direitos e garantias do processo penal na Constituição Federal e nos tratados e convenções internacionais ratificadas pelo Brasil."
+      }
+     ]
+    },
+    {
+     "ordem": 2,
+     "rotulo": "2",
+     "frases": [
+      {
+       "id": "PPEN-005",
+       "texto": "Mídia e processo penal."
+      }
+     ]
+    },
+    {
+     "ordem": 3,
+     "rotulo": "3",
+     "frases": [
+      {
+       "id": "PPEN-006",
+       "texto": "Processo penal sob as perspectivas de gênero, raça e classe."
+      },
+      {
+       "id": "PPEN-007",
+       "texto": "Processo penal feminista."
+      },
+      {
+       "id": "PPEN-008",
+       "texto": "Processo penal, violência policial e racismo estrutural."
+      }
+     ]
+    },
+    {
+     "ordem": 4,
+     "rotulo": "4",
+     "frases": [
+      {
+       "id": "PPEN-009",
+       "texto": "Processo penal estratégico."
+      },
+      {
+       "id": "PPEN-010",
+       "texto": "Teoria dos jogos e processo penal."
+      }
+     ]
+    },
+    {
+     "ordem": 5,
+     "rotulo": "5",
+     "frases": [
+      {
+       "id": "PPEN-011",
+       "texto": "Processo penal e novas tecnologias."
+      }
+     ]
+    },
+    {
+     "ordem": 6,
+     "rotulo": "6",
+     "frases": [
+      {
+       "id": "PPEN-012",
+       "texto": "Acesso à justiça e processo penal."
+      },
+      {
+       "id": "PPEN-013",
+       "texto": "Prerrogativas e garantias processuais penais dos defensores públicos."
+      },
+      {
+       "id": "PPEN-014",
+       "texto": "Lei Orgânica Nacional da Defensoria Pública e Lei Orgânica da Defensoria Pública do Estado do Rio Grande do Norte."
+      }
+     ]
+    },
+    {
+     "ordem": 7,
+     "rotulo": "7",
+     "frases": [
+      {
+       "id": "PPEN-015",
+       "texto": "Sistemas processuais: processo penal inquisitório e acusatório."
+      }
+     ]
+    },
+    {
+     "ordem": 8,
+     "rotulo": "8",
+     "frases": [
+      {
+       "id": "PPEN-016",
+       "texto": "Fontes e eficácia do direito processual penal."
+      },
+      {
+       "id": "PPEN-017",
+       "texto": "Aplicação da lei processual penal no tempo e no espaço."
+      },
+      {
+       "id": "PPEN-018",
+       "texto": "Interpretação e integração da lei processual penal."
+      }
+     ]
+    },
+    {
+     "ordem": 9,
+     "rotulo": "9",
+     "frases": [
+      {
+       "id": "PPEN-019",
+       "texto": "Investigação preliminar."
+      },
+      {
+       "id": "PPEN-020",
+       "texto": "Inquérito policial, investigação defensiva e outras formas de investigação."
+      },
+      {
+       "id": "PPEN-021",
+       "texto": "Identificação criminal."
+      },
+      {
+       "id": "PPEN-022",
+       "texto": "Identificação de perfil genético."
+      },
+      {
+       "id": "PPEN-023",
+       "texto": "Juiz de garantias."
+      },
+      {
+       "id": "PPEN-024",
+       "texto": "Resolução nº 562/2024 do CNJ."
+      }
+     ]
+    },
+    {
+     "ordem": 10,
+     "rotulo": "10",
+     "frases": [
+      {
+       "id": "PPEN-025",
+       "texto": "Prova no processo penal."
+      },
+      {
+       "id": "PPEN-026",
+       "texto": "Prova e verdade."
+      },
+      {
+       "id": "PPEN-027",
+       "texto": "Standard probatório."
+      },
+      {
+       "id": "PPEN-028",
+       "texto": "Ônus da prova."
+      },
+      {
+       "id": "PPEN-029",
+       "texto": "Procedimento probatório."
+      },
+      {
+       "id": "PPEN-030",
+       "texto": "Admissibilidade, produção e valoração da prova."
+      },
+      {
+       "id": "PPEN-031",
+       "texto": "Cadeia de custódia da prova."
+      },
+      {
+       "id": "PPEN-032",
+       "texto": "Meios de prova."
+      },
+      {
+       "id": "PPEN-033",
+       "texto": "Prova digital."
+      },
+      {
+       "id": "PPEN-034",
+       "texto": "Indícios."
+      },
+      {
+       "id": "PPEN-035",
+       "texto": "Meios de obtenção de prova na persecução criminal."
+      },
+      {
+       "id": "PPEN-036",
+       "texto": "Busca e apreensão."
+      },
+      {
+       "id": "PPEN-037",
+       "texto": "Interceptação telefônica."
+      },
+      {
+       "id": "PPEN-038",
+       "texto": "Interceptação ambiental."
+      },
+      {
+       "id": "PPEN-039",
+       "texto": "Quebra de sigilo das comunicações e de dados."
+      },
+      {
+       "id": "PPEN-040",
+       "texto": "Colaboração premiada."
+      }
+     ]
+    },
+    {
+     "ordem": 11,
+     "rotulo": "11",
+     "frases": [
+      {
+       "id": "PPEN-041",
+       "texto": "Prisão e liberdade."
+      },
+      {
+       "id": "PPEN-042",
+       "texto": "Prisão em flagrante."
+      },
+      {
+       "id": "PPEN-043",
+       "texto": "Prisão preventiva."
+      },
+      {
+       "id": "PPEN-044",
+       "texto": "Prisão temporária."
+      },
+      {
+       "id": "PPEN-045",
+       "texto": "Prisão domiciliar."
+      },
+      {
+       "id": "PPEN-046",
+       "texto": "Substituição da privação de liberdade de gestantes, mães, pais e responsáveis por crianças e pessoas com deficiência."
+      },
+      {
+       "id": "PPEN-047",
+       "texto": "Relaxamento e liberdade provisória."
+      },
+      {
+       "id": "PPEN-048",
+       "texto": "Medidas cautelares diversas da prisão."
+      },
+      {
+       "id": "PPEN-049",
+       "texto": "Audiências de custódia."
+      },
+      {
+       "id": "PPEN-050",
+       "texto": "Resolução nº 213/2015 do CNJ."
+      },
+      {
+       "id": "PPEN-051",
+       "texto": "Medidas assecuratórias."
+      }
+     ]
+    },
+    {
+     "ordem": 12,
+     "rotulo": "12",
+     "frases": [
+      {
+       "id": "PPEN-052",
+       "texto": "Ação penal de iniciativa pública e privada."
+      },
+      {
+       "id": "PPEN-053",
+       "texto": "Denúncia e Queixa-crime."
+      },
+      {
+       "id": "PPEN-054",
+       "texto": "Condições da ação."
+      },
+      {
+       "id": "PPEN-055",
+       "texto": "Pressupostos processuais."
+      }
+     ]
+    },
+    {
+     "ordem": 13,
+     "rotulo": "13",
+     "frases": [
+      {
+       "id": "PPEN-056",
+       "texto": "Jurisdição e competência."
+      },
+      {
+       "id": "PPEN-057",
+       "texto": "Relações entre jurisdição civil e jurisdição penal."
+      },
+      {
+       "id": "PPEN-058",
+       "texto": "Ação civil ex delicto."
+      }
+     ]
+    },
+    {
+     "ordem": 14,
+     "rotulo": "14",
+     "frases": [
+      {
+       "id": "PPEN-059",
+       "texto": "Sujeitos processuais penais e seus papeis."
+      },
+      {
+       "id": "PPEN-060",
+       "texto": "Juiz, Ministério Público, Defensoria Pública e acusado no processo penal."
+      },
+      {
+       "id": "PPEN-061",
+       "texto": "Assistentes e auxiliares da justiça no processo penal."
+      },
+      {
+       "id": "PPEN-062",
+       "texto": "O papel da vítima no processo penal."
+      },
+      {
+       "id": "PPEN-063",
+       "texto": "Acordo de não persecução penal."
+      },
+      {
+       "id": "PPEN-064",
+       "texto": "Defensoria Pública como custos vulnerabilis no processo penal."
+      }
+     ]
+    },
+    {
+     "ordem": 15,
+     "rotulo": "15",
+     "frases": [
+      {
+       "id": "PPEN-065",
+       "texto": "Atuação interdisciplinar no processo penal."
+      }
+     ]
+    },
+    {
+     "ordem": 16,
+     "rotulo": "16",
+     "frases": [
+      {
+       "id": "PPEN-066",
+       "texto": "A defesa no processo penal."
+      },
+      {
+       "id": "PPEN-067",
+       "texto": "Autodefesa e defesa técnica."
+      }
+     ]
+    },
+    {
+     "ordem": 17,
+     "rotulo": "17",
+     "frases": [
+      {
+       "id": "PPEN-068",
+       "texto": "Questões e processos incidentes."
+      }
+     ]
+    },
+    {
+     "ordem": 18,
+     "rotulo": "18",
+     "frases": [
+      {
+       "id": "PPEN-069",
+       "texto": "Citação, notificação e intimação."
+      },
+      {
+       "id": "PPEN-070",
+       "texto": "Comunicação de atos processuais por meio eletrônico."
+      },
+      {
+       "id": "PPEN-071",
+       "texto": "Revelia."
+      }
+     ]
+    },
+    {
+     "ordem": 19,
+     "rotulo": "19",
+     "frases": [
+      {
+       "id": "PPEN-072",
+       "texto": "Suspensão condicional do processo."
+      }
+     ]
+    },
+    {
+     "ordem": 20,
+     "rotulo": "20",
+     "frases": [
+      {
+       "id": "PPEN-073",
+       "texto": "Fundamentação das decisões."
+      },
+      {
+       "id": "PPEN-074",
+       "texto": "Preclusão."
+      },
+      {
+       "id": "PPEN-075",
+       "texto": "Sentença penal."
+      },
+      {
+       "id": "PPEN-076",
+       "texto": "Coisa julgada."
+      },
+      {
+       "id": "PPEN-077",
+       "texto": "Efeitos da sentença penal."
+      },
+      {
+       "id": "PPEN-078",
+       "texto": "Emendatio libelli e mutatio libelli."
+      }
+     ]
+    },
+    {
+     "ordem": 21,
+     "rotulo": "21",
+     "frases": [
+      {
+       "id": "PPEN-079",
+       "texto": "Processo e procedimento."
+      },
+      {
+       "id": "PPEN-080",
+       "texto": "Procedimento comum e procedimento especial."
+      },
+      {
+       "id": "PPEN-081",
+       "texto": "Rito ordinário."
+      },
+      {
+       "id": "PPEN-082",
+       "texto": "Rito sumário."
+      },
+      {
+       "id": "PPEN-083",
+       "texto": "Rito sumaríssimo (Juizados Especiais Criminais)."
+      },
+      {
+       "id": "PPEN-084",
+       "texto": "Procedimento relativo ao Tribunal do Júri."
+      },
+      {
+       "id": "PPEN-085",
+       "texto": "Procedimentos especiais."
+      },
+      {
+       "id": "PPEN-086",
+       "texto": "Audiências por videoconferência e telepresenciais."
+      },
+      {
+       "id": "PPEN-087",
+       "texto": "Resolução nº 357/2020 do CNJ e alterações."
+      },
+      {
+       "id": "PPEN-088",
+       "texto": "Resolução nº 354/2020 do CNJ."
+      }
+     ]
+    },
+    {
+     "ordem": 22,
+     "rotulo": "22",
+     "frases": [
+      {
+       "id": "PPEN-089",
+       "texto": "Nulidades."
+      }
+     ]
+    },
+    {
+     "ordem": 23,
+     "rotulo": "23",
+     "frases": [
+      {
+       "id": "PPEN-090",
+       "texto": "Recursos e outros meios de impugnação das decisões judiciais."
+      },
+      {
+       "id": "PPEN-091",
+       "texto": "Revisão criminal."
+      },
+      {
+       "id": "PPEN-092",
+       "texto": "Habeas corpus."
+      },
+      {
+       "id": "PPEN-093",
+       "texto": "Mandado de segurança em matéria penal."
+      }
+     ]
+    },
+    {
+     "ordem": 24,
+     "rotulo": "24",
+     "frases": [
+      {
+       "id": "PPEN-094",
+       "texto": "Direitos e garantias processuais aplicáveis a pessoas acusadas, rés, condenadas ou privadas de liberdade pertencentes a grupos sociais vulneráveis: pessoas LGBTQIAPN+, pessoas em situação de rua, pessoas com deficiência, pessoas migrantes e pessoas indígenas."
+      }
+     ]
+    },
+    {
+     "ordem": 25,
+     "rotulo": "25",
+     "frases": [
+      {
+       "id": "PPEN-095",
+       "texto": "Aspectos processuais da legislação especial: abuso de autoridade; crimes hediondos; organização criminosa; tortura; crimes de menor potencial ofensivo; proteção a vítimas e a testemunhas; desarmamento; lei de drogas; violência doméstica e familiar contra a mulher; trânsito; meio ambiente; crimes de preconceito; crimes contra as relações de consumo; estatuto da pessoa idosa; estatuto da pessoa com deficiência."
+      }
+     ]
+    },
+    {
+     "ordem": 26,
+     "rotulo": "26",
+     "frases": [
+      {
+       "id": "PPEN-096",
+       "texto": "Resolução 425/2021 do CNJ e Resolução CNJ nº 287/2019."
+      }
+     ]
+    },
+    {
+     "ordem": 27,
+     "rotulo": "27",
+     "frases": [
+      {
+       "id": "PPEN-097",
+       "texto": "Da Política Antimanicomial no Poder Judiciário."
+      },
+      {
+       "id": "PPEN-098",
+       "texto": "Resolução CNJ nº 487/2023."
+      }
+     ]
+    },
+    {
+     "ordem": 28,
+     "rotulo": "28",
+     "frases": [
+      {
+       "id": "PPEN-099",
+       "texto": "Regras Mínimas para o Tratamento do Preso no Brasil – Resolução nº 14/1994 do Conselho Nacional de Política Criminal e Penitenciária (CNPCP)."
+      }
+     ]
+    },
+    {
+     "ordem": 29,
+     "rotulo": "29",
+     "frases": [
+      {
+       "id": "PPEN-100",
+       "texto": "Regimentos internos dos Tribunais Superiores."
+      }
+     ]
+    },
+    {
+     "ordem": 30,
+     "rotulo": "30",
+     "frases": [
+      {
+       "id": "PPEN-101",
+       "texto": "Jurisprudência do STJ e STF sobre a matéria."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "DH",
+   "disciplina_banco": "Direitos Humanos",
+   "titulo_no_edital": "DIREITOS HUMANOS",
+   "avisos": [],
+   "itens": [
+    {
+     "ordem": 1,
+     "rotulo": "1",
+     "frases": [
+      {
+       "id": "DH-001",
+       "texto": "Teoria geral dos direitos humanos."
+      },
+      {
+       "id": "DH-002",
+       "texto": "Conceito, terminologia, estrutura normativa, fundamentação."
+      },
+      {
+       "id": "DH-003",
+       "texto": "Os fundamentos filosóficos dos Direitos Humanos."
+      },
+      {
+       "id": "DH-004",
+       "texto": "Características dos direitos humanos."
+      },
+      {
+       "id": "DH-005",
+       "texto": "Teoria crítica dos Direitos Humanos."
+      },
+      {
+       "id": "DH-006",
+       "texto": "A evolução histórica dos Direitos Humanos."
+      }
+     ]
+    },
+    {
+     "ordem": 2,
+     "rotulo": "2",
+     "frases": [
+      {
+       "id": "DH-007",
+       "texto": "Direitos Humanos e ordenamento jurídico brasileiro."
+      },
+      {
+       "id": "DH-008",
+       "texto": "Incorporação das normas internacionais de proteção de Direitos humanos ao direito brasileiro."
+      },
+      {
+       "id": "DH-009",
+       "texto": "Posição hierárquica dos tratados internacionais de Direitos Humanos no Direito interno e teorias correlatas."
+      },
+      {
+       "id": "DH-010",
+       "texto": "Execução de decisões oriundas de órgãos internacionais de Direitos Humanos no Brasil."
+      },
+      {
+       "id": "DH-011",
+       "texto": "A eficácia das normas internacionais sobre Direitos Humanos na ordem jurídica brasileira."
+      },
+      {
+       "id": "DH-012",
+       "texto": "Controle de convencionalidade."
+      },
+      {
+       "id": "DH-013",
+       "texto": "Diálogo entre cortes."
+      },
+      {
+       "id": "DH-014",
+       "texto": "Mecanismos de proteção aos direitos humanos na Constituição Federal."
+      },
+      {
+       "id": "DH-015",
+       "texto": "Federalização de crimes contra os Direitos Humanos."
+      },
+      {
+       "id": "DH-016",
+       "texto": "Remédios constitucionais."
+      },
+      {
+       "id": "DH-017",
+       "texto": "Programas e Políticas nacionais de Direitos Humanos no Brasil."
+      },
+      {
+       "id": "DH-018",
+       "texto": "Comissão Nacional da Verdade."
+      }
+     ]
+    },
+    {
+     "ordem": 3,
+     "rotulo": "3",
+     "frases": [
+      {
+       "id": "DH-019",
+       "texto": "Sistema universal de direitos humanos."
+      },
+      {
+       "id": "DH-020",
+       "texto": "Organização das Nações Unidas (ONU)."
+      },
+      {
+       "id": "DH-021",
+       "texto": "Declarações, tratados, resoluções, comentários gerais, relatórios e normas de organização e funcionamento dos órgãos de supervisão, fiscalização e controle."
+      },
+      {
+       "id": "DH-022",
+       "texto": "Órgãos convencionais e extraconvencionais."
+      },
+      {
+       "id": "DH-023",
+       "texto": "Declaração Universal dos Direitos Humanos."
+      },
+      {
+       "id": "DH-024",
+       "texto": "Pacto Internacional dos Direitos Civis e Políticos (PIDCP)."
+      },
+      {
+       "id": "DH-025",
+       "texto": "Protocolo Facultativo ao Pacto Internacional dos Direitos Civis e Políticos."
+      },
+      {
+       "id": "DH-026",
+       "texto": "Segundo Protocolo Facultativo ao Pacto Internacional dos Direitos Civis e Políticos visando à Civis."
+      },
+      {
+       "id": "DH-027",
+       "texto": "Abolição da pena de morte."
+      },
+      {
+       "id": "DH-028",
+       "texto": "Pacto Internacional dos Direitos Econômicos, Sociais e Culturais (PIDESC)."
+      },
+      {
+       "id": "DH-029",
+       "texto": "Protocolo Facultativo ao Pacto Internacional de Direitos Econômicos, Sociais e Culturais."
+      },
+      {
+       "id": "DH-030",
+       "texto": "Convenção para a Prevenção e Punição ao crime de genocídio."
+      },
+      {
+       "id": "DH-031",
+       "texto": "Convenção Relativa ao Estatuto dos Refugiados."
+      },
+      {
+       "id": "DH-032",
+       "texto": "Protocolo sobre o Estatuto dos Refugiados."
+      },
+      {
+       "id": "DH-033",
+       "texto": "Convenção sobre a eliminação de todas as formas de discriminação racial."
+      },
+      {
+       "id": "DH-034",
+       "texto": "Convenção sobre a eliminação de todas as formas de discriminação contra a mulher."
+      },
+      {
+       "id": "DH-035",
+       "texto": "Protocolo Facultativo à Convenção sobre a Eliminação de todas as Formas de Discriminação contra a Mulher."
+      },
+      {
+       "id": "DH-036",
+       "texto": "Convenção contra a tortura e outros tratamentos ou penas cruéis, desumanos ou degradantes."
+      },
+      {
+       "id": "DH-037",
+       "texto": "Protocolo Facultativo à Convenção contra a Tortura e outros Tratamentos ou Penas Cruéis, Desumanos ou Degradantes."
+      },
+      {
+       "id": "DH-038",
+       "texto": "Protocolo de Istambul."
+      },
+      {
+       "id": "DH-039",
+       "texto": "Protocolo de Minnesota Sobre a Investigação de Mortes Potencialmente Ilícitas."
+      },
+      {
+       "id": "DH-040",
+       "texto": "Convenção sobre os direitos da criança."
+      },
+      {
+       "id": "DH-041",
+       "texto": "Protocolos Opcionais à Convenção dos Direitos da Criança."
+      },
+      {
+       "id": "DH-042",
+       "texto": "Estatuto de Roma sobre Tribunal Penal Internacional."
+      },
+      {
+       "id": "DH-043",
+       "texto": "Convenção sobre os direitos da pessoa com deficiência."
+      },
+      {
+       "id": "DH-044",
+       "texto": "Protocolo Facultativo à Convenção sobre os Direitos da Pessoa com Deficiência."
+      },
+      {
+       "id": "DH-045",
+       "texto": "Convenção Internacional sobre a Proteção dos Direitos de Todos os Trabalhadores Migrantes e dos Membros das suas Famílias."
+      },
+      {
+       "id": "DH-046",
+       "texto": "Convenção Internacional para a Proteção de Todas as Pessoas Contra o Desaparecimento Forçado."
+      },
+      {
+       "id": "DH-047",
+       "texto": "Declaração das Nações Unidas sobre os direitos dos povos indígenas."
+      }
+     ]
+    },
+    {
+     "ordem": 4,
+     "rotulo": "4",
+     "frases": [
+      {
+       "id": "DH-048",
+       "texto": "Sistema interamericano de direitos humanos."
+      },
+      {
+       "id": "DH-049",
+       "texto": "Organização dos Estados Americanos (OEA): declarações, tratados, resoluções, relatórios, informes, pareceres, normas de organização e funcionamento dos órgãos de supervisão, fiscalização e controle."
+      },
+      {
+       "id": "DH-050",
+       "texto": "Comissão Interamericana de Direitos Humanos: relatórios de casos, medidas cautelares, relatórios anuais e relatórios temáticos."
+      },
+      {
+       "id": "DH-051",
+       "texto": "Corte Interamericana Direitos Humanos."
+      },
+      {
+       "id": "DH-052",
+       "texto": "Jurisprudência consultiva e contenciosa da Corte Interamericana de Direitos Humanos."
+      },
+      {
+       "id": "DH-053",
+       "texto": "Declaração Americana dos Direitos e Deveres do Homem."
+      },
+      {
+       "id": "DH-054",
+       "texto": "Convenção Americana de Direitos Humanos."
+      },
+      {
+       "id": "DH-055",
+       "texto": "Protocolo adicional à Convenção Americana sobre Direitos Humanos em matéria de direitos econômicos, sociais e culturais – \"Protocolo de San Salvador\"."
+      },
+      {
+       "id": "DH-056",
+       "texto": "Convenção Interamericana para prevenir e punir a tortura."
+      },
+      {
+       "id": "DH-057",
+       "texto": "Protocolo Adicional à Convenção Americana sobre direitos humanos relativo à abolição da pena de morte."
+      },
+      {
+       "id": "DH-058",
+       "texto": "Convenção Interamericana para prevenir, punir e erradicar a violência contra mulher."
+      },
+      {
+       "id": "DH-059",
+       "texto": "Convenção Interamericana sobre o desaparecimento forçado de pessoas."
+      },
+      {
+       "id": "DH-060",
+       "texto": "Convenção Interamericana sobre a eliminação de todas as formas de discriminação contra pessoas portadoras de deficiência."
+      },
+      {
+       "id": "DH-061",
+       "texto": "Decreto nº 3.956/2001."
+      }
+     ]
+    },
+    {
+     "ordem": 5,
+     "rotulo": "5",
+     "frases": [
+      {
+       "id": "DH-062",
+       "texto": "Direitos Humanos e acesso à justiça."
+      },
+      {
+       "id": "DH-063",
+       "texto": "100 Regras de Brasília sobre acesso à justiça das pessoas em situação de vulnerabilidade."
+      }
+     ]
+    },
+    {
+     "ordem": 6,
+     "rotulo": "6",
+     "frases": [
+      {
+       "id": "DH-064",
+       "texto": "Definições, fundamentos e princípios do direito antidiscriminatório."
+      }
+     ]
+    },
+    {
+     "ordem": 7,
+     "rotulo": "7",
+     "frases": [
+      {
+       "id": "DH-065",
+       "texto": "A igualdade e suas dimensões."
+      }
+     ]
+    },
+    {
+     "ordem": 8,
+     "rotulo": "7.1",
+     "frases": [
+      {
+       "id": "DH-066",
+       "texto": "Conceito de igualdade e seus princípios de interpretação."
+      }
+     ]
+    },
+    {
+     "ordem": 9,
+     "rotulo": "8",
+     "frases": [
+      {
+       "id": "DH-067",
+       "texto": "Discriminações: modalidades, dimensões e formas de manifestação."
+      }
+     ]
+    },
+    {
+     "ordem": 10,
+     "rotulo": "9",
+     "frases": [
+      {
+       "id": "DH-068",
+       "texto": "Racismos: modalidades, dimensões e formas de manifestação."
+      },
+      {
+       "id": "DH-069",
+       "texto": "Lei nº 12.288/2010 Lei nº 7.716/1989."
+      }
+     ]
+    },
+    {
+     "ordem": 11,
+     "rotulo": "10",
+     "frases": [
+      {
+       "id": "DH-070",
+       "texto": "Tutela das pessoas com deficiência."
+      },
+      {
+       "id": "DH-071",
+       "texto": "Política Nacional de Inclusão da pessoa com deficiência."
+      },
+      {
+       "id": "DH-072",
+       "texto": "Conceito de pessoa com deficiência."
+      },
+      {
+       "id": "DH-073",
+       "texto": "Capacidade civil, curatela e tomada de decisão apoiada sob a ótica da proteção dos direitos e da autonomia das pessoas com deficiência."
+      },
+      {
+       "id": "DH-074",
+       "texto": "Capacitismo."
+      },
+      {
+       "id": "DH-075",
+       "texto": "Institucionalização forçada de pessoas com deficiência."
+      },
+      {
+       "id": "DH-076",
+       "texto": "Reforma psiquiátrica, desinstitucionalização das pessoas com deficiência e residências terapêuticas."
+      },
+      {
+       "id": "DH-077",
+       "texto": "Comunidade terapêutica."
+      },
+      {
+       "id": "DH-078",
+       "texto": "Residência inclusiva."
+      },
+      {
+       "id": "DH-079",
+       "texto": "Lei nº 7.853/89 e Lei nº 13.146/15."
+      }
+     ]
+    },
+    {
+     "ordem": 12,
+     "rotulo": "11",
+     "frases": [
+      {
+       "id": "DH-080",
+       "texto": "Tutela da população LGBTQIAPN+."
+      },
+      {
+       "id": "DH-081",
+       "texto": "Princípios de Yogyakarta."
+      }
+     ]
+    },
+    {
+     "ordem": 13,
+     "rotulo": "12",
+     "frases": [
+      {
+       "id": "DH-082",
+       "texto": "Tutela da população em situação de rua."
+      },
+      {
+       "id": "DH-083",
+       "texto": "Da Política Nacional de Atenção às Pessoas em Situação de Rua e suas interseccionalidades."
+      },
+      {
+       "id": "DH-084",
+       "texto": "Lei nº 14.821/2024 Decreto Federal nº 7.053/2009 Resolução nº 425/2021 do Conselho Nacional de Justiça."
+      }
+     ]
+    },
+    {
+     "ordem": 14,
+     "rotulo": "13",
+     "frases": [
+      {
+       "id": "DH-085",
+       "texto": "Ações Afirmativas."
+      }
+     ]
+    },
+    {
+     "ordem": 15,
+     "rotulo": "14",
+     "frases": [
+      {
+       "id": "DH-086",
+       "texto": "Políticas públicas, interseccionalidades e grupos vulnerabilizados."
+      }
+     ]
+    },
+    {
+     "ordem": 16,
+     "rotulo": "15",
+     "frases": [
+      {
+       "id": "DH-087",
+       "texto": "Defensoria Pública e a tutela dos grupos sociais vulneráveis."
+      }
+     ]
+    },
+    {
+     "ordem": 17,
+     "rotulo": "16",
+     "frases": [
+      {
+       "id": "DH-088",
+       "texto": "Jurisprudência do STJ e STF sobre a matéria."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "ECA",
+   "disciplina_banco": "Direito da Criança e do Adolescente",
+   "titulo_no_edital": "DIREITO DA CRIANCA E DO ADOLESCENTE",
+   "avisos": [],
+   "itens": [
+    {
+     "ordem": 1,
+     "rotulo": "1",
+     "frases": [
+      {
+       "id": "ECA-001",
+       "texto": "Direitos da criança e do adolescente."
+      }
+     ]
+    },
+    {
+     "ordem": 2,
+     "rotulo": "1.1",
+     "frases": [
+      {
+       "id": "ECA-002",
+       "texto": "Antecedentes históricos."
+      }
+     ]
+    },
+    {
+     "ordem": 3,
+     "rotulo": "1.2",
+     "frases": [
+      {
+       "id": "ECA-003",
+       "texto": "Inserção constitucional."
+      }
+     ]
+    },
+    {
+     "ordem": 4,
+     "rotulo": "1.3",
+     "frases": [
+      {
+       "id": "ECA-004",
+       "texto": "Princípio da prevenção especial."
+      }
+     ]
+    },
+    {
+     "ordem": 5,
+     "rotulo": "1.4",
+     "frases": [
+      {
+       "id": "ECA-005",
+       "texto": "Direitos fundamentais da criança e do adolescente."
+      }
+     ]
+    },
+    {
+     "ordem": 6,
+     "rotulo": "2",
+     "frases": [
+      {
+       "id": "ECA-006",
+       "texto": "Política e organização do atendimento."
+      }
+     ]
+    },
+    {
+     "ordem": 7,
+     "rotulo": "2.1",
+     "frases": [
+      {
+       "id": "ECA-007",
+       "texto": "Linhas de ação e da política de atendimento."
+      }
+     ]
+    },
+    {
+     "ordem": 8,
+     "rotulo": "2.2",
+     "frases": [
+      {
+       "id": "ECA-008",
+       "texto": "Linhas de ação e diretrizes."
+      }
+     ]
+    },
+    {
+     "ordem": 9,
+     "rotulo": "2.3",
+     "frases": [
+      {
+       "id": "ECA-009",
+       "texto": "Municipalização e descentralização."
+      }
+     ]
+    },
+    {
+     "ordem": 10,
+     "rotulo": "2.4",
+     "frases": [
+      {
+       "id": "ECA-010",
+       "texto": "Participação da cidadania e conselhos dos direitos."
+      }
+     ]
+    },
+    {
+     "ordem": 11,
+     "rotulo": "2.5",
+     "frases": [
+      {
+       "id": "ECA-011",
+       "texto": "Entidades e programas de atendimento."
+      }
+     ]
+    },
+    {
+     "ordem": 12,
+     "rotulo": "3",
+     "frases": [
+      {
+       "id": "ECA-012",
+       "texto": "Conselho Tutelar."
+      }
+     ]
+    },
+    {
+     "ordem": 13,
+     "rotulo": "3.1",
+     "frases": [
+      {
+       "id": "ECA-013",
+       "texto": "Disposições gerais."
+      }
+     ]
+    },
+    {
+     "ordem": 14,
+     "rotulo": "3.2",
+     "frases": [
+      {
+       "id": "ECA-014",
+       "texto": "Atribuições."
+      }
+     ]
+    },
+    {
+     "ordem": 15,
+     "rotulo": "3.3",
+     "frases": [
+      {
+       "id": "ECA-015",
+       "texto": "Competência."
+      }
+     ]
+    },
+    {
+     "ordem": 16,
+     "rotulo": "3.4",
+     "frases": [
+      {
+       "id": "ECA-016",
+       "texto": "Escolha dos conselheiros e impedimentos."
+      }
+     ]
+    },
+    {
+     "ordem": 17,
+     "rotulo": "4",
+     "frases": [
+      {
+       "id": "ECA-017",
+       "texto": "Medidas de proteção."
+      }
+     ]
+    },
+    {
+     "ordem": 18,
+     "rotulo": "4.1",
+     "frases": [
+      {
+       "id": "ECA-018",
+       "texto": "Disposições gerais."
+      }
+     ]
+    },
+    {
+     "ordem": 19,
+     "rotulo": "4.2",
+     "frases": [
+      {
+       "id": "ECA-019",
+       "texto": "Medidas especificas de proteção."
+      }
+     ]
+    },
+    {
+     "ordem": 20,
+     "rotulo": "4.3",
+     "frases": [
+      {
+       "id": "ECA-020",
+       "texto": "Colocação em família substituta."
+      }
+     ]
+    },
+    {
+     "ordem": 21,
+     "rotulo": "5",
+     "frases": [
+      {
+       "id": "ECA-021",
+       "texto": "Medidas pertinentes aos pais ou responsável."
+      }
+     ]
+    },
+    {
+     "ordem": 22,
+     "rotulo": "6",
+     "frases": [
+      {
+       "id": "ECA-022",
+       "texto": "Direito à convivência familiar."
+      }
+     ]
+    },
+    {
+     "ordem": 23,
+     "rotulo": "6.1",
+     "frases": [
+      {
+       "id": "ECA-023",
+       "texto": "Família natural e família substituta."
+      }
+     ]
+    },
+    {
+     "ordem": 24,
+     "rotulo": "6.2",
+     "frases": [
+      {
+       "id": "ECA-024",
+       "texto": "Guarda."
+      }
+     ]
+    },
+    {
+     "ordem": 25,
+     "rotulo": "6.3",
+     "frases": [
+      {
+       "id": "ECA-025",
+       "texto": "Tutela."
+      }
+     ]
+    },
+    {
+     "ordem": 26,
+     "rotulo": "6.4",
+     "frases": [
+      {
+       "id": "ECA-026",
+       "texto": "Adoção."
+      }
+     ]
+    },
+    {
+     "ordem": 27,
+     "rotulo": "6.5",
+     "frases": [
+      {
+       "id": "ECA-027",
+       "texto": "Perda ou suspensão do poder familiar."
+      }
+     ]
+    },
+    {
+     "ordem": 28,
+     "rotulo": "6.6",
+     "frases": [
+      {
+       "id": "ECA-028",
+       "texto": "Colocação em família substituta."
+      }
+     ]
+    },
+    {
+     "ordem": 29,
+     "rotulo": "7",
+     "frases": [
+      {
+       "id": "ECA-029",
+       "texto": "Prática do ato infracional."
+      }
+     ]
+    },
+    {
+     "ordem": 30,
+     "rotulo": "7.1",
+     "frases": [
+      {
+       "id": "ECA-030",
+       "texto": "A questão socioeducativa."
+      }
+     ]
+    },
+    {
+     "ordem": 31,
+     "rotulo": "7.2",
+     "frases": [
+      {
+       "id": "ECA-031",
+       "texto": "Conceito e tempo do ato infracional."
+      }
+     ]
+    },
+    {
+     "ordem": 32,
+     "rotulo": "7.3",
+     "frases": [
+      {
+       "id": "ECA-032",
+       "texto": "Inimputabilidade."
+      }
+     ]
+    },
+    {
+     "ordem": 33,
+     "rotulo": "7.4",
+     "frases": [
+      {
+       "id": "ECA-033",
+       "texto": "Direitos individuais."
+      }
+     ]
+    },
+    {
+     "ordem": 34,
+     "rotulo": "7.5",
+     "frases": [
+      {
+       "id": "ECA-034",
+       "texto": "Garantias processuais."
+      }
+     ]
+    },
+    {
+     "ordem": 35,
+     "rotulo": "7.6",
+     "frases": [
+      {
+       "id": "ECA-035",
+       "texto": "Medidas socioeducativas."
+      }
+     ]
+    },
+    {
+     "ordem": 36,
+     "rotulo": "7.7",
+     "frases": [
+      {
+       "id": "ECA-036",
+       "texto": "Remissão."
+      }
+     ]
+    },
+    {
+     "ordem": 37,
+     "rotulo": "8",
+     "frases": [
+      {
+       "id": "ECA-037",
+       "texto": "Acesso à Justiça."
+      }
+     ]
+    },
+    {
+     "ordem": 38,
+     "rotulo": "8.1",
+     "frases": [
+      {
+       "id": "ECA-038",
+       "texto": "A Justiça da infância e da juventude."
+      }
+     ]
+    },
+    {
+     "ordem": 39,
+     "rotulo": "8.2",
+     "frases": [
+      {
+       "id": "ECA-039",
+       "texto": "Princípios gerais."
+      }
+     ]
+    },
+    {
+     "ordem": 40,
+     "rotulo": "8.3",
+     "frases": [
+      {
+       "id": "ECA-040",
+       "texto": "Competência."
+      }
+     ]
+    },
+    {
+     "ordem": 41,
+     "rotulo": "8.4",
+     "frases": [
+      {
+       "id": "ECA-041",
+       "texto": "Serviços auxiliares."
+      }
+     ]
+    },
+    {
+     "ordem": 42,
+     "rotulo": "9",
+     "frases": [
+      {
+       "id": "ECA-042",
+       "texto": "Procedimentos."
+      }
+     ]
+    },
+    {
+     "ordem": 43,
+     "rotulo": "9.1",
+     "frases": [
+      {
+       "id": "ECA-043",
+       "texto": "Disposições gerais."
+      }
+     ]
+    },
+    {
+     "ordem": 44,
+     "rotulo": "9.2",
+     "frases": [
+      {
+       "id": "ECA-044",
+       "texto": "Perda e suspensão do poder familiar."
+      }
+     ]
+    },
+    {
+     "ordem": 45,
+     "rotulo": "9.3",
+     "frases": [
+      {
+       "id": "ECA-045",
+       "texto": "Destituição da tutela."
+      }
+     ]
+    },
+    {
+     "ordem": 46,
+     "rotulo": "9.4",
+     "frases": [
+      {
+       "id": "ECA-046",
+       "texto": "Colocação em família substituta."
+      }
+     ]
+    },
+    {
+     "ordem": 47,
+     "rotulo": "9.5",
+     "frases": [
+      {
+       "id": "ECA-047",
+       "texto": "Apuração de ato infracional atribuído ao adolescente."
+      }
+     ]
+    },
+    {
+     "ordem": 48,
+     "rotulo": "9.6",
+     "frases": [
+      {
+       "id": "ECA-048",
+       "texto": "Apuração de irregularidade em entidade de atendimento."
+      }
+     ]
+    },
+    {
+     "ordem": 49,
+     "rotulo": "9.7",
+     "frases": [
+      {
+       "id": "ECA-049",
+       "texto": "Apuração de infração administrativa às normas de proteção à criança e ao adolescente."
+      }
+     ]
+    },
+    {
+     "ordem": 50,
+     "rotulo": "10",
+     "frases": [
+      {
+       "id": "ECA-050",
+       "texto": "Recursos."
+      }
+     ]
+    },
+    {
+     "ordem": 51,
+     "rotulo": "11",
+     "frases": [
+      {
+       "id": "ECA-051",
+       "texto": "Ministério Público."
+      }
+     ]
+    },
+    {
+     "ordem": 52,
+     "rotulo": "12",
+     "frases": [
+      {
+       "id": "ECA-052",
+       "texto": "Do advogado."
+      }
+     ]
+    },
+    {
+     "ordem": 53,
+     "rotulo": "13",
+     "frases": [
+      {
+       "id": "ECA-053",
+       "texto": "Proteção judicial dos interesses individuais, difusos e coletivos das crianças e dos adolescentes."
+      }
+     ]
+    },
+    {
+     "ordem": 54,
+     "rotulo": "14",
+     "frases": [
+      {
+       "id": "ECA-054",
+       "texto": "Crimes e infrações administrativas."
+      }
+     ]
+    },
+    {
+     "ordem": 55,
+     "rotulo": "15",
+     "frases": [
+      {
+       "id": "ECA-055",
+       "texto": "Prevenção à violência doméstica e familiar contra a criança e o adolescente (Lei nº 14.344/2022)."
+      }
+     ]
+    },
+    {
+     "ordem": 56,
+     "rotulo": "16",
+     "frases": [
+      {
+       "id": "ECA-056",
+       "texto": "Bullying e Cyberbullying."
+      },
+      {
+       "id": "ECA-057",
+       "texto": "Lei federal nºnº 131.185/2015."
+      }
+     ]
+    },
+    {
+     "ordem": 57,
+     "rotulo": "17",
+     "frases": [
+      {
+       "id": "ECA-058",
+       "texto": "Interrupção da gravidez, decorrente de estupro, de crianças e adolescentes."
+      }
+     ]
+    },
+    {
+     "ordem": 58,
+     "rotulo": "18",
+     "frases": [
+      {
+       "id": "ECA-059",
+       "texto": "Política Nacional de Busca de Pessoas Desaparecidas (Lei nº 13.812/2019)."
+      }
+     ]
+    },
+    {
+     "ordem": 59,
+     "rotulo": "19",
+     "frases": [
+      {
+       "id": "ECA-060",
+       "texto": "Orientações Técnicas: Serviços de Acolhimento para Crianças e Adolescentes (Resolução Conjunta CNAS e CONANDA 01/2009; Resolução CONANDA 169)."
+      }
+     ]
+    },
+    {
+     "ordem": 60,
+     "rotulo": "20",
+     "frases": [
+      {
+       "id": "ECA-061",
+       "texto": "SINASE (Lei 12.594/2012)."
+      }
+     ]
+    },
+    {
+     "ordem": 61,
+     "rotulo": "21",
+     "frases": [
+      {
+       "id": "ECA-062",
+       "texto": "A criança e o adolescente na normativa internacional."
+      },
+      {
+       "id": "ECA-063",
+       "texto": "Declaração Universal dos Direitos da Criança."
+      },
+      {
+       "id": "ECA-064",
+       "texto": "Convenção sobre os direitos da Criança e seus protocolos facultativos."
+      },
+      {
+       "id": "ECA-065",
+       "texto": "Convenção sobre os aspectos civis do sequestro internacional de crianças."
+      },
+      {
+       "id": "ECA-066",
+       "texto": "Convenção Relativa à Proteção das Crianças e à Cooperação em Matéria de Adoção Internacional."
+      },
+      {
+       "id": "ECA-067",
+       "texto": "Regras Mínimas da ONU: para Proteção dos Jovens Privados de Liberdade e para Administração da Justiça da Infância e Juventude (Regras de Beijing)."
+      },
+      {
+       "id": "ECA-068",
+       "texto": "Convenção OIT (Organização Internacional do Trabalho) 138 e 182."
+      }
+     ]
+    },
+    {
+     "ordem": 62,
+     "rotulo": "22",
+     "frases": [
+      {
+       "id": "ECA-069",
+       "texto": "A Defensoria Pública no Estatuto da Criança e do Adolescente."
+      }
+     ]
+    },
+    {
+     "ordem": 63,
+     "rotulo": "23",
+     "frases": [
+      {
+       "id": "ECA-070",
+       "texto": "Jurisprudência do STJ e STF sobre a matéria."
+      },
+      {
+       "id": "ECA-071",
+       "texto": "Francisco Sidney de Castro Ribeiro Feijão Defensor Público-Geral Presidente João Carlos Botelho Filho Defensor Público Membro titular Paula Vasconcelos de Melo Braz Defensora Pública Membro titular Rafael Gomes de Queiroz Neto Defensor Público Membro titular André Franco Ribeiro Dantas Advogado – representante da OAB Membro titular"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "CONS",
+   "disciplina_banco": "Direito do Consumidor",
+   "titulo_no_edital": "DIREITO DO CONSUMIDOR",
+   "avisos": [],
+   "itens": [
+    {
+     "ordem": 1,
+     "rotulo": "1",
+     "frases": [
+      {
+       "id": "CONS-001",
+       "texto": "Direito do consumidor."
+      }
+     ]
+    },
+    {
+     "ordem": 2,
+     "rotulo": "1.1",
+     "frases": [
+      {
+       "id": "CONS-002",
+       "texto": "Natureza e fonte de suas regras."
+      }
+     ]
+    },
+    {
+     "ordem": 3,
+     "rotulo": "1.1.1",
+     "frases": [
+      {
+       "id": "CONS-003",
+       "texto": "Teoria constitucional da proteção do consumidor."
+      }
+     ]
+    },
+    {
+     "ordem": 4,
+     "rotulo": "1.1.2",
+     "frases": [
+      {
+       "id": "CONS-004",
+       "texto": "Competência legislativa sobre direito do consumidor."
+      }
+     ]
+    },
+    {
+     "ordem": 5,
+     "rotulo": "1.2",
+     "frases": [
+      {
+       "id": "CONS-005",
+       "texto": "Características e princípios do Código de Defesa do Consumidor."
+      }
+     ]
+    },
+    {
+     "ordem": 6,
+     "rotulo": "1.3",
+     "frases": [
+      {
+       "id": "CONS-006",
+       "texto": "Integrantes e objeto da relação de consumo."
+      }
+     ]
+    },
+    {
+     "ordem": 7,
+     "rotulo": "1.4",
+     "frases": [
+      {
+       "id": "CONS-007",
+       "texto": "Política nacional de relações de consumo."
+      }
+     ]
+    },
+    {
+     "ordem": 8,
+     "rotulo": "1.4.1",
+     "frases": [
+      {
+       "id": "CONS-008",
+       "texto": "Objetivos e princípios."
+      }
+     ]
+    },
+    {
+     "ordem": 9,
+     "rotulo": "1.5",
+     "frases": [
+      {
+       "id": "CONS-009",
+       "texto": "Direitos básicos do consumidor."
+      }
+     ]
+    },
+    {
+     "ordem": 10,
+     "rotulo": "1.6",
+     "frases": [
+      {
+       "id": "CONS-010",
+       "texto": "Qualidade de produtos e serviços, prevenção e reparação de danos."
+      }
+     ]
+    },
+    {
+     "ordem": 11,
+     "rotulo": "1.6.1",
+     "frases": [
+      {
+       "id": "CONS-011",
+       "texto": "Proteção à saúde e segurança."
+      }
+     ]
+    },
+    {
+     "ordem": 12,
+     "rotulo": "1.6.2",
+     "frases": [
+      {
+       "id": "CONS-012",
+       "texto": "Responsabilidade pelo fato do produto e do serviço."
+      }
+     ]
+    },
+    {
+     "ordem": 13,
+     "rotulo": "1.6.3",
+     "frases": [
+      {
+       "id": "CONS-013",
+       "texto": "Responsabilidade por vício do produto e do serviço."
+      }
+     ]
+    },
+    {
+     "ordem": 14,
+     "rotulo": "1.6.4",
+     "frases": [
+      {
+       "id": "CONS-014",
+       "texto": "Decadência e prescrição."
+      }
+     ]
+    },
+    {
+     "ordem": 15,
+     "rotulo": "1.6.5",
+     "frases": [
+      {
+       "id": "CONS-015",
+       "texto": "Desconsideração da personalidade jurídica."
+      }
+     ]
+    },
+    {
+     "ordem": 16,
+     "rotulo": "1.7",
+     "frases": [
+      {
+       "id": "CONS-016",
+       "texto": "Práticas comerciais."
+      }
+     ]
+    },
+    {
+     "ordem": 17,
+     "rotulo": "1.7.1",
+     "frases": [
+      {
+       "id": "CONS-017",
+       "texto": "Oferta e efeito vinculante da oferta publicitária."
+      }
+     ]
+    },
+    {
+     "ordem": 18,
+     "rotulo": "1.7.2",
+     "frases": [
+      {
+       "id": "CONS-018",
+       "texto": "Publicidade."
+      }
+     ]
+    },
+    {
+     "ordem": 19,
+     "rotulo": "1.7.3",
+     "frases": [
+      {
+       "id": "CONS-019",
+       "texto": "Práticas abusivas."
+      }
+     ]
+    },
+    {
+     "ordem": 20,
+     "rotulo": "1.7.4",
+     "frases": [
+      {
+       "id": "CONS-020",
+       "texto": "Cobrança de dívidas."
+      }
+     ]
+    },
+    {
+     "ordem": 21,
+     "rotulo": "1.7.5",
+     "frases": [
+      {
+       "id": "CONS-021",
+       "texto": "Bancos de dados e cadastros de consumidores."
+      }
+     ]
+    },
+    {
+     "ordem": 22,
+     "rotulo": "1.8",
+     "frases": [
+      {
+       "id": "CONS-022",
+       "texto": "Proteção contratual."
+      }
+     ]
+    },
+    {
+     "ordem": 23,
+     "rotulo": "1.8.1",
+     "frases": [
+      {
+       "id": "CONS-023",
+       "texto": "Princípios basilares dos contratos de consumo."
+      }
+     ]
+    },
+    {
+     "ordem": 24,
+     "rotulo": "1.8.2",
+     "frases": [
+      {
+       "id": "CONS-024",
+       "texto": "Cláusulas abusivas."
+      }
+     ]
+    },
+    {
+     "ordem": 25,
+     "rotulo": "1.8.3",
+     "frases": [
+      {
+       "id": "CONS-025",
+       "texto": "Contratos de adesão."
+      }
+     ]
+    },
+    {
+     "ordem": 26,
+     "rotulo": "1.8.4",
+     "frases": [
+      {
+       "id": "CONS-026",
+       "texto": "Superendividamento."
+      }
+     ]
+    },
+    {
+     "ordem": 27,
+     "rotulo": "1.9",
+     "frases": [
+      {
+       "id": "CONS-027",
+       "texto": "Sanções administrativas."
+      }
+     ]
+    },
+    {
+     "ordem": 28,
+     "rotulo": "2",
+     "frases": [
+      {
+       "id": "CONS-028",
+       "texto": "Infrações penais."
+      }
+     ]
+    },
+    {
+     "ordem": 29,
+     "rotulo": "2.1",
+     "frases": [
+      {
+       "id": "CONS-029",
+       "texto": "As relações de consumo como bem jurídico penal."
+      }
+     ]
+    },
+    {
+     "ordem": 30,
+     "rotulo": "2.2",
+     "frases": [
+      {
+       "id": "CONS-030",
+       "texto": "Sujeitos ativo e passivo dos crimes contra as relações de consumo."
+      }
+     ]
+    },
+    {
+     "ordem": 31,
+     "rotulo": "2.3",
+     "frases": [
+      {
+       "id": "CONS-031",
+       "texto": "Código Penal e proteção ao consumidor."
+      }
+     ]
+    },
+    {
+     "ordem": 32,
+     "rotulo": "2.4",
+     "frases": [
+      {
+       "id": "CONS-032",
+       "texto": "Resultado nas infrações penais de consumo e crimes de perigo."
+      }
+     ]
+    },
+    {
+     "ordem": 33,
+     "rotulo": "2.5",
+     "frases": [
+      {
+       "id": "CONS-033",
+       "texto": "Responsabilidade penal da pessoa jurídica."
+      }
+     ]
+    },
+    {
+     "ordem": 34,
+     "rotulo": "2.6",
+     "frases": [
+      {
+       "id": "CONS-034",
+       "texto": "Tipos penais."
+      }
+     ]
+    },
+    {
+     "ordem": 35,
+     "rotulo": "2.6.1",
+     "frases": [
+      {
+       "id": "CONS-035",
+       "texto": "Omissão de informação a consumidores."
+      }
+     ]
+    },
+    {
+     "ordem": 36,
+     "rotulo": "2.6.2",
+     "frases": [
+      {
+       "id": "CONS-036",
+       "texto": "Omissão de comunicação da nocividade de produtos."
+      }
+     ]
+    },
+    {
+     "ordem": 37,
+     "rotulo": "2.6.3",
+     "frases": [
+      {
+       "id": "CONS-037",
+       "texto": "Execução de serviço de alto grau de periculosidade."
+      }
+     ]
+    },
+    {
+     "ordem": 38,
+     "rotulo": "2.6.4",
+     "frases": [
+      {
+       "id": "CONS-038",
+       "texto": "Oferta não publicitária enganosa."
+      }
+     ]
+    },
+    {
+     "ordem": 39,
+     "rotulo": "2.6.5",
+     "frases": [
+      {
+       "id": "CONS-039",
+       "texto": "Publicidade enganosa ou abusiva."
+      }
+     ]
+    },
+    {
+     "ordem": 40,
+     "rotulo": "2.6.6",
+     "frases": [
+      {
+       "id": "CONS-040",
+       "texto": "Indução a comportamento prejudicial ou perigoso."
+      }
+     ]
+    },
+    {
+     "ordem": 41,
+     "rotulo": "2.6.7",
+     "frases": [
+      {
+       "id": "CONS-041",
+       "texto": "Publicidade sem base fática, técnica ou científica."
+      }
+     ]
+    },
+    {
+     "ordem": 42,
+     "rotulo": "2.6.8",
+     "frases": [
+      {
+       "id": "CONS-042",
+       "texto": "Troca de peças usadas sem autorização."
+      }
+     ]
+    },
+    {
+     "ordem": 43,
+     "rotulo": "2.6.9",
+     "frases": [
+      {
+       "id": "CONS-043",
+       "texto": "Cobrança abusiva de dívidas."
+      }
+     ]
+    },
+    {
+     "ordem": 44,
+     "rotulo": "2.6.10",
+     "frases": [
+      {
+       "id": "CONS-044",
+       "texto": "Impedimento de acesso a cadastros e banco de dados."
+      }
+     ]
+    },
+    {
+     "ordem": 45,
+     "rotulo": "2.6.11",
+     "frases": [
+      {
+       "id": "CONS-045",
+       "texto": "Omissão de correção de informações em bancos de dados e cadastros."
+      }
+     ]
+    },
+    {
+     "ordem": 46,
+     "rotulo": "2.6.12",
+     "frases": [
+      {
+       "id": "CONS-046",
+       "texto": "Omissão de entrega do termo de garantia."
+      }
+     ]
+    },
+    {
+     "ordem": 47,
+     "rotulo": "2.7",
+     "frases": [
+      {
+       "id": "CONS-047",
+       "texto": "Individualização e fixação judicial da pena."
+      }
+     ]
+    },
+    {
+     "ordem": 48,
+     "rotulo": "2.8",
+     "frases": [
+      {
+       "id": "CONS-048",
+       "texto": "Valor da fiança."
+      }
+     ]
+    },
+    {
+     "ordem": 49,
+     "rotulo": "2.8.1",
+     "frases": [
+      {
+       "id": "CONS-049",
+       "texto": "Assistência."
+      }
+     ]
+    },
+    {
+     "ordem": 50,
+     "rotulo": "2.8.2",
+     "frases": [
+      {
+       "id": "CONS-050",
+       "texto": "Ação penal subsidiária."
+      }
+     ]
+    },
+    {
+     "ordem": 51,
+     "rotulo": "3",
+     "frases": [
+      {
+       "id": "CONS-051",
+       "texto": "Defesa do consumidor em juízo."
+      }
+     ]
+    },
+    {
+     "ordem": 52,
+     "rotulo": "3.1",
+     "frases": [
+      {
+       "id": "CONS-052",
+       "texto": "Teoria dos direitos transindividuais: interesses ou direitos difusos, coletivos e individuais homogêneos."
+      }
+     ]
+    },
+    {
+     "ordem": 53,
+     "rotulo": "3.2",
+     "frases": [
+      {
+       "id": "CONS-053",
+       "texto": "Legitimidade ativa para a propositura de ações coletivas."
+      }
+     ]
+    },
+    {
+     "ordem": 54,
+     "rotulo": "3.3",
+     "frases": [
+      {
+       "id": "CONS-054",
+       "texto": "Ações coletivas para a defesa de interesses individuais homogêneos."
+      }
+     ]
+    },
+    {
+     "ordem": 55,
+     "rotulo": "3.4",
+     "frases": [
+      {
+       "id": "CONS-055",
+       "texto": "Ações de responsabilidade do fornecedor de produtos e serviços."
+      }
+     ]
+    },
+    {
+     "ordem": 56,
+     "rotulo": "3.5",
+     "frases": [
+      {
+       "id": "CONS-056",
+       "texto": "Coisa julgada."
+      }
+     ]
+    },
+    {
+     "ordem": 57,
+     "rotulo": "3.6",
+     "frases": [
+      {
+       "id": "CONS-057",
+       "texto": "Da liquidação de sentença coletiva."
+      }
+     ]
+    },
+    {
+     "ordem": 58,
+     "rotulo": "3.7",
+     "frases": [
+      {
+       "id": "CONS-058",
+       "texto": "Do cumprimento de sentença."
+      }
+     ]
+    },
+    {
+     "ordem": 59,
+     "rotulo": "3.8",
+     "frases": [
+      {
+       "id": "CONS-059",
+       "texto": "Da execução."
+      }
+     ]
+    },
+    {
+     "ordem": 60,
+     "rotulo": "4",
+     "frases": [
+      {
+       "id": "CONS-060",
+       "texto": "Sistema Nacional de Defesa do Consumidor."
+      }
+     ]
+    },
+    {
+     "ordem": 61,
+     "rotulo": "4.1",
+     "frases": [
+      {
+       "id": "CONS-061",
+       "texto": "Defensoria Pública."
+      }
+     ]
+    },
+    {
+     "ordem": 62,
+     "rotulo": "4.2",
+     "frases": [
+      {
+       "id": "CONS-062",
+       "texto": "Ministério Público."
+      }
+     ]
+    },
+    {
+     "ordem": 63,
+     "rotulo": "4.3",
+     "frases": [
+      {
+       "id": "CONS-063",
+       "texto": "Delegacia do Consumidor."
+      }
+     ]
+    },
+    {
+     "ordem": 64,
+     "rotulo": "4.4",
+     "frases": [
+      {
+       "id": "CONS-064",
+       "texto": "PROCON."
+      }
+     ]
+    },
+    {
+     "ordem": 65,
+     "rotulo": "4.5",
+     "frases": [
+      {
+       "id": "CONS-065",
+       "texto": "Associações Civis de Defesa do Consumidor."
+      }
+     ]
+    },
+    {
+     "ordem": 66,
+     "rotulo": "4.6",
+     "frases": [
+      {
+       "id": "CONS-066",
+       "texto": "Secretaria Nacional do Consumidor – SENACON."
+      }
+     ]
+    },
+    {
+     "ordem": 67,
+     "rotulo": "4.7",
+     "frases": [
+      {
+       "id": "CONS-067",
+       "texto": "Sistema Nacional de Informações de Defesa do Consumidor – SINDEC."
+      }
+     ]
+    },
+    {
+     "ordem": 68,
+     "rotulo": "4.8",
+     "frases": [
+      {
+       "id": "CONS-068",
+       "texto": "Conflito de atribuições entre PROCON e outros órgãos de defesa do consumidor."
+      }
+     ]
+    },
+    {
+     "ordem": 69,
+     "rotulo": "5",
+     "frases": [
+      {
+       "id": "CONS-069",
+       "texto": "Convenção coletiva."
+      }
+     ]
+    },
+    {
+     "ordem": 70,
+     "rotulo": "6",
+     "frases": [
+      {
+       "id": "CONS-070",
+       "texto": "Lei nº 8.078/1990."
+      }
+     ]
+    },
+    {
+     "ordem": 71,
+     "rotulo": "7",
+     "frases": [
+      {
+       "id": "CONS-071",
+       "texto": "Decreto nº 2.181/1997."
+      }
+     ]
+    },
+    {
+     "ordem": 72,
+     "rotulo": "8",
+     "frases": [
+      {
+       "id": "CONS-072",
+       "texto": "Jurisprudência do STJ e STF sobre a matéria."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "DIF",
+   "disciplina_banco": "Direitos Difusos e Coletivos",
+   "titulo_no_edital": "DIREITOS DIFUSOS E COLETIVOS",
+   "avisos": [],
+   "itens": [
+    {
+     "ordem": 1,
+     "rotulo": "1",
+     "frases": [
+      {
+       "id": "DIF-001",
+       "texto": "Processo Civil Coletivo."
+      },
+      {
+       "id": "DIF-002",
+       "texto": "Teoria geral do processo civil coletivo."
+      },
+      {
+       "id": "DIF-003",
+       "texto": "A evolução dos direitos fundamentais e a formação da tutela coletiva de direitos no Brasil."
+      },
+      {
+       "id": "DIF-004",
+       "texto": "A Constituição Federal de 1988 e a Emenda Constitucional nº 80/14 Princípios gerais do processo civil coletivo."
+      },
+      {
+       "id": "DIF-005",
+       "texto": "O microssistema de tutela coletiva."
+      }
+     ]
+    },
+    {
+     "ordem": 2,
+     "rotulo": "2",
+     "frases": [
+      {
+       "id": "DIF-006",
+       "texto": "Instrumentos processuais de tutela coletiva e Leis nºs 4.717/65, 7.347/85, 8.078/90, 9.507/97, 12.016/09, 13.105/15 O novo código de processo civil e a tutela coletiva."
+      }
+     ]
+    },
+    {
+     "ordem": 3,
+     "rotulo": "3",
+     "frases": [
+      {
+       "id": "DIF-007",
+       "texto": "Classificação dos direitos coletivos em sentido amplo."
+      },
+      {
+       "id": "DIF-008",
+       "texto": "Direitos difusos, coletivos em sentido estrito e individuais homogêneos."
+      }
+     ]
+    },
+    {
+     "ordem": 4,
+     "rotulo": "4",
+     "frases": [
+      {
+       "id": "DIF-009",
+       "texto": "Legitimidade ativa e passiva das ações coletivas."
+      },
+      {
+       "id": "DIF-010",
+       "texto": "Legitimidade da Defensoria Pública."
+      },
+      {
+       "id": "DIF-011",
+       "texto": "A defesa do polo passivo coletivo."
+      }
+     ]
+    },
+    {
+     "ordem": 5,
+     "rotulo": "5",
+     "frases": [
+      {
+       "id": "DIF-012",
+       "texto": "Competência em ações coletivas."
+      }
+     ]
+    },
+    {
+     "ordem": 6,
+     "rotulo": "6",
+     "frases": [
+      {
+       "id": "DIF-013",
+       "texto": "Litisconsórcio em ações coletivas."
+      }
+     ]
+    },
+    {
+     "ordem": 7,
+     "rotulo": "7",
+     "frases": [
+      {
+       "id": "DIF-014",
+       "texto": "A prova e o ônus da prova nas ações coletivas."
+      },
+      {
+       "id": "DIF-015",
+       "texto": "Inversão do ônus da prova."
+      }
+     ]
+    },
+    {
+     "ordem": 8,
+     "rotulo": "8",
+     "frases": [
+      {
+       "id": "DIF-016",
+       "texto": "Litispendência, conexão e continência em ações coletivas."
+      }
+     ]
+    },
+    {
+     "ordem": 9,
+     "rotulo": "9",
+     "frases": [
+      {
+       "id": "DIF-017",
+       "texto": "As tutelas de evidência e de urgência nas ações coletivas."
+      },
+      {
+       "id": "DIF-018",
+       "texto": "A tutela de urgência em face do Poder Público."
+      },
+      {
+       "id": "DIF-019",
+       "texto": "A audiência prévia e a suspensão da liminar."
+      }
+     ]
+    },
+    {
+     "ordem": 10,
+     "rotulo": "10",
+     "frases": [
+      {
+       "id": "DIF-020",
+       "texto": "A teoria das tutelas jurisdicionais e as ações coletivas."
+      },
+      {
+       "id": "DIF-021",
+       "texto": "A efetividade das tutelas coletivas."
+      }
+     ]
+    },
+    {
+     "ordem": 11,
+     "rotulo": "11",
+     "frases": [
+      {
+       "id": "DIF-022",
+       "texto": "Recursos em ações coletivas."
+      }
+     ]
+    },
+    {
+     "ordem": 12,
+     "rotulo": "12",
+     "frases": [
+      {
+       "id": "DIF-023",
+       "texto": "Coisa julgada em ações coletivas."
+      }
+     ]
+    },
+    {
+     "ordem": 13,
+     "rotulo": "13",
+     "frases": [
+      {
+       "id": "DIF-024",
+       "texto": "Liquidação e execução em ações coletivas."
+      },
+      {
+       "id": "DIF-025",
+       "texto": "A execução da sentença coletiva."
+      }
+     ]
+    },
+    {
+     "ordem": 14,
+     "rotulo": "14",
+     "frases": [
+      {
+       "id": "DIF-026",
+       "texto": "Fundo de Defesa de Direitos Difusos FDD (Lei nº 9.008/95)."
+      }
+     ]
+    },
+    {
+     "ordem": 15,
+     "rotulo": "15",
+     "frases": [
+      {
+       "id": "DIF-027",
+       "texto": "Termo de ajustamento de conduta (TAC) e a Defensoria Pública."
+      }
+     ]
+    },
+    {
+     "ordem": 16,
+     "rotulo": "16",
+     "frases": [
+      {
+       "id": "DIF-028",
+       "texto": "Controle difuso de constitucionalidade e ações coletivas."
+      }
+     ]
+    },
+    {
+     "ordem": 17,
+     "rotulo": "17",
+     "frases": [
+      {
+       "id": "DIF-029",
+       "texto": "Processo coletivo e participação popular."
+      },
+      {
+       "id": "DIF-030",
+       "texto": "Audiência pública (extrajudicial e judicial)."
+      },
+      {
+       "id": "DIF-031",
+       "texto": "Convocação de audiência pública pelo Defensor Público."
+      },
+      {
+       "id": "DIF-032",
+       "texto": "Intervenção do amicus curiae."
+      },
+      {
+       "id": "DIF-033",
+       "texto": "Intervenção do cidadão, isoladamente ou em grupo."
+      },
+      {
+       "id": "DIF-034",
+       "texto": "A prestação da assistência jurídica nas ações coletivas."
+      }
+     ]
+    },
+    {
+     "ordem": 18,
+     "rotulo": "18",
+     "frases": [
+      {
+       "id": "DIF-035",
+       "texto": "Instrumentos administrativos de resolução extrajudicial de conflitos de natureza coletiva."
+      },
+      {
+       "id": "DIF-036",
+       "texto": "Inquérito civil e outros procedimentos administrativos de tutela coletiva."
+      },
+      {
+       "id": "DIF-037",
+       "texto": "Poder de requisição e recomendação do Defensor Público em matéria coletiva."
+      }
+     ]
+    },
+    {
+     "ordem": 19,
+     "rotulo": "19",
+     "frases": [
+      {
+       "id": "DIF-038",
+       "texto": "Direito à participação da sociedade."
+      },
+      {
+       "id": "DIF-039",
+       "texto": "Atuação em Conselhos de Direitos, Conselhos Gestores de Políticas Públicas, Conferências, Orçamento Participativo, Audiências Públicas e Consultas Públicas."
+      },
+      {
+       "id": "DIF-040",
+       "texto": "Controladorias, Ouvidorias e Auditorias."
+      }
+     ]
+    },
+    {
+     "ordem": 20,
+     "rotulo": "20",
+     "frases": [
+      {
+       "id": "DIF-041",
+       "texto": "Tutela coletiva dos direitos fundamentais sociais."
+      },
+      {
+       "id": "DIF-042",
+       "texto": "Controle judicial e extrajudicial das políticas públicas."
+      },
+      {
+       "id": "DIF-043",
+       "texto": "Políticas públicas e direitos fundamentais."
+      },
+      {
+       "id": "DIF-044",
+       "texto": "Direito garantia ao mínimo existencial."
+      },
+      {
+       "id": "DIF-045",
+       "texto": "Princípio da separação dos poderes e sua delimitação."
+      },
+      {
+       "id": "DIF-046",
+       "texto": "Mecanismos de resolução extrajudicial dos conflitos em matéria de políticas públicas sociais."
+      }
+     ]
+    },
+    {
+     "ordem": 21,
+     "rotulo": "21",
+     "frases": [
+      {
+       "id": "DIF-047",
+       "texto": "Tutela coletiva do direito à saúde."
+      },
+      {
+       "id": "DIF-048",
+       "texto": "Lei dos planos e seguros privados de assistência à saúde Lei nº 9.565/1998)."
+      },
+      {
+       "id": "DIF-049",
+       "texto": "Lei do Sistema Único de Saúde (Lei nº 8.080/90)."
+      },
+      {
+       "id": "DIF-050",
+       "texto": "Direito à saúde de grupos sociais vulneráveis."
+      }
+     ]
+    },
+    {
+     "ordem": 22,
+     "rotulo": "22",
+     "frases": [
+      {
+       "id": "DIF-051",
+       "texto": "Tutela coletiva do direito à cidade e do direito à moradia."
+      },
+      {
+       "id": "DIF-052",
+       "texto": "A Política Urbana na Constituição Federal."
+      },
+      {
+       "id": "DIF-053",
+       "texto": "Funções sociais da cidade e da propriedade urbana."
+      },
+      {
+       "id": "DIF-054",
+       "texto": "O direito à moradia digna como direito fundamental."
+      },
+      {
+       "id": "DIF-055",
+       "texto": "A segurança na posse como garantia da efetividade do direito à moradia."
+      },
+      {
+       "id": "DIF-056",
+       "texto": "Estatuto da Cidade (Lei nº 10.257/01)."
+      },
+      {
+       "id": "DIF-057",
+       "texto": "Diretrizes gerais e princípios da Política Urbana no Estatuto da Cidade."
+      },
+      {
+       "id": "DIF-058",
+       "texto": "Instrumentos da política urbana no Estatuto da Cidade."
+      },
+      {
+       "id": "DIF-059",
+       "texto": "Concessão de uso especial para fins de moradia (Medida Provisória nº 2.220/01)."
+      },
+      {
+       "id": "DIF-060",
+       "texto": "A Regularização Fundiária Urbana – Reurb (Lei nº 13.465/17)."
+      },
+      {
+       "id": "DIF-061",
+       "texto": "Conflitos urbanos e despejos."
+      },
+      {
+       "id": "DIF-062",
+       "texto": "Instrumentos de efetivação do direito urbanístico e do direito às cidades."
+      }
+     ]
+    },
+    {
+     "ordem": 23,
+     "rotulo": "23",
+     "frases": [
+      {
+       "id": "DIF-063",
+       "texto": "Usucapião constitucional rural."
+      },
+      {
+       "id": "DIF-064",
+       "texto": "Direito à moradia e meio ambiente."
+      },
+      {
+       "id": "DIF-065",
+       "texto": "Proibição de despejos forçados sem prévia alternativa de moradia."
+      }
+     ]
+    },
+    {
+     "ordem": 24,
+     "rotulo": "24",
+     "frases": [
+      {
+       "id": "DIF-066",
+       "texto": "Tutela coletiva dos direitos das pessoas em situação de rua."
+      },
+      {
+       "id": "DIF-067",
+       "texto": "Política Nacional para a população em situação de rua."
+      }
+     ]
+    },
+    {
+     "ordem": 25,
+     "rotulo": "25",
+     "frases": [
+      {
+       "id": "DIF-068",
+       "texto": "Tutela coletiva dos povos tradicionais: bases, diretrizes e instrumentos coletivos para proteção dos/as povos indígenas, comunidades quilombolas, povos ciganos, população ribeirinha, comunidade de terreiro, pescadores artesanais e outros grupos tradicionais e originários."
+      }
+     ]
+    },
+    {
+     "ordem": 26,
+     "rotulo": "26",
+     "frases": [
+      {
+       "id": "DIF-069",
+       "texto": "Tutela coletiva do direito à alimentação."
+      },
+      {
+       "id": "DIF-070",
+       "texto": "O direito à alimentação como direito fundamental social."
+      },
+      {
+       "id": "DIF-071",
+       "texto": "Emenda Constitucional nº 64/10 Sistema Nacional de segurança alimentar e nutricional (Lei nº 11.346/06)."
+      }
+     ]
+    },
+    {
+     "ordem": 27,
+     "rotulo": "27",
+     "frases": [
+      {
+       "id": "DIF-072",
+       "texto": "Tutela coletiva do direito ao transporte público e à mobilidade urbana."
+      },
+      {
+       "id": "DIF-073",
+       "texto": "(Lei nº 12.587/12 e Lei nº 8.987/95)."
+      },
+      {
+       "id": "DIF-074",
+       "texto": "O direito ao transporte público como expressão do direito à cidade."
+      },
+      {
+       "id": "DIF-075",
+       "texto": "Transporte público e acessibilidade."
+      }
+     ]
+    },
+    {
+     "ordem": 28,
+     "rotulo": "28",
+     "frases": [
+      {
+       "id": "DIF-076",
+       "texto": "Tutela coletiva dos direitos das pessoas com deficiência (Lei nº 7.853/89 e Lei nº 13.146/15)."
+      }
+     ]
+    },
+    {
+     "ordem": 29,
+     "rotulo": "29",
+     "frases": [
+      {
+       "id": "DIF-077",
+       "texto": "Tutela coletiva do direito das pessoas idosas."
+      }
+     ]
+    },
+    {
+     "ordem": 30,
+     "rotulo": "30",
+     "frases": [
+      {
+       "id": "DIF-078",
+       "texto": "Tutela coletiva dos direitos socioassistenciais."
+      },
+      {
+       "id": "DIF-079",
+       "texto": "Política Nacional de Assistência Social."
+      },
+      {
+       "id": "DIF-080",
+       "texto": "Tipificação de Serviços socioassistenciais."
+      }
+     ]
+    },
+    {
+     "ordem": 31,
+     "rotulo": "31",
+     "frases": [
+      {
+       "id": "DIF-081",
+       "texto": "Tutela coletiva do direito à educação."
+      },
+      {
+       "id": "DIF-082",
+       "texto": "Lei de Diretrizes e Bases da Educação."
+      },
+      {
+       "id": "DIF-083",
+       "texto": "Plano Nacional de Educação."
+      }
+     ]
+    },
+    {
+     "ordem": 32,
+     "rotulo": "32",
+     "frases": [
+      {
+       "id": "DIF-084",
+       "texto": "Patrimônio cultural, histórico, artístico, paisagístico e arqueológico."
+      }
+     ]
+    },
+    {
+     "ordem": 33,
+     "rotulo": "33",
+     "frases": [
+      {
+       "id": "DIF-085",
+       "texto": "Da tarifa social de energia elétrica (Resolução Normativa nº 1.000/21 da Agência Nacional de Energia Elétrica – ANEEL)."
+      }
+     ]
+    },
+    {
+     "ordem": 34,
+     "rotulo": "34",
+     "frases": [
+      {
+       "id": "DIF-086",
+       "texto": "Tutela coletiva de direitos civis, políticos, econômicos, sociais, culturais e ambientais de grupos vulneráveis: pessoas com deficiência, pessoas idosas, mulheres, LGBTQIAPN+, pessoas negras, pessoas vivendo com HIV/AIDs, vítimas de violência sexual e familiar, pessoas privadas de liberdade, comunidades tradicionais (povos indígenas, comunidades quilombolas, povos ciganos, população ribeirinha, comunidade de terreiro, pescadores artesanais), e pessoas com transtorno mental e/ou deficiência psicossocial, pessoas em situação de rua, refugiados e migrantes."
+      }
+     ]
+    },
+    {
+     "ordem": 35,
+     "rotulo": "35",
+     "frases": [
+      {
+       "id": "DIF-087",
+       "texto": "Tratados e convenções internacionais ratificados pelo Brasil afetas à matéria constante do programa de Direitos Difusos e Coletivos, disposições constitucionais e legislação federal na matéria constante do programa de Direitos Difusos e Coletivos."
+      },
+      {
+       "id": "DIF-088",
+       "texto": "Dispositivos sobre tutela coletiva da Lei Orgânica Nacional da Defensoria Pública."
+      },
+      {
+       "id": "DIF-089",
+       "texto": "36 100 Regras de Brasília, sob a perspectiva da tutela coletiva e a classificação dos grupos sociais vulneráveis."
+      }
+     ]
+    },
+    {
+     "ordem": 36,
+     "rotulo": "37",
+     "frases": [
+      {
+       "id": "DIF-090",
+       "texto": "Jurisprudência do STJ e STF sobre a matéria."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "PI",
+   "disciplina_banco": "Princípios e Atribuições Institucionais da Defensoria",
+   "titulo_no_edital": "PRINCÍPIOS INSTITUCIONAIS DA DEFENSORIA PÚBLICA",
+   "avisos": [],
+   "itens": [
+    {
+     "ordem": 1,
+     "rotulo": null,
+     "frases": [
+      {
+       "id": "PI-001",
+       "texto": "1 A evolução histórica da prestação da Assistência Jurídica."
+      },
+      {
+       "id": "PI-002",
+       "texto": "2 A Assistência Judiciária, Assistência Jurídica e Defensoria Pública nas Constituições Brasileiras."
+      },
+      {
+       "id": "PI-003",
+       "texto": "3 A Defensoria Pública na Constituição Federal e na Constituição Estadual."
+      },
+      {
+       "id": "PI-004",
+       "texto": "4 O Estatuto Constitucional da Defensoria Pública."
+      },
+      {
+       "id": "PI-005",
+       "texto": "Diferenças e semelhanças em relação ao estatuto constitucional das demais carreiras do sistema de justiça."
+      },
+      {
+       "id": "PI-006",
+       "texto": "Princípios Institucionais da Defensoria Pública."
+      },
+      {
+       "id": "PI-007",
+       "texto": "Unidade."
+      },
+      {
+       "id": "PI-008",
+       "texto": "Indivisibilidade."
+      },
+      {
+       "id": "PI-009",
+       "texto": "Independência Funcional."
+      },
+      {
+       "id": "PI-010",
+       "texto": "Funções Típicas e Atípicas da Defensoria Pública."
+      },
+      {
+       "id": "PI-011",
+       "texto": "Transação, mediação e conciliação no âmbito da Defensoria Pública."
+      },
+      {
+       "id": "PI-012",
+       "texto": "Competência para legislar sobre a Defensoria Pública."
+      },
+      {
+       "id": "PI-013",
+       "texto": "Autonomia administrativa, financeira, orçamentária e funcional da Defensoria Pública."
+      },
+      {
+       "id": "PI-014",
+       "texto": "As garantias Constitucionais e Institucionais relativas aos membros da Defensoria Pública."
+      },
+      {
+       "id": "PI-015",
+       "texto": "5 O Defensor Público como Instrumento de Transformação Social."
+      },
+      {
+       "id": "PI-016",
+       "texto": "6 A Defensoria Pública como Instituição Permanente, essencial à função jurisdicional do Estado."
+      },
+      {
+       "id": "PI-017",
+       "texto": "Relevância e essencialidade da Defensoria Pública no exercício da Cidadania e da Defesa do Estado Democrático de Direito."
+      },
+      {
+       "id": "PI-018",
+       "texto": "A Lei Complementar Federal nº 80/94, com as alterações da Lei Complementar Federal nº 132/09 A Lei Complementar Estadual nº 251/03 e suas alterações posteriores."
+      },
+      {
+       "id": "PI-019",
+       "texto": "7 Assistência Jurídica Gratuita e Gratuidade da Justiça: distinções."
+      },
+      {
+       "id": "PI-020",
+       "texto": "Pressupostos para obtenção da Gratuidade da Justiça."
+      },
+      {
+       "id": "PI-021",
+       "texto": "Presunção de hipossuficiência."
+      },
+      {
+       "id": "PI-022",
+       "texto": "A Lei nº 1.060/50 e suas alterações."
+      },
+      {
+       "id": "PI-023",
+       "texto": "8 O Defensor Público e a natureza da representação do assistido em juízo."
+      },
+      {
+       "id": "PI-024",
+       "texto": "Direito dos assistidos."
+      },
+      {
+       "id": "PI-025",
+       "texto": "A Defensoria Pública e o patrocínio de pessoas jurídicas."
+      },
+      {
+       "id": "PI-026",
+       "texto": "9 A Estrutura Organizacional e o Regime Jurídico dos membros da Defensoria Pública na Constituição Federal."
+      },
+      {
+       "id": "PI-027",
+       "texto": "A Estrutura Organizacional da Defensoria Pública do Estado do Rio Grande do Norte."
+      },
+      {
+       "id": "PI-028",
+       "texto": "Regime Jurídico dos membros da Defensoria Pública na Constituição Federal, na Constituição Estadual e na legislação institucional."
+      },
+      {
+       "id": "PI-029",
+       "texto": "10 A Lei Complementar Estadual nº 251/03 e suas alterações."
+      },
+      {
+       "id": "PI-030",
+       "texto": "Órgãos da Administração Superior da Defensoria Pública do Estado do Rio Grande do Norte."
+      },
+      {
+       "id": "PI-031",
+       "texto": "Órgãos de Atuação."
+      },
+      {
+       "id": "PI-032",
+       "texto": "Órgãos de Execução."
+      },
+      {
+       "id": "PI-033",
+       "texto": "Órgãos Auxiliares."
+      },
+      {
+       "id": "PI-034",
+       "texto": "Da Defensoria Pública-Geral."
+      },
+      {
+       "id": "PI-035",
+       "texto": "Competência e atribuições do Defensor Público- Geral e do Subdefensor Público-Geral do Estado do Rio Grande do Norte."
+      },
+      {
+       "id": "PI-036",
+       "texto": "Do Conselho Superior da Defensoria Pública do Estado do Rio Grande do Norte."
+      },
+      {
+       "id": "PI-037",
+       "texto": "Competências e Atribuições."
+      },
+      {
+       "id": "PI-038",
+       "texto": "Da Corregedoria-Geral da Defensoria Pública do Estado do Rio Grande do Norte."
+      },
+      {
+       "id": "PI-039",
+       "texto": "Competências e Atribuições."
+      },
+      {
+       "id": "PI-040",
+       "texto": "A carreira de Defensor Público do Estado do Rio Grande do Norte: Nomeação e Posse."
+      },
+      {
+       "id": "PI-041",
+       "texto": "Exercício."
+      },
+      {
+       "id": "PI-042",
+       "texto": "Mobilidade Funcional."
+      },
+      {
+       "id": "PI-043",
+       "texto": "Promoção."
+      },
+      {
+       "id": "PI-044",
+       "texto": "Remoção."
+      },
+      {
+       "id": "PI-045",
+       "texto": "Os Membros da Defensoria Pública como agentes públicos."
+      },
+      {
+       "id": "PI-046",
+       "texto": "Atribuições do Defensor Público."
+      },
+      {
+       "id": "PI-047",
+       "texto": "Garantias e Prerrogativas do Defensor Público."
+      },
+      {
+       "id": "PI-048",
+       "texto": "Atuação da Defensoria Pública na efetivação dos Direitos e Garantias Fundamentais: da ampla defesa e do contraditório."
+      },
+      {
+       "id": "PI-049",
+       "texto": "Deveres."
+      },
+      {
+       "id": "PI-050",
+       "texto": "Impedimentos."
+      },
+      {
+       "id": "PI-051",
+       "texto": "Proibições."
+      },
+      {
+       "id": "PI-052",
+       "texto": "Incompatibilidade."
+      },
+      {
+       "id": "PI-053",
+       "texto": "Suspeições."
+      },
+      {
+       "id": "PI-054",
+       "texto": "Regime Disciplinar."
+      },
+      {
+       "id": "PI-055",
+       "texto": "Penalidades e Procedimento Disciplinar."
+      },
+      {
+       "id": "PI-056",
+       "texto": "O Defensor Público e a Curadoria Especial."
+      },
+      {
+       "id": "PI-057",
+       "texto": "Atuação do Defensor Público nos conflitos coletivos e nas ações possessórias multitudinárias."
+      },
+      {
+       "id": "PI-058",
+       "texto": "Atuação da Defensoria Pública como amicus curiae e custos vulnerabilis."
+      },
+      {
+       "id": "PI-059",
+       "texto": "11 Espécies de vulnerabilidades, grupos sociais minoritários e vulneráveis e hipervulneráveis."
+      },
+      {
+       "id": "PI-060",
+       "texto": "12 Defensoria Pública da União e do Distrito Federal e Territórios."
+      },
+      {
+       "id": "PI-061",
+       "texto": "Jurisprudência do STJ e STF sobre a matéria."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "codigo": "EXEC",
+   "disciplina_banco": "Execução Penal",
+   "titulo_no_edital": "EXECUÇÃO PENAL",
+   "avisos": [],
+   "itens": [
+    {
+     "ordem": 1,
+     "rotulo": null,
+     "frases": [
+      {
+       "id": "EXEC-001",
+       "texto": "1 Direito da Execução Penal: aspectos penais e criminológicos; evolução histórica, crisee alternativas."
+      },
+      {
+       "id": "EXEC-002",
+       "texto": "Princípios penais relativos à execução penal."
+      },
+      {
+       "id": "EXEC-003",
+       "texto": "2 Natureza jurídica e objetivos da execução penal."
+      },
+      {
+       "id": "EXEC-004",
+       "texto": "Do objeto e da aplicação da Lei de Execuções Penais (Lei Federal nº 7.210/1984)."
+      },
+      {
+       "id": "EXEC-005",
+       "texto": "3 Do condenado e do internado."
+      },
+      {
+       "id": "EXEC-006",
+       "texto": "Da classificação."
+      },
+      {
+       "id": "EXEC-007",
+       "texto": "Da assistência."
+      },
+      {
+       "id": "EXEC-008",
+       "texto": "Do trabalho."
+      },
+      {
+       "id": "EXEC-009",
+       "texto": "Direito de visita."
+      },
+      {
+       "id": "EXEC-010",
+       "texto": "Visita íntima."
+      },
+      {
+       "id": "EXEC-011",
+       "texto": "Revista íntima ou revista vexatória."
+      },
+      {
+       "id": "EXEC-012",
+       "texto": "Resolução nº 4/2011 do Conselho Nacional de Política Criminal e Penitenciária (CNPCP)."
+      },
+      {
+       "id": "EXEC-013",
+       "texto": "4 Dos deveres, dos direitos e da disciplina."
+      },
+      {
+       "id": "EXEC-014",
+       "texto": "Das faltas disciplinares."
+      },
+      {
+       "id": "EXEC-015",
+       "texto": "Das sanções e das recompensas."
+      },
+      {
+       "id": "EXEC-016",
+       "texto": "5 Dos órgãos da execução penal."
+      },
+      {
+       "id": "EXEC-017",
+       "texto": "Dos estabelecimentos penais."
+      },
+      {
+       "id": "EXEC-018",
+       "texto": "Da Penitenciária."
+      },
+      {
+       "id": "EXEC-019",
+       "texto": "Da Colônia Agrícola, Industrial ou Similar."
+      },
+      {
+       "id": "EXEC-020",
+       "texto": "Da Casa do Albergado."
+      },
+      {
+       "id": "EXEC-021",
+       "texto": "Do Centro de Observação."
+      },
+      {
+       "id": "EXEC-022",
+       "texto": "Do Hospital de Custódia e Tratamento Psiquiátrico."
+      },
+      {
+       "id": "EXEC-023",
+       "texto": "Da Cadeia Pública."
+      },
+      {
+       "id": "EXEC-024",
+       "texto": "Da falta de vaga nos estabelecimentos prisionais e suas consequências jurídicas."
+      },
+      {
+       "id": "EXEC-025",
+       "texto": "6 Da execução das penas em espécie."
+      },
+      {
+       "id": "EXEC-026",
+       "texto": "Das penas privativas de liberdade."
+      },
+      {
+       "id": "EXEC-027",
+       "texto": "Das penas restritivas de Direito."
+      },
+      {
+       "id": "EXEC-028",
+       "texto": "Da suspensão condicional da pena."
+      },
+      {
+       "id": "EXEC-029",
+       "texto": "Da pena de multa."
+      },
+      {
+       "id": "EXEC-030",
+       "texto": "Da execução das medidas de segurança."
+      },
+      {
+       "id": "EXEC-031",
+       "texto": "7 Dos regimes."
+      },
+      {
+       "id": "EXEC-032",
+       "texto": "Da soma e da unificação de penas."
+      },
+      {
+       "id": "EXEC-033",
+       "texto": "Da progressão e regressão de regime."
+      },
+      {
+       "id": "EXEC-034",
+       "texto": "8 Do livramento condicional.1 Das autorizações de saída."
+      },
+      {
+       "id": "EXEC-035",
+       "texto": "Da detração e da remição de penas."
+      },
+      {
+       "id": "EXEC-036",
+       "texto": "Remição por leitura."
+      },
+      {
+       "id": "EXEC-037",
+       "texto": "9 Da transferência de presos."
+      },
+      {
+       "id": "EXEC-038",
+       "texto": "Resolução 425/2021 do CNJ."
+      },
+      {
+       "id": "EXEC-039",
+       "texto": "10 Da monitoração eletrônica."
+      },
+      {
+       "id": "EXEC-040",
+       "texto": "Resolução 412/2021 do CNJ."
+      },
+      {
+       "id": "EXEC-041",
+       "texto": "11 Da extinção de pena."
+      },
+      {
+       "id": "EXEC-042",
+       "texto": "Indulto, Comutação, Anistia, Graça."
+      },
+      {
+       "id": "EXEC-043",
+       "texto": "12 Regras de Bangkok (Regras das Nações Unidas para o tratamento de mulheres presas e medidas não privativas de liberdade para mulheres infratoras)."
+      },
+      {
+       "id": "EXEC-044",
+       "texto": "Regras de Mandela (regras mínimas das nações unidas para o tratamento de presos)."
+      },
+      {
+       "id": "EXEC-045",
+       "texto": "13 Processo penal, execução penal e saúde mental."
+      },
+      {
+       "id": "EXEC-046",
+       "texto": "Medidas de segurança."
+      },
+      {
+       "id": "EXEC-047",
+       "texto": "Reforma psiquiátrica."
+      },
+      {
+       "id": "EXEC-048",
+       "texto": "Da Política Antimanicomial no Poder Judiciário."
+      },
+      {
+       "id": "EXEC-049",
+       "texto": "Resolução CNJ nº 487/2023 7/2023 Execução penal."
+      },
+      {
+       "id": "EXEC-050",
+       "texto": "Inquisição e sistema acusatório da execução penal."
+      },
+      {
+       "id": "EXEC-051",
+       "texto": "Jurisdicionalização e da execução penal."
+      },
+      {
+       "id": "EXEC-052",
+       "texto": "Competência."
+      },
+      {
+       "id": "EXEC-053",
+       "texto": "Lei de Execução Penal."
+      },
+      {
+       "id": "EXEC-054",
+       "texto": "Aspectos processuais da execução das penas privativas dele liberdade, restritivas de direitos e multa."
+      },
+      {
+       "id": "EXEC-055",
+       "texto": "Incidentes."
+      },
+      {
+       "id": "EXEC-056",
+       "texto": "Recursos."
+      },
+      {
+       "id": "EXEC-057",
+       "texto": "14 Jurisprudência do STJ e STF sobre a matéria."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "disciplinas_do_edital": [
+  {
+   "titulo_no_edital": "TOTAL MAXIMO DE PONTOS",
+   "caracteres": 36119,
+   "codigo": null,
+   "no_programa": true
+  },
+  {
+   "titulo_no_edital": "DIREITO CONSTITUCIONAL",
+   "caracteres": 12048,
+   "codigo": "CONST",
+   "no_programa": true
+  },
+  {
+   "titulo_no_edital": "NO CARGO DE DEFENSOR PUBLICO SUBSTITUTO DO ESTADO DO RIO GRANDE DO NORTE",
+   "caracteres": 9667,
+   "codigo": null,
+   "no_programa": false
+  },
+  {
+   "titulo_no_edital": "DIREITO CIVIL",
+   "caracteres": 8793,
+   "codigo": "CIV",
+   "no_programa": true
+  },
+  {
+   "titulo_no_edital": "DIREITOS DIFUSOS E COLETIVOS",
+   "caracteres": 6148,
+   "codigo": "DIF",
+   "no_programa": true
+  },
+  {
+   "titulo_no_edital": "DIREITOS HUMANOS",
+   "caracteres": 5717,
+   "codigo": "DH",
+   "no_programa": true
+  },
+  {
+   "titulo_no_edital": "DIREITO ADMINISTRATIVO",
+   "caracteres": 5416,
+   "codigo": "ADM",
+   "no_programa": true
+  },
+  {
+   "titulo_no_edital": "DIREITO PROCESSUAL CIVIL",
+   "caracteres": 5318,
+   "codigo": "PCIV",
+   "no_programa": true
+  },
+  {
+   "titulo_no_edital": "DIREITO PENAL",
+   "caracteres": 4882,
+   "codigo": "PENAL",
+   "no_programa": true
+  },
+  {
+   "titulo_no_edital": "DIREITO PROCESSUAL PENAL",
+   "caracteres": 4446,
+   "codigo": "PPEN",
+   "no_programa": true
+  },
+  {
+   "titulo_no_edital": "PRINCIPIOS INSTITUCIONAIS DA DEFENSORIA PUBLICA",
+   "caracteres": 3452,
+   "codigo": null,
+   "no_programa": true
+  },
+  {
+   "titulo_no_edital": "DIREITO DA CRIANCA E DO ADOLESCENTE",
+   "caracteres": 3317,
+   "codigo": "ECA",
+   "no_programa": true
+  },
+  {
+   "titulo_no_edital": "DIREITO DO CONSUMIDOR",
+   "caracteres": 3091,
+   "codigo": "CONS",
+   "no_programa": true
+  },
+  {
+   "titulo_no_edital": "EXECUCAO PENAL",
+   "caracteres": 2231,
+   "codigo": "EXEC",
+   "no_programa": true
+  },
+  {
+   "titulo_no_edital": "ATENDIMENTO ESPECIALIZADO E PARA A AVALIACAO BIOPSICOSSOCIAL",
+   "caracteres": 392,
+   "codigo": null,
+   "no_programa": false
+  }
+ ]
+}

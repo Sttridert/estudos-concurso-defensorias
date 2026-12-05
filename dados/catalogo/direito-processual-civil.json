@@ -641,7 +641,7 @@
    "codigo": "PC15.01",
    "assunto": "PC15",
    "texto": "Ação civil pública",
-   "descricao": "[Tema compartilhado com Direito Constitucional]",
+   "descricao": "[Tema compartilhado com Direito Constitucional, Direitos Difusos e Coletivos]",
    "origem": "edital geral v1 (14/11/2026)",
    "ativo": 1,
    "criado_em": "2026-11-14"
@@ -650,7 +650,7 @@
    "codigo": "PC15.02",
    "assunto": "PC15",
    "texto": "Ação popular",
-   "descricao": "[Tema compartilhado com Direito Constitucional]",
+   "descricao": "[Tema compartilhado com Direito Constitucional, Direitos Difusos e Coletivos]",
    "origem": "rascunho v2 (IA, esqueleto do CPC; confirmar)",
    "ativo": 1,
    "criado_em": "2026-11-20"
@@ -659,7 +659,7 @@
    "codigo": "PC15.03",
    "assunto": "PC15",
    "texto": "Microssistema do processo coletivo",
-   "descricao": null,
+   "descricao": "[Tema compartilhado com Direito do Consumidor, Direitos Difusos e Coletivos]",
    "origem": "rascunho v2 (IA, esqueleto do CPC; confirmar)",
    "ativo": 1,
    "criado_em": "2026-11-20"
@@ -668,7 +668,7 @@
    "codigo": "PC16.01",
    "assunto": "PC16",
    "texto": "Mandado de segurança",
-   "descricao": "[Tema compartilhado com Direito Constitucional]",
+   "descricao": "[Tema compartilhado com Direito Constitucional, Direitos Difusos e Coletivos]",
    "origem": "edital geral v1 (14/11/2026)",
    "ativo": 1,
    "criado_em": "2026-11-14"
@@ -677,7 +677,7 @@
    "codigo": "PC16.02",
    "assunto": "PC16",
    "texto": "Habeas corpus e habeas data",
-   "descricao": "[Tema compartilhado com Direito Constitucional, Direito Processual Penal e Direitos Humanos]",
+   "descricao": "[Tema compartilhado com Direito Constitucional, Direito Processual Penal e Direitos Humanos, Direitos Difusos e Coletivos]",
    "origem": "rascunho v2 (IA, esqueleto do CPC; confirmar)",
    "ativo": 1,
    "criado_em": "2026-11-20"
@@ -686,7 +686,7 @@
    "codigo": "PC16.03",
    "assunto": "PC16",
    "texto": "Mandado de injunção",
-   "descricao": "[Tema compartilhado com Direito Constitucional]",
+   "descricao": "[Tema compartilhado com Direito Constitucional, Direitos Difusos e Coletivos]",
    "origem": "rascunho v2 (IA, esqueleto do CPC; confirmar)",
    "ativo": 1,
    "criado_em": "2026-11-20"

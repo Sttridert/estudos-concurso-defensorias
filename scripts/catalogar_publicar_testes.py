@@ -381,5 +381,54 @@ class TestComandoNovo(Base):
         self.assertEqual(antes, hashlib.sha256(self.banco.read_bytes()).hexdigest())
 
 
+class TestMarcarCompartilhado(unittest.TestCase):
+    """catalogar_marcar_compartilhado.py: acrescenta a marca de tema compartilhado só na descrição, sem repetir nem trocar o que já existe."""
+
+    def setUp(self):
+        import catalogar_marcar_compartilhado as M
+        self.M = M
+        self.pasta = Path(tempfile.mkdtemp())
+        self.con = sqlite3.connect(":memory:")
+        self.con.executescript("""
+          create table disciplinas(id integer primary key, nome text);
+          create table pontos(id integer primary key, codigo text, texto text, descricao text, ativo int);
+          create table log_alteracoes(id integer primary key, quem text, o_que text);
+          insert into disciplinas values (1,'Direito Civil'),(2,'Direito do Consumidor'),(3,'Direitos Difusos e Coletivos');
+          insert into pontos values (1,'CV01.01','A','Texto simples.',1),(2,'CV01.02','B','Texto [Tema compartilhado com Direito Civil]',1),(3,'CV01.03','C',NULL,1),(4,'CV01.04','D','x',0);""")
+        d = {"slug": "direito-civil", "prefixo": "CV", "assuntos": [{"uid": "a1", "pontos": [
+            {"uid": "p1", "texto": "A", "descricao": "Texto simples."}, {"uid": "p2", "texto": "B", "descricao": "Texto [Tema compartilhado com Direito Civil]"},
+            {"uid": "p3", "texto": "C", "descricao": None}]}]}
+        (self.pasta / "_rascunho_direito-civil_v2.json").write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
+
+    def tearDown(self):
+        shutil.rmtree(self.pasta, ignore_errors=True)
+
+    def test_nova_descricao_acrescenta_junta_e_nao_repete(self):
+        f = self.M.nova_descricao
+        self.assertEqual(f("Texto.", ["Direito do Consumidor"]), "Texto. [Tema compartilhado com Direito do Consumidor]")
+        self.assertEqual(f(None, ["Direito do Consumidor"]), "[Tema compartilhado com Direito do Consumidor]")
+        self.assertEqual(f("T [Tema compartilhado com Direito Civil]", ["Direito do Consumidor"]), "T [Tema compartilhado com Direito Civil, Direito do Consumidor]")
+        self.assertEqual(f("T [Tema compartilhado com Direito do Consumidor]", ["direito do consumidor"]), "T [Tema compartilhado com Direito do Consumidor]")
+        self.assertEqual(f("T", ["A", "B"]), "T [Tema compartilhado com A, B]")
+
+    def test_planejar_erros_e_idempotencia(self):
+        plano, erros = self.M.planejar(self.con, {"CV99.99": ["Direito do Consumidor"], "CV01.04": ["Direito do Consumidor"], "CV01.01": ["Inventada"]}, self.pasta)
+        self.assertEqual(plano, [])
+        self.assertEqual(len(erros), 3)               # inexistente, inativo e marca que não é disciplina
+        plano, erros = self.M.planejar(self.con, {"CV01.02": ["Direito Civil"]}, self.pasta)
+        self.assertEqual((plano, erros), ([], []))    # já citada: nada a fazer
+
+    def test_aplicar_muda_so_a_descricao_no_banco_e_no_rascunho(self):
+        plano, erros = self.M.planejar(self.con, {"CV01.01": ["Direito do Consumidor"], "CV01.03": ["Direitos Difusos e Coletivos"]}, self.pasta)
+        self.assertEqual(erros, [])
+        self.M.aplicar(self.con, plano)
+        self.assertEqual(self.con.execute("select descricao from pontos where codigo='CV01.01'").fetchone()[0], "Texto simples. [Tema compartilhado com Direito do Consumidor]")
+        self.assertEqual(self.con.execute("select texto from pontos where codigo='CV01.01'").fetchone()[0], "A")
+        d = json.loads((self.pasta / "_rascunho_direito-civil_v2.json").read_text(encoding="utf-8"))
+        self.assertEqual(d["assuntos"][0]["pontos"][2]["descricao"], "[Tema compartilhado com Direitos Difusos e Coletivos]")
+        self.assertEqual(d["assuntos"][0]["pontos"][1]["descricao"], "Texto [Tema compartilhado com Direito Civil]")   # o que não estava no plano não muda
+        self.assertIn("2 tópicos", self.con.execute("select o_que from log_alteracoes").fetchone()[0])
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=1)

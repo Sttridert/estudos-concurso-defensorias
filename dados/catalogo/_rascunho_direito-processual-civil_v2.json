@@ -571,21 +571,21 @@
      "uid": "v1:PC10.01",
      "antigo": "PC10.01",
      "texto": "Ação civil pública",
-     "descricao": "[Tema compartilhado com Direito Constitucional]",
+     "descricao": "[Tema compartilhado com Direito Constitucional, Direitos Difusos e Coletivos]",
      "origem": "edital geral v1 (14/11/2026)"
     },
     {
      "uid": "n:1e5d4b40",
      "antigo": null,
      "texto": "Ação popular",
-     "descricao": "[Tema compartilhado com Direito Constitucional]",
+     "descricao": "[Tema compartilhado com Direito Constitucional, Direitos Difusos e Coletivos]",
      "origem": "rascunho v2 (IA, esqueleto do CPC; confirmar)"
     },
     {
      "uid": "n:4d5736e4",
      "antigo": null,
      "texto": "Microssistema do processo coletivo",
-     "descricao": null,
+     "descricao": "[Tema compartilhado com Direito do Consumidor, Direitos Difusos e Coletivos]",
      "origem": "rascunho v2 (IA, esqueleto do CPC; confirmar)"
     }
    ]
@@ -601,21 +601,21 @@
      "uid": "v1:PC11.01",
      "antigo": "PC11.01",
      "texto": "Mandado de segurança",
-     "descricao": "[Tema compartilhado com Direito Constitucional]",
+     "descricao": "[Tema compartilhado com Direito Constitucional, Direitos Difusos e Coletivos]",
      "origem": "edital geral v1 (14/11/2026)"
     },
     {
      "uid": "n:f2a05f76",
      "antigo": null,
      "texto": "Habeas corpus e habeas data",
-     "descricao": "[Tema compartilhado com Direito Constitucional, Direito Processual Penal e Direitos Humanos]",
+     "descricao": "[Tema compartilhado com Direito Constitucional, Direito Processual Penal e Direitos Humanos, Direitos Difusos e Coletivos]",
      "origem": "rascunho v2 (IA, esqueleto do CPC; confirmar)"
     },
     {
      "uid": "n:b7e87570",
      "antigo": null,
      "texto": "Mandado de injunção",
-     "descricao": "[Tema compartilhado com Direito Constitucional]",
+     "descricao": "[Tema compartilhado com Direito Constitucional, Direitos Difusos e Coletivos]",
      "origem": "rascunho v2 (IA, esqueleto do CPC; confirmar)"
     },
     {

@@ -76,7 +76,7 @@
      "uid": "n:d499ebaa",
      "antigo": null,
      "texto": "Desconsideração da personalidade jurídica",
-     "descricao": "[Tema compartilhado com Direito Processual Civil]",
+     "descricao": "[Tema compartilhado com Direito Processual Civil, Direito do Consumidor]",
      "origem": "rascunho v2 (IA, esqueleto do Código Civil; confirmar)"
     }
    ]
@@ -245,7 +245,7 @@
      "uid": "n:8b414f12",
      "antigo": null,
      "texto": "Extinção dos contratos",
-     "descricao": null,
+     "descricao": "[Tema compartilhado com Direito do Consumidor]",
      "origem": "rascunho v2 (IA, esqueleto do Código Civil; confirmar)"
     }
    ]
@@ -453,7 +453,7 @@
      "uid": "n:2ee2a58f",
      "antigo": null,
      "texto": "Reparação do dano",
-     "descricao": "Dano moral e quantificação (confirmar).",
+     "descricao": "Dano moral e quantificação (confirmar). [Tema compartilhado com Direitos Difusos e Coletivos, Direito do Consumidor]",
      "origem": "rascunho v2 (IA, esqueleto do Código Civil; confirmar)"
     }
    ]
@@ -701,7 +701,7 @@
      "uid": "n:b0dab7c2",
      "antigo": null,
      "texto": "Parcelamento do solo e Estatuto da Cidade",
-     "descricao": null,
+     "descricao": "[Tema compartilhado com Direitos Difusos e Coletivos]",
      "origem": "rascunho v2 (IA, esqueleto do Código Civil; confirmar)"
     },
     {
@@ -715,14 +715,14 @@
      "uid": "n:2059ead7",
      "antigo": null,
      "texto": "Lei Geral de Proteção de Dados",
-     "descricao": null,
+     "descricao": "[Tema compartilhado com Direito do Consumidor]",
      "origem": "rascunho v2 (IA, esqueleto do Código Civil; confirmar)"
     },
     {
      "uid": "n:1f5d6c2e",
      "antigo": null,
      "texto": "Planos de saúde",
-     "descricao": null,
+     "descricao": "[Tema compartilhado com Direito do Consumidor]",
      "origem": "rascunho v2 (IA, esqueleto do Código Civil; confirmar)"
     },
     {

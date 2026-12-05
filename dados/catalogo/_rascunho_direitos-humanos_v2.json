@@ -395,7 +395,7 @@
      "uid": "n:ac3ba051",
      "antigo": null,
      "texto": "Comissão Nacional da Verdade e direito à verdade",
-     "descricao": null,
+     "descricao": "[Tema compartilhado com Direitos Difusos e Coletivos]",
      "origem": "rascunho v2 (IA, esqueleto doutrinário; confirmar)"
     }
    ]
@@ -492,21 +492,21 @@
      "uid": "v1:DH08.03",
      "antigo": "DH08.03",
      "texto": "Povos indígenas",
-     "descricao": "Convenção 169 da OIT e Declaração da ONU. [Tema compartilhado com Direito Constitucional]",
+     "descricao": "Convenção 169 da OIT e Declaração da ONU. [Tema compartilhado com Direito Constitucional, Direitos Difusos e Coletivos]",
      "origem": "editais e provas FCC de Defensorias (IA, rascunho)"
     },
     {
      "uid": "n:301fd2b0",
      "antigo": null,
      "texto": "Quilombolas e comunidades tradicionais",
-     "descricao": "ADCT art. 68, política nacional dos povos e comunidades tradicionais. [Tema compartilhado com Direito Constitucional]",
+     "descricao": "ADCT art. 68, política nacional dos povos e comunidades tradicionais. [Tema compartilhado com Direito Constitucional, Direitos Difusos e Coletivos]",
      "origem": "rascunho v2 (IA, esqueleto doutrinário; confirmar)"
     },
     {
      "uid": "v1:DH08.04",
      "antigo": "DH08.04",
      "texto": "Pessoas com deficiência",
-     "descricao": "Convenção da ONU (CDPD) e seu protocolo, Convenção Interamericana, Lei Brasileira de Inclusão, educação inclusiva, BPC [Tema compartilhado com Direito Constitucional, Direito Civil, Princípios e Atribuições Institucionais da Defensoria]",
+     "descricao": "Convenção da ONU (CDPD) e seu protocolo, Convenção Interamericana, Lei Brasileira de Inclusão, educação inclusiva, BPC [Tema compartilhado com Direito Constitucional, Direito Civil, Princípios e Atribuições Institucionais da Defensoria, Direitos Difusos e Coletivos]",
      "origem": "editais e provas FCC de Defensorias (IA, rascunho)"
     },
     {
@@ -520,7 +520,7 @@
      "uid": "v1:DH08.06",
      "antigo": "DH08.06",
      "texto": "Pessoas idosas",
-     "descricao": "Convenção Interamericana sobre os direitos dos idosos, Estatuto da Pessoa Idosa [Tema compartilhado com Direito Constitucional, Direito Civil]",
+     "descricao": "Convenção Interamericana sobre os direitos dos idosos, Estatuto da Pessoa Idosa [Tema compartilhado com Direito Constitucional, Direito Civil, Direitos Difusos e Coletivos]",
      "origem": "editais e provas FCC de Defensorias (IA, rascunho)"
     },
     {
@@ -534,7 +534,7 @@
      "uid": "v1:DH08.10",
      "antigo": "DH08.10",
      "texto": "Pessoas em situação de rua e vulnerabilidade social",
-     "descricao": "Decreto 7.053/2009, Política Nacional, LOAS e miserabilidade [Tema compartilhado com ECA (assistência social), Direito Constitucional]",
+     "descricao": "Decreto 7.053/2009, Política Nacional, LOAS e miserabilidade [Tema compartilhado com ECA (assistência social), Direito Constitucional, Direitos Difusos e Coletivos]",
      "origem": "editais e provas FCC de Defensorias (IA, rascunho)"
     }
    ]
@@ -550,7 +550,7 @@
      "uid": "v1:DH09.01",
      "antigo": "DH09.01",
      "texto": "Tortura: proibição, Convenção e Comitê contra a Tortura",
-     "descricao": "Definição, proibição absoluta, não devolução, estupro como tortura, prova obtida sob tortura, Protocolo de Istambul. [Tema compartilhado com Execução Penal e Direito Penal (Lei de Tortura)]",
+     "descricao": "Definição, proibição absoluta, não devolução, estupro como tortura, prova obtida sob tortura, Protocolo de Istambul. [Tema compartilhado com Execução Penal e Direito Penal (Lei de Tortura), Direitos Difusos e Coletivos]",
      "origem": "editais e provas FCC de Defensorias (IA, rascunho)"
     },
     {
@@ -594,21 +594,21 @@
      "uid": "v1:DH10.01",
      "antigo": "DH10.01",
      "texto": "Direito à saúde",
-     "descricao": "Constituição da OMS, PIDESC art. 12, SUS, saúde como direito [Tema compartilhado com Direito Constitucional]",
+     "descricao": "Constituição da OMS, PIDESC art. 12, SUS, saúde como direito [Tema compartilhado com Direito Constitucional, Direitos Difusos e Coletivos]",
      "origem": "editais e provas FCC de Defensorias (IA, rascunho)"
     },
     {
      "uid": "v1:DH10.02",
      "antigo": "DH10.02",
      "texto": "Moradia, despejos forçados e conflitos fundiários",
-     "descricao": "Comentário Geral 7 do Comitê DESC, ADPF 828 e Comissões de Soluções Fundiárias",
+     "descricao": "Comentário Geral 7 do Comitê DESC, ADPF 828 e Comissões de Soluções Fundiárias [Tema compartilhado com Direitos Difusos e Coletivos]",
      "origem": "editais e provas FCC de Defensorias (IA, rascunho)"
     },
     {
      "uid": "v1:DH10.03",
      "antigo": "DH10.03",
      "texto": "Alimentação adequada e padrão de vida adequado",
-     "descricao": "Segurança alimentar, Comentário Geral 12, caso Lhaka Honhat",
+     "descricao": "Segurança alimentar, Comentário Geral 12, caso Lhaka Honhat [Tema compartilhado com Direitos Difusos e Coletivos]",
      "origem": "editais e provas FCC de Defensorias (IA, rascunho)"
     },
     {
@@ -659,7 +659,7 @@
      "uid": "v1:DH10.07",
      "antigo": "DH10.07",
      "texto": "Liberdade de expressão, mídia e tecnologias",
-     "descricao": "Moderação de conteúdo, plataformas digitais, inteligência artificial, direito de resposta",
+     "descricao": "Moderação de conteúdo, plataformas digitais, inteligência artificial, direito de resposta [Tema compartilhado com Direitos Difusos e Coletivos]",
      "origem": "editais e provas FCC de Defensorias (IA, rascunho)"
     },
     {

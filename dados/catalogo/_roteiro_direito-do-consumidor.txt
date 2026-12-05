@@ -1,0 +1,62 @@
+// Roteiro do catálogo de DIREITO DO CONSUMIDOR (rascunho v2, 02/12/2026). Esqueleto pela estrutura do Código de Defesa do Consumidor (Lei 8.078/1990)
+// e pelo que os editais da FCC trazem (o programa mais detalhado é o de 2021; os demais citam o CDC e temas isolados). Tudo "confirmar" até o usuário homologar.
+// A ordem é a ordem didática. Regras da seção 10 do 01-METODO: um eixo por nível, nomes sem "e outros", tema compartilhado marcado.
+
+# Fundamentos do Direito do Consumidor | Natureza, fontes, princípios e direitos básicos (confirmar).
+- Natureza, fontes e competência legislativa | Natureza do direito do consumidor, microssistema, diálogo das fontes e competência legislativa concorrente (confirmar).
+- Proteção constitucional do consumidor | Defesa do consumidor como direito fundamental e princípio da ordem econômica (confirmar). [Tema compartilhado com Direito Constitucional]
+- Princípios do Código de Defesa do Consumidor | Vulnerabilidade, boa-fé objetiva, transparência, equilíbrio e harmonia das relações de consumo (confirmar).
+- Política Nacional das Relações de Consumo | Objetivos, princípios e instrumentos de execução da política nacional (confirmar).
+- Direitos básicos do consumidor | Rol de direitos básicos do CDC (confirmar).
+
+# Relação jurídica de consumo | Sujeitos, objeto e aplicação do CDC a setores específicos (confirmar).
+- Consumidor | Conceito padrão e equiparados; teorias finalista, maximalista e mista; vulnerabilidade e hipervulnerabilidade (confirmar).
+- Fornecedor | Conceito amplo, incluindo pessoa física ou jurídica, pública ou privada, nacional ou estrangeira (confirmar).
+- Produto e serviço | Objeto da relação de consumo; serviço remunerado, gratuito e bancário (confirmar).
+- Contratos bancários e financeiros | Aplicação do CDC às instituições financeiras e aos contratos bancários (confirmar).
+- Planos e seguros de saúde | Aplicação do CDC e regulação da ANS (confirmar). [Tema compartilhado com Direito Civil]
+- Serviços públicos e serviços essenciais | Direitos do usuário de serviço público, continuidade e suspensão do serviço (confirmar). [Tema compartilhado com Direito Administrativo]
+- Profissionais liberais | Responsabilidade do profissional liberal e aplicação do CDC a relações especiais, como a do cliente com o advogado (confirmar).
+
+# Responsabilidade do fornecedor | Saúde e segurança, fato, vício, prazos e reparação do dano (confirmar).
+- Proteção à saúde e segurança do consumidor | Produtos e serviços perigosos ou nocivos, dever de informar e recolhimento (confirmar).
+- Responsabilidade pelo fato do produto e do serviço | Acidente de consumo, responsáveis e excludentes (confirmar).
+- Responsabilidade por vício do produto e do serviço | Vício de qualidade e de quantidade, prazo para sanar e opções do consumidor (confirmar).
+- Decadência e prescrição nas relações de consumo | Prazo para reclamar do vício e pretensão de reparação pelo fato (confirmar).
+- Desconsideração da personalidade jurídica no CDC | Teoria menor da desconsideração (confirmar). [Tema compartilhado com Direito Civil]
+- Dano moral do consumidor | Dano extrapatrimonial individual e coletivo nas relações de consumo (confirmar).
+- Teoria do desvio produtivo do consumidor | Perda de tempo útil como dano indenizável (confirmar).
+
+# Práticas comerciais | Oferta, publicidade, práticas abusivas, cobrança e cadastros (confirmar).
+- Oferta e efeito vinculante da oferta publicitária | Informação adequada e vinculação do fornecedor à oferta (confirmar).
+- Publicidade enganosa e abusiva | Controle e proibição da publicidade enganosa ou abusiva (confirmar).
+- Práticas abusivas | Venda casada, recusa de atendimento, produtos sem orçamento prévio e demais condutas vedadas (confirmar).
+- Cobrança de dívidas | Vedação de constrangimento ao consumidor e repetição do indébito (confirmar).
+- Bancos de dados e cadastros de consumidores | Cadastros de inadimplentes e de crédito, acesso e correção de informações (confirmar). [Tema compartilhado com Direito Civil]
+
+# Proteção contratual | Contratos de consumo, cláusulas abusivas e crédito (confirmar).
+- Interpretação e princípios dos contratos de consumo | Interpretação mais favorável ao consumidor e relativização da força obrigatória (confirmar).
+- Cláusulas abusivas | Nulidade de pleno direito e rol de cláusulas abusivas (confirmar).
+- Contratos de adesão | Requisitos de redação e controle das cláusulas (confirmar).
+- Direito de arrependimento | Contratos fora do estabelecimento comercial e venda a distância (confirmar).
+- Revisão dos contratos de consumo | Vícios congênitos e supervenientes; lesão, onerosidade excessiva e quebra da base objetiva; sistematização com o Código Civil (confirmar). [Tema compartilhado com Direito Civil]
+- Superendividamento | Prevenção e tratamento do superendividamento do consumidor (confirmar).
+
+# Proteção administrativa e Sistema Nacional de Defesa do Consumidor | Fiscalização, sanções e órgãos de defesa (confirmar).
+- Sanções administrativas | Sanções e procedimento administrativo de defesa do consumidor (confirmar).
+- Sistema Nacional de Defesa do Consumidor | Órgãos que integram o sistema, SENACON e SINDEC (confirmar).
+- PROCON | Atribuições dos PROCONs estaduais e municipais (confirmar).
+- Conflito de atribuições entre PROCON e outros órgãos de defesa do consumidor | Delimitação de competências entre os órgãos (confirmar).
+- Delegacia do Consumidor | Atuação policial e investigação das infrações de consumo (confirmar).
+- Associações civis de defesa do consumidor | Natureza e legitimidade (confirmar).
+- Atuação da Defensoria Pública na defesa do consumidor | Atuação individual, coletiva e extrajudicial da Defensoria (confirmar). [Tema compartilhado com Princípios e Atribuições Institucionais da Defensoria]
+
+# Infrações penais nas relações de consumo | Crimes do CDC e aspectos processuais (confirmar).
+- Bem jurídico e sujeitos dos crimes de consumo | As relações de consumo como bem jurídico penal, sujeitos ativo e passivo, crimes de perigo e Código Penal (confirmar). [Tema compartilhado com Direito Penal]
+- Tipos penais do Código de Defesa do Consumidor | Omissão de informação, nocividade, serviço perigoso, oferta enganosa, indução, peças usadas, cobrança abusiva, cadastros e garantia (confirmar). [Tema compartilhado com Direito Penal]
+- Aspectos processuais dos crimes de consumo | Fiança, ação penal subsidiária e procedimento (confirmar). [Tema compartilhado com Direito Processual Penal]
+
+# Defesa do consumidor em juízo | Ações individuais, ação coletiva e convenção coletiva (confirmar).
+- Ações individuais do consumidor | Foro, inversão do ônus da prova e ações de responsabilidade do fornecedor (confirmar).
+- Ação coletiva de consumo | Direitos difusos, coletivos e individuais homogêneos do consumidor, legitimados e coisa julgada (confirmar). [Tema compartilhado com Direitos Difusos e Coletivos, Direito Processual Civil]
+- Convenção coletiva de consumo | Natureza, legitimados, registro e efeitos (confirmar).

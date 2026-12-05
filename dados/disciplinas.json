@@ -123,6 +123,24 @@
    "prefixo": "PI",
    "padroes_titulo": [],
    "extrair_edital_real": false
+  },
+  {
+   "sigla": "CONS",
+   "nome": "Direito do Consumidor",
+   "prefixo": "DC",
+   "padroes_titulo": [
+    "^DIREITO DO CONSUMIDOR\\b"
+   ],
+   "extrair_edital_real": true
+  },
+  {
+   "sigla": "DIF",
+   "nome": "Direitos Difusos e Coletivos",
+   "prefixo": "DD",
+   "padroes_titulo": [
+    "^DIREITOS? DIFUSOS E COLETIVOS\\b"
+   ],
+   "extrair_edital_real": true
   }
  ]
 }

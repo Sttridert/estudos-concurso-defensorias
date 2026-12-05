@@ -1,0 +1,434 @@
+{
+ "disciplina": "Direito do Consumidor",
+ "assuntos": [
+  {
+   "codigo": "DC01",
+   "nome": "Fundamentos do Direito do Consumidor",
+   "descricao": "Natureza, fontes, princípios e direitos básicos (confirmar)."
+  },
+  {
+   "codigo": "DC02",
+   "nome": "Relação jurídica de consumo",
+   "descricao": "Sujeitos, objeto e aplicação do CDC a setores específicos (confirmar)."
+  },
+  {
+   "codigo": "DC03",
+   "nome": "Responsabilidade do fornecedor",
+   "descricao": "Saúde e segurança, fato, vício, prazos e reparação do dano (confirmar)."
+  },
+  {
+   "codigo": "DC04",
+   "nome": "Práticas comerciais",
+   "descricao": "Oferta, publicidade, práticas abusivas, cobrança e cadastros (confirmar)."
+  },
+  {
+   "codigo": "DC05",
+   "nome": "Proteção contratual",
+   "descricao": "Contratos de consumo, cláusulas abusivas e crédito (confirmar)."
+  },
+  {
+   "codigo": "DC06",
+   "nome": "Proteção administrativa e Sistema Nacional de Defesa do Consumidor",
+   "descricao": "Fiscalização, sanções e órgãos de defesa (confirmar)."
+  },
+  {
+   "codigo": "DC07",
+   "nome": "Infrações penais nas relações de consumo",
+   "descricao": "Crimes do CDC e aspectos processuais (confirmar)."
+  },
+  {
+   "codigo": "DC08",
+   "nome": "Defesa do consumidor em juízo",
+   "descricao": "Ações individuais, ação coletiva e convenção coletiva (confirmar)."
+  }
+ ],
+ "pontos": [
+  {
+   "codigo": "DC01.01",
+   "assunto": "DC01",
+   "texto": "Natureza, fontes e competência legislativa",
+   "descricao": "Natureza do direito do consumidor, microssistema, diálogo das fontes e competência legislativa concorrente (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC01.02",
+   "assunto": "DC01",
+   "texto": "Proteção constitucional do consumidor",
+   "descricao": "Defesa do consumidor como direito fundamental e princípio da ordem econômica (confirmar). [Tema compartilhado com Direito Constitucional]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC01.03",
+   "assunto": "DC01",
+   "texto": "Princípios do Código de Defesa do Consumidor",
+   "descricao": "Vulnerabilidade, boa-fé objetiva, transparência, equilíbrio e harmonia das relações de consumo (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC01.04",
+   "assunto": "DC01",
+   "texto": "Política Nacional das Relações de Consumo",
+   "descricao": "Objetivos, princípios e instrumentos de execução da política nacional (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC01.05",
+   "assunto": "DC01",
+   "texto": "Direitos básicos do consumidor",
+   "descricao": "Rol de direitos básicos do CDC (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC02.01",
+   "assunto": "DC02",
+   "texto": "Consumidor",
+   "descricao": "Conceito padrão e equiparados; teorias finalista, maximalista e mista; vulnerabilidade e hipervulnerabilidade (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC02.02",
+   "assunto": "DC02",
+   "texto": "Fornecedor",
+   "descricao": "Conceito amplo, incluindo pessoa física ou jurídica, pública ou privada, nacional ou estrangeira (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC02.03",
+   "assunto": "DC02",
+   "texto": "Produto e serviço",
+   "descricao": "Objeto da relação de consumo; serviço remunerado, gratuito e bancário (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC02.04",
+   "assunto": "DC02",
+   "texto": "Contratos bancários e financeiros",
+   "descricao": "Aplicação do CDC às instituições financeiras e aos contratos bancários (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC02.05",
+   "assunto": "DC02",
+   "texto": "Planos e seguros de saúde",
+   "descricao": "Aplicação do CDC e regulação da ANS (confirmar). [Tema compartilhado com Direito Civil]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC02.06",
+   "assunto": "DC02",
+   "texto": "Serviços públicos e serviços essenciais",
+   "descricao": "Direitos do usuário de serviço público, continuidade e suspensão do serviço (confirmar). [Tema compartilhado com Direito Administrativo]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC02.07",
+   "assunto": "DC02",
+   "texto": "Profissionais liberais",
+   "descricao": "Responsabilidade do profissional liberal e aplicação do CDC a relações especiais, como a do cliente com o advogado (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC03.01",
+   "assunto": "DC03",
+   "texto": "Proteção à saúde e segurança do consumidor",
+   "descricao": "Produtos e serviços perigosos ou nocivos, dever de informar e recolhimento (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC03.02",
+   "assunto": "DC03",
+   "texto": "Responsabilidade pelo fato do produto e do serviço",
+   "descricao": "Acidente de consumo, responsáveis e excludentes (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC03.03",
+   "assunto": "DC03",
+   "texto": "Responsabilidade por vício do produto e do serviço",
+   "descricao": "Vício de qualidade e de quantidade, prazo para sanar e opções do consumidor (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC03.04",
+   "assunto": "DC03",
+   "texto": "Decadência e prescrição nas relações de consumo",
+   "descricao": "Prazo para reclamar do vício e pretensão de reparação pelo fato (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC03.05",
+   "assunto": "DC03",
+   "texto": "Desconsideração da personalidade jurídica no CDC",
+   "descricao": "Teoria menor da desconsideração (confirmar). [Tema compartilhado com Direito Civil]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC03.06",
+   "assunto": "DC03",
+   "texto": "Dano moral do consumidor",
+   "descricao": "Dano extrapatrimonial individual e coletivo nas relações de consumo (confirmar). [Tema compartilhado com Direitos Difusos e Coletivos, Direito Civil]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC03.07",
+   "assunto": "DC03",
+   "texto": "Teoria do desvio produtivo do consumidor",
+   "descricao": "Perda de tempo útil como dano indenizável (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC04.01",
+   "assunto": "DC04",
+   "texto": "Oferta e efeito vinculante da oferta publicitária",
+   "descricao": "Informação adequada e vinculação do fornecedor à oferta (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC04.02",
+   "assunto": "DC04",
+   "texto": "Publicidade enganosa e abusiva",
+   "descricao": "Controle e proibição da publicidade enganosa ou abusiva (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC04.03",
+   "assunto": "DC04",
+   "texto": "Práticas abusivas",
+   "descricao": "Venda casada, recusa de atendimento, produtos sem orçamento prévio e demais condutas vedadas (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC04.04",
+   "assunto": "DC04",
+   "texto": "Cobrança de dívidas",
+   "descricao": "Vedação de constrangimento ao consumidor e repetição do indébito (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC04.05",
+   "assunto": "DC04",
+   "texto": "Bancos de dados e cadastros de consumidores",
+   "descricao": "Cadastros de inadimplentes e de crédito, acesso e correção de informações (confirmar). [Tema compartilhado com Direito Civil]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC05.01",
+   "assunto": "DC05",
+   "texto": "Interpretação e princípios dos contratos de consumo",
+   "descricao": "Interpretação mais favorável ao consumidor e relativização da força obrigatória (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC05.02",
+   "assunto": "DC05",
+   "texto": "Cláusulas abusivas",
+   "descricao": "Nulidade de pleno direito e rol de cláusulas abusivas (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC05.03",
+   "assunto": "DC05",
+   "texto": "Contratos de adesão",
+   "descricao": "Requisitos de redação e controle das cláusulas (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC05.04",
+   "assunto": "DC05",
+   "texto": "Direito de arrependimento",
+   "descricao": "Contratos fora do estabelecimento comercial e venda a distância (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC05.05",
+   "assunto": "DC05",
+   "texto": "Revisão dos contratos de consumo",
+   "descricao": "Vícios congênitos e supervenientes; lesão, onerosidade excessiva e quebra da base objetiva; sistematização com o Código Civil (confirmar). [Tema compartilhado com Direito Civil]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC05.06",
+   "assunto": "DC05",
+   "texto": "Superendividamento",
+   "descricao": "Prevenção e tratamento do superendividamento do consumidor (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC06.01",
+   "assunto": "DC06",
+   "texto": "Sanções administrativas",
+   "descricao": "Sanções e procedimento administrativo de defesa do consumidor (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC06.02",
+   "assunto": "DC06",
+   "texto": "Sistema Nacional de Defesa do Consumidor",
+   "descricao": "Órgãos que integram o sistema, SENACON e SINDEC (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC06.03",
+   "assunto": "DC06",
+   "texto": "PROCON",
+   "descricao": "Atribuições dos PROCONs estaduais e municipais (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC06.04",
+   "assunto": "DC06",
+   "texto": "Conflito de atribuições entre PROCON e outros órgãos de defesa do consumidor",
+   "descricao": "Delimitação de competências entre os órgãos (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC06.05",
+   "assunto": "DC06",
+   "texto": "Delegacia do Consumidor",
+   "descricao": "Atuação policial e investigação das infrações de consumo (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC06.06",
+   "assunto": "DC06",
+   "texto": "Associações civis de defesa do consumidor",
+   "descricao": "Natureza e legitimidade (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC06.07",
+   "assunto": "DC06",
+   "texto": "Atuação da Defensoria Pública na defesa do consumidor",
+   "descricao": "Atuação individual, coletiva e extrajudicial da Defensoria (confirmar). [Tema compartilhado com Princípios e Atribuições Institucionais da Defensoria]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC07.01",
+   "assunto": "DC07",
+   "texto": "Bem jurídico e sujeitos dos crimes de consumo",
+   "descricao": "As relações de consumo como bem jurídico penal, sujeitos ativo e passivo, crimes de perigo e Código Penal (confirmar). Direito Penal não tem tópico próprio para os crimes do CDC (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC07.02",
+   "assunto": "DC07",
+   "texto": "Tipos penais do Código de Defesa do Consumidor",
+   "descricao": "Omissão de informação, nocividade, serviço perigoso, oferta enganosa, indução, peças usadas, cobrança abusiva, cadastros e garantia (confirmar). Direito Penal não tem tópico próprio para os crimes do CDC (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC07.03",
+   "assunto": "DC07",
+   "texto": "Aspectos processuais dos crimes de consumo",
+   "descricao": "Fiança, ação penal subsidiária e procedimento (confirmar). [Tema compartilhado com Direito Processual Penal]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC08.01",
+   "assunto": "DC08",
+   "texto": "Ações individuais do consumidor",
+   "descricao": "Foro, inversão do ônus da prova e ações de responsabilidade do fornecedor (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC08.02",
+   "assunto": "DC08",
+   "texto": "Ação coletiva de consumo",
+   "descricao": "Direitos difusos, coletivos e individuais homogêneos do consumidor, legitimados e coisa julgada (confirmar). [Tema compartilhado com Direitos Difusos e Coletivos, Direito Processual Civil]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DC08.03",
+   "assunto": "DC08",
+   "texto": "Convenção coletiva de consumo",
+   "descricao": "Natureza, legitimados, registro e efeitos (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  }
+ ]
+}

@@ -1,4 +1,21 @@
 prova;numero;ponto;ponto2;tipo_cobranca;detalhe;confianca;origem;revisada;assunto_provisorio;atualizado_em
+2018 - DPE-PE - Defensor Público;70;CR05.01;;doutrina;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;77;CR02.02;;doutrina;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;78;CR02.02;;doutrina;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;79;CR02.02;;doutrina;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;80;CR02.02;;doutrina;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;81;CR05.01;;doutrina;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;82;CR05.01;;doutrina;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;83;CR05.01;;doutrina;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;84;CR05.01;;doutrina;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;85;CR05.01;;doutrina;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;86;CR02.01;;doutrina;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;87;CR02.03;;doutrina;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;88;CR04.02;;doutrina;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;189;CR03.01;;caso_concreto;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe (encaixe de disciplina sem catálogo);0;;2026-12-02T22:58:59
+2019 - DPE-DF - Defensor Público;190;CR03.01;;caso_concreto;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe (encaixe de disciplina sem catálogo);0;;2026-12-02T22:58:59
+2019 - DPE-DF - Defensor Público;191;CR03.01;;caso_concreto;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe (encaixe de disciplina sem catálogo);0;;2026-12-02T22:58:59
+2019 - DPE-DF - Defensor Público;192;CR03.02;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe (encaixe de disciplina sem catálogo);0;;2026-12-02T22:58:59
 2021 - DPE-AM - Defensor Público;45;CR03.02;CR02.04;doutrina;Esquerda punitiva (Karam): seletividade e sistema penal;media;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:43:20
 2021 - DPE-AM - Defensor Público;46;CR02.03;;doutrina;"Direito penal do inimigo (Zaffaroni); sem tópico próprio";media;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:43:20
 2021 - DPE-AM - Defensor Público;47;CR05.02;;doutrina;Massacre em presídios e funções reais da prisão;media;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:43:20
@@ -22,15 +39,39 @@ prova;numero;ponto;ponto2;tipo_cobranca;detalhe;confianca;origem;revisada;assunt
 2022 - DPE-MT - Defensor Público;65;CR04.02;CR03.02;doutrina;Criminalização primária e vitimização no texto sobre escravidão;media;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:43:20
 2022 - DPE-MT - Defensor Público;66;CR02.02;;doutrina;Teoria da anomia;alta;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:43:20
 2022 - DPE-MT - Defensor Público;67;CR02.03;;doutrina;Labeling approach (caso Jean Valjean);alta;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:43:20
+2022 - DPE-PA - Defensor Público;37;CR05.01;;doutrina;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PA - Defensor Público;38;CR05.01;;doutrina;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PA - Defensor Público;39;CR04.01;;doutrina;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PA - Defensor Público;40;CR02.03;CR03.02;doutrina;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PA - Defensor Público;41;CR02.01;;doutrina;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2022 - DPE-PB - Defensor Público;69;CR03.02;;doutrina;Criminalização primária e secundária;alta;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:43:20
 2022 - DPE-PB - Defensor Público;70;CR02.03;;doutrina;Estigma e interacionismo simbólico (Goffman);media;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:43:20
 2022 - DPE-PB - Defensor Público;71;CR05.02;DH13.02;doutrina;Mulheres encarceradas e violências de gênero da punição;media;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:43:20
 2022 - DPE-PB - Defensor Público;72;CR05.02;;doutrina;Complexo industrial-prisional;media;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:43:20
 2022 - DPE-PB - Defensor Público;73;CR02.01;;doutrina;Positivismo criminológico;alta;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:43:20
+2022 - DPE-RS - Defensor Público;157;CR02.03;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;158;CR02.01;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;159;CR02.03;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;160;CR03.02;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;161;CR03.02;PP08.01;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;162;CR03.02;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;163;CR03.02;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-TO - Defensor Público Substituto;68;CR03.01;;doutrina;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe (encaixe de disciplina sem catálogo);0;;2026-12-02T22:58:59
+2022 - DPE-TO - Defensor Público Substituto;93;CR02.01;;doutrina;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-TO - Defensor Público Substituto;94;CR05.01;;doutrina;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-TO - Defensor Público Substituto;95;CR01.01;;doutrina;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-TO - Defensor Público Substituto;96;CR02.01;PE01.03;doutrina;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2023 - DPE-ES - Defensor Público;97;CR02.02;;doutrina;Escola de Chicago;alta;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:43:20
 2023 - DPE-ES - Defensor Público;98;CR02.03;;doutrina;"Criminologia verde; sem tópico próprio";media;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:43:20
 2023 - DPE-ES - Defensor Público;99;CR02.02;;doutrina;Sutherland e associação diferencial;alta;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:43:20
 2023 - DPE-ES - Defensor Público;100;CR02.03;DH13.02;doutrina;"Criminologia feminista; sem tópico próprio";media;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:43:20
+2023 - DPE-RO - Defensor Público Substituto;33;CR01.01;;doutrina;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2023 - DPE-RO - Defensor Público Substituto;34;CR02.02;;doutrina;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2023 - DPE-RO - Defensor Público Substituto;35;CR05.01;;doutrina;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2023 - DPE-RO - Defensor Público Substituto;36;CR01.01;;doutrina;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2023 - DPE-RO - Defensor Público Substituto;37;CR01.01;;doutrina;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2023 - DPE-RO - Defensor Público Substituto;80;CR02.02;;doutrina;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe (encaixe de disciplina sem catálogo);0;;2026-12-02T22:58:59
+2023 - DPE-RO - Defensor Público Substituto;82;CR05.02;CR02.03;doutrina;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2023 - DPE-SP - Defensor Público;19;CR05.02;;lei_seca;Realidade do sistema prisional;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2023 - DPE-SP - Defensor Público;24;CR03.01;;caso_concreto;Polícia, desigualdade e criminologia crítica;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2025 - DPE-AM - Defensor Público;45;CR02.01;;doutrina;Positivismo criminológico;alta;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:43:20

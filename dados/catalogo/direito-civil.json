@@ -155,7 +155,7 @@
    "codigo": "CV02.05",
    "assunto": "CV02",
    "texto": "Desconsideração da personalidade jurídica",
-   "descricao": "[Tema compartilhado com Direito Processual Civil]",
+   "descricao": "[Tema compartilhado com Direito Processual Civil, Direito do Consumidor]",
    "origem": "rascunho v2 (IA, esqueleto do Código Civil; confirmar)",
    "ativo": 1,
    "criado_em": "2026-11-20"
@@ -326,7 +326,7 @@
    "codigo": "CV06.04",
    "assunto": "CV06",
    "texto": "Extinção dos contratos",
-   "descricao": null,
+   "descricao": "[Tema compartilhado com Direito do Consumidor]",
    "origem": "rascunho v2 (IA, esqueleto do Código Civil; confirmar)",
    "ativo": 1,
    "criado_em": "2026-11-20"
@@ -524,7 +524,7 @@
    "codigo": "CV12.04",
    "assunto": "CV12",
    "texto": "Reparação do dano",
-   "descricao": "Dano moral e quantificação (confirmar).",
+   "descricao": "Dano moral e quantificação (confirmar). [Tema compartilhado com Direitos Difusos e Coletivos, Direito do Consumidor]",
    "origem": "rascunho v2 (IA, esqueleto do Código Civil; confirmar)",
    "ativo": 1,
    "criado_em": "2026-11-20"
@@ -785,7 +785,7 @@
    "codigo": "CV17.02",
    "assunto": "CV17",
    "texto": "Parcelamento do solo e Estatuto da Cidade",
-   "descricao": null,
+   "descricao": "[Tema compartilhado com Direitos Difusos e Coletivos]",
    "origem": "rascunho v2 (IA, esqueleto do Código Civil; confirmar)",
    "ativo": 1,
    "criado_em": "2026-11-20"
@@ -803,7 +803,7 @@
    "codigo": "CV17.04",
    "assunto": "CV17",
    "texto": "Lei Geral de Proteção de Dados",
-   "descricao": null,
+   "descricao": "[Tema compartilhado com Direito do Consumidor]",
    "origem": "rascunho v2 (IA, esqueleto do Código Civil; confirmar)",
    "ativo": 1,
    "criado_em": "2026-11-20"
@@ -812,7 +812,7 @@
    "codigo": "CV17.05",
    "assunto": "CV17",
    "texto": "Planos de saúde",
-   "descricao": null,
+   "descricao": "[Tema compartilhado com Direito do Consumidor]",
    "origem": "rascunho v2 (IA, esqueleto do Código Civil; confirmar)",
    "ativo": 1,
    "criado_em": "2026-11-20"

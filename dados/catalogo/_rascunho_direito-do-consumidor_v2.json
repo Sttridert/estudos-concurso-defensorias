@@ -1,0 +1,396 @@
+{
+ "slug": "direito-do-consumidor",
+ "disciplina": "Direito do Consumidor",
+ "prefixo": "DC",
+ "versao_base": "(nova)",
+ "versao_alvo": "v1",
+ "criado_em": "2026-12-02T23:04:35",
+ "estado": "rascunho",
+ "do_zero": true,
+ "assuntos": [
+  {
+   "uid": "n:db149f68",
+   "antigo": null,
+   "nome": "Fundamentos do Direito do Consumidor",
+   "descricao": "Natureza, fontes, princípios e direitos básicos (confirmar).",
+   "pre_requisito": null,
+   "pontos": [
+    {
+     "uid": "n:2e719c89",
+     "antigo": null,
+     "texto": "Natureza, fontes e competência legislativa",
+     "descricao": "Natureza do direito do consumidor, microssistema, diálogo das fontes e competência legislativa concorrente (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:dfcaa015",
+     "antigo": null,
+     "texto": "Proteção constitucional do consumidor",
+     "descricao": "Defesa do consumidor como direito fundamental e princípio da ordem econômica (confirmar). [Tema compartilhado com Direito Constitucional]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:063aa520",
+     "antigo": null,
+     "texto": "Princípios do Código de Defesa do Consumidor",
+     "descricao": "Vulnerabilidade, boa-fé objetiva, transparência, equilíbrio e harmonia das relações de consumo (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:d648acac",
+     "antigo": null,
+     "texto": "Política Nacional das Relações de Consumo",
+     "descricao": "Objetivos, princípios e instrumentos de execução da política nacional (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:6f826567",
+     "antigo": null,
+     "texto": "Direitos básicos do consumidor",
+     "descricao": "Rol de direitos básicos do CDC (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    }
+   ]
+  },
+  {
+   "uid": "n:a9cff832",
+   "antigo": null,
+   "nome": "Relação jurídica de consumo",
+   "descricao": "Sujeitos, objeto e aplicação do CDC a setores específicos (confirmar).",
+   "pre_requisito": null,
+   "pontos": [
+    {
+     "uid": "n:7370b3a0",
+     "antigo": null,
+     "texto": "Consumidor",
+     "descricao": "Conceito padrão e equiparados; teorias finalista, maximalista e mista; vulnerabilidade e hipervulnerabilidade (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:1b18bc7f",
+     "antigo": null,
+     "texto": "Fornecedor",
+     "descricao": "Conceito amplo, incluindo pessoa física ou jurídica, pública ou privada, nacional ou estrangeira (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:d0ba25de",
+     "antigo": null,
+     "texto": "Produto e serviço",
+     "descricao": "Objeto da relação de consumo; serviço remunerado, gratuito e bancário (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:a51c928e",
+     "antigo": null,
+     "texto": "Contratos bancários e financeiros",
+     "descricao": "Aplicação do CDC às instituições financeiras e aos contratos bancários (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:dc303662",
+     "antigo": null,
+     "texto": "Planos e seguros de saúde",
+     "descricao": "Aplicação do CDC e regulação da ANS (confirmar). [Tema compartilhado com Direito Civil]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:a42dacc3",
+     "antigo": null,
+     "texto": "Serviços públicos e serviços essenciais",
+     "descricao": "Direitos do usuário de serviço público, continuidade e suspensão do serviço (confirmar). [Tema compartilhado com Direito Administrativo]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:0267e3ca",
+     "antigo": null,
+     "texto": "Profissionais liberais",
+     "descricao": "Responsabilidade do profissional liberal e aplicação do CDC a relações especiais, como a do cliente com o advogado (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    }
+   ]
+  },
+  {
+   "uid": "n:a1c2cb30",
+   "antigo": null,
+   "nome": "Responsabilidade do fornecedor",
+   "descricao": "Saúde e segurança, fato, vício, prazos e reparação do dano (confirmar).",
+   "pre_requisito": null,
+   "pontos": [
+    {
+     "uid": "n:90e9a67b",
+     "antigo": null,
+     "texto": "Proteção à saúde e segurança do consumidor",
+     "descricao": "Produtos e serviços perigosos ou nocivos, dever de informar e recolhimento (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:aa68d7fa",
+     "antigo": null,
+     "texto": "Responsabilidade pelo fato do produto e do serviço",
+     "descricao": "Acidente de consumo, responsáveis e excludentes (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:21a82902",
+     "antigo": null,
+     "texto": "Responsabilidade por vício do produto e do serviço",
+     "descricao": "Vício de qualidade e de quantidade, prazo para sanar e opções do consumidor (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:2174e72a",
+     "antigo": null,
+     "texto": "Decadência e prescrição nas relações de consumo",
+     "descricao": "Prazo para reclamar do vício e pretensão de reparação pelo fato (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:a0704d53",
+     "antigo": null,
+     "texto": "Desconsideração da personalidade jurídica no CDC",
+     "descricao": "Teoria menor da desconsideração (confirmar). [Tema compartilhado com Direito Civil]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:e6ce63f2",
+     "antigo": null,
+     "texto": "Dano moral do consumidor",
+     "descricao": "Dano extrapatrimonial individual e coletivo nas relações de consumo (confirmar). [Tema compartilhado com Direitos Difusos e Coletivos, Direito Civil]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:d32e74e4",
+     "antigo": null,
+     "texto": "Teoria do desvio produtivo do consumidor",
+     "descricao": "Perda de tempo útil como dano indenizável (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    }
+   ]
+  },
+  {
+   "uid": "n:285bb420",
+   "antigo": null,
+   "nome": "Práticas comerciais",
+   "descricao": "Oferta, publicidade, práticas abusivas, cobrança e cadastros (confirmar).",
+   "pre_requisito": null,
+   "pontos": [
+    {
+     "uid": "n:4e9c8e9d",
+     "antigo": null,
+     "texto": "Oferta e efeito vinculante da oferta publicitária",
+     "descricao": "Informação adequada e vinculação do fornecedor à oferta (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:79747676",
+     "antigo": null,
+     "texto": "Publicidade enganosa e abusiva",
+     "descricao": "Controle e proibição da publicidade enganosa ou abusiva (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:104a7560",
+     "antigo": null,
+     "texto": "Práticas abusivas",
+     "descricao": "Venda casada, recusa de atendimento, produtos sem orçamento prévio e demais condutas vedadas (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:e80f94be",
+     "antigo": null,
+     "texto": "Cobrança de dívidas",
+     "descricao": "Vedação de constrangimento ao consumidor e repetição do indébito (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:a6b8f5af",
+     "antigo": null,
+     "texto": "Bancos de dados e cadastros de consumidores",
+     "descricao": "Cadastros de inadimplentes e de crédito, acesso e correção de informações (confirmar). [Tema compartilhado com Direito Civil]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    }
+   ]
+  },
+  {
+   "uid": "n:00dda0e3",
+   "antigo": null,
+   "nome": "Proteção contratual",
+   "descricao": "Contratos de consumo, cláusulas abusivas e crédito (confirmar).",
+   "pre_requisito": null,
+   "pontos": [
+    {
+     "uid": "n:0d7d772d",
+     "antigo": null,
+     "texto": "Interpretação e princípios dos contratos de consumo",
+     "descricao": "Interpretação mais favorável ao consumidor e relativização da força obrigatória (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:0a296b2f",
+     "antigo": null,
+     "texto": "Cláusulas abusivas",
+     "descricao": "Nulidade de pleno direito e rol de cláusulas abusivas (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:263aeef0",
+     "antigo": null,
+     "texto": "Contratos de adesão",
+     "descricao": "Requisitos de redação e controle das cláusulas (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:c248e2ea",
+     "antigo": null,
+     "texto": "Direito de arrependimento",
+     "descricao": "Contratos fora do estabelecimento comercial e venda a distância (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:ff4617c6",
+     "antigo": null,
+     "texto": "Revisão dos contratos de consumo",
+     "descricao": "Vícios congênitos e supervenientes; lesão, onerosidade excessiva e quebra da base objetiva; sistematização com o Código Civil (confirmar). [Tema compartilhado com Direito Civil]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:4eb68685",
+     "antigo": null,
+     "texto": "Superendividamento",
+     "descricao": "Prevenção e tratamento do superendividamento do consumidor (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    }
+   ]
+  },
+  {
+   "uid": "n:6ff0252a",
+   "antigo": null,
+   "nome": "Proteção administrativa e Sistema Nacional de Defesa do Consumidor",
+   "descricao": "Fiscalização, sanções e órgãos de defesa (confirmar).",
+   "pre_requisito": null,
+   "pontos": [
+    {
+     "uid": "n:ad50e553",
+     "antigo": null,
+     "texto": "Sanções administrativas",
+     "descricao": "Sanções e procedimento administrativo de defesa do consumidor (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:d710b807",
+     "antigo": null,
+     "texto": "Sistema Nacional de Defesa do Consumidor",
+     "descricao": "Órgãos que integram o sistema, SENACON e SINDEC (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:3118f2d5",
+     "antigo": null,
+     "texto": "PROCON",
+     "descricao": "Atribuições dos PROCONs estaduais e municipais (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:157a541a",
+     "antigo": null,
+     "texto": "Conflito de atribuições entre PROCON e outros órgãos de defesa do consumidor",
+     "descricao": "Delimitação de competências entre os órgãos (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:76dc0d51",
+     "antigo": null,
+     "texto": "Delegacia do Consumidor",
+     "descricao": "Atuação policial e investigação das infrações de consumo (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:746f3378",
+     "antigo": null,
+     "texto": "Associações civis de defesa do consumidor",
+     "descricao": "Natureza e legitimidade (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:07cfce27",
+     "antigo": null,
+     "texto": "Atuação da Defensoria Pública na defesa do consumidor",
+     "descricao": "Atuação individual, coletiva e extrajudicial da Defensoria (confirmar). [Tema compartilhado com Princípios e Atribuições Institucionais da Defensoria]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    }
+   ]
+  },
+  {
+   "uid": "n:5e36e36b",
+   "antigo": null,
+   "nome": "Infrações penais nas relações de consumo",
+   "descricao": "Crimes do CDC e aspectos processuais (confirmar).",
+   "pre_requisito": null,
+   "pontos": [
+    {
+     "uid": "n:57c5b105",
+     "antigo": null,
+     "texto": "Bem jurídico e sujeitos dos crimes de consumo",
+     "descricao": "As relações de consumo como bem jurídico penal, sujeitos ativo e passivo, crimes de perigo e Código Penal (confirmar). Direito Penal não tem tópico próprio para os crimes do CDC (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:4e6277ae",
+     "antigo": null,
+     "texto": "Tipos penais do Código de Defesa do Consumidor",
+     "descricao": "Omissão de informação, nocividade, serviço perigoso, oferta enganosa, indução, peças usadas, cobrança abusiva, cadastros e garantia (confirmar). Direito Penal não tem tópico próprio para os crimes do CDC (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:f5e33bf6",
+     "antigo": null,
+     "texto": "Aspectos processuais dos crimes de consumo",
+     "descricao": "Fiança, ação penal subsidiária e procedimento (confirmar). [Tema compartilhado com Direito Processual Penal]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    }
+   ]
+  },
+  {
+   "uid": "n:5f96d304",
+   "antigo": null,
+   "nome": "Defesa do consumidor em juízo",
+   "descricao": "Ações individuais, ação coletiva e convenção coletiva (confirmar).",
+   "pre_requisito": null,
+   "pontos": [
+    {
+     "uid": "n:f9f2c77a",
+     "antigo": null,
+     "texto": "Ações individuais do consumidor",
+     "descricao": "Foro, inversão do ônus da prova e ações de responsabilidade do fornecedor (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:89099856",
+     "antigo": null,
+     "texto": "Ação coletiva de consumo",
+     "descricao": "Direitos difusos, coletivos e individuais homogêneos do consumidor, legitimados e coisa julgada (confirmar). [Tema compartilhado com Direitos Difusos e Coletivos, Direito Processual Civil]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:c9d0e96b",
+     "antigo": null,
+     "texto": "Convenção coletiva de consumo",
+     "descricao": "Natureza, legitimados, registro e efeitos (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    }
+   ]
+  }
+ ],
+ "lixeira": [],
+ "lixeira_assuntos": [],
+ "base_v1": {
+  "assuntos": {},
+  "pontos": {}
+ },
+ "historico": {
+  "passado": [],
+  "futuro": []
+ },
+ "atualizado_em": "2026-12-02T23:32:02"
+}

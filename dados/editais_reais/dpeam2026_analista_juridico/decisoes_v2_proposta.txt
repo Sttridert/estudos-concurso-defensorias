@@ -1,0 +1,329 @@
+VERSAO_CATALOGO v2
+# Decisões de classificação das frases do edital DPE-AM 2026 (Analista Jurídico, cargo R). RASCUNHO DA IA, a conferir.
+# Sintaxe: ver cabeçalho de scripts/51_classificar_edital.py. Frase sem linha aqui e com UM só tópico no edital geral v1
+# herda esse tópico como principal. Aqui entram só as frases com 0 ou 2+ tópicos e as que o edital geral v1 classificou mal.
+# Regra de contexto: frase curta ("Conceito.", "Natureza.") fica no tópico do item a que pertence.
+
+# ---------- Direito Constitucional ----------
+CONST-001 => CO04.01 | CO04.02 @"direitos e deveres individuais e coletivos; direito à vida, à liberdade, à igualdade, à segurança e à propriedade" | CO07.01 +CO07.02 @"direitos sociais" | CO08.01 @"nacionalidade" | CO08.03 @"cidadania e direitos políticos; partidos políticos" | CO05.01 @"garantias constitucionais individuais; garantias dos direitos coletivos, sociais e políticos"
+CONST-003 => CO12.01 | CO02.01 @"forma e sistema de governo; chefia de Estado e chefia de governo"
+CONST-004 => CO19.01 @"base e objetivos da ordem social; seguridade social" | CO20.01 @"educação, cultura e desporto; ciência e tecnologia; comunicação social; meio ambiente" | CO22.01 @"família, criança, adolescente e idoso"
+CONST-005 => CO13.01
+CONST-006 => CO14.03 +CO14.01
+
+# ---------- Direito Administrativo ----------
+ADM-002 => AD01.01
+ADM-003 => AD01.01
+ADM-004 => AD01.01
+ADM-010 => AD03.01 +AD03.05
+ADM-024 => AD04.01
+ADM-029 => AD06.01
+ADM-034 => AD06.01 +AD04.04
+ADM-035 => AD06.01 +AD05.01
+ADM-036 => AD07.01
+ADM-038 => AD07.03 +AD07.01
+ADM-045 => AD08.01
+ADM-046 => AD08.01
+ADM-047 => AD16.01 +AD08.01
+ADM-048 => AD08.03
+ADM-052 => AD09.01
+ADM-065 => AD11.01
+ADM-068 => AD12.02 +AD14.03
+ADM-086 => AD15.01
+
+# ---------- Direito Civil ----------
+CIV-003 => CV02.03
+CIV-006 => CV03.01 +AD09.01
+CIV-008 => CV04.01
+CIV-031 => CV13.07 +CV13.02
+CIV-035 => CV13.05
+CIV-038 => CV13.05
+CIV-039 => CV13.05
+CIV-040 => CV13.05
+CIV-041 => CV13.05
+CIV-054 => PE13.02 +DH13.02 +CV14.01
+CIV-056 => CV14.02
+CIV-057 => CV14.02
+CIV-058 => CV14.02
+CIV-061 => CV14.02 +CV16.01
+CIV-062 => CV15.04 +CV13.05
+CIV-073 => CV15.01 +CV14.01
+CIV-082 => CV14.05
+CIV-083 => CV14.05
+CIV-084 => CV14.05 +CV14.02 +CV16.01
+CIV-089 => CV15.06
+CIV-090 => CV15.06
+CIV-094 => CV15.06
+CIV-096 => CV15.07 +CV02.01
+CIV-098 => CV16.01
+
+# ---------- Direito Processual Civil ----------
+PCIV-010 => PC01.01 | PC01.03 @"princípios processuais civis"
+PCIV-012 => PC02.01 +PC01.03
+PCIV-016 => PC05.01 | PC02.03 @"pressupostos processuais" | PC05.04 @"vícios dos atos processuais"
+PCIV-031 => PC07.01 | PC15.01 @"conversão da ação individual em ação coletiva" | PC07.01 +PC03.01 @"audiência de conciliação ou mediação" | PC07.03 @"respostas do réu, revelia" | PC08.01 @"providências preliminares e saneamento, julgamento conforme o estado do processo" | PC08.03 @"audiência de instrução e julgamento, provas" | PC09.01 @"sentença e coisa julgada"
+PCIV-032 => PC10.01 +PC09.01
+PCIV-038 => PC08.03
+PCIV-044 => PC10.02
+PCIV-045 => PC10.02 | PC04.07 @"execução contra a fazenda pública" | PC10.07 @"execução de alimentos"
+PCIV-048 => PC10.04
+PCIV-049 => PC10.04 +PC10.02
+PCIV-050 => PC12.01
+PCIV-051 => PC11.01
+PCIV-053 => PC11.01
+PCIV-054 => PC11.01 | PC12.01 @"ação rescisória" | PC16.01 @"mandado de segurança contra ato judicial" | PC05.04 @"ação declaratória de inexistência de ato processual e querela nullitatis"
+PCIV-055 => PC12.03 +PC11.01
+PCIV-062 => PC04.07
+PCIV-063 => PC04.07 +PC06.01
+PCIV-064 => PC04.07 +PC10.02
+PCIV-065 => PC04.07 +PC14.01
+PCIV-066 => PC17.01 +PC04.07
+PCIV-069 => PC15.01
+PCIV-076 => PC14.04
+PCIV-079 => PC10.07 +PC14.03
+PCIV-080 => PC14.03 +PC10.07
+PCIV-081 => PC14.01 +CV16.05
+PCIV-082 => PC14.01 +CV16.05
+PCIV-083 => PC14.01 +CV16.05
+PCIV-084 => PC17.01
+
+# ---------- Direito Penal ----------
+PENAL-008 => CR03.01 +PE01.01
+PENAL-017 => CR02.01 +CR05.02
+PENAL-024 => PE01.04 +CR03.01
+PENAL-029 => PE04.02 +PE03.01
+PENAL-038 => PE05.02 +PE05.01
+PENAL-042 => PE06.01 +PE06.02
+PENAL-046 => PE06.04
+PENAL-047 => PE06.04 +PE06.01
+PENAL-058 => PE09.01 +PE09.02
+PENAL-064 => PE12.01 +PE12.02 +PE12.03 +PE12.04 +PE12.06
+PENAL-065 => PE12.01
+PENAL-066 => PE12.02
+PENAL-067 => PE12.03
+PENAL-069 => PE12.05
+PENAL-070 => PE13.04 @"Estatuto do Desarmamento (Lei nº 10.826/03 e Decreto n. 9.847/19)" | PE13.03 @"Crimes Hediondos (Lei nº 8.072/90)" | PE13.01 @"Lei de Drogas (Lei nº 15.343/06)" | PE13.02 @"Violência Doméstica (Lei nº 11.340/06)" | PE13.05 @"Crime Organizado (Lei nº 12.850/13)" | PE13.06 @"Crimes de Trânsito (Lei nº 9.503/97)" | PE13.07 @"Lei de Tortura (Lei nº 9.455/97)" | PE13.08 @"Crimes Ambientais (Lei nº 9.605/98)" | PE13.09 @"Crimes resultantes de Preconceito de Raça ou de Cor (Lei nº 7.716/89)" | PE13.10 @"Abuso de Autoridade (Lei nº 16.869/2019)" | PE13.11 @"Lei das Contravenções Penais (Decreto-Lei nº 3688/41)"
+
+# ---------- Direito Processual Penal ----------
+PPEN-032 => PP06.01 +PP01.03
+PPEN-033 => PP07.01 +PP06.01
+PPEN-044 => PP10.01 @"Revelia" | PP14.01 @"suspensão condicional do processo"
+PPEN-049 => PP12.01
+PPEN-050 => PP12.01 +PP14.01
+PPEN-054 => PP14.01
+PPEN-063 => EX01.01
+PPEN-064 => EX01.04 +EX13.02
+PPEN-065 => PP14.05
+PPEN-066 => PP05.04
+# (15/11/2026) A proposta NP-AM26-01 foi substituída pelo catálogo de Execução Penal v1 (EX01 a EX09; plano 05, Fase 0).
+# O item 37 do edital ("Execução penal") é o gênero e cobre todos os temas de Execução Penal como secundários.
+COBRE PPEN-063 => EX01.01 EX01.03 EX01.04 EX02.01 EX02.02 EX03.01 EX03.03 EX03.04 EX03.05 EX04.01 EX04.03 EX05.01 EX05.03 EX05.04 EX05.05 EX05.07 EX06.01 EX06.02 EX07.01 EX08.01 EX08.03 EX09.01 EX09.02 EX09.03 EX10.01 EX10.03 EX10.04 EX11.01 EX12.01 EX12.02 EX12.03 EX13.01 EX13.02
+
+# ---------- Direitos Humanos ----------
+DH-007 => DH01.06
+DH-008 => DH01.07 +DH01.06
+DH-011 => DH01.07 | DH01.05 @"universalismo, relativismo e hermenêutica diatópica"
+DH-016 => DH02.01 +DH01.01
+DH-020 => DH02.04 +DH02.01
+DH-025 => DH13.01 +DH13.04
+DH-028 => DH03.03 +DH03.04
+DH-032 => DH03.02 +DH03.03
+DH-033 => DH03.02
+DH-034 => DH03.02 +DH16.06
+DH-035 => DH03.02 +DH03.03
+DH-037 => DH08.01
+DH-038 => DH08.01
+DH-039 => DH13.04 +DH13.01
+DH-040 => DH13.02 +DH13.01
+DH-041 => DH13.02 +DH03.03
+DH-043 => DH15.02
+DH-048 => DH14.03 +DH03.03
+DH-050 => DH15.04
+DH-055 => DH04.01
+DH-056 => DH04.01 +DH05.05 | DH05.04 @"jurisprudência (contenciosa e consultiva da Corte Interamericana de Direitos Humanos)"
+DH-057 => DH04.01 | DH04.02 @"relatórios de casos" | DH04.03 @"medidas cautelares" | DH17.03 @"relatoria para a liberdade de expressão"
+DH-061 => DH05.02 +DH16.06
+DH-062 => DH05.05 +DH15.01
+DH-063 => DH05.02
+DH-064 => DH05.05 +DH13.02
+DH-065 => DH05.05 +DH15.04
+DH-066 => DH05.05 +DH14.03
+DH-067 => DH12.01 +DH04.01
+DH-068 => DH12.02 +DH09.01
+DH-071 => DH09.01 +DH02.01
+DH-073 => DH11.01
+DH-075 => DH13.01 | DH13.02 @"Mulher" | DH13.04 @"Negro" | DH14.06 @"Criança e Adolescente" | DH14.05 @"Idoso" | DH14.03 @"Pessoa com Deficiência" | DH14.07 @"Pessoas em situação de rua" | DH14.01 @"Povos Indígenas" | DH13.05 @"LGBT (lésbicas, gays, bissexuais, travestis, transexuais e transgêneros)" | DH14.01 @"Quilombolas" | DH16.02 @"Sem-teto, Sem-terra" | DH08.03 +DH08.01 @"Imigrantes e Refugiados"
+DH-076 => DH10.02 +DH16.04
+
+# ---------- Criança e Adolescente, Idoso, Pessoa com Deficiência e Mulher (bloco do edital) ----------
+# Idoso, Pessoa com Deficiência e Mulher ficam em Direitos Humanos (decisão 23 do método); o bloco do edital é só onde a frase está escrita.
+ECA-004 => CA05.03 +CA04.01
+ECA-005 => DH14.05
+ECA-006 => DH14.05
+ECA-007 => DH14.05 +CV17.03
+ECA-008 => DH14.05 +CV17.03
+ECA-009 => DH14.05
+ECA-010 => DH14.05
+ECA-011 => DH14.03
+ECA-012 => DH14.03
+ECA-013 => DH14.03
+ECA-014 => DH14.03
+ECA-015 => DH14.03 +DH16.01
+ECA-016 => DH14.03 +CA04.04
+ECA-017 => DH14.03 +CA02.03
+ECA-018 => DH14.03
+ECA-019 => DH14.03
+ECA-020 => DH14.04 +DH14.03
+ECA-021 => DH13.02
+ECA-022 => PE13.02 +DH13.02
+ECA-023 => DH13.02
+ECA-024 => PE13.02 +DH13.02
+ECA-025 => PE13.02 +DH13.02
+ECA-026 => DH13.02
+ECA-027 => DH13.02 +DH13.06
+ECA-028 => DH13.02
+ECA-029 => DH13.02
+ECA-030 => DH13.02
+
+# ---------- Revisão de segurança (14/11/2026, a pedido do usuário): tópicos que ficaram "fora do edital" por esquecimento ----------
+# Direito Penal: a frase cita o GÊNERO, o catálogo tem as ESPÉCIES.
+PENAL-025 => PE02.01 +PE02.02 @"Aplicação" | PE02.03 @"interpretação da lei penal"
+PENAL-052 => PE11.01 +PE11.02
+PENAL-054 => PE08.02 +PE08.03 +PE10.03
+PENAL-061 => PE11.01 +PE11.02
+FORA PE13.12 | A lista de leis do item 9 é fechada (11 leis) e não inclui antiterrorismo, lavagem de dinheiro nem Torcedor. ECA e Estatuto do Idoso aparecem em outros blocos do edital, mas como estatutos, não como lei penal especial.
+# Criança e Adolescente: a frase cita o Estatuto inteiro (Lei nº 8.069/1990); cobre os capítulos do Estatuto. CA01.02 a CA01.04 (normativa internacional) ficam SEM JULGAMENTO.
+COBRE ECA-002 => CA02.01 CA02.02 CA02.03 CA02.04 CA02.05 CA03.01 CA03.02 CA03.03 CA03.05 CA03.06 CA04.01 CA04.02 CA04.03 CA04.04 CA05.01 CA05.03 CA06.02 CA06.03 CA06.04 CA06.06 CA07.01 CA07.02 CA07.04 CA08.01
+
+# ---------- Fechamento do Direito Constitucional (14/11/2026; rascunho da IA, a conferir) ----------
+# Dentro do edital (a frase cita o gênero; o ponto entra como secundário):
+COBRE CONST-001 => CO05.02 CO06.01 CO05.03 CO08.05
+COBRE CONST-002 => CO11.04 CO11.06
+COBRE CONST-005 => CO15.02 CO15.03
+# Fora do edital (motivo):
+FORA CO01.01 | O programa não traz teoria da Constituição nem constitucionalismo; o item 1 já começa em direitos e garantias fundamentais.
+FORA CO01.03 | O programa não traz poder constituinte nem reforma da Constituição.
+FORA CO01.05 | O programa não traz eficácia e aplicabilidade das normas constitucionais como tema próprio (a aplicabilidade dos direitos fundamentais já está em CO04.01).
+FORA CO01.07 | O programa não traz hermenêutica constitucional.
+FORA CO03.01 | O Título I da Constituição (princípios fundamentais, arts. 1º a 4º) e o preâmbulo não constam do programa.
+FORA CO09.01 | A organização do Estado (federação e repartição de competências) não consta; o item 3 só trata de forma e sistema de governo.
+FORA CO09.03 | A organização do Estado (União, Estados, Municípios, DF) não consta do programa.
+FORA CO09.07 | A intervenção federal e estadual não consta do programa.
+FORA CO10.01 | Administração pública e servidores são matéria de Direito Administrativo (bloco próprio do edital), não do programa de Constitucional.
+FORA CO10.03 | Responsabilidade do Estado é matéria de Direito Administrativo (bloco próprio do edital).
+FORA CO15.01 | O controle de constitucionalidade não consta do programa; só entram as competências do STF no item 5 (CO15.02 e CO15.03, como secundários de Poder Judiciário).
+FORA CO15.04 | Técnicas e efeitos das decisões, controle estadual e convencionalidade não constam do programa.
+FORA CO16.01 | Defesa do Estado e segurança pública não constam do programa.
+FORA CO17.01 | O sistema tributário não consta; Direito Tributário não está no programa deste cargo.
+FORA CO17.02 | Finanças públicas, orçamento e precatórios não constam do programa.
+FORA CO18.01 | A ordem econômica não consta; o item 4 trata só da ordem social.
+FORA CO18.02 | O sistema financeiro, a política urbana e a reforma agrária não constam; o item 4 trata só da ordem social.
+
+# O usuário confirmou as decisões do bloco de Direito Constitucional em 14/11/2026.
+CONFIRMADO CONST 2026-11-14
+
+# ---------- Fechamento do Direito Civil (14/11/2026; rascunho da IA, a conferir) ----------
+# Dentro do edital (a frase cita o gênero; o ponto entra como secundário):
+COBRE CIV-012 => CV05.03 CV05.05
+COBRE CIV-014 => CV04.04
+COBRE CIV-011 => CV04.05
+COBRE PCIV-075 => CV08.01
+# Fora do edital (motivo):
+FORA CV01.01 | A Lei de Introdução às normas do Direito Brasileiro não consta do programa; o item 1 começa em pessoa natural.
+FORA CV01.02 | O programa não traz princípios gerais do direito civil nem cláusulas gerais (só princípios constitucionais da família, no item 15).
+FORA CV01.03 | O programa não traz teoria geral do direito privado (norma jurídica, relação jurídica, direito subjetivo).
+FORA CV17.01 | Registros públicos, parcelamento do solo e Estatuto da Cidade não constam do programa.
+FORA CV07.01 | O programa não traz contratos em espécie; só os vícios redibitórios e a evicção (item 7), tratados em CV06.01.
+FORA CV07.02 | O programa não traz contratos em espécie; só os vícios redibitórios e a evicção (item 7), tratados em CV06.01.
+FORA CV07.03 | O programa não traz contratos em espécie; só os vícios redibitórios e a evicção (item 7), tratados em CV06.01.
+FORA CV08.02 | O programa não traz contratos em espécie; só os vícios redibitórios e a evicção (item 7), tratados em CV06.01.
+FORA CV08.03 | O programa não traz contratos em espécie; só os vícios redibitórios e a evicção (item 7), tratados em CV06.01.
+FORA CV09.01 | O programa não traz contratos em espécie; só os vícios redibitórios e a evicção (item 7), tratados em CV06.01.
+FORA CV09.02 | O programa não traz contratos em espécie; só os vícios redibitórios e a evicção (item 7), tratados em CV06.01.
+FORA CV09.03 | O programa não traz contratos em espécie; só os vícios redibitórios e a evicção (item 7), tratados em CV06.01.
+FORA CV09.04 | O programa não traz contratos em espécie; só os vícios redibitórios e a evicção (item 7), tratados em CV06.01.
+FORA CV09.05 | O programa não traz contratos em espécie; só os vícios redibitórios e a evicção (item 7), tratados em CV06.01.
+FORA CV09.06 | O programa não traz contratos em espécie; só os vícios redibitórios e a evicção (item 7), tratados em CV06.01.
+FORA CV09.07 | O programa não traz contratos em espécie; só os vícios redibitórios e a evicção (item 7), tratados em CV06.01.
+FORA CV09.08 | O programa não traz contratos em espécie; só os vícios redibitórios e a evicção (item 7), tratados em CV06.01.
+FORA CV10.01 | O programa não traz contratos em espécie; só os vícios redibitórios e a evicção (item 7), tratados em CV06.01.
+FORA CV10.02 | O programa não traz contratos em espécie; só os vícios redibitórios e a evicção (item 7), tratados em CV06.01.
+FORA CV11.01 | O programa não traz contratos em espécie; só os vícios redibitórios e a evicção (item 7), tratados em CV06.01.
+FORA CV11.02 | O programa não traz contratos em espécie; só os vícios redibitórios e a evicção (item 7), tratados em CV06.01.
+
+# O usuário confirmou as decisões do bloco de Direito Civil em 14/11/2026.
+CONFIRMADO CIV 2026-11-14
+
+# ---------- Fechamento do Direito Administrativo (14/11/2026; rascunho da IA, a conferir) ----------
+# Dentro do edital (a frase cita o gênero; o ponto entra como secundário):
+COBRE ADM-009 => AD03.04
+COBRE ADM-020 => AD02.05
+COBRE ADM-024 => AD04.03
+COBRE ADM-027 => AD05.02
+# Fora do edital (motivo):
+FORA AD16.02 | Orçamento, responsabilidade fiscal e atividade financeira não constam do programa; o item 9 cita só a gestão pública do Defensor Público Geral (AD16.01).
+
+# ---------- Fechamento de Direitos Humanos e Criança e Adolescente (14/11/2026; rascunho da IA, a conferir) ----------
+# Dentro do edital (a frase cita o gênero ou um tratado ligado ao ponto; o ponto entra como secundário):
+COBRE DH-018 => DH02.03
+COBRE DH-019 => DH02.06
+COBRE DH-056 => DH05.03
+COBRE DH-014 => DH10.04
+COBRE DH-043 => DH15.03
+COBRE DH-031 => DH15.05
+COBRE DH-060 => DH15.05
+COBRE DH-034 => DH16.03
+COBRE DH-054 => DH17.04
+COBRE DH-044 => CA01.03
+COBRE DH-045 => CA01.03
+# Fora do edital (motivo):
+FORA DH07.01 | O Direito Internacional Humanitário (Convenções de Genebra) não consta; o genocídio e o Estatuto de Roma, que o programa cita, estão em DH07.02.
+FORA DH17.02 | Empresas e direitos humanos não constam do programa.
+FORA DH17.05 | Pandemia e direitos humanos não consta do programa.
+FORA CA06.01 | As regras e diretrizes da ONU de justiça juvenil (Beijing, Riad, Havana) não constam; o programa cita só o Estatuto, o Sinase e a Lei nº 13.431/2017.
+FORA CA01.04 | As Convenções de Haia (adoção e sequestro internacionais) não constam do programa.
+
+# ---------- Língua Portuguesa (Conhecimentos Gerais, Anexo II; catálogo aprovado pelo usuário em 15/11/2026) ----------
+LP-001 => LP03.01
+LP-002 => LP03.03
+LP-003 => LP01.01
+LP-004 => LP01.02
+LP-005 => LP02.01
+LP-006 => LP01.03
+LP-007 => LP01.02
+LP-008 => LP02.03
+LP-009 => LP05.01
+LP-010 => LP04.01
+LP-011 => LP02.02
+LP-012 => LP05.04
+LP-013 => LP04.03
+LP-014 => LP06.01
+LP-015 => LP04.04
+LP-016 => LP04.06
+LP-017 => LP04.07
+LP-018 => LP06.03
+LP-019 => LP05.02
+LP-020 => LP05.03
+LP-021 => LP07.02 @"confronto e reconhecimento de frases corretas e incorretas" | LP07.03 @"organização e reorganização de orações e períodos" | LP07.01 @"equivalência e transformação de estruturas"
+CONFIRMADO LP 2026-11-15
+
+# ---------- Princípios e Atribuições Institucionais da Defensoria (Legislação da Defensoria + Conhecimentos Jurídicos e Institucionais; RASCUNHO DA IA, 15/11/2026) ----------
+PINST-001 => PI01.03 @"5º" | PI01.04 @"37" | PI01.01 +PI01.02 @"134"
+PINST-002 => PI02.01 +PI02.02 +PI02.04 +PI02.05
+PINST-003 => PI01.02 +PI01.01
+PINST-004 => PI01.01 +PI01.02
+PINST-005 => PI03.01
+PINST-006 => PI03.02
+PINST-007 => PI03.03
+PINST-008 => PI03.03
+PINST-009 => PI03.04
+PINST-010 => PI01.01 +PI01.02 +PI01.03 +PI01.04
+PINST-011 => PI03.02 +PI03.01 +PI03.04 +PI02.02 +PI02.04
+PINST-012 => PI04.01 +PI02.01
+PINST-013 => PI02.01 @"Princípios Institucionais" | PI04.02 @"Atuação Extrajudicial"
+PINST-014 => PI04.03 +PI02.05
+PINST-015 => PI05.01
+PINST-016 => PI05.02
+FORA <<MANUAL:PI06.01>> | O edital 2026 não lista o Código Penal nem os crimes contra a Administração (arts. 312 a 327). As provas de 2018 a 2023 listavam esse tema no mesmo bloco (Legislação da Defensoria).
+FORA <<MANUAL:PI06.02>> | O edital 2026 não lista a Lei de Improbidade Administrativa (Lei 8.429/1992); as provas de 2018 a 2023 listavam os arts. 1º a 12. O art. 37 da CF, que consta do edital 2026, trata da improbidade no § 4º (confirmar com o usuário se vale como cobertura).
+FORA <<MANUAL:PI06.03>> | O edital 2026 limita a Constituição Federal aos arts. 5º, 37 e 134; as provas de 2018 a 2023 listavam os arts. 1º ao 144.

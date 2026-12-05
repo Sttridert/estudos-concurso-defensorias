@@ -1,0 +1,456 @@
+{
+ "disciplina": "Direitos Difusos e Coletivos",
+ "assuntos": [
+  {
+   "codigo": "DD01",
+   "nome": "Fundamentos da tutela coletiva",
+   "descricao": "Origem, classificação dos direitos coletivos e fontes (confirmar)."
+  },
+  {
+   "codigo": "DD02",
+   "nome": "Instrumentos processuais da tutela coletiva",
+   "descricao": "Ações e remédios coletivos (confirmar)."
+  },
+  {
+   "codigo": "DD03",
+   "nome": "Procedimento no processo coletivo",
+   "descricao": "Legitimidade, competência, provas e efeitos (confirmar)."
+  },
+  {
+   "codigo": "DD04",
+   "nome": "Atuação extrajudicial e autocomposição",
+   "descricao": "Procedimentos administrativos e soluções consensuais (confirmar)."
+  },
+  {
+   "codigo": "DD05",
+   "nome": "Tutela coletiva dos direitos sociais",
+   "descricao": "Direitos fundamentais sociais em juízo (confirmar)."
+  },
+  {
+   "codigo": "DD06",
+   "nome": "Tutela coletiva de grupos vulneráveis",
+   "descricao": "Direitos de grupos vulneráveis em juízo (confirmar)."
+  },
+  {
+   "codigo": "DD07",
+   "nome": "Tutela coletiva de outros direitos difusos",
+   "descricao": "Meio ambiente, ordem urbanística, patrimônio cultural, consumidor e patrimônio público (confirmar)."
+  }
+ ],
+ "pontos": [
+  {
+   "codigo": "DD01.01",
+   "assunto": "DD01",
+   "texto": "Evolução histórica da tutela coletiva",
+   "descricao": "Brasil e mundo; evolução dos direitos fundamentais e formação da tutela coletiva (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD01.02",
+   "assunto": "DD01",
+   "texto": "Direitos coletivos em sentido amplo",
+   "descricao": "Direitos difusos, coletivos em sentido estrito e individuais homogêneos, e critérios para distingui-los (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD01.03",
+   "assunto": "DD01",
+   "texto": "Microssistema de tutela coletiva",
+   "descricao": "Integração normativa entre Constituição, Lei da Ação Civil Pública, CDC, ECA e demais leis, com aplicação subsidiária do CPC (confirmar). [Tema compartilhado com Direito Processual Civil]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD01.04",
+   "assunto": "DD01",
+   "texto": "Tutela coletiva e acesso à justiça",
+   "descricao": "Democratização da tutela coletiva e participação popular no processo coletivo (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD01.05",
+   "assunto": "DD01",
+   "texto": "Dano moral coletivo",
+   "descricao": "Dano extrapatrimonial coletivo como objeto da ação coletiva (confirmar). [Tema compartilhado com Direito Civil, Direito do Consumidor]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD02.01",
+   "assunto": "DD02",
+   "texto": "Ação civil pública",
+   "descricao": "Objeto, cabimento, pedidos e provimentos (confirmar). [Tema compartilhado com Direito Processual Civil]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD02.02",
+   "assunto": "DD02",
+   "texto": "Ação popular",
+   "descricao": "Objeto, legitimado, cabimento e procedimento (confirmar). [Tema compartilhado com Direito Processual Civil]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD02.03",
+   "assunto": "DD02",
+   "texto": "Mandado de segurança coletivo",
+   "descricao": "Legitimados, objeto e efeitos da decisão (confirmar). [Tema compartilhado com Direito Processual Civil]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD02.04",
+   "assunto": "DD02",
+   "texto": "Mandado de injunção coletivo",
+   "descricao": "Legitimados e efeitos da decisão (confirmar). [Tema compartilhado com Direito Processual Civil]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD02.05",
+   "assunto": "DD02",
+   "texto": "Habeas data coletivo",
+   "descricao": "Cabimento e legitimados (confirmar). [Tema compartilhado com Direito Processual Civil]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD02.06",
+   "assunto": "DD02",
+   "texto": "Arguição de descumprimento de preceito fundamental como instrumento de tutela coletiva",
+   "descricao": "Uso da arguição para direitos difusos e coletivos (confirmar). [Tema compartilhado com Direito Constitucional]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD02.07",
+   "assunto": "DD02",
+   "texto": "Processo coletivo passivo",
+   "descricao": "Ação coletiva proposta contra a coletividade (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD02.08",
+   "assunto": "DD02",
+   "texto": "Código de Processo Civil e tutela coletiva",
+   "descricao": "Técnicas de julgamento de casos repetitivos e relação com o processo coletivo (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD02.09",
+   "assunto": "DD02",
+   "texto": "Processo de interesse público",
+   "descricao": "Litígios estruturais e processo coletivo de interesse público (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD03.01",
+   "assunto": "DD03",
+   "texto": "Legitimidade ativa nas ações coletivas",
+   "descricao": "Ministério Público, Defensoria Pública, associações, entes públicos e pertinência temática (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD03.02",
+   "assunto": "DD03",
+   "texto": "Competência e prevenção nas ações coletivas",
+   "descricao": "Foro do local do dano, conexão e prevenção (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD03.03",
+   "assunto": "DD03",
+   "texto": "Relação entre ação coletiva e ação individual",
+   "descricao": "Litispendência, suspensão e conversão das ações (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD03.04",
+   "assunto": "DD03",
+   "texto": "Tutela provisória nas ações coletivas",
+   "descricao": "Liminares e antecipação de tutela em ações coletivas (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD03.05",
+   "assunto": "DD03",
+   "texto": "Coisa julgada coletiva",
+   "descricao": "Eficácia erga omnes, ultra partes e secundum eventum litis (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD03.06",
+   "assunto": "DD03",
+   "texto": "Liquidação e execução da sentença coletiva",
+   "descricao": "Legitimados, execução individual e reparação fluida (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD04.01",
+   "assunto": "DD04",
+   "texto": "Inquérito civil",
+   "descricao": "Instauração, natureza e arquivamento (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD04.02",
+   "assunto": "DD04",
+   "texto": "Procedimentos administrativos próprios da Defensoria Pública",
+   "descricao": "Procedimento de tutela coletiva e outros instrumentos extrajudiciais da Defensoria (confirmar). [Tema compartilhado com Princípios e Atribuições Institucionais da Defensoria]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD04.03",
+   "assunto": "DD04",
+   "texto": "Termo de ajustamento de conduta",
+   "descricao": "Natureza, legitimados e eficácia (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD04.04",
+   "assunto": "DD04",
+   "texto": "Autocomposição nos direitos coletivos",
+   "descricao": "Negociação, mediação e acordos coletivos (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD04.05",
+   "assunto": "DD04",
+   "texto": "Fundo de Defesa de Direitos Difusos",
+   "descricao": "Fundo federal e fundos estaduais de reparação de interesses difusos (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD05.01",
+   "assunto": "DD05",
+   "texto": "Políticas públicas e controle judicial na tutela coletiva",
+   "descricao": "Controle judicial de políticas públicas por ação coletiva (confirmar). [Tema compartilhado com Direito Constitucional]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD05.02",
+   "assunto": "DD05",
+   "texto": "Tutela coletiva do direito à saúde",
+   "descricao": "Acesso a medicamentos, tratamentos e serviços de saúde (confirmar). [Tema compartilhado com Direitos Humanos]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD05.03",
+   "assunto": "DD05",
+   "texto": "Tutela coletiva do direito à educação",
+   "descricao": "Acesso e permanência escolar, Lei de Diretrizes e Bases e Plano Nacional de Educação (confirmar). [Tema compartilhado com Direito da Criança e do Adolescente]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD05.04",
+   "assunto": "DD05",
+   "texto": "Tutela coletiva da moradia e do direito à cidade",
+   "descricao": "Moradia, conflitos fundiários e política urbana (confirmar). [Tema compartilhado com Direitos Humanos]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD05.05",
+   "assunto": "DD05",
+   "texto": "Tutela coletiva do direito à alimentação adequada",
+   "descricao": "Alimentação como direito fundamental social e Sistema Nacional de Segurança Alimentar e Nutricional (confirmar). [Tema compartilhado com Direitos Humanos]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD05.06",
+   "assunto": "DD05",
+   "texto": "Tutela coletiva do saneamento básico",
+   "descricao": "Acesso a água, esgoto e serviços de saneamento (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD05.07",
+   "assunto": "DD05",
+   "texto": "Tutela coletiva do transporte público",
+   "descricao": "Acesso, tarifa e qualidade do transporte público (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD05.08",
+   "assunto": "DD05",
+   "texto": "Tutela coletiva dos direitos socioassistenciais",
+   "descricao": "Direito ao desenvolvimento e à assistência social, Política Nacional de Assistência Social e Tipificação de Serviços Socioassistenciais (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD05.09",
+   "assunto": "DD05",
+   "texto": "Tutela coletiva da cultura, da memória e da verdade",
+   "descricao": "Direito à cultura, à memória e à verdade (confirmar). [Tema compartilhado com Direitos Humanos]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD05.10",
+   "assunto": "DD05",
+   "texto": "Tutela coletiva da comunicação e da liberdade de expressão",
+   "descricao": "Meios, propriedade, regulação da mídia e mecanismos de participação (confirmar). [Tema compartilhado com Direitos Humanos]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD06.01",
+   "assunto": "DD06",
+   "texto": "Tutela coletiva dos direitos da criança e do adolescente",
+   "descricao": "Proteção judicial dos interesses individuais, difusos e coletivos de crianças e adolescentes e atuação da Defensoria (confirmar). [Tema compartilhado com Direito da Criança e do Adolescente]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD06.02",
+   "assunto": "DD06",
+   "texto": "Tutela coletiva dos direitos da pessoa com deficiência",
+   "descricao": "Lei 7.853/1989 e ação civil pública da pessoa com deficiência (confirmar). [Tema compartilhado com Direitos Humanos]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD06.03",
+   "assunto": "DD06",
+   "texto": "Tutela coletiva dos direitos da pessoa idosa",
+   "descricao": "Ação civil pública do Estatuto da Pessoa Idosa (confirmar). [Tema compartilhado com Direitos Humanos]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD06.04",
+   "assunto": "DD06",
+   "texto": "Tutela coletiva dos direitos das pessoas privadas de liberdade",
+   "descricao": "Ação coletiva e superlotação do sistema prisional (confirmar). [Tema compartilhado com Execução Penal]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD06.05",
+   "assunto": "DD06",
+   "texto": "Tutela coletiva da segurança pública e do enfrentamento da tortura",
+   "descricao": "Segurança pública, tortura e direito das vítimas de violência de Estado (confirmar). [Tema compartilhado com Direitos Humanos]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD06.06",
+   "assunto": "DD06",
+   "texto": "Tutela coletiva de outros grupos vulneráveis",
+   "descricao": "Povos indígenas, quilombolas, pessoas em situação de rua, mulheres e população LGBTQIA+ (confirmar). [Tema compartilhado com Direitos Humanos]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD07.01",
+   "assunto": "DD07",
+   "texto": "Tutela coletiva do meio ambiente",
+   "descricao": "Ação civil pública ambiental, responsabilidade por dano ambiental e princípios (confirmar). [Tema compartilhado com Direito Constitucional]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD07.02",
+   "assunto": "DD07",
+   "texto": "Tutela coletiva da ordem urbanística",
+   "descricao": "Estatuto da Cidade e ação civil pública urbanística (confirmar). [Tema compartilhado com Direito Civil]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD07.03",
+   "assunto": "DD07",
+   "texto": "Tutela coletiva do patrimônio cultural, histórico, artístico, paisagístico e arqueológico",
+   "descricao": "Proteção coletiva do patrimônio cultural (confirmar).",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD07.04",
+   "assunto": "DD07",
+   "texto": "Tutela coletiva do consumidor",
+   "descricao": "Ação coletiva de consumo (confirmar). [Tema compartilhado com Direito do Consumidor]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  },
+  {
+   "codigo": "DD07.05",
+   "assunto": "DD07",
+   "texto": "Tutela coletiva do patrimônio público",
+   "descricao": "Ação civil pública de improbidade e defesa do patrimônio público (confirmar). [Tema compartilhado com Direito Administrativo]",
+   "origem": "rascunho do zero (IA; confirmar)",
+   "ativo": 1,
+   "criado_em": "2026-12-02"
+  }
+ ]
+}

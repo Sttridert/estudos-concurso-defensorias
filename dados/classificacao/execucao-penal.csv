@@ -1,6 +1,14 @@
 prova;numero;ponto;ponto2;tipo_cobranca;detalhe;confianca;origem;revisada;assunto_provisorio;atualizado_em
 2018 - DPE-AM - Analista Jurídico;44;EX05.03;;lei_seca;Permissão de saída e saída temporária: requisitos e prazos (art. 120 a 125 da LEP);alta;IA (rascunho) 15/11/2026 | migrada v1 para v2;0;EX05;2026-11-20T17:28:01
+2018 - DPE-PE - Defensor Público;36;EX04.01;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2018 - DPE-PE - Defensor Público;37;EX07.02;PE13.01;lei_seca;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2018 - DPE-PE - Defensor Público;38;EX05.06;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2018 - DPE-PE - Defensor Público;39;EX05.02;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2018 - DPE-PE - Defensor Público;40;EX05.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2018 - DPE-PE - Defensor Público;69;EX05.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2019 - DPE-AM - Analista Jurídico;45;EX07.01;EX04.01;jurisprudencia;"Súmulas do STJ na execução penal; gabarito D: livramento condicional sem revogação extingue a pena (falta grave nas demais)";media;IA (rascunho) 15/11/2026 | migrada v1 para v2;0;EX05;2026-11-20T17:28:01
+2019 - DPE-DF - Defensor Público;75;EX04.01;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;76;EX04.01;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2021 - DPE-AM - Defensor Público;41;EX05.05;EX05.02;caso_concreto;Unificação de penas e data-base para progressão e livramento;alta;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:37:36
 2021 - DPE-AM - Defensor Público;42;EX04.01;EX05.02;lei_seca;Efeitos da falta grave (interrupção do lapso, remição, mau comportamento);alta;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:37:36
 2021 - DPE-AM - Defensor Público;43;EX10.03;;jurisprudencia;"Natureza da sentença de indulto e comutação; requisitos";alta;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:37:36
@@ -31,15 +39,47 @@ prova;numero;ponto;ponto2;tipo_cobranca;detalhe;confianca;origem;revisada;assunt
 2022 - DPE-MT - Defensor Público;60;EX09.01;;lei_seca;Estabelecimentos penais na LEP;alta;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:37:36
 2022 - DPE-MT - Defensor Público;61;EX10.03;;jurisprudencia;Indulto e comutação;alta;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:37:36
 2022 - DPE-MT - Defensor Público;62;EX03.04;;lei_seca;Trabalho penitenciário;alta;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:37:36
+2022 - DPE-PA - Defensor Público;31;EX05.02;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PA - Defensor Público;32;EX08.03;DH14.04;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PA - Defensor Público;33;EX09.01;EX04.02;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PA - Defensor Público;34;EX13.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PA - Defensor Público;35;EX04.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PA - Defensor Público;36;EX03.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2022 - DPE-PB - Defensor Público;64;EX04.01;;lei_seca;Disciplina na execução: sanções e faltas;alta;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:37:36
 2022 - DPE-PB - Defensor Público;65;EX12.01;;lei/tratado;Regras de Mandela: registro de presos;alta;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:37:36
 2022 - DPE-PB - Defensor Público;66;EX03.04;;lei_seca;Trabalho durante a execução;alta;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:37:36
 2022 - DPE-PB - Defensor Público;67;EX03.05;;lei_seca;Direitos do preso que o diretor pode suspender;alta;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:37:36
 2022 - DPE-PB - Defensor Público;68;EX05.02;;lei_seca;Progressão de regime com requisito reduzido;alta;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:37:36
+2022 - DPE-PI - Defensor Público;90;EX10.03;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PI - Defensor Público;91;EX04.01;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PI - Defensor Público;92;EX02.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PI - Defensor Público;93;EX11.01;;lei_seca;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PI - Defensor Público;94;EX08.01;PE08.05;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;149;EX05.02;;jurisprudencia;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;150;EX05.02;PE02.01;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;151;EX05.04;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;152;EX05.02;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;153;EX05.04;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;154;EX05.07;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;155;EX04.01;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;156;EX05.02;;jurisprudencia;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;34;EX11.02;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;35;EX04.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;36;EX03.04;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;37;EX05.07;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;38;EX01.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-TO - Defensor Público Substituto;86;EX04.01;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-TO - Defensor Público Substituto;87;EX05.02;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-TO - Defensor Público Substituto;88;EX10.03;EX02.01;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2023 - DPE-ES - Defensor Público;93;EX07.02;;caso_concreto;"Livramento condicional em crime grave; confirmar o enunciado";alta;IA (rascunho) 20/11/2026 | piloto grupo C | conferida pelo usuário 20/11/2026;0;;2026-11-20T18:37:36
 2023 - DPE-ES - Defensor Público;94;EX10.01;EX06.01;jurisprudencia;Conversão de pena restritiva de direitos em caso de nova condenação;alta;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:37:36
 2023 - DPE-ES - Defensor Público;95;EX03.05;;lei_seca;Deveres do condenado;alta;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:37:36
 2023 - DPE-ES - Defensor Público;96;EX12.01;;lei/tratado;Regras de Bangkok;alta;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:37:36
+2023 - DPE-RO - Defensor Público Substituto;38;EX05.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2023 - DPE-RO - Defensor Público Substituto;40;EX03.01;EX05.02;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2023 - DPE-RO - Defensor Público Substituto;41;EX05.02;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2023 - DPE-RO - Defensor Público Substituto;43;EX11.01;PE08.05;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2023 - DPE-RO - Defensor Público Substituto;44;EX04.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2023 - DPE-SP - Defensor Público;17;EX05.07;;lei_seca;Monitoramento eletrônico na execução;alta;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:37:36
 2023 - DPE-SP - Defensor Público;21;EX09.03;EX12.02;lei_seca;Inspeção de estabelecimentos prisionais;media;IA (rascunho) 20/11/2026 | piloto grupo C | conferida pelo usuário 20/11/2026;0;;2026-11-20T18:37:36
 2025 - DPE-AM - Defensor Público;41;EX03.04;;lei_seca;Trabalho interno e externo;alta;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:37:36

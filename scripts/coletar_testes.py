@@ -12,6 +12,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import coletar_gabaritos as G  # noqa: E402
 import lib_conferencia as C  # noqa: E402
+import lib_cebraspe as CB  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
 
@@ -109,6 +110,132 @@ class TestSituacaoDoGabarito(unittest.TestCase):
         finally:
             con.close()
         self.assertEqual(ruins, [], "gabarito_situacao diverge do texto de gabarito_status")
+
+
+MANIFESTO_CEBRASPE = RAIZ / "dados" / "coleta" / "provas_cebraspe_manifesto.json"
+
+
+class TestLeitorCebraspe(unittest.TestCase):
+    def test_gabarito_com_letras_coladas_e_anulada(self):
+        txt = ("Questão   1  2 3 4 5 6 7 8 9 10 11 12\nGabarito  E  ACBDBEEDABX\n"
+               "Questão   13 14 15 16 17 18 19 20 21 22 23 24\nGabarito\n          C  EDCCDDEDDCD\n")
+        gab, anul = CB.ler_gabarito(txt)
+        self.assertEqual([gab[i] for i in range(1, 13)], list("EACBDBEEDAB") + ["*"])
+        self.assertEqual(anul, {12})
+        self.assertEqual(gab[13], "C")
+        self.assertEqual(gab[24], "D")
+
+    def test_gabarito_certo_errado_vira_a_b(self):
+        gab, anul = CB.ler_gabarito("Item 1 2 3 4 5 6 7 8 9 10\nGabarito C E C X E C C E E C\n", certo_errado=True)
+        self.assertEqual(gab[1], "A")
+        self.assertEqual(gab[2], "B")
+        self.assertEqual(gab[4], "*")
+        self.assertEqual(anul, {4})
+
+    def test_alternativas_na_mesma_linha_e_enunciado_que_comeca_com_a(self):
+        txt = ("A respeito do tema, a decisao pode ser impugnada mediante\n"
+               "A agravo interno, somente. B reclamacao, somente. C agravo em recurso especial e reclamacao,\n"
+               "respectivamente. D agravo em recurso especial e agravo interno, respectivamente. E agravo, somente.")
+        enun, alts, ok = CB.partir_alternativas(txt)
+        self.assertTrue(ok)
+        self.assertTrue(enun.startswith("A respeito do tema"))
+        self.assertEqual(alts[0], "agravo interno, somente.")
+        self.assertEqual(alts[2], "agravo em recurso especial e reclamacao, respectivamente.")
+        self.assertEqual(alts[4], "agravo, somente.")
+
+    def test_alternativas_incompletas_nao_inventam(self):
+        enun, alts, ok = CB.partir_alternativas("Enunciado sem alternativas.\nA so uma.")
+        self.assertFalse(ok)
+        self.assertEqual(alts, ["", "", "", "", ""])
+
+    def test_marcador_com_cabecalho_e_com_resto_de_banner(self):
+        linhas = ["DIREITO CIVIL Questão 26", "texto da 26", "A a", "CRITA OBJETIVA -Questão 3", "texto da 3", "GRUPO III Questão 51", "texto 51"]
+        b = CB.separar_multipla(linhas)
+        self.assertEqual([x["numero"] for x in b], [26, 3, 51])
+        self.assertEqual(b[0]["cabecalho"], "DIREITO CIVIL")
+        self.assertEqual(b[1]["cabecalho"], "DIREITO CIVIL")      # o banner cortado não vira cabeçalho
+        self.assertEqual(b[2]["cabecalho"], "GRUPO III")
+        self.assertEqual(CB.disciplina_do_cabecalho("DIREITO CIVIL"), "Direito Civil")
+        self.assertIsNone(CB.disciplina_do_cabecalho("GRUPO III"))
+
+    def test_itens_certo_errado_fora_de_ordem_comando_e_justificativa(self):
+        linhas = ["Com relacao ao tema, julgue os itens a seguir.", "1 Primeiro item completo.", "JUSTIFICATIVA - CERTO. Porque sim.",
+                  "3 Terceiro item completo.", "2 Segundo item que continua", "na linha seguinte."]
+        it = CB.separar_certo_errado(linhas, 3)
+        self.assertEqual([x["numero"] for x in it], [1, 2, 3])
+        self.assertTrue(it[0]["comando"].startswith("Com relacao ao tema"))
+        self.assertIn("JUSTIFICATIVA - CERTO", it[0]["justificativa"])
+        self.assertEqual(it[1]["item"], "Segundo item que continua na linha seguinte.")
+
+    def test_provas_reais_todas_as_questoes_e_respostas(self):
+        man = json.loads(MANIFESTO_CEBRASPE.read_text(encoding="utf-8"))
+        feitas = 0
+        for p in man:
+            if not (RAIZ / p["caderno"]).exists():
+                continue
+            q, avisos, problemas, _ = CB.ler_prova(RAIZ, p)
+            feitas += 1
+            self.assertEqual(len(q), p["n_questoes"], p["nome"])
+            self.assertEqual(avisos, [], p["nome"])
+            self.assertEqual(sorted(x[0] for x in q), list(range(1, p["n_questoes"] + 1)), p["nome"])
+            self.assertTrue(all(x[4] for x in q), p["nome"] + ": questão sem gabarito")
+            if p["tipo_item"] == "multipla":
+                self.assertTrue(all(all(x[3]) for x in q), p["nome"] + ": alternativa vazia")
+                self.assertEqual(problemas, [], p["nome"])
+        if not feitas:
+            self.skipTest("PDFs de provas/ ausentes (ficam só locais)")
+
+    def test_df2019_gabarito_concorda_com_a_justificativa_do_caderno(self):
+        import re
+        man = {p["nome"]: p for p in json.loads(MANIFESTO_CEBRASPE.read_text(encoding="utf-8"))}
+        p = man["2019 - DPE-DF - Defensor Público"]
+        if not (RAIZ / p["caderno"]).exists():
+            self.skipTest("PDF ausente")
+        q, _, _, _ = CB.ler_prova(RAIZ, p)
+        ok = dif = 0
+        for x in q:
+            m = re.search(r"JUSTIFICATIVA\s*-\s*(CERTO|ERRADO)", x[7])
+            if m and x[4] != "*":
+                if x[4] == ("A" if m.group(1) == "CERTO" else "B"):
+                    ok += 1
+                else:
+                    dif += 1
+        self.assertGreater(ok, 180)
+        self.assertLessEqual(dif, 3, "gabarito e justificativa divergem demais: leitura desalinhada?")
+
+
+class TestCertoErradoApoio(unittest.TestCase):
+    """Parser dos itens Certo/Errado (reparo de 03/12/2026): item inteiro, comando inteiro, apoio ligado ao bloco."""
+
+    def test_item_com_ponto_no_meio_e_comando_longo(self):
+        linhas = ["Texto de abertura da situação que serve ao bloco inteiro.", "Com referência a essa situação hipotética, julgue os itens que se",
+                  "seguem, tendo em vista o STF.", "1 Situação hipotética: Fulano fez X.", "Assertiva: Nesse caso, Y é possível.",
+                  "JUSTIFICATIVA - CERTO. Porque sim.", "2 Outro item completo."]
+        eh = lambda l: l.startswith("JUSTIFICATIVA") or l == "Porque sim."
+        it = {i["numero"]: i for i in CB.separar_certo_errado(linhas, 5, eh)}
+        self.assertIn("Assertiva: Nesse caso, Y é possível.", it[1]["item"])
+        self.assertTrue(it[1]["comando"].endswith("tendo em vista o STF."))
+        self.assertIn("Texto de abertura", it[1]["apoio"])
+
+    def test_justificativa_sem_rotulo_nao_vira_apoio(self):
+        linhas = ["1 Item um.", "JUSTIFICATIVA - ERRADO. Razão curta aqui.", "continuação da razão em minúscula.",
+                  "Uma empresa fez algo na situação do bloco seguinte.", "Com base nessa situação hipotética, julgue os itens a seguir.", "2 Item dois."]
+        eh = lambda l: l.startswith("JUSTIFICATIVA") or l.startswith("continuação")
+        it = {i["numero"]: i for i in CB.separar_certo_errado(linhas, 5, eh)}
+        self.assertEqual(it[2]["apoio"], "Uma empresa fez algo na situação do bloco seguinte.")
+        self.assertNotIn("continuação", it[2]["apoio"])
+
+    def test_ultima_linha_curta_do_item_nao_vira_justificativa(self):
+        linhas = ["1 Não se deve compreender a hierarquização linear do sistema", "jurídico.", "JUSTIFICATIVA - CERTO. Porque sim.", "2 Outro item."]
+        eh = lambda l: l.startswith("JUSTIFICATIVA") or l == "jurídico."    # a mesma linha existe dentro de uma justificativa
+        it = {i["numero"]: i for i in CB.separar_certo_errado(linhas, 5, eh)}
+        self.assertEqual(it[1]["item"], "Não se deve compreender a hierarquização linear do sistema jurídico.")
+
+    def test_credito_do_texto_vira_autoria(self):
+        texto, aut = CB.formatar_apoio(["Primeira linha do texto.", "Segunda frase do texto, que termina aqui.",
+                                        "Fulano de Tal. Título da obra. São Paulo: Editora, 2002, p. 1 (com adaptações)."])
+        self.assertTrue(aut.startswith("Fulano de Tal."))
+        self.assertNotIn("Fulano", texto)
 
 
 if __name__ == "__main__":

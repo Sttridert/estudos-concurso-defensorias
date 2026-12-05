@@ -1,0 +1,64 @@
+// Roteiro do catálogo de DIREITOS DIFUSOS E COLETIVOS (rascunho v2, 02/12/2026). Esqueleto pela doutrina da tutela coletiva (Lei da Ação Civil Pública, CDC, Lei da
+// Ação Popular, Lei do Mandado de Segurança) e pelo que os editais da FCC trazem; o mais detalhado é o de 2026 (tutela coletiva por direito e por grupo) e o de 2022.
+// Tudo "confirmar" até o usuário homologar. Tópicos de procedimento (ação civil pública, ação popular, mandado de segurança, microssistema) também existem em Direito
+// Processual Civil: repetidos de propósito e marcados como tema compartilhado (decisão 55); a classificação das questões desses temas é do grupo C.
+
+# Fundamentos da tutela coletiva | Origem, classificação dos direitos coletivos e fontes (confirmar).
+- Evolução histórica da tutela coletiva | Brasil e mundo; evolução dos direitos fundamentais e formação da tutela coletiva (confirmar).
+- Direitos coletivos em sentido amplo | Direitos difusos, coletivos em sentido estrito e individuais homogêneos, e critérios para distingui-los (confirmar).
+- Microssistema de tutela coletiva | Integração normativa entre Constituição, Lei da Ação Civil Pública, CDC, ECA e demais leis, com aplicação subsidiária do CPC (confirmar). [Tema compartilhado com Direito Processual Civil]
+- Tutela coletiva e acesso à justiça | Democratização da tutela coletiva e participação popular no processo coletivo (confirmar).
+- Dano moral coletivo | Dano extrapatrimonial coletivo como objeto da ação coletiva (confirmar). [Tema compartilhado com Direito Civil, Direito do Consumidor]
+
+# Instrumentos processuais da tutela coletiva | Ações e remédios coletivos (confirmar).
+- Ação civil pública | Objeto, cabimento, pedidos e provimentos (confirmar). [Tema compartilhado com Direito Processual Civil]
+- Ação popular | Objeto, legitimado, cabimento e procedimento (confirmar). [Tema compartilhado com Direito Processual Civil]
+- Mandado de segurança coletivo | Legitimados, objeto e efeitos da decisão (confirmar). [Tema compartilhado com Direito Processual Civil]
+- Mandado de injunção coletivo | Legitimados e efeitos da decisão (confirmar). [Tema compartilhado com Direito Processual Civil]
+- Habeas data coletivo | Cabimento e legitimados (confirmar). [Tema compartilhado com Direito Processual Civil]
+- Arguição de descumprimento de preceito fundamental como instrumento de tutela coletiva | Uso da arguição para direitos difusos e coletivos (confirmar). [Tema compartilhado com Direito Constitucional]
+- Processo coletivo passivo | Ação coletiva proposta contra a coletividade (confirmar).
+- Código de Processo Civil e tutela coletiva | Técnicas de julgamento de casos repetitivos e relação com o processo coletivo (confirmar).
+- Processo de interesse público | Litígios estruturais e processo coletivo de interesse público (confirmar).
+
+# Procedimento no processo coletivo | Legitimidade, competência, provas e efeitos (confirmar).
+- Legitimidade ativa nas ações coletivas | Ministério Público, Defensoria Pública, associações, entes públicos e pertinência temática (confirmar).
+- Competência e prevenção nas ações coletivas | Foro do local do dano, conexão e prevenção (confirmar).
+- Relação entre ação coletiva e ação individual | Litispendência, suspensão e conversão das ações (confirmar).
+- Tutela provisória nas ações coletivas | Liminares e antecipação de tutela em ações coletivas (confirmar).
+- Coisa julgada coletiva | Eficácia erga omnes, ultra partes e secundum eventum litis (confirmar).
+- Liquidação e execução da sentença coletiva | Legitimados, execução individual e reparação fluida (confirmar).
+
+# Atuação extrajudicial e autocomposição | Procedimentos administrativos e soluções consensuais (confirmar).
+- Inquérito civil | Instauração, natureza e arquivamento (confirmar).
+- Procedimentos administrativos próprios da Defensoria Pública | Procedimento de tutela coletiva e outros instrumentos extrajudiciais da Defensoria (confirmar). [Tema compartilhado com Princípios e Atribuições Institucionais da Defensoria]
+- Termo de ajustamento de conduta | Natureza, legitimados e eficácia (confirmar).
+- Autocomposição nos direitos coletivos | Negociação, mediação e acordos coletivos (confirmar).
+- Fundo de Defesa de Direitos Difusos | Fundo federal e fundos estaduais de reparação de interesses difusos (confirmar).
+
+# Tutela coletiva dos direitos sociais | Direitos fundamentais sociais em juízo (confirmar).
+- Políticas públicas e controle judicial na tutela coletiva | Controle judicial de políticas públicas por ação coletiva (confirmar). [Tema compartilhado com Direito Constitucional]
+- Tutela coletiva do direito à saúde | Acesso a medicamentos, tratamentos e serviços de saúde (confirmar). [Tema compartilhado com Direitos Humanos]
+- Tutela coletiva do direito à educação | Acesso e permanência escolar, Lei de Diretrizes e Bases e Plano Nacional de Educação (confirmar). [Tema compartilhado com Direito da Criança e do Adolescente]
+- Tutela coletiva da moradia e do direito à cidade | Moradia, conflitos fundiários e política urbana (confirmar). [Tema compartilhado com Direitos Humanos]
+- Tutela coletiva do direito à alimentação adequada | Alimentação como direito fundamental social e Sistema Nacional de Segurança Alimentar e Nutricional (confirmar). [Tema compartilhado com Direitos Humanos]
+- Tutela coletiva do saneamento básico | Acesso a água, esgoto e serviços de saneamento (confirmar).
+- Tutela coletiva do transporte público | Acesso, tarifa e qualidade do transporte público (confirmar).
+- Tutela coletiva dos direitos socioassistenciais | Direito ao desenvolvimento e à assistência social, Política Nacional de Assistência Social e Tipificação de Serviços Socioassistenciais (confirmar).
+- Tutela coletiva da cultura, da memória e da verdade | Direito à cultura, à memória e à verdade (confirmar). [Tema compartilhado com Direitos Humanos]
+- Tutela coletiva da comunicação e da liberdade de expressão | Meios, propriedade, regulação da mídia e mecanismos de participação (confirmar). [Tema compartilhado com Direitos Humanos]
+
+# Tutela coletiva de grupos vulneráveis | Direitos de grupos vulneráveis em juízo (confirmar).
+- Tutela coletiva dos direitos da criança e do adolescente | Proteção judicial dos interesses individuais, difusos e coletivos de crianças e adolescentes e atuação da Defensoria (confirmar). [Tema compartilhado com Direito da Criança e do Adolescente]
+- Tutela coletiva dos direitos da pessoa com deficiência | Lei 7.853/1989 e ação civil pública da pessoa com deficiência (confirmar). [Tema compartilhado com Direitos Humanos]
+- Tutela coletiva dos direitos da pessoa idosa | Ação civil pública do Estatuto da Pessoa Idosa (confirmar). [Tema compartilhado com Direitos Humanos]
+- Tutela coletiva dos direitos das pessoas privadas de liberdade | Ação coletiva e superlotação do sistema prisional (confirmar). [Tema compartilhado com Execução Penal]
+- Tutela coletiva da segurança pública e do enfrentamento da tortura | Segurança pública, tortura e direito das vítimas de violência de Estado (confirmar). [Tema compartilhado com Direitos Humanos]
+- Tutela coletiva de outros grupos vulneráveis | Povos indígenas, quilombolas, pessoas em situação de rua, mulheres e população LGBTQIA+ (confirmar). [Tema compartilhado com Direitos Humanos]
+
+# Tutela coletiva de outros direitos difusos | Meio ambiente, ordem urbanística, patrimônio cultural, consumidor e patrimônio público (confirmar).
+- Tutela coletiva do meio ambiente | Ação civil pública ambiental, responsabilidade por dano ambiental e princípios (confirmar). [Tema compartilhado com Direito Constitucional]
+- Tutela coletiva da ordem urbanística | Estatuto da Cidade e ação civil pública urbanística (confirmar). [Tema compartilhado com Direito Civil]
+- Tutela coletiva do patrimônio cultural, histórico, artístico, paisagístico e arqueológico | Proteção coletiva do patrimônio cultural (confirmar).
+- Tutela coletiva do consumidor | Ação coletiva de consumo (confirmar). [Tema compartilhado com Direito do Consumidor]
+- Tutela coletiva do patrimônio público | Ação civil pública de improbidade e defesa do patrimônio público (confirmar). [Tema compartilhado com Direito Administrativo]

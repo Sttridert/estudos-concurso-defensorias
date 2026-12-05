@@ -268,5 +268,39 @@
    }
   ],
   "data": "2026-11-20"
+ },
+ "direito-do-consumidor": {
+  "estado": "provisorio",
+  "versao": "v1",
+  "editais_usados": null,
+  "riscos": [
+   "rascunho da IA aprovado pelo usuário; classificação migrada pelo mapa, não revisada"
+  ],
+  "historico": [
+   {
+    "data": "2026-12-02",
+    "de": "provisorio",
+    "para": "provisorio",
+    "motivo": "publicação do rascunho v1 em 2026-12-02; nenhuma classificação revisada por humano; reclassificação fina é do grupo C"
+   }
+  ],
+  "data": "2026-12-02"
+ },
+ "direitos-difusos-e-coletivos": {
+  "estado": "provisorio",
+  "versao": "v1",
+  "editais_usados": null,
+  "riscos": [
+   "rascunho da IA aprovado pelo usuário; classificação migrada pelo mapa, não revisada"
+  ],
+  "historico": [
+   {
+    "data": "2026-12-02",
+    "de": "provisorio",
+    "para": "provisorio",
+    "motivo": "publicação do rascunho v1 em 2026-12-02; nenhuma classificação revisada por humano; reclassificação fina é do grupo C"
+   }
+  ],
+  "data": "2026-12-02"
  }
 }

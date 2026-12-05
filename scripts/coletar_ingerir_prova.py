@@ -5,6 +5,7 @@ publicacao), separa as questoes (enunciado + alternativas A a E), atribui a disc
 provas/questoes. Nao classifica pontos nem escreve comentarios (isso e outra etapa). Idempotente: prova que ja existe e pulada.
 Cabecalho combinado ("Direito Civil e Direito Processual Civil") vai para a primeira disciplina e a questao fica marcada
 em `motivo_situacao` para separar na classificacao da disciplina.
+Banca com formato próprio: `leitor: "cebraspe"` (e `tipo_item`: "multipla" | "certo_errado") no manifesto usa `lib_cebraspe.py`.
 Manifesto (JSON): lista de {nome, ano, instituicao, uf, banca, carreira, cargo, n_questoes, tipo_caderno, caderno, gabarito,
 gabarito_formato ('txt'|'pdf'), gabarito_status, gabarito_origem, observacoes, grupo_legado} com caminhos relativos a raiz.
 """
@@ -232,40 +233,52 @@ def ingerir(con, p, simular=False):
     if con.execute("select 1 from provas where nome=?", (nome,)).fetchone():
         print(f"[{nome}] ja existe no banco; pulei.")
         return
-    caderno = RAIZ / p["caderno"]
-    texto, por_ocr = extrair(caderno, TEXTO / f"{nome} - 2. caderno de prova.txt", p.get("forcar_ocr", False))
-    if p.get("gabarito_manual"):  # transcricao manual (quando a camada de texto do PDF do gabarito e falha)
-        gab, anul = {i + 1: l for i, l in enumerate(p["gabarito_manual"])}, set()
-    elif p["gabarito_formato"] == "txt":
-        gab = gabarito_txt((RAIZ / p["gabarito"]).read_text(encoding="utf-8", errors="replace"), p.get("tipo_caderno") or 1)
-        anul = {n for n, l in gab.items() if l == "*"}
+    if p.get("leitor") == "cebraspe":   # banca com formato próprio (duas colunas, sem cabeçalho de disciplina): ver lib_cebraspe.py
+        import lib_cebraspe as LCB
+        linhas_q, avisos, problemas, por_ocr = LCB.ler_prova(RAIZ, p, TEXTO)
+        print(f"[{nome}] questoes lidas: {len(linhas_q)} | gabarito: {sum(1 for x in linhas_q if x[4])} respostas | OCR: {por_ocr}")
+        for a in avisos:
+            print("  AVISO:", a)
+        por_disc = {}
+        for x in linhas_q:
+            por_disc[x[1]] = por_disc.get(x[1], 0) + 1
+        if problemas:
+            print("  questoes com problema (numero):", sorted(set(problemas)))
     else:
-        gab, anul = gabarito_pdf(RAIZ / p["gabarito"])
-    blocos, avisos = separar(texto, p["n_questoes"])
-    print(f"[{nome}] questoes lidas: {len(blocos)} | gabarito: {len(gab)} respostas | OCR: {por_ocr}")
-    for a in avisos:
-        print("  AVISO:", a)
-    por_disc, problemas = {}, []
-    linhas_q = []
-    for b in blocos:
-        enun, alts, ok = partir_alternativas(b["linhas"])
-        n = b["numero"]
-        sit, motivo = "valida", None
-        if n in anul:
-            sit, motivo = "anulada", "gabarito da fonte marca anulada"
-        elif not ok or not all(alts):
-            sit, motivo = "revisar_texto", "alternativas incompletas na extracao"
-            problemas.append(n)
-        elif por_ocr:
-            sit, motivo = "revisar_texto", "texto lido por OCR; conferir"
-        if b["combinado"] and not motivo:
-            motivo = f"cabecalho combinado: separar a disciplina na classificacao (atribuida a {b['disciplina']})"
-        elif b["combinado"]:
-            motivo += f"; cabecalho combinado (atribuida a {b['disciplina']})"
-        if n not in gab:
-            problemas.append(n)
-        por_disc[b["disciplina"]] = por_disc.get(b["disciplina"], 0) + 1
-        linhas_q.append((n, b["disciplina"], enun, alts, gab.get(n), sit, motivo, "\n".join(b["linhas"])))
+        caderno = RAIZ / p["caderno"]
+        texto, por_ocr = extrair(caderno, TEXTO / f"{nome} - 2. caderno de prova.txt", p.get("forcar_ocr", False))
+        if p.get("gabarito_manual"):  # transcricao manual (quando a camada de texto do PDF do gabarito e falha)
+            gab, anul = {i + 1: l for i, l in enumerate(p["gabarito_manual"])}, set()
+        elif p["gabarito_formato"] == "txt":
+            gab = gabarito_txt((RAIZ / p["gabarito"]).read_text(encoding="utf-8", errors="replace"), p.get("tipo_caderno") or 1)
+            anul = {n for n, l in gab.items() if l == "*"}
+        else:
+            gab, anul = gabarito_pdf(RAIZ / p["gabarito"])
+        blocos, avisos = separar(texto, p["n_questoes"])
+        print(f"[{nome}] questoes lidas: {len(blocos)} | gabarito: {len(gab)} respostas | OCR: {por_ocr}")
+        for a in avisos:
+            print("  AVISO:", a)
+        por_disc, problemas = {}, []
+        linhas_q = []
+        for b in blocos:
+            enun, alts, ok = partir_alternativas(b["linhas"])
+            n = b["numero"]
+            sit, motivo = "valida", None
+            if n in anul:
+                sit, motivo = "anulada", "gabarito da fonte marca anulada"
+            elif not ok or not all(alts):
+                sit, motivo = "revisar_texto", "alternativas incompletas na extracao"
+                problemas.append(n)
+            elif por_ocr:
+                sit, motivo = "revisar_texto", "texto lido por OCR; conferir"
+            if b["combinado"] and not motivo:
+                motivo = f"cabecalho combinado: separar a disciplina na classificacao (atribuida a {b['disciplina']})"
+            elif b["combinado"]:
+                motivo += f"; cabecalho combinado (atribuida a {b['disciplina']})"
+            if n not in gab:
+                problemas.append(n)
+            por_disc[b["disciplina"]] = por_disc.get(b["disciplina"], 0) + 1
+            linhas_q.append((n, b["disciplina"], enun, alts, gab.get(n), sit, motivo, "\n".join(b["linhas"])))
     print("  por disciplina:", por_disc)
     if problemas:
         print("  questoes com problema (numero):", sorted(set(problemas)))

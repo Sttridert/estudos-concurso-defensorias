@@ -16,6 +16,9 @@ O que confere (ERRO impede de gravar; AVISO só informa):
  AVISO principal em disciplina que não é a da questão nem aparece no rótulo original da prova (marca "fora do bloco", decisão 56c);
        questão que não é 'valida'.
 `--ajustar-disciplina`: a disciplina da questão passa a ser a do tópico principal (só quando difere); cada mudança é listada.
+`--substituir`: aceita questão que JÁ tem classificação e a troca pela do rascunho (reclassificação, p.ex. quando nasce o catálogo de uma disciplina).
+  Só troca classificação NÃO revisada e que NÃO seja de origem "usuario"; senão é ERRO (nunca sobrescreve decisão do usuário). A origem do rascunho
+  recebe " | reclassificada" e o `log_alteracoes` guarda quantas foram trocadas.
 Depois de aplicar, rodar `python -I scripts/71_catalogo_e_classificacao.py exportar` para regenerar `dados/classificacao/` do banco.
 Não toca em `revisada` (vem do arquivo; o padrão é 0).
 """
@@ -40,7 +43,7 @@ def palavra_chave(nome):
     return "execu" if n.startswith("execu") else n
 
 
-def validar(con, linhas):
+def validar(con, linhas, substituir=False):
     erros, avisos, plano, vistos = [], [], [], set()
     pontos = {}
     for i, c, d, a in con.execute("select id,codigo,disciplina_id,ativo from pontos"):
@@ -56,8 +59,11 @@ def validar(con, linhas):
                            where p.nome=? and q.numero=?""", (l["prova"], int(l["numero"]))).fetchone()
         if not q:
             erros.append(f"{ref}: questão não existe"); continue
-        if con.execute("select 1 from classificacao where questao_id=?", (q[0],)).fetchone():
-            erros.append(f"{ref}: já tem classificação (este script só insere)"); continue
+        antes = con.execute("select origem,revisada from classificacao where questao_id=?", (q[0],)).fetchone()
+        if antes and not substituir:
+            erros.append(f"{ref}: já tem classificação (este script só insere; use --substituir para reclassificar)"); continue
+        if antes and (antes[1] or str(antes[0] or "").lower().startswith("usuario")):
+            erros.append(f"{ref}: a classificação atual é do usuário ou já foi revisada; não substituo"); continue
         p1, p2 = l["ponto"], l["ponto2"]
         if not p1:
             erros.append(f"{ref}: sem ponto principal"); continue
@@ -74,7 +80,7 @@ def validar(con, linhas):
             avisos.append(f"{ref}: questão com situação '{q[1]}'")
         if d_princ != q[2] and palavra_chave(disc[d_princ]) not in norm(q[3]):
             avisos.append(f"{ref}: principal {p1} é de {disc[d_princ]}, que não é a disciplina da questão ({disc[q[2]]}) nem aparece em «{q[3]}» (fora do bloco?)")
-        plano.append({"qid": q[0], "l": l, "p1": pontos[p1][0], "p2": pontos[p2][0] if p2 else None, "d_antes": q[2], "d_princ": d_princ})
+        plano.append({"qid": q[0], "trocar": bool(antes), "l": l, "p1": pontos[p1][0], "p2": pontos[p2][0] if p2 else None, "d_antes": q[2], "d_princ": d_princ})
     return erros, avisos, plano
 
 
@@ -85,7 +91,7 @@ def main():
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     arq = Path(a[0])
     banco = Path(a[a.index("--banco") + 1]) if "--banco" in a else BANCO
-    aplicar, ajustar = "--aplicar" in a, "--ajustar-disciplina" in a
+    aplicar, ajustar, substituir = "--aplicar" in a, "--ajustar-disciplina" in a, "--substituir" in a
     with open(arq, encoding="utf-8", newline="") as f:
         linhas = list(csv.DictReader(f, delimiter=";"))
     faltam = [c for c in CAMPOS if linhas and c not in linhas[0]]
@@ -99,7 +105,7 @@ def main():
     else:
         con = sqlite3.connect(":memory:"); real = sqlite3.connect(f"file:{banco}?mode=ro", uri=True); real.backup(con); real.close()
     con.execute("PRAGMA foreign_keys=ON")
-    erros, avisos, plano = validar(con, linhas)
+    erros, avisos, plano = validar(con, linhas, substituir)
     for e in erros:
         print("ERRO:", e)
     for v in avisos:
@@ -110,6 +116,9 @@ def main():
     mudam = [p for p in plano if p["d_antes"] != p["d_princ"]]
     for p in plano:
         l = p["l"]
+        if p["trocar"]:
+            con.execute("delete from classificacao where questao_id=?", (p["qid"],))
+            l = dict(l, origem=(l["origem"] + " | reclassificada") if "reclassificada" not in l["origem"] else l["origem"])
         con.execute("""insert into classificacao(questao_id,ponto_id,ponto2_id,assunto_provisorio_id,detalhe,tipo_cobranca,origem,confianca,revisada,atualizado_em)
                        values(?,?,?,?,?,?,?,?,?,?)""", (p["qid"], p["p1"], p["p2"], None, l["detalhe"], l["tipo_cobranca"], l["origem"], l["confianca"], int(l["revisada"] or 0), agora))
         if ajustar and p["d_antes"] != p["d_princ"]:
@@ -118,13 +127,13 @@ def main():
     resumo = {}
     for p in mudam:
         resumo[(nome[p["d_antes"]], nome[p["d_princ"]])] = resumo.get((nome[p["d_antes"]], nome[p["d_princ"]]), 0) + 1
-    print(f"{len(plano)} classificações a inserir ({sum(1 for p in plano if p['p2'])} com secundário); {len(avisos)} aviso(s).")
+    print(f"{len(plano)} classificações a inserir ({sum(1 for p in plano if p['p2'])} com secundário; {sum(1 for p in plano if p['trocar'])} substituem uma classificação anterior); {len(avisos)} aviso(s).")
     print(f"{len(mudam)} questões com disciplina diferente da do tópico principal" + (" (SERÃO AJUSTADAS)" if ajustar else " (use --ajustar-disciplina para ajustar)") + ":")
     for (de, para), k in sorted(resumo.items()):
         print(f"   {de} -> {para}: {k}")
     if aplicar:
         con.execute("insert into log_alteracoes(quem,o_que) values('mapear_aplicar_classificacao', ?)",
-                    (f"{arq.name}: {len(plano)} classificações inseridas; disciplinas ajustadas: {len(mudam) if ajustar else 0}",))
+                    (f"{arq.name}: {len(plano)} classificações inseridas ({sum(1 for p in plano if p['trocar'])} substituindo as anteriores); disciplinas ajustadas: {len(mudam) if ajustar else 0}",))
         con.commit()
         print("GRAVADO. Agora rodar: python -I scripts/71_catalogo_e_classificacao.py exportar")
     else:

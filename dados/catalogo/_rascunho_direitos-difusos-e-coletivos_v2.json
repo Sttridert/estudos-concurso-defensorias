@@ -1,0 +1,408 @@
+{
+ "slug": "direitos-difusos-e-coletivos",
+ "disciplina": "Direitos Difusos e Coletivos",
+ "prefixo": "DD",
+ "versao_base": "(nova)",
+ "versao_alvo": "v1",
+ "criado_em": "2026-12-02T23:05:06",
+ "estado": "rascunho",
+ "do_zero": true,
+ "assuntos": [
+  {
+   "uid": "n:df4e64dc",
+   "antigo": null,
+   "nome": "Fundamentos da tutela coletiva",
+   "descricao": "Origem, classificação dos direitos coletivos e fontes (confirmar).",
+   "pre_requisito": null,
+   "pontos": [
+    {
+     "uid": "n:72eea40f",
+     "antigo": null,
+     "texto": "Evolução histórica da tutela coletiva",
+     "descricao": "Brasil e mundo; evolução dos direitos fundamentais e formação da tutela coletiva (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:e0c7f0fa",
+     "antigo": null,
+     "texto": "Direitos coletivos em sentido amplo",
+     "descricao": "Direitos difusos, coletivos em sentido estrito e individuais homogêneos, e critérios para distingui-los (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:348cf2fe",
+     "antigo": null,
+     "texto": "Microssistema de tutela coletiva",
+     "descricao": "Integração normativa entre Constituição, Lei da Ação Civil Pública, CDC, ECA e demais leis, com aplicação subsidiária do CPC (confirmar). [Tema compartilhado com Direito Processual Civil]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:4520a1bf",
+     "antigo": null,
+     "texto": "Tutela coletiva e acesso à justiça",
+     "descricao": "Democratização da tutela coletiva e participação popular no processo coletivo (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:e16b94de",
+     "antigo": null,
+     "texto": "Dano moral coletivo",
+     "descricao": "Dano extrapatrimonial coletivo como objeto da ação coletiva (confirmar). [Tema compartilhado com Direito Civil, Direito do Consumidor]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    }
+   ]
+  },
+  {
+   "uid": "n:772fa171",
+   "antigo": null,
+   "nome": "Instrumentos processuais da tutela coletiva",
+   "descricao": "Ações e remédios coletivos (confirmar).",
+   "pre_requisito": null,
+   "pontos": [
+    {
+     "uid": "n:18f54a9c",
+     "antigo": null,
+     "texto": "Ação civil pública",
+     "descricao": "Objeto, cabimento, pedidos e provimentos (confirmar). [Tema compartilhado com Direito Processual Civil]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:69d2915b",
+     "antigo": null,
+     "texto": "Ação popular",
+     "descricao": "Objeto, legitimado, cabimento e procedimento (confirmar). [Tema compartilhado com Direito Processual Civil]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:2b0ee56a",
+     "antigo": null,
+     "texto": "Mandado de segurança coletivo",
+     "descricao": "Legitimados, objeto e efeitos da decisão (confirmar). [Tema compartilhado com Direito Processual Civil]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:e5b620ef",
+     "antigo": null,
+     "texto": "Mandado de injunção coletivo",
+     "descricao": "Legitimados e efeitos da decisão (confirmar). [Tema compartilhado com Direito Processual Civil]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:726d2fac",
+     "antigo": null,
+     "texto": "Habeas data coletivo",
+     "descricao": "Cabimento e legitimados (confirmar). [Tema compartilhado com Direito Processual Civil]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:d7b7b50f",
+     "antigo": null,
+     "texto": "Arguição de descumprimento de preceito fundamental como instrumento de tutela coletiva",
+     "descricao": "Uso da arguição para direitos difusos e coletivos (confirmar). [Tema compartilhado com Direito Constitucional]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:334bc9a9",
+     "antigo": null,
+     "texto": "Processo coletivo passivo",
+     "descricao": "Ação coletiva proposta contra a coletividade (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:e7f22b98",
+     "antigo": null,
+     "texto": "Código de Processo Civil e tutela coletiva",
+     "descricao": "Técnicas de julgamento de casos repetitivos e relação com o processo coletivo (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:da5abcb6",
+     "antigo": null,
+     "texto": "Processo de interesse público",
+     "descricao": "Litígios estruturais e processo coletivo de interesse público (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    }
+   ]
+  },
+  {
+   "uid": "n:4daf265f",
+   "antigo": null,
+   "nome": "Procedimento no processo coletivo",
+   "descricao": "Legitimidade, competência, provas e efeitos (confirmar).",
+   "pre_requisito": null,
+   "pontos": [
+    {
+     "uid": "n:ea965b58",
+     "antigo": null,
+     "texto": "Legitimidade ativa nas ações coletivas",
+     "descricao": "Ministério Público, Defensoria Pública, associações, entes públicos e pertinência temática (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:a9488a9d",
+     "antigo": null,
+     "texto": "Competência e prevenção nas ações coletivas",
+     "descricao": "Foro do local do dano, conexão e prevenção (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:d81119f3",
+     "antigo": null,
+     "texto": "Relação entre ação coletiva e ação individual",
+     "descricao": "Litispendência, suspensão e conversão das ações (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:2188cd22",
+     "antigo": null,
+     "texto": "Tutela provisória nas ações coletivas",
+     "descricao": "Liminares e antecipação de tutela em ações coletivas (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:bdd7b7eb",
+     "antigo": null,
+     "texto": "Coisa julgada coletiva",
+     "descricao": "Eficácia erga omnes, ultra partes e secundum eventum litis (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:9d1c153d",
+     "antigo": null,
+     "texto": "Liquidação e execução da sentença coletiva",
+     "descricao": "Legitimados, execução individual e reparação fluida (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    }
+   ]
+  },
+  {
+   "uid": "n:830ff1de",
+   "antigo": null,
+   "nome": "Atuação extrajudicial e autocomposição",
+   "descricao": "Procedimentos administrativos e soluções consensuais (confirmar).",
+   "pre_requisito": null,
+   "pontos": [
+    {
+     "uid": "n:291d08f0",
+     "antigo": null,
+     "texto": "Inquérito civil",
+     "descricao": "Instauração, natureza e arquivamento (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:1525ec67",
+     "antigo": null,
+     "texto": "Procedimentos administrativos próprios da Defensoria Pública",
+     "descricao": "Procedimento de tutela coletiva e outros instrumentos extrajudiciais da Defensoria (confirmar). [Tema compartilhado com Princípios e Atribuições Institucionais da Defensoria]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:c181884f",
+     "antigo": null,
+     "texto": "Termo de ajustamento de conduta",
+     "descricao": "Natureza, legitimados e eficácia (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:b382ce7c",
+     "antigo": null,
+     "texto": "Autocomposição nos direitos coletivos",
+     "descricao": "Negociação, mediação e acordos coletivos (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:0569b799",
+     "antigo": null,
+     "texto": "Fundo de Defesa de Direitos Difusos",
+     "descricao": "Fundo federal e fundos estaduais de reparação de interesses difusos (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    }
+   ]
+  },
+  {
+   "uid": "n:884e8e1a",
+   "antigo": null,
+   "nome": "Tutela coletiva dos direitos sociais",
+   "descricao": "Direitos fundamentais sociais em juízo (confirmar).",
+   "pre_requisito": null,
+   "pontos": [
+    {
+     "uid": "n:f2225f75",
+     "antigo": null,
+     "texto": "Políticas públicas e controle judicial na tutela coletiva",
+     "descricao": "Controle judicial de políticas públicas por ação coletiva (confirmar). [Tema compartilhado com Direito Constitucional]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:727e5296",
+     "antigo": null,
+     "texto": "Tutela coletiva do direito à saúde",
+     "descricao": "Acesso a medicamentos, tratamentos e serviços de saúde (confirmar). [Tema compartilhado com Direitos Humanos]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:c1d1c982",
+     "antigo": null,
+     "texto": "Tutela coletiva do direito à educação",
+     "descricao": "Acesso e permanência escolar, Lei de Diretrizes e Bases e Plano Nacional de Educação (confirmar). [Tema compartilhado com Direito da Criança e do Adolescente]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:fc5b2501",
+     "antigo": null,
+     "texto": "Tutela coletiva da moradia e do direito à cidade",
+     "descricao": "Moradia, conflitos fundiários e política urbana (confirmar). [Tema compartilhado com Direitos Humanos]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:fae8375e",
+     "antigo": null,
+     "texto": "Tutela coletiva do direito à alimentação adequada",
+     "descricao": "Alimentação como direito fundamental social e Sistema Nacional de Segurança Alimentar e Nutricional (confirmar). [Tema compartilhado com Direitos Humanos]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:b678921f",
+     "antigo": null,
+     "texto": "Tutela coletiva do saneamento básico",
+     "descricao": "Acesso a água, esgoto e serviços de saneamento (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:0f6c3801",
+     "antigo": null,
+     "texto": "Tutela coletiva do transporte público",
+     "descricao": "Acesso, tarifa e qualidade do transporte público (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:51415f60",
+     "antigo": null,
+     "texto": "Tutela coletiva dos direitos socioassistenciais",
+     "descricao": "Direito ao desenvolvimento e à assistência social, Política Nacional de Assistência Social e Tipificação de Serviços Socioassistenciais (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:4da56c42",
+     "antigo": null,
+     "texto": "Tutela coletiva da cultura, da memória e da verdade",
+     "descricao": "Direito à cultura, à memória e à verdade (confirmar). [Tema compartilhado com Direitos Humanos]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:4458b24a",
+     "antigo": null,
+     "texto": "Tutela coletiva da comunicação e da liberdade de expressão",
+     "descricao": "Meios, propriedade, regulação da mídia e mecanismos de participação (confirmar). [Tema compartilhado com Direitos Humanos]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    }
+   ]
+  },
+  {
+   "uid": "n:f7e9f2ef",
+   "antigo": null,
+   "nome": "Tutela coletiva de grupos vulneráveis",
+   "descricao": "Direitos de grupos vulneráveis em juízo (confirmar).",
+   "pre_requisito": null,
+   "pontos": [
+    {
+     "uid": "n:acf2e42b",
+     "antigo": null,
+     "texto": "Tutela coletiva dos direitos da criança e do adolescente",
+     "descricao": "Proteção judicial dos interesses individuais, difusos e coletivos de crianças e adolescentes e atuação da Defensoria (confirmar). [Tema compartilhado com Direito da Criança e do Adolescente]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:dae9bd1d",
+     "antigo": null,
+     "texto": "Tutela coletiva dos direitos da pessoa com deficiência",
+     "descricao": "Lei 7.853/1989 e ação civil pública da pessoa com deficiência (confirmar). [Tema compartilhado com Direitos Humanos]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:8dbb43c1",
+     "antigo": null,
+     "texto": "Tutela coletiva dos direitos da pessoa idosa",
+     "descricao": "Ação civil pública do Estatuto da Pessoa Idosa (confirmar). [Tema compartilhado com Direitos Humanos]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:9d8e478f",
+     "antigo": null,
+     "texto": "Tutela coletiva dos direitos das pessoas privadas de liberdade",
+     "descricao": "Ação coletiva e superlotação do sistema prisional (confirmar). [Tema compartilhado com Execução Penal]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:9450e37f",
+     "antigo": null,
+     "texto": "Tutela coletiva da segurança pública e do enfrentamento da tortura",
+     "descricao": "Segurança pública, tortura e direito das vítimas de violência de Estado (confirmar). [Tema compartilhado com Direitos Humanos]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:5ced5cba",
+     "antigo": null,
+     "texto": "Tutela coletiva de outros grupos vulneráveis",
+     "descricao": "Povos indígenas, quilombolas, pessoas em situação de rua, mulheres e população LGBTQIA+ (confirmar). [Tema compartilhado com Direitos Humanos]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    }
+   ]
+  },
+  {
+   "uid": "n:e538f29e",
+   "antigo": null,
+   "nome": "Tutela coletiva de outros direitos difusos",
+   "descricao": "Meio ambiente, ordem urbanística, patrimônio cultural, consumidor e patrimônio público (confirmar).",
+   "pre_requisito": null,
+   "pontos": [
+    {
+     "uid": "n:41b7915f",
+     "antigo": null,
+     "texto": "Tutela coletiva do meio ambiente",
+     "descricao": "Ação civil pública ambiental, responsabilidade por dano ambiental e princípios (confirmar). [Tema compartilhado com Direito Constitucional]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:4d88e74c",
+     "antigo": null,
+     "texto": "Tutela coletiva da ordem urbanística",
+     "descricao": "Estatuto da Cidade e ação civil pública urbanística (confirmar). [Tema compartilhado com Direito Civil]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:e28029db",
+     "antigo": null,
+     "texto": "Tutela coletiva do patrimônio cultural, histórico, artístico, paisagístico e arqueológico",
+     "descricao": "Proteção coletiva do patrimônio cultural (confirmar).",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:ad902c0e",
+     "antigo": null,
+     "texto": "Tutela coletiva do consumidor",
+     "descricao": "Ação coletiva de consumo (confirmar). [Tema compartilhado com Direito do Consumidor]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:9282eb2d",
+     "antigo": null,
+     "texto": "Tutela coletiva do patrimônio público",
+     "descricao": "Ação civil pública de improbidade e defesa do patrimônio público (confirmar). [Tema compartilhado com Direito Administrativo]",
+     "origem": "rascunho do zero (IA; confirmar)"
+    }
+   ]
+  }
+ ],
+ "lixeira": [],
+ "lixeira_assuntos": [],
+ "base_v1": {
+  "assuntos": {},
+  "pontos": {}
+ },
+ "historico": {
+  "passado": [],
+  "futuro": []
+ },
+ "atualizado_em": "2026-12-02T23:05:06"
+}

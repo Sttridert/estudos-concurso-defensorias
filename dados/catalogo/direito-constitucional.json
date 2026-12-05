@@ -279,7 +279,7 @@
    "codigo": "CO05.03",
    "assunto": "CO05",
    "texto": "Políticas públicas e controle judicial",
-   "descricao": "Controle judicial e extrajudicial de políticas públicas.",
+   "descricao": "Controle judicial e extrajudicial de políticas públicas. [Tema compartilhado com Direitos Difusos e Coletivos]",
    "origem": "edital geral v1 (14/11/2026)",
    "ativo": 1,
    "criado_em": "2026-11-14"
@@ -648,7 +648,7 @@
    "codigo": "CO15.03",
    "assunto": "CO15",
    "texto": "Controle concentrado",
-   "descricao": "ADI, ADC, ADO e ADPF.",
+   "descricao": "ADI, ADC, ADO e ADPF. [Tema compartilhado com Direitos Difusos e Coletivos]",
    "origem": "edital geral v1 (14/11/2026)",
    "ativo": 1,
    "criado_em": "2026-11-14"
@@ -738,7 +738,7 @@
    "codigo": "CO18.01",
    "assunto": "CO18",
    "texto": "Princípios da ordem econômica e atuação do Estado na economia",
-   "descricao": null,
+   "descricao": "[Tema compartilhado com Direito do Consumidor]",
    "origem": "edital geral v1 (14/11/2026)",
    "ativo": 1,
    "criado_em": "2026-11-14"
@@ -846,7 +846,7 @@
    "codigo": "CO21.03",
    "assunto": "CO21",
    "texto": "Meio ambiente",
-   "descricao": "[Tema compartilhado com Direitos Humanos]",
+   "descricao": "[Tema compartilhado com Direitos Humanos, Direitos Difusos e Coletivos]",
    "origem": "rascunho v2 (IA, esqueleto da CF; confirmar)",
    "ativo": 1,
    "criado_em": "2026-11-20"

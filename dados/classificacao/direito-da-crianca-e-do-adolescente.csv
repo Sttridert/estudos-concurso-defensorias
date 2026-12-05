@@ -1,6 +1,29 @@
 prova;numero;ponto;ponto2;tipo_cobranca;detalhe;confianca;origem;revisada;assunto_provisorio;atualizado_em
+2018 - DPE-PE - Defensor Público;26;CA02.02;;lei_seca;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2018 - DPE-PE - Defensor Público;27;CA04.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2018 - DPE-PE - Defensor Público;28;CA04.02;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2018 - DPE-PE - Defensor Público;29;CA05.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2018 - DPE-PE - Defensor Público;30;CA05.02;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2018 - DPE-PE - Defensor Público;31;CA03.02;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2018 - DPE-PE - Defensor Público;32;CA06.04;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2018 - DPE-PE - Defensor Público;33;CA03.04;CA03.05;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2018 - DPE-PE - Defensor Público;34;CA06.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2018 - DPE-PE - Defensor Público;35;CA06.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2019 - DPE-AM - Analista Jurídico;59;CA06.06;;lei_seca;Sinase: conceito;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2019 - DPE-AM - Analista Jurídico;60;CA03.03;;lei_seca;Guia de acolhimento;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
+2019 - DPE-DF - Defensor Público;28;CA02.03;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;105;CA03.04;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;107;CA03.04;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;108;CA04.02;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;109;CA05.03;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;110;CA05.03;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;112;CA02.05;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;113;CA06.03;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;114;CA06.04;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;115;CA07.02;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;116;CA06.04;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;117;CA06.06;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;118;CA06.06;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2021 - DPE-AM - Defensor Público;73;CA02.01;CA07.02;lei_seca;Direito à saúde e ação para tratamento fora do Estado;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2021 - DPE-AM - Defensor Público;74;CA04.04;CA03.03;lei_seca;Tipificação dos serviços socioassistenciais e acolhimento;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2021 - DPE-AM - Defensor Público;75;CA03.05;CA07.02;lei_seca;Habilitação de pretendentes à adoção;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
@@ -63,13 +86,54 @@ prova;numero;ponto;ponto2;tipo_cobranca;detalhe;confianca;origem;revisada;assunt
 2022 - DPE-MT - Defensor Público;21;CA06.04;CA06.02;lei_seca;Medida de internação e maioridade;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2022 - DPE-MT - Defensor Público;22;CA05.03;;lei_seca;Escuta especializada;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2022 - DPE-MT - Defensor Público;23;CA02.05;;lei_seca;Publicidade infantil;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
+2022 - DPE-PA - Defensor Público;53;CA07.04;;jurisprudencia;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PA - Defensor Público;54;CA02.02;;lei_seca;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PA - Defensor Público;55;CA03.05;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PA - Defensor Público;56;CA06.06;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PA - Defensor Público;57;CA06.03;CA06.04;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PA - Defensor Público;58;CA04.02;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2022 - DPE-PB - Defensor Público;84;CA06.01;CA06.02;lei_seca;Regras mínimas da ONU e antecedentes do adolescente;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2022 - DPE-PB - Defensor Público;85;CA07.02;CA02.02;lei_seca;"Defensoria e Conselhos de Direitos; castigo físico";media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2022 - DPE-PB - Defensor Público;86;CA06.06;;lei_seca;Isolamento na internação;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2022 - DPE-PB - Defensor Público;87;CA05.03;;lei_seca;Conceitos da Lei 13.431/2017;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2022 - DPE-PB - Defensor Público;88;CA03.02;CA07.02;lei_seca;Procedimento de perda ou suspensão do poder familiar;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
+2022 - DPE-PI - Defensor Público;51;CA01.01;CA05.01;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PI - Defensor Público;52;CA03.02;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PI - Defensor Público;53;CA06.02;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;169;CA05.04;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;170;CA05.04;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;171;CA05.04;;lei_seca;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;172;CA07.02;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;173;CA06.06;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;174;CA07.02;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;175;CA07.02;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;176;CA06.06;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;177;CA06.06;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;178;CA06.06;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;179;CA03.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;180;CA03.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;181;CA03.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;182;CA03.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;183;CA02.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;184;CA02.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;57;CA04.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;58;CA04.02;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;59;CA06.06;CA06.04;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;61;CA06.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;62;CA08.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;63;CA02.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-TO - Defensor Público Substituto;51;CA06.04;CA06.06;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-TO - Defensor Público Substituto;52;CA06.04;CA06.03;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2023 - DPE-AM - Analista Jurídico;58;CA02.05;;lei_seca;Autorização para viajar;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2023 - DPE-AM - Analista Jurídico;60;CA02.01;;lei_seca;Internação involuntária (Lei 10.216);media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
+2023 - DPE-ES - Defensor Público;72;CA06.06;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C: reclassificação com os catálogos de Consumidor e Difusos;0;;2026-12-02T23:49:37
+2023 - DPE-ES - Defensor Público;73;CA04.02;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C: reclassificação com os catálogos de Consumidor e Difusos;0;;2026-12-02T23:49:37
+2023 - DPE-ES - Defensor Público;74;CA06.04;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C: reclassificação com os catálogos de Consumidor e Difusos;0;;2026-12-02T23:49:37
+2023 - DPE-ES - Defensor Público;75;CA03.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C: reclassificação com os catálogos de Consumidor e Difusos;0;;2026-12-02T23:49:37
+2023 - DPE-RO - Defensor Público Substituto;76;CA03.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2023 - DPE-RO - Defensor Público Substituto;77;CA07.01;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2023 - DPE-RO - Defensor Público Substituto;78;CA04.02;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2023 - DPE-RO - Defensor Público Substituto;79;CA03.04;CA03.05;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2023 - DPE-SP - Defensor Público;57;CA06.06;CA06.02;jurisprudencia;Prescrição e medida socioeducativa;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2023 - DPE-SP - Defensor Público;58;CA04.02;;lei_seca;Atribuições do Conselho Tutelar;media;IA (rascunho) 14/11/2026;0;;2026-11-14T16:12:00
 2023 - DPE-SP - Defensor Público;59;CA02.03;;jurisprudencia;Educação básica obrigatória;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
@@ -78,6 +142,14 @@ prova;numero;ponto;ponto2;tipo_cobranca;detalhe;confianca;origem;revisada;assunt
 2023 - DPE-SP - Defensor Público;62;CA06.03;;lei_seca;Garantias processuais do adolescente;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2023 - DPE-SP - Defensor Público;63;CA03.05;;lei_seca;Entrega protegida e adoção;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2023 - DPE-SP - Defensor Público;64;CA03.03;CA03.01;lei_seca;Apadrinhamento e convivência familiar;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
+2024 - DPE-AC - Defensor Público;49;CA04.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;50;CA01.03;DH14.06;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;51;CA04.04;CO19.03;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;52;CA06.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;53;CA03.05;CA01.04;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;54;CA05.04;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;55;CA06.04;CA06.06;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;56;CA05.03;CA07.04;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2025 - DPE-AM - Defensor Público;73;CA03.06;;lei_seca;Emancipação;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2025 - DPE-AM - Defensor Público;74;CA05.03;CA02.02;lei_seca;Lei Henry Borel;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2025 - DPE-AM - Defensor Público;75;CA06.06;CA07.04;lei_seca;Central de vagas (Resolução do CNJ);media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01

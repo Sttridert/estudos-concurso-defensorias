@@ -1,0 +1,140 @@
+# perfil.toml: perfil do concurso (ÚNICA fonte do perfil; a tabela `perfis` do banco foi aposentada). Plano 06, Etapa 2b.
+# ATENÇÃO: mudar banca, cargo, órgão, edital, universo, pesos, meia-vida, disciplina ou bloco invalida a confirmação
+# (o motor e o gerador recusam). Depois de mostrar ao usuário e ter o "sim" dele: scripts/72_perfil.py confirmar.
+
+nome = "Defensor Público Substituto Defensoria - DPE-RN 2026 (Cebraspe)"
+banca = "Cebraspe"
+carreira = "Defensoria Pública"
+cargo = "Defensor Público Substituto"
+orgao = "DPE-RN"
+ano_referencia = 2026
+edital_id = 52
+edital_slug = "dpern2026_defensor"
+meia_vida = 8
+estudo_geral = false
+pesos = { A = 1.0, B = 0.5, C = 0.25 }
+
+[universo]
+nome = "Defensoria Cebraspe"
+descricao = "Provas da Cebraspe de Defensoria Pública (Defensor Público e Defensor Público Substituto), de qualquer órgão."
+filtro = { bancas = ["Cebraspe"], carreiras = ["Defensoria Pública"] }
+
+[[apostila]]
+id = 12
+disciplina = "Direito Constitucional"
+bloco = "CONST"
+nome = "Direito Constitucional · Defensor Público Substituto · Cebraspe · DPE-RN 2026"
+confirmado_em = "2026-12-03"
+confirmado_hash = "7f41cfdbbe17177e"
+confirmado_catalogo = "f53f76e4c3cba824"
+confirmado_edital = "83f0acc0b1dc8605"
+
+[[apostila]]
+id = 13
+disciplina = "Direito Administrativo"
+bloco = "ADM"
+nome = "Direito Administrativo · Defensor Público Substituto · Cebraspe · DPE-RN 2026"
+confirmado_em = "2026-12-03"
+confirmado_hash = "ac21c94faad65718"
+confirmado_catalogo = "f0f4f823819cb7cc"
+confirmado_edital = "9457a4d076068581"
+
+[[apostila]]
+id = 14
+disciplina = "Princípios e Atribuições Institucionais da Defensoria"
+bloco = "PI"
+nome = "Princípios e Atribuições Institucionais da Defensoria · Defensor Público Substituto · Cebraspe · DPE-RN 2026"
+confirmado_em = "2026-12-03"
+confirmado_hash = "71470b53fe84d889"
+confirmado_catalogo = "9f1ceff6c00e151b"
+confirmado_edital = "56f17e9da9d85ca0"
+
+[[apostila]]
+id = 15
+disciplina = "Direito Penal"
+bloco = "PENAL"
+nome = "Direito Penal · Defensor Público Substituto · Cebraspe · DPE-RN 2026"
+confirmado_em = "2026-12-03"
+confirmado_hash = "fe3a58b182f11202"
+confirmado_catalogo = "0c05c1ae862c395e"
+confirmado_edital = "73b93c59945dd986"
+
+[[apostila]]
+id = 16
+disciplina = "Direito Processual Penal"
+bloco = "PPEN"
+nome = "Direito Processual Penal · Defensor Público Substituto · Cebraspe · DPE-RN 2026"
+confirmado_em = "2026-12-03"
+confirmado_hash = "9b1aa969d3a2e29e"
+confirmado_catalogo = "bd884eb288f4c465"
+confirmado_edital = "6bd7f47e487bcde7"
+
+[[apostila]]
+id = 17
+disciplina = "Execução Penal"
+bloco = "EXEC"
+nome = "Execução Penal · Defensor Público Substituto · Cebraspe · DPE-RN 2026"
+confirmado_em = "2026-12-03"
+confirmado_hash = "25d213c7d057478a"
+confirmado_catalogo = "c3fd65e6a43b3685"
+confirmado_edital = "c5fd8a3e69e368ea"
+
+[[apostila]]
+id = 18
+disciplina = "Direito Civil"
+bloco = "CIV"
+nome = "Direito Civil · Defensor Público Substituto · Cebraspe · DPE-RN 2026"
+confirmado_em = "2026-12-03"
+confirmado_hash = "7a7953e507398ae5"
+confirmado_catalogo = "a55b486e9c7a3bc5"
+confirmado_edital = "12b37c75c3caaec9"
+
+[[apostila]]
+id = 19
+disciplina = "Direito Processual Civil"
+bloco = "PCIV"
+nome = "Direito Processual Civil · Defensor Público Substituto · Cebraspe · DPE-RN 2026"
+confirmado_em = "2026-12-03"
+confirmado_hash = "1dc5a913e8ee110b"
+confirmado_catalogo = "0ab3faa228c0c452"
+confirmado_edital = "5cd82a43d17dc802"
+
+[[apostila]]
+id = 20
+disciplina = "Direito do Consumidor"
+bloco = "CONS"
+nome = "Direito do Consumidor · Defensor Público Substituto · Cebraspe · DPE-RN 2026"
+confirmado_em = "2026-12-03"
+confirmado_hash = "5e0b2883cb719464"
+confirmado_catalogo = "62308c94a9048e51"
+confirmado_edital = "6c57a35de0013409"
+
+[[apostila]]
+id = 21
+disciplina = "Direitos Humanos"
+bloco = "DH"
+nome = "Direitos Humanos · Defensor Público Substituto · Cebraspe · DPE-RN 2026"
+confirmado_em = "2026-12-03"
+confirmado_hash = "4fbd63a4b98d3e6e"
+confirmado_catalogo = "7d5b4c6595ce065b"
+confirmado_edital = "1d1a8b8c95d8603e"
+
+[[apostila]]
+id = 22
+disciplina = "Direitos Difusos e Coletivos"
+bloco = "DIF"
+nome = "Direitos Difusos e Coletivos · Defensor Público Substituto · Cebraspe · DPE-RN 2026"
+confirmado_em = "2026-12-03"
+confirmado_hash = "a844d57915c018d7"
+confirmado_catalogo = "f05b724bfe0955b4"
+confirmado_edital = "5eb5aba56644ffea"
+
+[[apostila]]
+id = 23
+disciplina = "Direito da Criança e do Adolescente"
+bloco = "ECA"
+nome = "Direito da Criança e do Adolescente · Defensor Público Substituto · Cebraspe · DPE-RN 2026"
+confirmado_em = "2026-12-03"
+confirmado_hash = "57ce092d329f31d0"
+confirmado_catalogo = "98775c1ed2bc72f6"
+confirmado_edital = "be0913b88c852b1b"

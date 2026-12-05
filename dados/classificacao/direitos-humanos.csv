@@ -15,6 +15,15 @@ prova;numero;ponto;ponto2;tipo_cobranca;detalhe;confianca;origem;revisada;assunt
 2018 - DPE-AM - Analista Jurídico;58;DH13.02;;lei_seca;Lei Maria da Penha: conceito de violência doméstica e familiar (âmbito da unidade doméstica);alta;IA (rascunho) 15/11/2026 | migrada v1 para v2;0;DH13;2026-11-20T17:28:01
 2018 - DPE-AM - Analista Jurídico;59;DH13.02;;lei_seca;Lei Maria da Penha: medidas protetivas de urgência;alta;IA (rascunho) 15/11/2026 | migrada v1 para v2;0;DH13;2026-11-20T17:28:01
 2018 - DPE-AM - Analista Jurídico;60;DH13.02;;lei_seca;Diretrizes Nacionais de Abrigamento de Mulheres em Situação de Risco e Violência: casas-abrigo;media;IA (rascunho) 15/11/2026 | migrada v1 para v2;0;DH13;2026-11-20T17:28:01
+2018 - DPE-PE - Defensor Público;56;DH13.04;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2018 - DPE-PE - Defensor Público;57;DH12.02;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2018 - DPE-PE - Defensor Público;58;DH13.02;;lei/tratado;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2018 - DPE-PE - Defensor Público;59;DH15.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2018 - DPE-PE - Defensor Público;61;DH01.04;;doutrina;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2018 - DPE-PE - Defensor Público;62;DH12.01;;lei/tratado;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2018 - DPE-PE - Defensor Público;63;DH09.01;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2018 - DPE-PE - Defensor Público;64;DH02.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2018 - DPE-PE - Defensor Público;65;DH09.02;;doutrina;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2019 - DPE-AM - Analista Jurídico;49;DH15.01;;lei/tratado;Convenção contra a Tortura: definição e exclusões;media;IA ao ingerir (rascunho);0;DH15;2026-11-12T23:28:27
 2019 - DPE-AM - Analista Jurídico;50;DH05.03;DH11.01;jurisprudencia;Corte IDH: sentença contra o Brasil e desaparecimento forçado;media;IA ao ingerir (rascunho) | migrada v1 para v2;0;DH04;2026-11-20T17:28:01
 2019 - DPE-AM - Analista Jurídico;51;DH07.02;;lei/tratado;Estatuto de Roma: crimes de competência do TPI;media;IA ao ingerir (rascunho);0;DH07;2026-11-12T23:28:27
@@ -25,6 +34,25 @@ prova;numero;ponto;ponto2;tipo_cobranca;detalhe;confianca;origem;revisada;assunt
 2019 - DPE-AM - Analista Jurídico;56;DH14.05;;lei_seca;Instituição de longa permanência para idosos;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2019 - DPE-AM - Analista Jurídico;57;DH13.02;;lei_seca;Competência na Lei Maria da Penha;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2019 - DPE-AM - Analista Jurídico;58;DH14.03;;lei_seca;Direitos da pessoa com deficiência na internação;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
+2019 - DPE-DF - Defensor Público;20;DH16.05;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;23;DH17.03;CV02.03;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;40;DH14.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;41;DH14.03;CV15.07;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;153;DH01.07;;lei/tratado;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;154;DH01.03;;lei/tratado;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;155;DH01.05;;lei/tratado;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;156;DH01.03;;lei/tratado;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;157;DH17.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;158;DH17.03;;lei/tratado;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;159;DH17.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;160;DH03.02;;lei/tratado;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;161;DH01.05;;doutrina;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;162;DH08.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;163;DH14.02;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;164;DH08.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;165;DH04.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;166;DH11.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2019 - DPE-DF - Defensor Público;187;DH01.05;;doutrina;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe (encaixe de disciplina sem catálogo);0;;2026-12-02T22:58:59
 2021 - DPE-AM - Defensor Público;1;DH05.03;;jurisprudencia;Corte IDH: caso Damião Ximenes vs. Brasil (obrigação pendente);media;IA etapa 3 (rascunho) | migrada v1 para v2;0;DH04;2026-11-20T17:28:01
 2021 - DPE-AM - Defensor Público;2;DH01.07;;doutrina;Choque de civilizações (Huntington);media;IA etapa 3 (rascunho);0;DH01;2026-11-12T22:23:17
 2021 - DPE-AM - Defensor Público;3;DH03.02;;lei/tratado;1º e 2º Protocolos Facultativos ao PIDCP;media;IA etapa 3 (rascunho);0;DH03;2026-11-12T22:23:17
@@ -45,6 +73,8 @@ prova;numero;ponto;ponto2;tipo_cobranca;detalhe;confianca;origem;revisada;assunt
 2021 - DPE-BA - Defensor Público;8;DH01.01;;doutrina;História dos direitos humanos (questão anulada);media;IA etapa 3 (rascunho) | migrada v1 para v2;0;DH01;2026-11-20T17:28:01
 2021 - DPE-BA - Defensor Público;9;DH05.03;;jurisprudencia;Corte IDH: casos contra o Brasil;media;IA etapa 3 (rascunho) | migrada v1 para v2;0;DH04;2026-11-20T17:28:01
 2021 - DPE-BA - Defensor Público;10;DH05.02;;lei/tratado;Protocolo de San Salvador;media;IA etapa 3 (rascunho) | migrada v1 para v2;0;DH04;2026-11-20T17:28:01
+2021 - DPE-BA - Defensor Público;49;DH14.05;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C: reclassificação com os catálogos de Consumidor e Difusos;0;;2026-12-02T23:49:37
+2021 - DPE-BA - Defensor Público;61;DH14.02;PC14.04;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C: reclassificação com os catálogos de Consumidor e Difusos;0;;2026-12-02T23:49:37
 2021 - DPE-GO - Defensor Público;11;DH16.04;;caso_concreto;Direito à educação e vedação do retrocesso;media;IA etapa 3 (rascunho) | migrada v1 para v2;0;DH16;2026-11-20T17:28:01
 2021 - DPE-GO - Defensor Público;12;DH16.03;;lei/tratado;Direito a um padrão de vida adequado;media;IA etapa 3 (rascunho);0;DH16;2026-11-12T22:23:17
 2021 - DPE-GO - Defensor Público;13;DH11.01;;lei/tratado;Anistia política (1961-1979) e justiça de transição;media;IA etapa 3 (rascunho) | migrada v1 para v2;0;DH10;2026-11-20T17:28:01
@@ -74,6 +104,7 @@ prova;numero;ponto;ponto2;tipo_cobranca;detalhe;confianca;origem;revisada;assunt
 2021 - DPE-SC - Defensor Público;18;DH13.04;;lei/tratado;Convenção sobre eliminação da discriminação racial;media;IA etapa 3 (rascunho);0;DH13;2026-11-12T22:23:17
 2021 - DPE-SC - Defensor Público;19;DH14.03;DH14.01;lei/tratado;Convenção Interamericana sobre PCD e Declaração sobre Povos Indígenas;media;IA etapa 3 (rascunho) | migrada v1 para v2;0;DH13;2026-11-20T17:28:01
 2021 - DPE-SC - Defensor Público;20;DH05.02;;lei/tratado;Protocolo de San Salvador: petições individuais;media;IA etapa 3 (rascunho) | migrada v1 para v2;0;DH04;2026-11-20T17:28:01
+2021 - DPE-SC - Defensor Público;62;DH14.02;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C: reclassificação com os catálogos de Consumidor e Difusos;0;;2026-12-02T23:49:37
 2022 - DPE-AM - Analista Jurídico;51;DH09.01;;lei/tratado;Status do tratado aprovado pelo art. 5º, §3º da CF;media;IA etapa 3 (rascunho);0;DH09;2026-11-12T22:23:17
 2022 - DPE-AM - Analista Jurídico;52;DH07.02;;lei/tratado;Estatuto de Roma (TPI);media;IA etapa 3 (rascunho);0;DH07;2026-11-12T22:23:17
 2022 - DPE-AM - Analista Jurídico;53;DH14.03;DH03.03;lei/tratado;Protocolo Facultativo à CDPD;media;IA etapa 3 (rascunho) | migrada v1 para v2;0;DH03;2026-11-20T17:28:01
@@ -117,6 +148,17 @@ prova;numero;ponto;ponto2;tipo_cobranca;detalhe;confianca;origem;revisada;assunt
 2022 - DPE-MT - Defensor Público;90;DH09.01;;lei/tratado;Incorporação de tratados: competência (CF);media;IA etapa 3 (rascunho);0;DH09;2026-11-12T22:23:17
 2022 - DPE-MT - Defensor Público;91;DH05.01;;jurisprudencia;Corte IDH: liberdade de associação (art. 16);media;IA etapa 3 (rascunho) | migrada v1 para v2;0;DH04;2026-11-20T17:28:01
 2022 - DPE-MT - Defensor Público;92;DH05.05;;lei/tratado;Resolução da Assembleia Geral da OEA (2020);media;IA etapa 3 (rascunho) | migrada v1 para v2;0;DH04;2026-11-20T17:28:01
+2022 - DPE-PA - Defensor Público;72;DH14.07;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PA - Defensor Público;73;DH16.02;PC14.04;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PA - Defensor Público;77;DH04.02;;lei_seca;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PA - Defensor Público;78;DH09.01;;jurisprudencia;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PA - Defensor Público;79;DH12.01;PI04.01;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PA - Defensor Público;80;DH14.01;;lei/tratado;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PA - Defensor Público;81;DH04.02;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PA - Defensor Público;82;DH15.02;DH15.01;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PA - Defensor Público;84;DH14.05;PC15.01;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PB - Defensor Público;5;DH14.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C: reclassificação com os catálogos de Consumidor e Difusos;0;;2026-12-02T23:49:37
+2022 - DPE-PB - Defensor Público;10;DH13.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C: reclassificação com os catálogos de Consumidor e Difusos;0;;2026-12-02T23:49:37
 2022 - DPE-PB - Defensor Público;89;DH14.07;;lei/tratado;Pessoas em situação de rua: política nacional;media;IA etapa 3 (rascunho) | migrada v1 para v2;0;DH13;2026-11-20T17:28:01
 2022 - DPE-PB - Defensor Público;90;DH12.02;;lei/tratado;Competência do STJ (mandado de segurança e habeas data);media;IA etapa 3 (rascunho) | migrada v1 para v2;0;DH10;2026-11-20T17:28:01
 2022 - DPE-PB - Defensor Público;91;DH01.03;;lei/tratado;Dignidade da pessoa humana na CF;media;IA etapa 3 (rascunho) | migrada v1 para v2;0;DH01;2026-11-20T17:28:01
@@ -126,6 +168,62 @@ prova;numero;ponto;ponto2;tipo_cobranca;detalhe;confianca;origem;revisada;assunt
 2022 - DPE-PB - Defensor Público;95;DH04.01;;lei/tratado;Mecanismo ou órgão da OEA;media;IA etapa 3 (rascunho);0;DH04;2026-11-12T22:23:17
 2022 - DPE-PB - Defensor Público;96;DH08.01;;lei/tratado;Protocolo sobre o Estatuto dos Refugiados;media;IA etapa 3 (rascunho) | migrada v1 para v2;0;DH07;2026-11-20T17:28:01
 2022 - DPE-PB - Defensor Público;97;DH11.01;;lei/tratado;Relatório final da Comissão Nacional da Verdade;media;IA etapa 3 (rascunho) | migrada v1 para v2;0;DH10;2026-11-20T17:28:01
+2022 - DPE-PI - Defensor Público;11;DH01.07;;doutrina;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PI - Defensor Público;12;DH08.01;;lei/tratado;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PI - Defensor Público;13;DH03.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PI - Defensor Público;14;DH03.02;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PI - Defensor Público;15;DH02.05;;lei_seca;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PI - Defensor Público;16;DH05.01;;lei_seca;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PI - Defensor Público;55;DH14.05;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PI - Defensor Público;56;DH14.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PI - Defensor Público;57;DH14.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PI - Defensor Público;58;DH14.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PI - Defensor Público;59;DH14.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PI - Defensor Público;63;DH13.03;PE13.02;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PI - Defensor Público;64;DH13.03;DH05.05;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PI - Defensor Público;69;DH01.06;;doutrina;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe (encaixe de disciplina sem catálogo);0;;2026-12-02T22:58:59
+2022 - DPE-PI - Defensor Público;83;DH14.05;PE12.02;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-PI - Defensor Público;96;DH07.02;;lei_seca;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;164;DH07.02;;lei/tratado;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;165;DH07.02;;lei/tratado;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;166;DH07.02;;lei/tratado;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;167;DH07.02;;lei/tratado;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-RS - Defensor Público;168;DH07.02;;lei/tratado;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;64;DH14.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;65;DH14.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;66;DH14.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;67;DH14.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;68;DH14.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;69;DH14.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;70;DH14.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;78;DH13.05;CO04.03;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;79;DH05.01;DH08.03;lei/tratado;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;80;DH09.01;;lei/tratado;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;81;DH11.02;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;82;DH10.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;83;DH13.03;DH05.05;lei/tratado;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;84;DH12.01;;lei/tratado;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;85;DH03.01;;lei/tratado;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-SE - Defensor Público;90;DH14.03;;lei/tratado;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-TO - Defensor Público Substituto;2;DH13.05;CO20.01;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-TO - Defensor Público Substituto;7;DH13.05;CV02.03;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-TO - Defensor Público Substituto;8;DH01.05;;doutrina;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-TO - Defensor Público Substituto;9;DH07.01;DH08.01;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-TO - Defensor Público Substituto;10;DH03.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-TO - Defensor Público Substituto;11;DH04.01;DH04.02;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-TO - Defensor Público Substituto;12;DH02.01;;lei/tratado;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-TO - Defensor Público Substituto;13;DH05.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-TO - Defensor Público Substituto;53;DH14.05;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-TO - Defensor Público Substituto;54;DH14.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-TO - Defensor Público Substituto;55;DH14.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-TO - Defensor Público Substituto;56;DH14.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-TO - Defensor Público Substituto;57;DH14.02;;lei/tratado;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-TO - Defensor Público Substituto;58;DH14.02;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-TO - Defensor Público Substituto;65;DH01.06;;doutrina;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe (encaixe de disciplina sem catálogo);0;;2026-12-02T22:58:59
+2022 - DPE-TO - Defensor Público Substituto;67;DH01.06;;doutrina;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe (encaixe de disciplina sem catálogo);0;;2026-12-02T22:58:59
+2022 - DPE-TO - Defensor Público Substituto;73;DH13.01;DH13.04;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-TO - Defensor Público Substituto;74;DH13.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2022 - DPE-TO - Defensor Público Substituto;85;DH14.04;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2023 - DPE-AM - Analista Jurídico;51;DH09.01;;lei/tratado;Status dos tratados anteriores à EC 45/2004 (supralegal);media;IA etapa 3 (rascunho);0;DH09;2026-11-12T22:23:17
 2023 - DPE-AM - Analista Jurídico;52;DH09.03;;lei/tratado;IDC: requisito constitucional (cumprir obrigações de tratados);media;IA etapa 3 (rascunho);0;DH09;2026-11-12T22:23:17
 2023 - DPE-AM - Analista Jurídico;53;DH03.02;;lei/tratado;Protocolo Facultativo ao PIDCP (2º: abolição da pena de morte);media;IA etapa 3 (rascunho);0;DH03;2026-11-12T22:23:17
@@ -142,6 +240,22 @@ prova;numero;ponto;ponto2;tipo_cobranca;detalhe;confianca;origem;revisada;assunt
 2023 - DPE-ES - Defensor Público;16;DH16.01;;lei/tratado;Conceito de saúde da OMS;media;IA etapa 3 (rascunho) | migrada v1 para v2;0;DH16;2026-11-20T17:28:01
 2023 - DPE-ES - Defensor Público;17;DH07.02;DH17.05;caso_concreto;Pandemia e Estatuto de Roma;media;IA etapa 3 (rascunho) | migrada v1 para v2;0;DH07;2026-11-20T17:28:01
 2023 - DPE-ES - Defensor Público;18;DH03.01;;lei/tratado;Agências da ONU com atuação no Brasil;media;IA etapa 3 (rascunho);0;DH03;2026-11-12T22:23:17
+2023 - DPE-RO - Defensor Público Substituto;1;DH03.02;DH08.01;lei/tratado;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2023 - DPE-RO - Defensor Público Substituto;2;DH03.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2023 - DPE-RO - Defensor Público Substituto;3;DH04.01;;lei/tratado;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2023 - DPE-RO - Defensor Público Substituto;4;DH09.01;CO06.01;lei/tratado;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2023 - DPE-RO - Defensor Público Substituto;5;DH10.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2023 - DPE-RO - Defensor Público Substituto;17;DH16.02;DH17.01;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2023 - DPE-RO - Defensor Público Substituto;87;DH14.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2023 - DPE-RO - Defensor Público Substituto;88;DH14.03;;lei_seca;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2023 - DPE-RO - Defensor Público Substituto;90;DH14.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2023 - DPE-RO - Defensor Público Substituto;91;DH14.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2023 - DPE-RO - Defensor Público Substituto;92;DH14.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2023 - DPE-RO - Defensor Público Substituto;93;DH14.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2023 - DPE-RO - Defensor Público Substituto;94;DH14.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2023 - DPE-RO - Defensor Público Substituto;95;DH14.03;CO20.01;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2023 - DPE-SP - Defensor Público;51;DH13.06;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C: reclassificação com os catálogos de Consumidor e Difusos;0;;2026-12-02T23:49:37
+2023 - DPE-SP - Defensor Público;54;DH13.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C: reclassificação com os catálogos de Consumidor e Difusos;0;;2026-12-02T23:49:37
 2023 - DPE-SP - Defensor Público;65;DH01.06;;doutrina;Direitos humanos como processos (teoria crítica);media;IA etapa 3 (rascunho) | migrada v1 para v2;0;DH01;2026-11-20T17:28:01
 2023 - DPE-SP - Defensor Público;66;DH13.02;;caso_concreto;Violência obstétrica;media;IA etapa 3 (rascunho) | migrada v1 para v2;0;DH13;2026-11-20T17:28:01
 2023 - DPE-SP - Defensor Público;67;DH08.01;;lei/tratado;Direitos das pessoas refugiadas;media;IA etapa 3 (rascunho) | migrada v1 para v2;0;DH07;2026-11-20T17:28:01
@@ -150,6 +264,21 @@ prova;numero;ponto;ponto2;tipo_cobranca;detalhe;confianca;origem;revisada;assunt
 2023 - DPE-SP - Defensor Público;70;DH15.03;;caso_concreto;Revista vexatória de visitantes de presos;media;IA etapa 3 (rascunho) | migrada v1 para v2;0;DH15;2026-11-20T17:28:01
 2023 - DPE-SP - Defensor Público;71;DH16.03;;lei/tratado;Direito humano à alimentação adequada;media;IA etapa 3 (rascunho);0;DH16;2026-11-12T22:23:17
 2023 - DPE-SP - Defensor Público;72;DH13.04;DH15.04;caso_concreto;Abordagem policial e racismo (letra de canção);media;IA etapa 3 (rascunho) | migrada v1 para v2;0;DH13;2026-11-20T17:28:01
+2024 - DPE-AC - Defensor Público;57;DH14.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;58;DH14.05;CO19.03;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;59;DH14.05;CV15.06;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;60;DH14.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;61;DH14.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;62;DH14.05;CO22.03;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;63;DH14.05;CV17.05;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;70;DH09.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;71;DH08.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;72;DH03.02;;lei/tratado;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;73;DH10.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;74;DH11.02;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;75;DH13.02;DH13.03;lei/tratado;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;76;DH01.02;;doutrina;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2024 - DPE-AC - Defensor Público;77;DH14.06;;lei/tratado;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2025 - DPE-AM - Defensor Público;1;DH07.01;;lei/tratado;Direito Internacional Humanitário: proibição de matar quem se rende;media;IA etapa 3 (rascunho);0;DH07;2026-11-12T22:23:17
 2025 - DPE-AM - Defensor Público;2;DH01.06;;doutrina;Estupro colonial e decolonialidade;media;IA etapa 3 (rascunho) | migrada v1 para v2;0;DH01;2026-11-20T17:28:01
 2025 - DPE-AM - Defensor Público;3;DH14.01;;lei/tratado;Declaração da ONU sobre os Povos Indígenas;media;IA etapa 3 (rascunho) | migrada v1 para v2;0;DH13;2026-11-20T17:28:01

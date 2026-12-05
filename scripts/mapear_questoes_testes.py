@@ -356,5 +356,95 @@ class Test71Aplicar(unittest.TestCase):
         self.assertTrue(r.stdout.strip())
 
 
+class TestAjustarDisciplina(unittest.TestCase):
+    """mapear_ajustar_disciplina.py: só troca a disciplina de questão 'Outras / não classificada' e sem classificação."""
+
+    def setUp(self):
+        import mapear_ajustar_disciplina as A
+        self.A = A
+        self.con = sqlite3.connect(":memory:")
+        self.con.executescript("""
+          create table disciplinas(id integer primary key, nome text);
+          create table provas(id integer primary key, nome text);
+          create table questoes(id integer primary key, prova_id int, numero int, disciplina_id int);
+          create table classificacao(questao_id int);
+          create table log_alteracoes(id integer primary key, quem text, o_que text);
+          insert into disciplinas values (1,'Outras / não classificada'),(2,'Direito do Consumidor'),(3,'Direito Penal');
+          insert into provas values (1,'P');
+          insert into questoes values (10,1,1,1),(11,1,2,1),(12,1,3,3),(13,1,4,2);
+          insert into classificacao values (11);""")
+
+    def linha(self, n, d):
+        return {"prova": "P", "numero": str(n), "disciplina": d}
+
+    def test_troca_so_quem_esta_nao_classificada_e_sem_topico(self):
+        plano, erros = self.A.planejar(self.con, [self.linha(1, "Direito do Consumidor")])
+        self.assertEqual(erros, [])
+        self.assertEqual([(p[2], p[4]) for p in plano], [(1, "Direito do Consumidor")])
+
+    def test_recusa_questao_com_topico_ou_com_outra_disciplina(self):
+        _, erros = self.A.planejar(self.con, [self.linha(2, "Direito do Consumidor")])
+        self.assertTrue(any("classificação de tópico" in e for e in erros))
+        _, erros = self.A.planejar(self.con, [self.linha(3, "Direito do Consumidor")])
+        self.assertTrue(any("não sobrescrevo" in e for e in erros))
+
+    def test_ja_na_disciplina_pedida_nao_e_erro_nem_mudanca(self):
+        plano, erros = self.A.planejar(self.con, [self.linha(4, "Direito do Consumidor")])
+        self.assertEqual((plano, erros), ([], []))
+
+    def test_erros_de_nome_e_repeticao(self):
+        _, erros = self.A.planejar(self.con, [self.linha(1, "Inexistente"), self.linha(9, "Direito Penal"), self.linha(1, "Direito Penal"), self.linha(1, "Direito Penal")])
+        self.assertTrue(any("disciplina inexistente" in e for e in erros))
+        self.assertTrue(any("questão não existe" in e for e in erros))
+        self.assertTrue(any("repetida" in e for e in erros))
+
+    def test_aplicar_grava_e_registra_no_log(self):
+        plano, _ = self.A.planejar(self.con, [self.linha(1, "Direito do Consumidor")])
+        self.A.aplicar(self.con, plano, "teste")
+        self.assertEqual(self.con.execute("select disciplina_id from questoes where id=10").fetchone()[0], 2)
+        self.assertEqual(self.con.execute("select disciplina_id from questoes where id=12").fetchone()[0], 3)
+        self.assertIn("1 questões", self.con.execute("select o_que from log_alteracoes").fetchone()[0])
+
+
+class TestSubstituirClassificacao(unittest.TestCase):
+    """mapear_aplicar_classificacao.validar(..., substituir=True): reclassifica, mas nunca sobrescreve decisão do usuário nem classificação revisada."""
+
+    def setUp(self):
+        import mapear_aplicar_classificacao as M
+        self.M = M
+        self.con = sqlite3.connect(":memory:")
+        self.con.executescript("""
+          create table disciplinas(id integer primary key, nome text);
+          create table pontos(id integer primary key, codigo text, disciplina_id int, ativo int);
+          create table provas(id integer primary key, nome text);
+          create table questoes(id integer primary key, prova_id int, numero int, situacao text, disciplina_id int, disciplina_original text);
+          create table classificacao(questao_id int, ponto_id int, origem text, revisada int);
+          insert into disciplinas values (1,'Direito Civil'),(2,'Direito do Consumidor');
+          insert into pontos values (1,'CV01.01',1,1),(2,'DC01.01',2,1);
+          insert into provas values (1,'P');
+          insert into questoes values (10,1,1,'valida',1,'x'),(11,1,2,'valida',1,'x'),(12,1,3,'valida',1,'x'),(13,1,4,'valida',1,'x');
+          insert into classificacao values (10,1,'IA (rascunho)',0),(11,1,'usuario',0),(12,1,'IA (rascunho)',1);""")
+
+    def linha(self, n):
+        return {"prova": "P", "numero": str(n), "ponto": "DC01.01", "ponto2": "", "tipo_cobranca": "lei_seca", "detalhe": "", "confianca": "media",
+                "origem": "IA", "revisada": "0", "assunto_provisorio": "", "atualizado_em": ""}
+
+    def test_sem_a_opcao_continua_so_inserindo(self):
+        erros, _, plano = self.M.validar(self.con, [self.linha(1)])
+        self.assertTrue(any("já tem classificação" in e for e in erros))
+        self.assertEqual(plano, [])
+
+    def test_com_a_opcao_troca_a_classificacao_de_rascunho_da_ia(self):
+        erros, _, plano = self.M.validar(self.con, [self.linha(1), self.linha(4)], substituir=True)
+        self.assertEqual(erros, [])
+        self.assertEqual([(p["qid"], p["trocar"]) for p in plano], [(10, True), (13, False)])
+
+    def test_nunca_sobrescreve_usuario_nem_revisada(self):
+        erros, _, plano = self.M.validar(self.con, [self.linha(2), self.linha(3)], substituir=True)
+        self.assertEqual(plano, [])
+        self.assertEqual(len(erros), 2)
+        self.assertTrue(all("não substituo" in e for e in erros))
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=1)

@@ -33,6 +33,7 @@ NOMES = {
     "direito processual civil": "direito-processual-civil", "direito processual penal": "direito-processual-penal",
     "principios e atribuicoes institucionais da defensoria": "principios-e-atribuicoes-institucionais-da-defensoria", "criminologia": "criminologia",
     "lingua portuguesa": "lingua-portuguesa",
+    "direito do consumidor": "direito-do-consumidor", "direitos difusos e coletivos": "direitos-difusos-e-coletivos",
 }
 CURTO = {v: k for k, v in reversed(list(NOMES.items()))}
 MARCA = re.compile(r"\[Tema compartilhado com ([^\]]*)\]")
