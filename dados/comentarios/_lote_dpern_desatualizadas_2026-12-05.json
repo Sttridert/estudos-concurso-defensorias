@@ -1,0 +1,102 @@
+{
+ "2023 - DPE-RO - Defensor Público Substituto|38": {
+  "c": "Questão desatualizada. Na época da prova, a saída temporária para visita à família podia ser concedida até cinco vezes no ano, com no máximo 7 dias cada (35 dias), e por isso a resposta era B. A Lei 14.843/2024 revogou a visita à família como hipótese de saída temporária. Hoje o art. 122 da LEP mantém a saída para frequência a curso, e nenhuma alternativa descreve o direito atual.",
+  "p": "Questão desatualizada: não existe mais saída para visita à família.",
+  "d": [
+   "LEP|art. 122, I"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "LEP|art. 122, I",
+    "trecho": "visita à família;\n(Revogado pela Lei nº 14.843, de 2024)",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|40": {
+  "c": "Questão desatualizada. Na época, o exame criminológico era dispensável, podendo ser exigido por decisão motivada (Súmula 439 do STJ), e por isso a resposta era A (prescindível). A Lei 14.843/2024 mudou o art. 112, §1º, da LEP: a progressão passou a depender de boa conduta e dos resultados do exame criminológico. O STF discute no Tema 1408 se a exigência vale para crimes anteriores à lei.",
+  "p": "Questão desatualizada pela lei de 2024.",
+  "d": [
+   "STJ|Súmula 439",
+   "LEP|art. 112, §1º",
+   "STF|Tema 1408"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "STJ|Súmula 439",
+    "trecho": "STJ Súmula 439: Admite-se o exame criminológico pelas peculiaridades do caso, desde que em decisão motivada.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LEP|art. 112, §1º",
+    "trecho": "e pelos resultados do exame\ncriminológico",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STF|Tema 1408",
+    "trecho": "STF Tema 1408 [Acórdão de Repercussão Geral publicado; RG: Há] (RE 1536743): SEM TESE. Assunto: Aplicação da Lei nº 14.843/2024, sobre a obrigatoriedade do exame criminológico para a progressão de regime, na execução de pena por crimes praticados antes de sua vigência.",
+    "arquivo": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "url": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|37": {
+  "c": "Questão desatualizada. Na época, entre as alternativas, a monitoração eletrônica só cabia na saída temporária do semiaberto (resposta B). A Lei 14.843/2024 ampliou o art. 146-B da LEP: hoje o juiz também pode usá-la no regime aberto ou semiaberto, nas restritivas de direitos com limitação de lugares e no livramento condicional, de modo que mais de uma alternativa estaria certa.",
+  "p": "Questão desatualizada: estudar a lista nova.",
+  "d": [
+   "LEP|art. 146-B, II",
+   "LEP|art. 146-B, VI",
+   "LEP|art. 146-B, VIII"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "LEP|art. 146-B, II",
+    "trecho": "autorizar a saída temporária no regime\nsemiaberto",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LEP|art. 146-B, VI",
+    "trecho": "a ser cumprida nos regimes\naberto ou semiaberto",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LEP|art. 146-B, VIII",
+    "trecho": "conceder o livramento condicional",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|87": {
+  "c": "Questão desatualizada. A resposta da prova é C: 30% para o reincidente em crime com violência ou grave ameaça, percentual que ainda aparece no art. 112, II, da LEP. Mas o artigo foi reescrito em 2026: a Lei 15.402/2026 mudou a regra geral e as exceções (inclusive ressalvando crimes do Título XII do Código Penal), e a Lei 15.358/2026 aumentou os percentuais dos crimes hediondos. Estudar pela redação atual e confirmar a vigência.",
+  "p": "Art. 112 mudou em 2026: reestudar os percentuais.",
+  "d": [
+   "LEP|art. 112, II"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "LEP|art. 112, II",
+    "trecho": "reincidente e for condenado pela prática de crime mediante o\nexercício de violência ou grave ameaça, salvo em relação aos crimes\nprevistos no\nTítulo\nXII da Parte Especial do Decreto-Lei nº 2.848, de 7 de dezembro de\n1940 (Código Penal), deverão ser cumpridos ao menos 30% (trinta\npor cento) da pena",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ }
+}

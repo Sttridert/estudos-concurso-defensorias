@@ -1,0 +1,1004 @@
+{
+ "2018 - DPE-PE - Defensor Público|36": {
+  "c": "C é a certa: a falta grave não interrompe o prazo para comutação nem indulto (Súmula 535). A erra: a perda dos dias remidos é de até 1/3. B e D: é obrigatório o procedimento administrativo com defensor (Súmula 533). E: o prazo de prescrição de cinco anos não é o aplicado à falta disciplinar (a jurisprudência usa o menor prazo do art. 109 do Código Penal; confirmar).",
+  "p": "Falta grave interrompe a progressão, mas não o indulto nem a comutação.",
+  "d": [
+   "STJ|Súmula 535",
+   "STJ|Súmula 533",
+   "LEP|art. 127"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STJ|Súmula 535",
+    "trecho": "STJ Súmula 535: A prática de falta grave não interrompe o prazo para fim de comutação de pena ou indulto.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STJ|Súmula 533",
+    "trecho": "STJ Súmula 533: Para o reconhecimento da prática de falta disciplinar no âmbito da execução penal, é imprescindível a instauração de procedimento administrativo pelo diretor do estabelecimento prisional, assegurado o direito de defesa, a ser realizado por advogado constituído ou defensor público nomeado.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LEP|art. 127",
+    "trecho": "o juiz poderá revogar até 1/3 (um terço) do tempo remido",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|37": {
+  "c": "C é a certa: André não é reincidente em crime doloso (o antecedente é culposo), então cumpre mais de um terço; Bruno, condenado por tráfico, precisa de dois terços. A erra: cabe livramento a Bruno. B: falta grave não interrompe o prazo do livramento (Súmula 441). D: a reparação é dispensada se houver impossibilidade. E: metade é para o reincidente em crime doloso.",
+  "p": "Reincidência que conta aqui é a em crime doloso.",
+  "d": [
+   "CP|art. 83, I",
+   "CP|art. 83, II",
+   "CP|art. 83, IV",
+   "STJ|Súmula 441"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 83, I",
+    "trecho": "cumprida mais de um terço da pena se o condenado não for reincidente em crime doloso",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 83, II",
+    "trecho": "cumprida mais da metade se o condenado for reincidente em crime doloso",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 83, IV",
+    "trecho": "salvo efetiva impossibilidade de fazê-lo, o dano causado",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STJ|Súmula 441",
+    "trecho": "STJ Súmula 441: A falta grave não interrompe o prazo para obtenção de livramento condicional.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|38": {
+  "c": "C é a certa: o próprio preso pode requerer a transferência. A erra: a assistência cabe à Defensoria da União. B contraria a orientação cobrada pela banca (confirmar). D: durante a transferência a execução fica com o juízo federal. E reproduzia a regra antiga; hoje o prazo é de até 3 anos, renovável.",
+  "p": "Prazo mudou em 2019: 3 anos renováveis.",
+  "d": [
+   "Lei 11.671/2008|art. 5º",
+   "Lei 11.671/2008|art. 5º, §1º",
+   "Lei 11.671/2008|art. 4º, §1º",
+   "Lei 11.671/2008|art. 10, §1º"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Lei 11.671/2008|art. 5º",
+    "trecho": "a autoridade administrativa,\no Ministério Público e o próprio preso",
+    "arquivo": "dados/fontes/lei_11671_2008_presidios_federais.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11671.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 11.671/2008|art. 5º, §1º",
+    "trecho": "Caberá à Defensoria Pública da\nUnião a assistência jurídica",
+    "arquivo": "dados/fontes/lei_11671_2008_presidios_federais.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11671.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 11.671/2008|art. 4º, §1º",
+    "trecho": "ficará a cargo\ndo juízo federal competente",
+    "arquivo": "dados/fontes/lei_11671_2008_presidios_federais.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11671.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 11.671/2008|art. 10, §1º",
+    "trecho": "será de até 3 (três) anos, renovável por iguais períodos",
+    "arquivo": "dados/fontes/lei_11671_2008_presidios_federais.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11671.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|39": {
+  "c": "B é a certa: não se admite pular do fechado direto para o aberto (Súmula 491). A erra: estrangeiro irregular pode progredir. C: o limite máximo de cumprimento não serve de base para os benefícios (Súmula 715). D errava na época; Atenção: a Lei 14.843/2024 mudou a regra depois desta prova; o exame criminológico passou a ser exigido para a progressão. E: a falta grave interrompe o prazo (Súmula 534).",
+  "p": "Sem salto de regime.",
+  "d": [
+   "STJ|Súmula 491",
+   "STF|Súmula 715",
+   "STJ|Súmula 534",
+   "LEP|art. 112, §1º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STJ|Súmula 491",
+    "trecho": "STJ Súmula 491: É inadmissível a chamada progressão per saltum de regime prisional.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STF|Súmula 715",
+    "trecho": "STF Súmula 715: A pena unificada para atender ao limite de trinta anos de cumprimento, determinado pelo art. 75 do Código Penal, não é considerada para a concessão de outros benefícios, como o livramento condicional ou regime mais favorável de execução.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STJ|Súmula 534",
+    "trecho": "STJ Súmula 534: A prática de falta grave interrompe a contagem do prazo para a progressão de regime de cumprimento de pena, o qual se reinicia a partir do cometimento dessa infração.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LEP|art. 112, §1º",
+    "trecho": "e pelos resultados do exame\ncriminológico",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|40": {
+  "c": "A é a certa: o regime aberto se cumpre em casa de albergado. Colônia agrícola é do semiaberto e penitenciária, do fechado.",
+  "p": "Cada regime tem seu estabelecimento.",
+  "d": [
+   "LEP|art. 93"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "LEP|art. 93",
+    "trecho": "A Casa do\nAlbergado destina-se ao cumprimento de pena privativa de liberdade, em regime aberto",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|69": {
+  "c": "D é a certa: no fechado, o trabalho externo é admitido em serviços ou obras públicas. A erra: começa no fechado obrigatoriamente a pena superior a 8 anos. B: reclusão admite os três regimes. C: estabelecimento de segurança máxima ou média. E mistura o fechado com a colônia do semiaberto.",
+  "p": "Mais de 8 anos: fechado.",
+  "d": [
+   "CP|art. 34, §3º",
+   "CP|art. 33, §2º, a",
+   "CP|art. 33, §1º, a",
+   "CP|art. 33"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 34, §3º",
+    "trecho": "O trabalho externo é admissível, no regime fechado, em\nserviços ou obras públicas",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 33, §2º, a",
+    "trecho": "superior a 8 (oito) anos deverá começar a cumpri-la em regime\nfechado",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 33, §1º, a",
+    "trecho": "estabelecimento de segurança máxima ou média",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 33",
+    "trecho": "A de detenção, em regime semi-aberto, ou aberto",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|75": {
+  "c": "Certo: a falta grave não interrompe o prazo para comutação e indulto (Súmula 535) nem para livramento condicional (Súmula 441).",
+  "p": "Interrompe a progressão (Súmula 534), não esses.",
+  "d": [
+   "STJ|Súmula 535",
+   "STJ|Súmula 441"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STJ|Súmula 535",
+    "trecho": "STJ Súmula 535: A prática de falta grave não interrompe o prazo para fim de comutação de pena ou indulto.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STJ|Súmula 441",
+    "trecho": "STJ Súmula 441: A falta grave não interrompe o prazo para obtenção de livramento condicional.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|76": {
+  "c": "Certo: reconhecer a falta grave por fato que é crime doloso não exige trânsito em julgado da ação penal (Súmula 526).",
+  "p": "Basta o procedimento disciplinar com defesa.",
+  "d": [
+   "STJ|Súmula 526",
+   "STF|Tema 758"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STJ|Súmula 526",
+    "trecho": "STJ Súmula 526: O reconhecimento de falta grave decorrente do cometimento de fato definido como crime doloso no cumprimento da pena prescinde do trânsito em julgado de sentença penal condenatória no processo penal instaurado para apuração do fato.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STF|Tema 758",
+    "trecho": "STF Tema 758 [Trânsito em Julgado; RG: Há] (RE 776823): TESE: O reconhecimento de falta grave consistente na prática de fato definido como crime doloso no curso da execução penal dispensa o trânsito em julgado da condenação criminal no juízo do conhecimento, desde que a apuração do ilícito disciplinar ocorra com observância do devido processo legal, do contraditório e da ampla defesa, podendo a instrução em sede executiva ser suprida por sentença criminal condenatória que verse sobre a materialidade, a autoria e as circunstâncias do crime correspondente à falta grave.",
+    "arquivo": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "url": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|31": {
+  "c": "B é a certa: para gestante, mãe ou responsável por criança ou pessoa com deficiência, exige-se ao menos 1/8 no regime anterior, além de crime sem violência, não ter sido contra o filho ou dependente, primariedade com bom comportamento e não integrar organização criminosa.",
+  "p": "São requisitos cumulativos.",
+  "d": [
+   "LEP|art. 112, §3º, III",
+   "LEP|art. 112, §3º, IV"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "LEP|art. 112, §3º, III",
+    "trecho": "ter cumprido ao menos 1/8 (um oitavo) da pena no\nregime anterior",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LEP|art. 112, §3º, IV",
+    "trecho": "ser primária e ter bom comportamento carcerário",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|33": {
+  "c": "C é a certa: a permanência é de até três anos, renovável por iguais períodos, a pedido motivado do juízo de origem e persistindo os motivos. A erra: o banho de sol é de até duas horas. B: a visita é de até duas pessoas por vez, além de crianças. D: os diretores também podem suspender visitas. E: as gravações não provam infrações anteriores à entrada do preso.",
+  "p": "Três anos; duas horas de sol; duas pessoas.",
+  "d": [
+   "Lei 11.671/2008|art. 10, §1º",
+   "Lei 11.671/2008|art. 3º, §1º, III",
+   "Lei 11.671/2008|art. 3º, §1º, II",
+   "Lei 11.671/2008|art. 3º, §3º",
+   "Lei 11.671/2008|art. 3º, §4º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 11.671/2008|art. 10, §1º",
+    "trecho": "será de até 3 (três) anos, renovável por iguais períodos",
+    "arquivo": "dados/fontes/lei_11671_2008_presidios_federais.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11671.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 11.671/2008|art. 3º, §1º, III",
+    "trecho": "banho de\nsol de até 2 (duas) horas diárias",
+    "arquivo": "dados/fontes/lei_11671_2008_presidios_federais.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11671.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 11.671/2008|art. 3º, §1º, II",
+    "trecho": "com o máximo de 2\n(duas) pessoas por vez",
+    "arquivo": "dados/fontes/lei_11671_2008_presidios_federais.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11671.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 11.671/2008|art. 3º, §3º",
+    "trecho": "não poderão ser utilizadas como meio de prova de\ninfrações penais pretéritas",
+    "arquivo": "dados/fontes/lei_11671_2008_presidios_federais.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11671.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 11.671/2008|art. 3º, §4º",
+    "trecho": "poderão suspender e restringir\no direito de visitas",
+    "arquivo": "dados/fontes/lei_11671_2008_presidios_federais.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11671.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|35": {
+  "c": "D é a certa: ter celular que permita comunicação externa é falta grave, punível com suspensão ou restrição de direitos (além de isolamento ou regime diferenciado). Advertência e repreensão não se aplicam às faltas graves, não importa se houve ligação, e o isolamento não depende de despacho do juiz.",
+  "p": "Falta grave: sanções dos incisos III a V.",
+  "d": [
+   "LEP|art. 50, VII",
+   "LEP|art. 57, parágrafo único"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "LEP|art. 50, VII",
+    "trecho": "tiver em sua posse, utilizar ou fornecer aparelho telefônico",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LEP|art. 57, parágrafo único",
+    "trecho": "Nas faltas graves, aplicam-se as sanções previstas nos incisos III a\nV do art. 53",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|36": {
+  "c": "B é a certa: o patronato assiste albergados e egressos e orienta os condenados a restritivas de direitos. As demais são funções do Conselho Penitenciário ou do Conselho da Comunidade.",
+  "p": "Patronato: egresso e restritivas.",
+  "d": [
+   "LEP|art. 78",
+   "LEP|art. 79, I",
+   "LEP|art. 81"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "LEP|art. 78",
+    "trecho": "destina-se a prestar assistência aos albergados e aos egressos",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LEP|art. 79, I",
+    "trecho": "orientar os\ncondenados à pena restritiva de direitos",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LEP|art. 81",
+    "trecho": "visitar, pelo menos\nmensalmente, os estabelecimentos penais",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|90": {
+  "c": "O gabarito é E: para o indulto considera-se a pena originalmente imposta, e não o que sobrou depois de comutações anteriores (confirmar no STJ). B e D contrariam a Súmula 535 e o Tema 1006 (unificação não muda a data-base). C: a sentença é declaratória (confirmar). A depende de julgado (confirmar).",
+  "p": "Pena imposta, não pena remanescente.",
+  "d": [
+   "STJ|Súmula 535",
+   "STJ|Tema 1006"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "STJ|Súmula 535",
+    "trecho": "STJ Súmula 535: A prática de falta grave não interrompe o prazo para fim de comutação de pena ou indulto.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STJ|Tema 1006",
+    "trecho": "STJ Tema 1006 [Trânsito em Julgado] (REsp 1753512/PR, REsp 1753509/PR): TESE: A unificação de penas não enseja a alteração da data-base para concessão de novos benefícios executórios.",
+    "arquivo": "dados/fontes/stj_temas_repetitivos.txt",
+    "url": "dados/fontes/stj_temas_repetitivos.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|91": {
+  "c": "A é a certa: na fuga, a prescrição para apurar a falta começa na recaptura, por ser infração permanente (orientação do STJ; confirmar). B erra: as regras alcançam o preso provisório no que couber. C: o rol do art. 50 é tratado como taxativo. D: posse de droga para uso é discutida e a banca a trata como falta grave (confirmar). E: deixar a tornozeleira sem bateria tem sido reconhecido como falta grave (confirmar).",
+  "p": "Há item parecido da Cebraspe (DPE-RS 155) cobrado do mesmo jeito.",
+  "d": [
+   "LEP|art. 50, II",
+   "LEP|art. 50, parágrafo único"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "LEP|art. 50, II",
+    "trecho": "II - fugir;\nIII - possuir,\nindevidamente, instrumento capaz de ofender",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LEP|art. 50, parágrafo único",
+    "trecho": "no que couber, ao preso provisório",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|92": {
+  "c": "E é a certa: o patronato fiscaliza a prestação de serviços à comunidade e a limitação de fim de semana. A erra: o CNPCP inspeciona e fiscaliza estabelecimentos. B: o Conselho Penitenciário opina sobre indulto e comutação. C: quem compõe e instala o Conselho da Comunidade é o juiz. D: o Conselho da Comunidade entrevista presos.",
+  "p": "Conselho da Comunidade: o juiz instala.",
+  "d": [
+   "LEP|art. 79, II",
+   "LEP|art. 64, VIII",
+   "LEP|art. 70, I",
+   "LEP|art. 66, IX",
+   "LEP|art. 81, II"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "LEP|art. 79, II",
+    "trecho": "fiscalizar o\ncumprimento das penas de prestação de serviço à comunidade e de limitação de fim de\nsemana",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LEP|art. 64, VIII",
+    "trecho": "inspecionar e\nfiscalizar os estabelecimentos penais",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LEP|art. 70, I",
+    "trecho": "emitir parecer sobre indulto e comutação de pena, excetuada",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LEP|art. 66, IX",
+    "trecho": "compor e instalar o\nConselho da Comunidade",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LEP|art. 81, II",
+    "trecho": "entrevistar presos",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|93": {
+  "c": "O gabarito é C: cabe ao Estado adaptar as unidades para pessoas com doenças crônicas (norma não localizada nas fontes; confirmar). A erra: a audiência de justificação com defensor e Ministério Público supre a falha do procedimento disciplinar (Tema 941). D: o indulto por estado de saúde não passa pelo Conselho Penitenciário. B é discutível, pois a associação para o tráfico não consta como hedionda e a vedação depende do decreto (confirmar).",
+  "p": "Conferir a alternativa B no decreto de indulto aplicável.",
+  "d": [
+   "STF|Tema 941",
+   "LEP|art. 70, I"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "STF|Tema 941",
+    "trecho": "STF Tema 941 [Trânsito em Julgado; RG: Há] (RE 972598): TESE: A oitiva do condenado pelo Juízo da Execução Penal, em audiência de justificação realizada na presença do defensor e do Ministério Público, afasta a necessidade de prévio Procedimento Administrativo Disciplinar (PAD), assim como supre eventual ausência ou insuficiência de defesa técnica no PAD instaurado para apurar a prática de falta grave durante o cumprimento da pena.",
+    "arquivo": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "url": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LEP|art. 70, I",
+    "trecho": "excetuada a\nhipótese de pedido de indulto com base no estado de saúde do preso",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|94": {
+  "c": "O gabarito é B: mesmo em crime punido com reclusão, o juiz pode escolher o tratamento ambulatorial se for mais adequado (orientação do STJ que flexibiliza o art. 97; confirmar). C erra porque o limite pela pena máxima abstrata é da Súmula 527 do STJ, não do STF. D: cabe indulto a quem está em medida de segurança (Tema 371). E: na conversão, o prazo mínimo é de um ano. A: não se admite manter o inimputável em presídio.",
+  "p": "Quem fixou o teto pela pena abstrata foi o STJ.",
+  "d": [
+   "CP|art. 97",
+   "STJ|Súmula 527",
+   "STF|Tema 371",
+   "LEP|art. 184, parágrafo único"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 97",
+    "trecho": "Se, todavia, o fato previsto como crime for punível com\ndetenção",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STJ|Súmula 527",
+    "trecho": "STJ Súmula 527: O tempo de duração da medida de segurança não deve ultrapassar o limite máximo da pena abstratamente cominada ao delito praticado.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STF|Tema 371",
+    "trecho": "STF Tema 371 [Trânsito em Julgado; RG: Há] (RE 628658): TESE: Reveste-se de legitimidade jurídica a concessão, pelo Presidente da República, do benefício constitucional do indulto (CF, art. 84, XII), que traduz expressão do poder de graça do Estado, mesmo se se tratar de indulgência destinada a favorecer pessoa que, em razão de sua inimputabilidade ou semi-imputabilidade, sofre medida de segurança, ainda que de caráter pessoal e detentivo.",
+    "arquivo": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "url": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LEP|art. 184, parágrafo único",
+    "trecho": "o prazo mínimo de internação será de 1 (um) ano",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|149": {
+  "c": "Errado: o STJ só julga revisão criminal dos próprios julgados quando apreciou o mérito. Como não conheceu do recurso especial (Súmula 7), a revisão é do tribunal de justiça.",
+  "p": "Recurso não conhecido não desloca a competência.",
+  "d": [
+   "CF|art. 105, I, e"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CF|art. 105, I, e",
+    "trecho": "as revisões criminais e as ações rescisórias de seus julgados",
+    "arquivo": "dados/fontes/cf_1988_constituicao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|151": {
+  "c": "Certo pelo gabarito: se a direção do presídio fixou jornada de 4 horas, o tempo deve contar para remição, pela segurança jurídica e proteção da confiança (decisão do STF; confirmar).",
+  "p": "Jornada abaixo de 6 horas determinada pela administração conta.",
+  "d": [
+   "LEP|art. 126"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "LEP|art. 126",
+    "trecho": "poderá remir, por trabalho ou por\nestudo",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|152": {
+  "c": "Errado: admite-se a progressão ou o regime menos severo antes do trânsito em julgado (Súmula 716).",
+  "p": "Preso provisório pode progredir.",
+  "d": [
+   "STF|Súmula 716"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STF|Súmula 716",
+    "trecho": "STF Súmula 716: Admite-se a progressão de regime de cumprimento da pena ou a aplicação imediata de regime menos severo nela determinada, antes do trânsito em julgado da sentença condenatória.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|153": {
+  "c": "Errado pelo gabarito: o STJ admite remição pela participação em coral, como atividade educativa (confirmar o julgado).",
+  "p": "A lista de atividades que remiem é interpretada com largueza.",
+  "d": [
+   "LEP|art. 126"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "LEP|art. 126",
+    "trecho": "poderá remir, por trabalho ou por\nestudo",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|154": {
+  "c": "Certo pelo gabarito: manter a tornozeleira sem fundamentação concreta, diante do pedido de retirada, é constrangimento ilegal (julgado não localizado nas fontes; confirmar o tribunal). A lei permite revogar o monitoramento desnecessário ou inadequado.",
+  "p": "Manutenção também precisa de motivo.",
+  "d": [
+   "LEP|art. 146-D, I"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "LEP|art. 146-D, I",
+    "trecho": "quando se tornar desnecessária ou\ninadequada",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|155": {
+  "c": "Errado pelo gabarito: a fuga é tratada como falta permanente, e a prescrição começa na recaptura, não no dia da evasão (confirmar no STJ).",
+  "p": "Fuga: conta da recaptura.",
+  "d": [
+   "LEP|art. 50, II"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "LEP|art. 50, II",
+    "trecho": "II - fugir;\nIII - possuir,\nindevidamente, instrumento capaz de ofender",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|156": {
+  "c": "Certo: o juízo da execução pode considerar a reincidência não reconhecida na sentença (Tema 1208 do STJ).",
+  "p": "Na execução, a reincidência é condição pessoal.",
+  "d": [
+   "STJ|Tema 1208"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STJ|Tema 1208",
+    "trecho": "STJ Tema 1208 [Trânsito em Julgado] (REsp 2049870/MG, REsp 2055920/MG): TESE: A reincidência pode ser admitida pelo juízo das execuções penais para análise da concessão de benefícios, ainda que não reconhecida pelo juízo que prolatou a sentença condenatória.",
+    "arquivo": "dados/fontes/stj_temas_repetitivos.txt",
+    "url": "dados/fontes/stj_temas_repetitivos.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|34": {
+  "c": "E é a certa: o agravo em execução tem prazo de 5 dias (Súmula 700) e, como no rito do recurso em sentido estrito, permite o juízo de retratação; contra a desinternação tem também efeito suspensivo, porque a ordem só sai depois do trânsito em julgado.",
+  "p": "A regra é sem efeito suspensivo; a desinternação é a exceção.",
+  "d": [
+   "STF|Súmula 700",
+   "LEP|art. 197",
+   "LEP|art. 179"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STF|Súmula 700",
+    "trecho": "STF Súmula 700: É de cinco dias o prazo para interposição de agravo contra decisão do juiz da execução penal.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LEP|art. 197",
+    "trecho": "recurso de agravo, sem efeito suspensivo",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LEP|art. 179",
+    "trecho": "Transitada em\njulgado a sentença, o Juiz expedirá ordem para a desinternação ou a liberação",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|35": {
+  "c": "O gabarito é C: a prescrição para apurar a falta é de três anos, pelo menor prazo do art. 109 do Código Penal (jurisprudência; confirmar). A erra: o regime diferenciado depende do juiz. B: o isolamento preventivo é computado na sanção. D: perde-se até 1/3 dos dias remidos. E: a regressão cautelar não exige oitiva prévia (confirmar).",
+  "p": "Falta disciplinar sem prazo próprio: usa o menor do Código Penal.",
+  "d": [
+   "CP|art. 109, VI",
+   "LEP|art. 60",
+   "LEP|art. 60, parágrafo único",
+   "LEP|art. 127"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 109, VI",
+    "trecho": "em 3 (três) anos,\nse o máximo da pena é inferior a 1 (um) ano",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LEP|art. 60",
+    "trecho": "dependerá de despacho do juiz competente",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LEP|art. 60, parágrafo único",
+    "trecho": "será computado no período de cumprimento da sanção disciplinar",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LEP|art. 127",
+    "trecho": "revogar até 1/3 (um terço) do tempo remido",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|37": {
+  "c": "O gabarito é B (saída temporária no semiaberto), que era a hipótese da lei na época. Atenção: a Lei 14.843/2024 mudou a regra depois desta prova; o art. 146-B passou a permitir o monitoramento também no regime aberto, nas restritivas com limitação de lugares e no livramento condicional. Hoje mais de uma alternativa estaria certa.",
+  "p": "Questão desatualizada: estudar a lista nova.",
+  "d": [
+   "LEP|art. 146-B, II",
+   "LEP|art. 146-B, VI",
+   "LEP|art. 146-B, VIII"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "LEP|art. 146-B, II",
+    "trecho": "autorizar a saída temporária no regime\nsemiaberto",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LEP|art. 146-B, VI",
+    "trecho": "a ser cumprida nos regimes\naberto ou semiaberto",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LEP|art. 146-B, VIII",
+    "trecho": "conceder o livramento condicional",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|38": {
+  "c": "B é a certa pelo gabarito: a proporcionalidade vincula quem faz a lei, o juiz que a aplica e os órgãos que executam (doutrina; confirmar). As outras deixam algum deles de fora.",
+  "p": "Proporcionalidade alcança os três.",
+  "d": [],
+  "pend": 1,
+  "fontes": []
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|86": {
+  "c": "O gabarito é C: a falta grave não altera a data-base para saída temporária e trabalho externo (orientação do STJ; confirmar). A diz o contrário. B: a perícia no celular é dispensada (confirmar). D: a regressão pode ir além do regime da sentença (confirmar). E: o histórico prisional inteiro é considerado no livramento (Tema 1161), o que não torna o benefício garantido.",
+  "p": "Data-base muda para progressão, não para saída temporária.",
+  "d": [
+   "STJ|Súmula 534",
+   "STJ|Tema 1161"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "STJ|Súmula 534",
+    "trecho": "STJ Súmula 534: A prática de falta grave interrompe a contagem do prazo para a progressão de regime de cumprimento de pena, o qual se reinicia a partir do cometimento dessa infração.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STJ|Tema 1161",
+    "trecho": "STJ Tema 1161 [Trânsito em Julgado] (REsp 1970217/MG, REsp 1974104/RS): TESE: A valoração do requisito subjetivo para concessão do livramento condicional - bom comportamento durante da execução da pena (art. 83, inciso III, alínea \"a\", do Código Penal) - deve considerar todo o histórico prisional, não se limitando ao período de 12 meses referido na alínea \"b\" do mesmo inciso III do art. 83 do Código Penal.",
+    "arquivo": "dados/fontes/stj_temas_repetitivos.txt",
+    "url": "dados/fontes/stj_temas_repetitivos.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|87": {
+  "c": "C é a certa: 30% para o reincidente em crime com violência ou grave ameaça. A e B têm percentuais bem maiores, D é 25% e E é 20%. Atenção: a Lei 15.402/2026 reescreveu o art. 112 (a base passou a ser 1/6, com exceções), e a Lei 15.358/2026 aumentou os percentuais dos hediondos; confirmar a vigência e a redação atual.",
+  "p": "Art. 112 mudou em 2026: reestudar os percentuais.",
+  "d": [
+   "LEP|art. 112, II"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "LEP|art. 112, II",
+    "trecho": "reincidente e for condenado pela prática de crime mediante o\nexercício de violência ou grave ameaça, salvo em relação aos crimes\nprevistos no\nTítulo\nXII da Parte Especial do Decreto-Lei nº 2.848, de 7 de dezembro de\n1940 (Código Penal), deverão ser cumpridos ao menos 30% (trinta\npor cento) da pena",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|88": {
+  "c": "E é a certa: o parecer sobre indulto e comutação é do Conselho Penitenciário, salvo o indulto por estado de saúde.",
+  "p": "Saúde: dispensa o parecer.",
+  "d": [
+   "LEP|art. 70, I"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "LEP|art. 70, I",
+    "trecho": "emitir parecer sobre indulto e comutação de pena, excetuada a\nhipótese de pedido de indulto com base no estado de saúde",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|38": {
+  "c": "O gabarito é B (até cinco saídas, 35 dias no ano), regra da época. Atenção: a Lei 14.843/2024 mudou a regra depois desta prova; a saída temporária para visita à família foi revogada. Sobrou a saída para estudo.",
+  "p": "Questão desatualizada: não existe mais saída para visita à família.",
+  "d": [
+   "LEP|art. 122, I"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "LEP|art. 122, I",
+    "trecho": "visita à família;\n(Revogado pela Lei nº 14.843, de 2024)",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|40": {
+  "c": "O gabarito é A (o exame criminológico era dispensável, podendo ser pedido com motivação, Súmula 439). Atenção: a Lei 14.843/2024 mudou a regra depois desta prova; o art. 112 passou a exigir o resultado do exame para a progressão. O STF discute se vale para crimes anteriores (Tema 1408).",
+  "p": "Questão desatualizada pela lei de 2024.",
+  "d": [
+   "STJ|Súmula 439",
+   "LEP|art. 112, §1º",
+   "STF|Tema 1408"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "STJ|Súmula 439",
+    "trecho": "STJ Súmula 439: Admite-se o exame criminológico pelas peculiaridades do caso, desde que em decisão motivada.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LEP|art. 112, §1º",
+    "trecho": "e pelos resultados do exame\ncriminológico",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STF|Tema 1408",
+    "trecho": "STF Tema 1408 [Acórdão de Repercussão Geral publicado; RG: Há] (RE 1536743): SEM TESE. Assunto: Aplicação da Lei nº 14.843/2024, sobre a obrigatoriedade do exame criminológico para a progressão de regime, na execução de pena por crimes praticados antes de sua vigência.",
+    "arquivo": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "url": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|41": {
+  "c": "C é a certa: gestante precisa de ao menos 1/8 da pena no regime anterior, cumpridos os demais requisitos.",
+  "p": "1/8 para gestante, mãe ou responsável.",
+  "d": [
+   "LEP|art. 112, §3º, III"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "LEP|art. 112, §3º, III",
+    "trecho": "ter cumprido ao menos 1/8 (um oitavo) da pena no\nregime anterior",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|43": {
+  "c": "O gabarito é A: a execução da condenação e da absolvição imprópria começa de ofício, sem depender do Ministério Público (a lei diz que o procedimento judicial pode começar de ofício). B: a citação com prazo para pagar é da multa, não regra geral. C: a restritiva depende do trânsito em julgado (Súmula 643). D e E: multa e medida de segurança também aguardam o trânsito.",
+  "p": "Medida de segurança só com trânsito.",
+  "d": [
+   "LEP|art. 195",
+   "STJ|Súmula 643",
+   "LEP|art. 164",
+   "LEP|art. 171"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "LEP|art. 195",
+    "trecho": "O procedimento\njudicial iniciar-se-á de ofício",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STJ|Súmula 643",
+    "trecho": "STJ Súmula 643: A execução da pena restritiva de direitos depende do trânsito em julgado da condenação.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LEP|art. 164",
+    "trecho": "com trânsito em julgado, que valerá como título\nexecutivo judicial",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LEP|art. 171",
+    "trecho": "Transitada em\njulgado a sentença que aplicar medida de segurança",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|44": {
+  "c": "O gabarito é B: a falta grave só afeta o indulto se o decreto presidencial assim previr (a Súmula 535 diz que ela não interrompe o prazo). A erra: perde-se até 1/3. C: a regressão é decidida pelo juiz, com oitiva do preso. D: o isolamento não passa de 30 dias e não se renova assim. E: não interrompe o prazo do livramento (Súmula 441).",
+  "p": "O decreto pode impor condição ligada à falta.",
+  "d": [
+   "STJ|Súmula 535",
+   "STJ|Súmula 441",
+   "LEP|art. 127",
+   "LEP|art. 58"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "STJ|Súmula 535",
+    "trecho": "STJ Súmula 535: A prática de falta grave não interrompe o prazo para fim de comutação de pena ou indulto.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STJ|Súmula 441",
+    "trecho": "STJ Súmula 441: A falta grave não interrompe o prazo para obtenção de livramento condicional.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LEP|art. 127",
+    "trecho": "revogar até 1/3 (um terço) do tempo remido",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LEP|art. 58",
+    "trecho": "não\npoderão exceder a 30 (trinta) dias",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ }
+}

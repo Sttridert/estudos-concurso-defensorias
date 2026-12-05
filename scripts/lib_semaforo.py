@@ -103,7 +103,7 @@ def verificar(con, perfil):
     if len(provas) < 5:
         out.append(Achado(AVISA, "amostra_pequena", f"só {len(provas)} provas no universo: teste retroativo com menos de 5 provas é ruído (regra do projeto)",
                           f"Amostra pequena: só {len(provas)} provas. Use o histórico para ordenar o estudo, não para cortar conteúdo."))
-    sem_com = con.execute(f"select count(*) from questoes q where q.id in ({_ph(ids)}) and q.situacao in ('valida','revisar_texto') and not exists (select 1 from comentarios c where c.questao_id=q.id)", ids).fetchone()[0]
+    sem_com = con.execute(f"select count(*) from questoes q where q.id in ({_ph(ids)}) and q.situacao in ('valida','revisar_texto','desatualizada') and not exists (select 1 from comentarios c where c.questao_id=q.id)", ids).fetchone()[0]
     if sem_com:
         out.append(Achado(BLOQUEIA, "sem_comentario", f"{sem_com} questões do universo sem comentário (decisão 40: comentar antes de gerar)"))
     pend = con.execute(f"select count(*) from comentarios where questao_id in ({_ph(ids)}) and pendente_confirmacao=1", ids).fetchone()[0]
@@ -118,7 +118,7 @@ def verificar(con, perfil):
     if prelim:
         out.append(Achado(AVISA, "gabarito_preliminar", f"{prelim} questões de provas com gabarito preliminar ou a confirmar",
                           f"{prelim} {'questão' if prelim == 1 else 'questões'} com gabarito preliminar (marcadas no cartão)."))
-    n_sem_class = con.execute("select count(*) from questoes q left join classificacao c on c.questao_id=q.id where q.disciplina_id=? and q.situacao in ('valida','revisar_texto') and c.questao_id is null",
+    n_sem_class = con.execute("select count(*) from questoes q left join classificacao c on c.questao_id=q.id where q.disciplina_id=? and q.situacao in ('valida','revisar_texto','desatualizada') and c.questao_id is null",
                               (perfil["disciplina_id"],)).fetchone()[0]
     if n_sem_class:
         out.append(Achado(AVISA, "sem_classificacao", f"{n_sem_class} questões da disciplina ainda sem classificação (no banco todo; as do universo que faltarem não entram na apostila)",

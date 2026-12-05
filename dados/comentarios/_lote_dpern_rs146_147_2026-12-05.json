@@ -1,0 +1,60 @@
+{
+ "2022 - DPE-RS - Defensor Público|146": {
+  "c": "Errado: o tempo de prisão provisória é computado pelo juiz da sentença para fixar o regime inicial, mas não para permitir a substituição por restritivas de direitos. A substituição olha a pena aplicada (5 anos), que passa do limite de 4 anos do art. 44; o desconto da prisão cautelar não reduz a pena para esse fim.",
+  "p": "Desconto vale para o regime, não para a substituição.",
+  "d": [
+   "CPP|art. 387, §2º",
+   "CP|art. 44, I"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 387, §2º",
+    "trecho": "O tempo de prisão provisória, de prisão administrativa ou de\ninternação, no Brasil ou no estrangeiro, será computado para fins de\ndeterminação do regime inicial de pena privativa de liberdade.",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 44, I",
+    "trecho": "aplicada pena privativa de liberdade não superior a quatro anos e o crime não\nfor cometido com violência",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|147": {
+  "c": "Errado: o acusado pode embargar o sequestro, e o sequestro corre em autos apartados, mas a sentença não fica esperando os embargos. É o contrário: a decisão dos embargos é que só pode ser proferida depois do trânsito em julgado da sentença condenatória.",
+  "p": "A ordem está invertida: primeiro transita a sentença, depois se decidem os embargos.",
+  "d": [
+   "CPP|art. 129",
+   "CPP|art. 130, I",
+   "CPP|art. 130, parágrafo único"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 129",
+    "trecho": "O seqüestro autuar-se-á em apartado e admitirá embargos de\nterceiro.",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 130, I",
+    "trecho": "pelo acusado, sob o fundamento de não terem os bens sido adquiridos com os\nproventos da infração;",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 130, parágrafo único",
+    "trecho": "Não poderá ser pronunciada decisão nesses embargos antes\nde passar em julgado a sentença condenatória.",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ }
+}

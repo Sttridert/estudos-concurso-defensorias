@@ -1,0 +1,1621 @@
+{
+ "2018 - DPE-PE - Defensor Público|41": {
+  "c": "O gabarito é D (itens I e III). I certo: no transporte aéreo internacional, os tratados que limitam a responsabilidade prevalecem sobre o CDC (Tema 210 do STF). III certo: a franqueadora responde solidariamente com a franqueada (orientação do STJ; confirmar). II foi tratado como errado na época; o STJ depois passou a reconhecer dano moral por corpo estranho mesmo sem ingestão (confirmar o julgado), o que mudaria a resposta.",
+  "p": "Item do corpo estranho: a orientação do STJ mudou depois da prova (confirmar).",
+  "d": [
+   "STF|Tema 210",
+   "CDC|art. 7º, parágrafo único"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "STF|Tema 210",
+    "trecho": "STF Tema 210 [Trânsito em Julgado; RG: Há] (RE 636331): TESE: Nos termos do art. 178 da Constituição da República, as normas e os tratados internacionais limitadores da responsabilidade das transportadoras aéreas de passageiros, especialmente as Convenções de Varsóvia e Montreal, têm prevalência em relação ao Código de Defesa do Consumidor. O presente entendimento não se aplica às hipóteses de danos extrapatrimoniais. OBS: Tese modificada no julgamento dos embargos de declaração no ARE 766.618/SP, em 30.11.2023. Tese fixada anteriormente: \"Nos termos do art. 178 da Constituição da República, as normas e os tratados internacionais limitadores da responsabilidade das transportadoras aéreas de passageiros, especialmente as Convenções de Varsóvia e Montreal, têm prevalência em relação ao Código de Defesa do Consumidor.\"",
+    "arquivo": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "url": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 7º, parágrafo único",
+    "trecho": "todos responderão solidariamente pela reparação dos danos",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|42": {
+  "c": "B é a certa: o escore de crédito é lícito, dispensa consentimento, e o consumidor pode pedir esclarecimentos sobre os dados usados (Súmula 550).",
+  "p": "Sem consentimento, mas com direito de saber.",
+  "d": [
+   "STJ|Súmula 550"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STJ|Súmula 550",
+    "trecho": "STJ Súmula 550: A utilização de escore de crédito, método estatístico de avaliação de risco que não constitui banco de dados, dispensa o consentimento do consumidor, que terá o direito de solicitar esclarecimentos sobre as informações pessoais valoradas e as fontes dos dados considerados no respectivo cálculo.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|43": {
+  "c": "A é a certa: empregar peças usadas sem autorização é crime, e o tipo não exige que haja dano. Não há forma culposa prevista, nem é contravenção.",
+  "p": "Crime de mera conduta.",
+  "d": [
+   "CDC|art. 70"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 70",
+    "trecho": "peça ou componentes de reposição usados, sem autorização do consumidor",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|44": {
+  "c": "C é a certa: o CDC vale para a previdência complementar aberta (Súmula 563). Não vale para plano de autogestão (Súmula 608). Nas relações advogado e cliente e condomínio e condômino, o STJ também o afasta, e a compra de equipamento por rede de hospitais é insumo da atividade (confirmar esses três).",
+  "p": "Aberta sim, fechada não.",
+  "d": [
+   "STJ|Súmula 563",
+   "STJ|Súmula 608"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STJ|Súmula 563",
+    "trecho": "STJ Súmula 563: O Código de Defesa do Consumidor é aplicável às entidades abertas de previdência complementar, não incidindo nos contratos previdenciários celebrados com entidades fechadas.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STJ|Súmula 608",
+    "trecho": "STJ Súmula 608: Aplica-se o Código de Defesa do Consumidor aos contratos de plano de saúde, salvo os administrados por entidades de autogestão.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|45": {
+  "c": "B é a certa: lucros cessantes por serviço que causou dano à pessoa são fato do serviço, e o profissional liberal responde só com culpa.",
+  "p": "Profissional liberal: culpa.",
+  "d": [
+   "CDC|art. 14",
+   "CDC|art. 14, §4º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 14",
+    "trecho": "pela reparação dos danos causados aos consumidores por defeitos relativos à prestação dos serviços",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 14, §4º",
+    "trecho": "será apurada mediante a verificação de culpa",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|46": {
+  "c": "D é a certa: a atuação da Defensoria alcança outras formas de vulnerabilidade, além da econômica (orientação do STJ; confirmar). A exige autorização que a lei não pede. B: o inquérito civil é do Ministério Público. C e E negam a tutela coletiva e o ajustamento de conduta que a lei permite.",
+  "p": "Necessitado não é só o pobre.",
+  "d": [
+   "Lei 7.347/1985|art. 5º, II",
+   "Lei 7.347/1985|art. 5º, §6º",
+   "Lei 7.347/1985|art. 8º, §1º"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Lei 7.347/1985|art. 5º, II",
+    "trecho": "a Defensoria Pública",
+    "arquivo": "dados/fontes/lei_7347_1985_acp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7347compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 7.347/1985|art. 5º, §6º",
+    "trecho": "compromisso de ajustamento de sua conduta",
+    "arquivo": "dados/fontes/lei_7347_1985_acp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7347compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 7.347/1985|art. 8º, §1º",
+    "trecho": "O Ministério Público poderá instaurar, sob sua presidência, inquérito civil",
+    "arquivo": "dados/fontes/lei_7347_1985_acp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7347compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|47": {
+  "c": "A é a certa: o comerciante é fornecedor e responde solidariamente pelo vício, e a ignorância não o exime. B: o CDC permite chamar o segurador ao processo; veda a denunciação da lide. C: o fato superveniente dá direito à revisão, não à nulidade. D: essa é publicidade enganosa. E: com consumidor pessoa jurídica, a indenização pode ser limitada em situação justificável.",
+  "p": "Falsa = enganosa.",
+  "d": [
+   "CDC|art. 18",
+   "CDC|art. 23",
+   "CDC|art. 101, II",
+   "CDC|art. 6º, V",
+   "CDC|art. 37, §1º",
+   "CDC|art. 51, I"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 18",
+    "trecho": "respondem solidariamente pelos vícios de qualidade ou quantidade",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 23",
+    "trecho": "A ignorância do fornecedor sobre os vícios de qualidade por inadequação",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 101, II",
+    "trecho": "poderá chamar ao processo o segurador",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 6º, V",
+    "trecho": "sua revisão em razão de fatos supervenientes",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 37, §1º",
+    "trecho": "É enganosa qualquer modalidade de informação",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 51, I",
+    "trecho": "a indenização poderá ser limitada, em situações justificáveis",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|48": {
+  "c": "E é a certa: a capitalização de juros por banco vale quando expressamente pactuada (Súmula 539). A: quem deu causa ao desfazimento não recebe tudo de volta (Súmula 543). B: a decadência do CDC não se aplica à prestação de contas (Súmula 477). C: o envio de cartão não pedido admite multa administrativa (Súmula 532). D: limitar o tempo de internação é abusivo (Súmula 302).",
+  "p": "Cada letra é uma súmula do STJ.",
+  "d": [
+   "STJ|Súmula 539",
+   "STJ|Súmula 543",
+   "STJ|Súmula 477",
+   "STJ|Súmula 532",
+   "STJ|Súmula 302"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STJ|Súmula 539",
+    "trecho": "STJ Súmula 539: É permitida a capitalização de juros com periodicidade inferior à anual em contratos celebrados com instituições integrantes do Sistema Financeiro Nacional a partir de 31/3/2000 (MP n. 1.963-17/2000, reeditada como MP n. 2.170-36/2001), desde que expressamente pactuada.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STJ|Súmula 543",
+    "trecho": "STJ Súmula 543: Na hipótese de resolução de contrato de promessa de compra e venda de imóvel submetido ao Código de Defesa do Consumidor, deve ocorrer a imediata restituição das parcelas pagas pelo promitente comprador - integralmente, em caso de culpa exclusiva do promitente vendedor/construtor, ou parcialmente, caso tenha sido o comprador quem deu causa ao desfazimento.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STJ|Súmula 477",
+    "trecho": "STJ Súmula 477: A decadência do art. 26 do CDC não é aplicável à prestação de contas para obter esclarecimentos sobre cobrança de taxas, tarifas e encargos bancários.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STJ|Súmula 532",
+    "trecho": "STJ Súmula 532: Constitui prática comercial abusiva o envio de cartão de crédito sem prévia e expressa solicitação do consumidor, configurando-se ato ilícito indenizável e sujeito à aplicação de multa administrativa.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STJ|Súmula 302",
+    "trecho": "STJ Súmula 302: É abusiva a cláusula contratual de plano de saúde que limita no tempo a internação hospitalar do segurado.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|49": {
+  "c": "D é a certa: a convenção coletiva de consumo é firmada por entidades civis de consumidores e associações de fornecedores ou sindicatos de categoria econômica. Órgãos públicos e Ministério Público não são parte.",
+  "p": "Só entidades privadas dos dois lados.",
+  "d": [
+   "CDC|art. 107"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 107",
+    "trecho": "As entidades civis de consumidores e as associações de fornecedores ou sindicatos de categoria econômica",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|50": {
+  "c": "C é a certa: II e IV. A associação pode assistir o Ministério Público no processo penal, e a desconsideração inversa vale no consumo. I erra porque o Sistema inclui entidades privadas. III erra porque a devolução em dobro exige que o consumidor tenha pago.",
+  "p": "Dobro só sobre o que foi pago.",
+  "d": [
+   "CDC|art. 80",
+   "CDC|art. 82, IV",
+   "CDC|art. 105",
+   "CDC|art. 42, parágrafo único",
+   "CDC|art. 28, §5º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 80",
+    "trecho": "poderão intervir, como assistentes do Ministério Público",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 82, IV",
+    "trecho": "as associações legalmente constituídas há pelo menos um ano",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 105",
+    "trecho": "e as entidades privadas de defesa do consumidor",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 42, parágrafo único",
+    "trecho": "por valor igual ao dobro do que pagou em excesso",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 28, §5º",
+    "trecho": "obstáculo ao ressarcimento de prejuízos causados aos consumidores",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|27": {
+  "c": "Errado: a Constituição e a lei do mandado de segurança listam quem impetra o coletivo (partido político, sindicato, entidade de classe e associação), e a Defensoria não está na lista.",
+  "p": "A Defensoria usa ação civil pública, não está no rol do mandado de segurança coletivo.",
+  "d": [
+   "Lei 12.016/2009|art. 21",
+   "CF|art. 5º, LXX"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 12.016/2009|art. 21",
+    "trecho": "O mandado de segurança coletivo pode ser impetrado por partido político",
+    "arquivo": "dados/fontes/lei_12016_2009_mandado_seguranca.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CF|art. 5º, LXX",
+    "trecho": "o mandado de segurança coletivo pode ser impetrado por",
+    "arquivo": "dados/fontes/cf_1988_constituicao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|119": {
+  "c": "Certo: nos contratos bancários, o consumidor não pode ser obrigado a contratar seguro com o banco ou com seguradora por ele indicada (Tema 972 do STJ).",
+  "p": "Venda casada.",
+  "d": [
+   "STJ|Tema 972",
+   "CDC|art. 39, I"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STJ|Tema 972",
+    "trecho": "STJ Tema 972 [Trânsito em Julgado] (REsp 1639320/SP, REsp 1639259/SP): TESE: 1 - Abusividade da cláusula que prevê o ressarcimento pelo consumidor da despesa com o registro do pré-gravame, em contratos celebrados a partir de 25/02/2011, data de entrada em vigor da Res.-CMN 3.954/2011, sendo válida a cláusula pactuada no período anterior a essa resolução, ressalvado o controle da onerosidade excessiva. 2 - Nos contratos bancários em geral, o consumidor não pode ser compelido a contratar seguro com a instituição financeira ou com seguradora por ela indicada. 3 - A abusividade de encargos acessórios do contrato não descaracteriza a mora.",
+    "arquivo": "dados/fontes/stj_temas_repetitivos.txt",
+    "url": "dados/fontes/stj_temas_repetitivos.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 39, I",
+    "trecho": "condicionar o fornecimento de produto ou de serviço ao fornecimento de outro produto ou serviço",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|120": {
+  "c": "Certo pelo gabarito: o STJ admitiu aplicar normas do CDC em disputa entre concorrentes para proteger o público da publicidade desleal (REsp 1.552.550, citado pela banca; confirmar).",
+  "p": "CDC para proteger o público, mesmo em briga de empresas.",
+  "d": [
+   "CDC|art. 29"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 29",
+    "trecho": "equiparam-se aos consumidores todas as pessoas determináveis ou não, expostas às práticas",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|121": {
+  "c": "Errado: a descrição é da venda casada comum (direta). Na venda casada às avessas, ou indireta, o fornecedor aceita vender o produto, mas restringe, por via disfarçada, a liberdade de escolha do consumidor (explicação da banca; confirmar).",
+  "p": "Direta: só vende se levar o outro.",
+  "d": [
+   "CDC|art. 39, I"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 39, I",
+    "trecho": "condicionar o fornecimento de produto ou de serviço ao fornecimento de outro produto ou serviço",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|122": {
+  "c": "Certo: é crime fazer publicidade que se sabe ou deveria saber enganosa ou abusiva, sem exigir dano concreto (perigo abstrato).",
+  "p": "Basta veicular.",
+  "d": [
+   "CDC|art. 67"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 67",
+    "trecho": "Fazer ou promover publicidade que sabe ou deveria saber ser enganosa ou abusiva",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|123": {
+  "c": "Errado: o CDC permite aplicar as sanções administrativas cumulativamente. O erro está na vedação de cumulação.",
+  "p": "Sanções se somam.",
+  "d": [
+   "CDC|art. 56, parágrafo único",
+   "CDC|art. 55, §4º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 56, parágrafo único",
+    "trecho": "podendo ser aplicadas cumulativamente",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 55, §4º",
+    "trecho": "sob pena de desobediência",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|125": {
+  "c": "Certo pelo gabarito: o PROCON, como órgão público de defesa do consumidor, pode propor ação coletiva, inclusive com pedido de dano moral coletivo (REsp 866.636, citado pela banca; confirmar).",
+  "p": "Órgão sem personalidade própria também é legitimado.",
+  "d": [
+   "CDC|art. 82, III",
+   "CDC|art. 6º, VI"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 82, III",
+    "trecho": "ainda que sem personalidade jurídica",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 6º, VI",
+    "trecho": "coletivos e difusos",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|126": {
+  "c": "Errado: os efeitos da sentença coletiva não se limitam ao território do juiz, e sim aos limites do que foi decidido (Tema 480 do STJ; no mesmo sentido, Tema 1075 do STF).",
+  "p": "Território não limita a coisa julgada.",
+  "d": [
+   "STJ|Tema 480",
+   "STF|Tema 1075"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STJ|Tema 480",
+    "trecho": "STJ Tema 480 [Trânsito em Julgado] (REsp 1243887/PR): TESE: A liquidação e a execução individual de sentença genérica proferida em ação civil coletiva pode ser ajuizada no foro do domicílio do beneficiário, porquanto os efeitos e a eficácia da sentença não estão circunscritos a lindes geográficos, mas aos limites objetivos e subjetivos do que foi decidido, levando-se em conta, para tanto, sempre a extensão do dano e a qualidade dos interesses metaindividuais postos em juízo (arts. 468, 472 e 474, CPC e 93 e 103, CDC).",
+    "arquivo": "dados/fontes/stj_temas_repetitivos.txt",
+    "url": "dados/fontes/stj_temas_repetitivos.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STF|Tema 1075",
+    "trecho": "STF Tema 1075 [Trânsito em Julgado; RG: Há] (RE 1101937): TESE: I - É inconstitucional a redação do art. 16 da Lei 7.347/1985, alterada pela Lei 9.494/1997, sendo repristinada sua redação original. II - Em se tratando de ação civil pública de efeitos nacionais ou regionais, a competência deve observar o art. 93, II, da Lei 8.078/1990 (Código de Defesa do Consumidor). III - Ajuizadas múltiplas ações civis públicas de âmbito nacional ou regional e fixada a competência nos termos do item II, firma-se a prevenção do juízo que primeiro conheceu de uma delas, para o julgamento de todas as demandas conexas.",
+    "arquivo": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "url": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|127": {
+  "c": "Errado: a legitimidade para ação civil pública é concorrente; a Defensoria e outros entes também podem propor.",
+  "p": "Ministério Público não é o único.",
+  "d": [
+   "Lei 7.347/1985|art. 5º, II",
+   "CF|art. 129, §1º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 7.347/1985|art. 5º, II",
+    "trecho": "a Defensoria Pública",
+    "arquivo": "dados/fontes/lei_7347_1985_acp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7347compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CF|art. 129, §1º",
+    "trecho": "não impede a de terceiros",
+    "arquivo": "dados/fontes/cf_1988_constituicao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|133": {
+  "c": "Errado: para quem fala em legitimação autônoma para a condução do processo, trata-se de uma terceira categoria, que não se confunde com a extraordinária (classificação doutrinária).",
+  "p": "Autônoma não é extraordinária.",
+  "d": [],
+  "pend": 1,
+  "fontes": []
+ },
+ "2019 - DPE-DF - Defensor Público|134": {
+  "c": "Errado: a falta de legitimidade não leva à extinção imediata; o juiz abre oportunidade para outro legitimado assumir o polo ativo (orientação do STJ; confirmar).",
+  "p": "Aproveita-se o processo.",
+  "d": [
+   "Lei 7.347/1985|art. 5º, §3º"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Lei 7.347/1985|art. 5º, §3º",
+    "trecho": "outro legitimado assumirá a titularidade ativa",
+    "arquivo": "dados/fontes/lei_7347_1985_acp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7347compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|135": {
+  "c": "Certo pelo gabarito: exige-se pertinência temática entre os fins da entidade e o objeto da ação. A lei a prevê para associações; para sindicatos, vem da jurisprudência (confirmar).",
+  "p": "Finalidade estatutária importa.",
+  "d": [
+   "Lei 7.347/1985|art. 5º, V"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Lei 7.347/1985|art. 5º, V",
+    "trecho": "inclua, entre suas finalidades institucionais",
+    "arquivo": "dados/fontes/lei_7347_1985_acp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7347compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|136": {
+  "c": "Certo: o Ministério Público pode propor ação civil pública para anular termo de acordo de regime especial (TARE), em defesa do erário (Tema 56 do STF).",
+  "p": "É defesa do patrimônio público, não de contribuinte.",
+  "d": [
+   "STF|Tema 56"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STF|Tema 56",
+    "trecho": "STF Tema 56 [Trânsito em Julgado; RG: Há] (RE 576155): TESE: O Ministério Público tem legitimidade para propor ação civil pública com o objetivo de anular Termo de Acordo de Regime Especial — TARE firmado entre o Poder Público e contribuinte, em face da legitimação ad causam que o texto constitucional lhe confere para defender o erário.",
+    "arquivo": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "url": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|137": {
+  "c": "Certo: a vítima, os sucessores e os legitimados coletivos podem promover liquidação e execução.",
+  "p": "Texto do art. 97.",
+  "d": [
+   "CDC|art. 97"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 97",
+    "trecho": "poderão ser promovidas pela vítima e seus sucessores",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|138": {
+  "c": "Errado: o objeto é indivisível nos difusos e nos coletivos em sentido estrito; nos individuais homogêneos é divisível.",
+  "p": "Homogêneo se divide.",
+  "d": [
+   "CDC|art. 81, parágrafo único, I",
+   "CDC|art. 81, parágrafo único, III"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 81, parágrafo único, I",
+    "trecho": "transindividuais, de natureza indivisível",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 81, parágrafo único, III",
+    "trecho": "decorrentes de origem comum",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|142": {
+  "c": "Certo: no direito privado, a execução individual de sentença de ação civil pública prescreve em cinco anos, contados do trânsito em julgado (Temas 515 e 877 do STJ).",
+  "p": "Cinco anos do trânsito.",
+  "d": [
+   "STJ|Tema 515",
+   "STJ|Tema 877"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STJ|Tema 515",
+    "trecho": "STJ Tema 515 [Trânsito em Julgado] (REsp 1273643/PR): TESE: No âmbito do Direito Privado, é de cinco anos o prazo prescricional para ajuizamento da execução individual em pedido de cumprimento de sentença proferida em Ação Civil Pública.",
+    "arquivo": "dados/fontes/stj_temas_repetitivos.txt",
+    "url": "dados/fontes/stj_temas_repetitivos.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STJ|Tema 877",
+    "trecho": "STJ Tema 877 [Trânsito em Julgado] (REsp 1388000/PR): TESE: O prazo prescricional para a execução individual é contado do trânsito em julgado da sentença coletiva, sendo desnecessária a providência de que trata o art. 94 da Lei n.8.078/90.",
+    "arquivo": "dados/fontes/stj_temas_repetitivos.txt",
+    "url": "dados/fontes/stj_temas_repetitivos.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|89": {
+  "c": "E é a certa: na ação civil pública de associação em favor de consumidores, todos os beneficiados podem liquidar e executar, filiados ou não (Tema 948 do STJ). Não confundir com a ação ordinária por representação, em que só os filiados até a propositura são alcançados (Tema 499 do STF).",
+  "p": "Substituição processual: vale para todos.",
+  "d": [
+   "STJ|Tema 948",
+   "STF|Tema 499"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STJ|Tema 948",
+    "trecho": "STJ Tema 948 [Acórdão Publicado - RE Pendente] (REsp 1438263/SP, REsp 1361872/SP, REsp 1362022/SP): TESE: Em ação civil pública proposta por Associação, na condição de substituta processual de consumidores, possuem legitimidade para a liquidação e execução da sentença todos os beneficiados pela procedência do pedido, independentemente de serem filiados à Associação promovente.",
+    "arquivo": "dados/fontes/stj_temas_repetitivos.txt",
+    "url": "dados/fontes/stj_temas_repetitivos.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STF|Tema 499",
+    "trecho": "STF Tema 499 [Trânsito em Julgado; RG: Há] (RE 612043): TESE: A eficácia subjetiva da coisa julgada formada a partir de ação coletiva, de rito ordinário, ajuizada por associação civil na defesa de interesses dos associados, somente alcança os filiados, residentes no âmbito da jurisdição do órgão julgador, que o fossem em momento anterior ou até a data da propositura da demanda, constantes da relação jurídica juntada à inicial do processo de conhecimento.",
+    "arquivo": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "url": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|90": {
+  "c": "D é a certa: omitir dado essencial, como a cobrança na unidade do exterior, é publicidade enganosa por omissão. Perigo à saúde é publicidade abusiva, e a oferta vincula o contrato.",
+  "p": "Enganosa engana; abusiva ofende ou põe em risco.",
+  "d": [
+   "CDC|art. 37, §3º",
+   "CDC|art. 30"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 37, §3º",
+    "trecho": "deixar de informar sobre dado essencial do produto ou serviço",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 30",
+    "trecho": "integra o contrato que vier a ser celebrado",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|91": {
+  "c": "B é a certa: quem produz e vende com habitualidade é fornecedor, mesmo sem registro, e os convidados intoxicados são consumidores por equiparação. A inversão do ônus pode alcançar todos eles, e o consumidor pode ajuizar a ação no próprio domicílio.",
+  "p": "Vítima do evento é consumidor.",
+  "d": [
+   "CDC|art. 3º",
+   "CDC|art. 17",
+   "CDC|art. 101, I"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 3º",
+    "trecho": "bem como os entes despersonalizados",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 17",
+    "trecho": "equiparam-se aos consumidores todas as vítimas do evento",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 101, I",
+    "trecho": "pode ser proposta no domicílio do autor",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|92": {
+  "c": "D é a certa: III e IV. O consumidor tem acesso às informações; negar ou dificultar é crime; e o habeas data serve para conhecê-las. O habeas corpus protege a liberdade de ir e vir.",
+  "p": "Informação sobre si: habeas data.",
+  "d": [
+   "CDC|art. 43",
+   "CDC|art. 72",
+   "CDC|art. 43, §4º",
+   "CF|art. 5º, LXXII"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 43",
+    "trecho": "terá acesso às informações existentes em cadastros",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 72",
+    "trecho": "Impedir ou dificultar o acesso do consumidor às informações",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 43, §4º",
+    "trecho": "são considerados entidades de caráter público",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CF|art. 5º, LXXII",
+    "trecho": "para assegurar o conhecimento de informações relativas à pessoa do \n\n impetrante",
+    "arquivo": "dados/fontes/cf_1988_constituicao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|93": {
+  "c": "A é a certa: nenhum item está certo. O arrependimento vale para compras fora do estabelecimento, em sete dias da assinatura ou do recebimento, sem motivo, com devolução imediata do dinheiro.",
+  "p": "Sem justificativa e com dinheiro de volta.",
+  "d": [
+   "CDC|art. 49",
+   "CDC|art. 49, parágrafo único"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 49",
+    "trecho": "sempre que a contratação de fornecimento de produtos e serviços ocorrer fora do estabelecimento comercial",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 49, parágrafo único",
+    "trecho": "serão devolvidos, de imediato, monetariamente atualizados",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|94": {
+  "c": "E é a certa pelo gabarito: os quatro itens. O fornecedor tem 30 dias para sanar; no vício oculto o prazo começa quando ele aparece; a reclamação comprovada obsta a decadência (a banca chama de suspensão); e concessionária e fabricante respondem solidariamente.",
+  "p": "A lei diz 'obstam' a decadência.",
+  "d": [
+   "CDC|art. 18, §1º",
+   "CDC|art. 26, §3º",
+   "CDC|art. 26, §2º, I",
+   "CDC|art. 18"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 18, §1º",
+    "trecho": "Não sendo o vício sanado no prazo máximo de trinta dias",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 26, §3º",
+    "trecho": "no momento em que ficar evidenciado o defeito",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 26, §2º, I",
+    "trecho": "a reclamação comprovadamente formulada pelo consumidor",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 18",
+    "trecho": "respondem solidariamente pelos vícios de qualidade ou quantidade",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|95": {
+  "c": "E é a certa: o profissional liberal responde mediante culpa. A erra: serviço gratuito pode ter remuneração indireta. B: locação tem lei própria. C: a banca não aceita a generalização para serviço de água prestado diretamente pelo Estado (confirmar). D: o CDC alcança os bancos (Súmula 297).",
+  "p": "Exclui só o trabalhista, não o bancário.",
+  "d": [
+   "CDC|art. 14, §4º",
+   "CDC|art. 3º, §2º",
+   "STJ|Súmula 297"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 14, §4º",
+    "trecho": "será apurada mediante a verificação de culpa",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 3º, §2º",
+    "trecho": "salvo as decorrentes das relações de caráter trabalhista",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STJ|Súmula 297",
+    "trecho": "STJ Súmula 297: O Código de Defesa do Consumidor é aplicável às instituições financeiras.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|60": {
+  "c": "C é a certa pelo gabarito: quando o problema sai do produto e causa dano à pessoa, como o dano moral, há fato do produto. A: mau funcionamento é vício. B: os prazos de 30 e 90 dias são decadenciais. D: o vício do CDC difere do vício redibitório. E: no fato, o comerciante é que responde de forma subsidiária ou condicionada.",
+  "p": "Vício fica no produto; fato atinge a pessoa.",
+  "d": [
+   "CDC|art. 12",
+   "CDC|art. 13",
+   "CDC|art. 26",
+   "CDC|art. 27"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 12",
+    "trecho": "pela reparação dos danos causados aos consumidores por defeitos",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 13",
+    "trecho": "O comerciante é igualmente responsável",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 26",
+    "trecho": "O direito de reclamar pelos vícios aparentes ou de fácil constatação caduca em",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 27",
+    "trecho": "Prescreve em cinco anos",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|62": {
+  "c": "B é a certa pelo gabarito: só o II. I erra porque a Defensoria atua também por outras vulnerabilidades. III erra porque o PROCON aplica sanções, mas sem poder amplo sobre as agências reguladoras. A lista do item II vem do regulamento e da doutrina (confirmar).",
+  "p": "Sistema Nacional inclui órgãos públicos e entidades privadas.",
+  "d": [
+   "CDC|art. 105"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 105",
+    "trecho": "e as entidades privadas de defesa do consumidor",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|113": {
+  "c": "Certo pelo gabarito: o descumprimento reiterado da lei de tempo de espera pode gerar dano moral coletivo (orientação do STJ; confirmar).",
+  "p": "Coletivo: reiteração pesa.",
+  "d": [
+   "CDC|art. 6º, VI"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 6º, VI",
+    "trecho": "coletivos e difusos",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|114": {
+  "c": "Errado: o simples descumprimento do prazo de atendimento bancário não gera, por si só, dano moral presumido (Tema 1156 do STJ).",
+  "p": "Individual: precisa provar o dano.",
+  "d": [
+   "STJ|Tema 1156"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STJ|Tema 1156",
+    "trecho": "STJ Tema 1156 [Trânsito em Julgado] (REsp 1962275/GO): TESE: O simples descumprimento do prazo estabelecido em legislação específica para a prestação de serviço bancário não gera por si só dano moral in re ipsa .",
+    "arquivo": "dados/fontes/stj_temas_repetitivos.txt",
+    "url": "dados/fontes/stj_temas_repetitivos.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|115": {
+  "c": "Errado pelo gabarito: para o superendividamento o CDC prevê o processo de repactuação de dívidas, com plano de pagamento e preservação do mínimo existencial, e não uma ação revisional comum.",
+  "p": "Repactuação, não revisional.",
+  "d": [
+   "CDC|art. 104-A",
+   "CDC|art. 54-A, §1º"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 104-A",
+    "trecho": "processo de repactuação de dívidas",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 54-A, §1º",
+    "trecho": "sem comprometer seu mínimo existencial",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|117": {
+  "c": "Certo: é contrato de adesão, e a nulidade de uma cláusula não invalida o contrato, salvo se, apesar da integração, resultar ônus excessivo.",
+  "p": "Conserva-se o contrato.",
+  "d": [
+   "CDC|art. 51, §2º",
+   "CDC|art. 54"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 51, §2º",
+    "trecho": "A nulidade de uma cláusula contratual abusiva não invalida o contrato",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 54",
+    "trecho": "Contrato de adesão é aquele",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|118": {
+  "c": "Certo pelo gabarito: o desligamento por falta de pagamento exige aviso prévio com a data, só pode ocorrer em horário comercial, e não pode começar na sexta, no fim de semana, em feriado ou na véspera. A frase 'salvo na sexta-feira' quer dizer 'exceto'.",
+  "p": "Sexta não, mesmo sendo dia útil.",
+  "d": [
+   "Lei 13.460/2017|art. 5º, XVI",
+   "Lei 13.460/2017|art. 6º, parágrafo único"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 13.460/2017|art. 5º, XVI",
+    "trecho": "desligado em virtude de inadimplemento, bem como do dia a\npartir do qual será realizado o desligamento, necessariamente durante\nhorário comercial",
+    "arquivo": "dados/fontes/lei_13460_2017_usuarios.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 13.460/2017|art. 6º, parágrafo único",
+    "trecho": "É vedada a suspensão da prestação de serviço em virtude de\ninadimplemento por parte do usuário que se inicie na sexta-feira, no sábado\nou no domingo, bem como em feriado ou no dia anterior a feriado",
+    "arquivo": "dados/fontes/lei_13460_2017_usuarios.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|119": {
+  "c": "Certo: quem se fere pela explosão de garrafa defeituosa é vítima de acidente de consumo e é equiparado a consumidor, mesmo sendo o dono do restaurante.",
+  "p": "Consumidor por equiparação.",
+  "d": [
+   "CDC|art. 17",
+   "CDC|art. 12"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 17",
+    "trecho": "equiparam-se aos consumidores todas as vítimas do evento",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 12",
+    "trecho": "pela reparação dos danos causados aos consumidores por defeitos",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|120": {
+  "c": "Certo: a publicidade obriga o fornecedor e integra o contrato; o consumidor pode exigir o cumprimento ou resolver com perdas e danos.",
+  "p": "Anunciou, vinculou.",
+  "d": [
+   "CDC|art. 30",
+   "CDC|art. 35, I"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 30",
+    "trecho": "integra o contrato que vier a ser celebrado",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 35, I",
+    "trecho": "exigir o cumprimento forçado da obrigação",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|71": {
+  "c": "E é a certa: reconhecer a vulnerabilidade do consumidor é o que permite igualar materialmente a relação.",
+  "p": "Vulnerabilidade é a base.",
+  "d": [
+   "CDC|art. 4º, I"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 4º, I",
+    "trecho": "reconhecimento da vulnerabilidade do consumidor no mercado de consumo",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|72": {
+  "c": "A é a certa: o STJ considera lícita a cobrança de juros antes da entrega das chaves, os chamados juros no pé (EREsp 670.117; confirmar).",
+  "p": "Juros no pé são lícitos.",
+  "d": [],
+  "pend": 1,
+  "fontes": []
+ },
+ "2022 - DPE-SE - Defensor Público|73": {
+  "c": "B é a certa: coisa julgada ultra partes, limitada ao grupo, é a dos direitos coletivos. Nos difusos é erga omnes, e nos individuais homogêneos é erga omnes só se procedente.",
+  "p": "Coletivo: ultra partes.",
+  "d": [
+   "CDC|art. 103, II"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 103, II",
+    "trecho": "ultra partes, mas limitadamente ao grupo, categoria ou classe",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|74": {
+  "c": "C é a certa pelo gabarito: o PROCON aplica multa por infração ao CDC. As outras sanções também constam do art. 56, mas a banca considerou a multa a competência típica; cassação e suspensão têm regras próprias de procedimento (confirmar).",
+  "p": "Multa é a sanção típica.",
+  "d": [
+   "CDC|art. 56",
+   "CDC|art. 57"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 56",
+    "trecho": "ficam sujeitas, conforme o caso, às seguintes sanções administrativas",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 57",
+    "trecho": "A pena de multa",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|75": {
+  "c": "E é a certa: os três itens são crimes: não organizar os dados que sustentam a publicidade, omitir aviso de nocividade e não entregar o termo de garantia adequadamente preenchido.",
+  "p": "Três tipos penais do CDC.",
+  "d": [
+   "CDC|art. 69",
+   "CDC|art. 63",
+   "CDC|art. 74"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 69",
+    "trecho": "Deixar de organizar dados fáticos, técnicos e científicos que dão base à publicidade",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 63",
+    "trecho": "Omitir dizeres ou sinais ostensivos sobre a nocividade",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 74",
+    "trecho": "Deixar de entregar ao consumidor o termo de garantia adequadamente preenchido",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|76": {
+  "c": "A é a certa: a convenção é obrigatória a partir do registro no cartório de títulos e documentos, sem homologação.",
+  "p": "Registro, não homologação.",
+  "d": [
+   "CDC|art. 107, §1º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 107, §1º",
+    "trecho": "a partir do registro do instrumento no cartório de títulos e documentos",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|77": {
+  "c": "B é a certa: as controladas respondem subsidiariamente; as consorciadas, solidariamente; as coligadas, só por culpa.",
+  "p": "Controlada: subsidiária.",
+  "d": [
+   "CDC|art. 28, §2º",
+   "CDC|art. 28, §3º",
+   "CDC|art. 28, §4º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 28, §2º",
+    "trecho": "são subsidiariamente responsáveis",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 28, §3º",
+    "trecho": "são solidariamente responsáveis",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 28, §4º",
+    "trecho": "só responderão por culpa",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|91": {
+  "c": "A é a certa: difusos têm titulares indeterminados ligados por circunstâncias de fato; coletivos pertencem a grupo, categoria ou classe ligados por relação jurídica base. Os dois são indivisíveis.",
+  "p": "Difuso: fato. Coletivo: relação jurídica.",
+  "d": [
+   "CDC|art. 81, parágrafo único, I",
+   "CDC|art. 81, parágrafo único, II"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 81, parágrafo único, I",
+    "trecho": "ligadas por circunstâncias de fato",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 81, parágrafo único, II",
+    "trecho": "por uma relação jurídica base",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|59": {
+  "c": "ALERTA DE GABARITO: o gabarito registrado é B (harmonização), mas a interpretação mais favorável ao consumidor costuma ser ligada à vulnerabilidade (alternativa A). Conferir o gabarito definitivo da banca antes de estudar esta questão.",
+  "p": "Confirmar o gabarito.",
+  "d": [
+   "CDC|art. 47",
+   "CDC|art. 4º, I",
+   "CDC|art. 4º, III"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 47",
+    "trecho": "serão interpretadas de maneira mais favorável ao consumidor",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 4º, I",
+    "trecho": "reconhecimento da vulnerabilidade do consumidor no mercado de consumo",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 4º, III",
+    "trecho": "harmonização dos interesses dos participantes das relações de consumo",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|57": {
+  "c": "E é a certa: não informar a tarifa cobrada na unidade conveniada é publicidade enganosa por omissão de dado essencial.",
+  "p": "Omissão também engana.",
+  "d": [
+   "CDC|art. 37, §3º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 37, §3º",
+    "trecho": "deixar de informar sobre dado essencial do produto ou serviço",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|58": {
+  "c": "B é a certa: Joana é fornecedora mesmo sem registro, e os convidados intoxicados são consumidores por equiparação. A inversão do ônus pode alcançar todos, e a ação pode ser proposta no domicílio do autor.",
+  "p": "Vítima do evento é consumidor.",
+  "d": [
+   "CDC|art. 17",
+   "CDC|art. 101, I"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 17",
+    "trecho": "equiparam-se aos consumidores todas as vítimas do evento",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 101, I",
+    "trecho": "pode ser proposta no domicílio do autor",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|59": {
+  "c": "D é a certa: III e IV. Há direito de acesso, a recusa é crime e o habeas data é o meio. Habeas corpus não serve para isso.",
+  "p": "Habeas data.",
+  "d": [
+   "CDC|art. 43",
+   "CDC|art. 72",
+   "CF|art. 5º, LXXII"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 43",
+    "trecho": "terá acesso às informações existentes em cadastros",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 72",
+    "trecho": "Impedir ou dificultar o acesso do consumidor às informações",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CF|art. 5º, LXXII",
+    "trecho": "para assegurar o conhecimento de informações relativas à pessoa do \n\n impetrante",
+    "arquivo": "dados/fontes/cf_1988_constituicao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|60": {
+  "c": "B é a certa: só o II. Na compra pela internet há arrependimento em sete dias do recebimento, sem motivo, com devolução do dinheiro.",
+  "p": "Sem motivo.",
+  "d": [
+   "CDC|art. 49",
+   "CDC|art. 49, parágrafo único"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 49",
+    "trecho": "no prazo de 7 dias",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 49, parágrafo único",
+    "trecho": "serão devolvidos, de imediato, monetariamente atualizados",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|61": {
+  "c": "E é a certa pelo gabarito: os quatro itens: 30 dias para sanar, prazo do vício oculto a partir da evidência, reclamação que obsta a decadência (a banca chama de suspensão) e solidariedade.",
+  "p": "A lei diz 'obstam' a decadência.",
+  "d": [
+   "CDC|art. 18, §1º",
+   "CDC|art. 26, §3º",
+   "CDC|art. 26, §2º, I",
+   "CDC|art. 18"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 18, §1º",
+    "trecho": "Não sendo o vício sanado no prazo máximo de trinta dias",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 26, §3º",
+    "trecho": "no momento em que ficar evidenciado o defeito",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 26, §2º, I",
+    "trecho": "a reclamação comprovadamente formulada pelo consumidor",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 18",
+    "trecho": "respondem solidariamente pelos vícios de qualidade ou quantidade",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|64": {
+  "c": "C é a certa: a assistência jurídica integral e gratuita ao consumidor carente é instrumento de execução da política. As outras são princípios ou direitos de outros artigos.",
+  "p": "Instrumentos estão no art. 5º.",
+  "d": [
+   "CDC|art. 5º, I"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 5º, I",
+    "trecho": "manutenção de assistência jurídica, integral e gratuita para o consumidor carente",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|66": {
+  "c": "A é a certa: a convenção pode regular preço, qualidade, quantidade, garantia e características de produtos, além de reclamação e solução de conflitos. Só entidades definidas na lei a celebram e ela depende de registro, obrigando os filiados.",
+  "p": "Obriga os filiados.",
+  "d": [
+   "CDC|art. 107",
+   "CDC|art. 107, §1º",
+   "CDC|art. 107, §2º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 107",
+    "trecho": "por objeto estabelecer condições relativas ao preço",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 107, §1º",
+    "trecho": "a partir do registro do instrumento no cartório de títulos e documentos",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 107, §2º",
+    "trecho": "somente obrigará os filiados às entidades signatárias",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|67": {
+  "c": "D é a certa: difusos são transindividuais, indivisíveis, de pessoas indeterminadas ligadas por circunstâncias de fato. Relação jurídica base é coletivo; origem comum é individual homogêneo.",
+  "p": "Sem 'origem comum'.",
+  "d": [
+   "CDC|art. 81, parágrafo único, I"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 81, parágrafo único, I",
+    "trecho": "ligadas por circunstâncias de fato",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|68": {
+  "c": "D é a certa: deixar de fixar prazo para cumprir a obrigação é prática abusiva. A ignora a exceção das práticas anteriores; B, a justa causa; C, os casos de leis especiais; E inventa um teto de 15%.",
+  "p": "Atenção às ressalvas das outras letras.",
+  "d": [
+   "CDC|art. 39, XII",
+   "CDC|art. 39, VI",
+   "CDC|art. 39, I",
+   "CDC|art. 39, IX"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 39, XII",
+    "trecho": "deixar de estipular prazo para o cumprimento de sua obrigação",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 39, VI",
+    "trecho": "ressalvadas as decorrentes de práticas anteriores entre as partes",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 39, I",
+    "trecho": "sem justa causa, a limites quantitativos",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 39, IX",
+    "trecho": "ressalvados os casos de intermediação regulados em leis especiais",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|69": {
+  "c": "E é a certa: cláusula que impõe arbitragem compulsória é nula de pleno direito.",
+  "p": "Nula, não apenas anulável.",
+  "d": [
+   "CDC|art. 51",
+   "CDC|art. 51, VII"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 51",
+    "trecho": "São nulas de pleno direito",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 51, VII",
+    "trecho": "determinem a utilização compulsória de arbitragem",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|80": {
+  "c": "E é a certa pelo gabarito, com a classificação doutrinária de legitimação por substituição processual autônoma, concorrente e disjuntiva (confirmar o uso do termo 'exclusivo'). A: o Ministério Público pode defender individuais homogêneos disponíveis com relevância social (Tema 471). B descreve o coletivo. C: o cidadão tem a ação popular. D: o juiz controla a legitimidade.",
+  "p": "Pessoa física atua na ação popular.",
+  "d": [
+   "STF|Tema 471",
+   "CDC|art. 81, parágrafo único, I",
+   "CF|art. 5º, LXXIII"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "STF|Tema 471",
+    "trecho": "STF Tema 471 [Trânsito em Julgado; RG: Há] (RE 631111): TESE: Com fundamento no art. 127 da Constituição Federal, o Ministério Público está legitimado a promover a tutela coletiva de direitos individuais homogêneos, mesmo de natureza disponível, quando a lesão a tais direitos, visualizada em seu conjunto, em forma coletiva e impessoal, transcender a esfera de interesses puramente particulares, passando a comprometer relevantes interesses sociais.",
+    "arquivo": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "url": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 81, parágrafo único, I",
+    "trecho": "ligadas por circunstâncias de fato",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CF|art. 5º, LXXIII",
+    "trecho": "qualquer cidadão é parte legítima para propor ação popular",
+    "arquivo": "dados/fontes/cf_1988_constituicao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|83": {
+  "c": "C é a certa: na ação coletiva de rito ordinário de associação, a coisa julgada não alcança quem se filiou depois da propositura (Tema 499 do STF). E erra pelo Tema 1119, que dispensa autorização no mandado de segurança coletivo.",
+  "p": "Filiação até a propositura.",
+  "d": [
+   "STF|Tema 499",
+   "STF|Tema 1119"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STF|Tema 499",
+    "trecho": "STF Tema 499 [Trânsito em Julgado; RG: Há] (RE 612043): TESE: A eficácia subjetiva da coisa julgada formada a partir de ação coletiva, de rito ordinário, ajuizada por associação civil na defesa de interesses dos associados, somente alcança os filiados, residentes no âmbito da jurisdição do órgão julgador, que o fossem em momento anterior ou até a data da propositura da demanda, constantes da relação jurídica juntada à inicial do processo de conhecimento.",
+    "arquivo": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "url": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STF|Tema 1119",
+    "trecho": "STF Tema 1119 [Trânsito em Julgado; RG: Há (com reafirmação de jurisprudência)] (ARE 1293130): TESE: É desnecessária a autorização expressa dos associados, a relação nominal destes, bem como a comprovação de filiação prévia, para a cobrança de valores pretéritos de título judicial decorrente de mandado de segurança coletivo impetrado por entidade associativa de caráter civil.",
+    "arquivo": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "url": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ }
+}

@@ -16,7 +16,7 @@ import lib_perfil as LP      # perfil como arquivo na pasta do concurso (plano 0
 
 BASE = Path(__file__).resolve().parent.parent
 DB = BASE / "banco" / "estudos.db"
-VALIDAS = ("valida", "revisar_texto")
+VALIDAS = ("valida", "revisar_texto", "desatualizada")   # desatualizada conta: o assunto foi cobrado (usuário, 05/12/2026)
 
 
 def wilson(p, n, z=1.96):
@@ -267,7 +267,7 @@ def para_md(r, disc):
     L = [f"# Análise — {disc} (perfil {r['perfil']['id']}: {r['perfil']['nome']})", "",
          f"Universo: **{r['universo']['nome']}** (filtro: {json.dumps(r['universo']['filtro'], ensure_ascii=False) if r['universo']['filtro'] else 'nenhum'}).", "",
          f"Modo: **{r['modo']}**. Banca {r['perfil']['banca']}, cargo {r['perfil']['cargo']}, ano de referência {r['perfil']['ano_referencia']}, meia-vida {r['perfil']['meia_vida']} anos, pesos {r['perfil']['pesos']}.", "",
-         f"Amostra: {r['n_validas']} questões válidas de {r['n_total']} ({r['n_anuladas_ou_fora']} fora: anuladas/desatualizadas) em {r['n_provas']} provas (grupos {r['provas_por_grupo']}; A = {r['grupos_desc']['A']}; B = {r['grupos_desc']['B']}; C = {r['grupos_desc']['C']}). Soma dos pesos {r['soma_pesos']}; **número efetivo {r['n_efetivo']}**.", ""]
+         f"Amostra: {r['n_validas']} questões válidas de {r['n_total']} ({r['n_anuladas_ou_fora']} fora: anuladas) em {r['n_provas']} provas (grupos {r['provas_por_grupo']}; A = {r['grupos_desc']['A']}; B = {r['grupos_desc']['B']}; C = {r['grupos_desc']['C']}). Soma dos pesos {r['soma_pesos']}; **número efetivo {r['n_efetivo']}**.", ""]
     for a in r["avisos"]:
         L.append(f"> Aviso: {a}")
     L += ["", "## Assuntos", "", "| Assunto | Nome | Questões | % | Faixa (Wilson) | Provas | Grupo |", "|---|---|---|---|---|---|---|"]

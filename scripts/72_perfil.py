@@ -125,13 +125,13 @@ def amostra(con, c, disciplina):
     for prova, ano, banca, carr, cargo, inst in con.execute(
             """select distinct p.id,p.ano,p.banca,p.carreira,p.cargo,p.instituicao from provas p
                join questoes q on q.prova_id=p.id join disciplinas d on d.id=q.disciplina_id
-               where d.nome=? and q.situacao in ('valida','revisar_texto')""", (disciplina,)):
+               where d.nome=? and q.situacao in ('valida','revisar_texto','desatualizada')""", (disciplina,)):
         if m23.em_universo({"banca": banca or "", "carreira": carr or "", "cargo": cargo or "", "inst": inst or "", "ano": ano}, filtro):
             provas.add(prova)
     if provas:
         marc = ",".join("?" * len(provas))
         n = con.execute(f"""select count(*) from questoes q join disciplinas d on d.id=q.disciplina_id
-                            where d.nome=? and q.situacao in ('valida','revisar_texto') and q.prova_id in ({marc})""", (disciplina, *provas)).fetchone()[0]
+                            where d.nome=? and q.situacao in ('valida','revisar_texto','desatualizada') and q.prova_id in ({marc})""", (disciplina, *provas)).fetchone()[0]
     return len(provas), n
 
 

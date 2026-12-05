@@ -1,0 +1,86 @@
+{
+ "2022 - DPE-RS - Defensor Público|85": {
+  "c": "Questão desatualizada. A prova aplicou os artigos de seguro do Código Civil, revogados pela Lei 15.040/2024, que hoje rege o tema. Resposta da época: Certo, porque o STJ presumia, de forma relativa, o agravamento do risco quando o condutor estava sob efeito de álcool (confirmar o julgado). Na lei nova, o segurado perde a garantia se agravar o risco de modo intencional e relevante.",
+  "p": "O segurado pode provar que o álcool não causou o acidente.",
+  "d": [
+   "Lei 15.040/2024|art. 13"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Lei 15.040/2024|art. 13",
+    "trecho": "não deve agravar intencionalmente e de forma relevante o risco",
+    "arquivo": "dados/fontes/lei_15040_2024_seguros.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l15040.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|86": {
+  "c": "Questão desatualizada. A prova aplicou os artigos de seguro do Código Civil, revogados pela Lei 15.040/2024, que hoje rege o tema. Resposta da época: Errado, porque a seguradora que indeniza sub-roga-se nos direitos do segurado contra o causador do dano. A solução se mantém: a sub-rogação está no art. 94 da Lei 15.040/2024 (e na Súmula 188 do STF).",
+  "p": "Pagou, sub-rogou.",
+  "d": [
+   "STF|Súmula 188",
+   "Lei 15.040/2024|art. 94"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "STF|Súmula 188",
+    "trecho": "STF Súmula 188: O segurador tem ação regressiva contra o causador do dano, pelo que efetivamente pagou, até ao limite previsto no contrato de seguro.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 15.040/2024|art. 94",
+    "trecho": "pelas indenizações pagas nos seguros de dano",
+    "arquivo": "dados/fontes/lei_15040_2024_seguros.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l15040.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|87": {
+  "c": "Questão desatualizada. A prova aplicou os artigos de seguro do Código Civil, revogados pela Lei 15.040/2024, que hoje rege o tema. Resposta da época: Certo, porque, provado que o acidente ocorreria mesmo sem a embriaguez, a seguradora continuava obrigada (orientação do STJ; confirmar). Conferir como os tribunais aplicam essa ideia à lei nova.",
+  "p": "Sem nexo, há cobertura.",
+  "d": [
+   "Lei 15.040/2024|art. 13"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Lei 15.040/2024|art. 13",
+    "trecho": "não deve agravar intencionalmente e de forma relevante o risco",
+    "arquivo": "dados/fontes/lei_15040_2024_seguros.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l15040.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|31": {
+  "c": "Questão desatualizada. Resposta da época: B, casamento obrigatoriamente em separação de bens por Murilo ter mais de 70 anos (art. 1.641, II, do Código Civil). Depois da prova, o STF decidiu no Tema 1236 que o casal pode afastar esse regime por escritura pública. Hoje a separação é a regra na falta de manifestação, e não mais uma imposição.",
+  "p": "Tema 1236: o regime pode ser afastado.",
+  "d": [
+   "CC|art. 1.641, II",
+   "STF|Tema 1236"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 1.641, II",
+    "trecho": "da pessoa maior de 70 (setenta) anos",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STF|Tema 1236",
+    "trecho": "STF Tema 1236 [Trânsito em Julgado; RG: Há] (ARE 1309642): TESE: Nos casamentos e uniões estáveis envolvendo pessoa maior de 70 anos, o regime de separação de bens previsto no art. 1.641, II, do Código Civil, pode ser afastado por expressa manifestação de vontade das partes, mediante escritura pública.",
+    "arquivo": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "url": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ }
+}

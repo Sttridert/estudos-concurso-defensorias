@@ -536,7 +536,7 @@ def main():
                         "tipo": q["tipo_cobranca"], "catalogo_xml": cat_xml, "edital_xml": ed_xml, "detalhe": q["detalhe"] or "", "comentario": q["c_texto"] or "",
                         "pegadinha": q["c_peg"] or "", "dispositivos": "; ".join(x.replace("|", ", ") for x in ds), "gab": gab}
                 X.append(L.cartao(COR, TINTA, rot, f"{q['ano']}  ·  {sig(q['instituicao'])}  ·  Questão {q['numero']}", sub,
-                                  limpa(q["enunciado"]), [limpa(q[f"alt_{x}"]) for x in "abcde"], aviso="ANULADA" if q["situacao"] == "anulada" else ("TEXTO A CONFERIR" if q["situacao"] == "revisar_texto" else None), resp=resp, base=base_de(q, n_cap, rot)))
+                                  limpa(q["enunciado"]), [limpa(q[f"alt_{x}"]) for x in "abcde"], aviso="ANULADA" if q["situacao"] == "anulada" else "DESATUALIZADA" if q["situacao"] == "desatualizada" else ("TEXTO A CONFERIR" if q["situacao"] == "revisar_texto" else None), resp=resp, base=base_de(q, n_cap, rot)))
 
     for c in ordem_q:
         n_cap = cap_de[c]

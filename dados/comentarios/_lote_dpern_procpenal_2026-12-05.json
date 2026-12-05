@@ -1,0 +1,1782 @@
+{
+ "2018 - DPE-PE - Defensor Público|86": {
+  "c": "D é a certa: o advogado não é condição de validade da lavratura do flagrante; se o preso não indicar advogado, cópia integral do auto vai para a Defensoria em até 24 horas. A e C erram a espécie de flagrante (houve perseguição, não ação retardada), B exige defensor no ato e E trata as 24 horas como prazo para prender, o que não existe quando há perseguição ininterrupta.",
+  "p": "O prazo de 24 horas é para comunicar e enviar o auto, não para limitar a perseguição.",
+  "d": [
+   "CPP|art. 306, §1º",
+   "CPP|art. 302, III"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 306, §1º",
+    "trecho": "Em até 24 (vinte e quatro) horas após a\nrealização da prisão",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 302, III",
+    "trecho": "é perseguido, logo após, pela autoridade, pelo ofendido ou por qualquer\npessoa",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|87": {
+  "c": "D é a alternativa do gabarito: com a sentença condenatória, a discussão sobre o excesso de prazo da cautelar fica superada. Apoio próximo: encerrada a instrução, fica superada a alegação de excesso de prazo (Súmula 52 do STJ) e a pronúncia supera o excesso na instrução (Súmula 21), o que derruba C. As demais afirmativas contrariam a orientação dos tribunais (confirmar).",
+  "p": "Cada marco (instrução encerrada, pronúncia, sentença) esvazia a queixa de demora anterior.",
+  "d": [
+   "STJ|Súmula 52",
+   "STJ|Súmula 21"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "STJ|Súmula 52",
+    "trecho": "STJ Súmula 52: Encerrada a instrução criminal, fica superada a alegação de constrangimento por excesso de prazo.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STJ|Súmula 21",
+    "trecho": "STJ Súmula 21: Pronunciado o réu, fica superada a alegação do constrangimento ilegal da prisão por excesso de prazo na instrução.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|88": {
+  "c": "B é a certa: o defensor tem acesso ao que já está documentado, como o relatório do cumprimento da busca e o auto de apreensão. A e D querem acesso a diligências em andamento ou antes de acontecerem; C e E negam acesso a peças já juntadas.",
+  "p": "A Súmula Vinculante 14 vale para o que já está documentado, não para a diligência em curso.",
+  "d": [
+   "STF|Súmula Vinculante 14"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STF|Súmula Vinculante 14",
+    "trecho": "STF Súmula Vinculante 14: É direito do defensor, no interesse do representado, ter acesso amplo aos elementos de prova que, já documentados em procedimento investigatório realizado por órgão com competência de polícia judiciária, digam respeito ao exercício do direito de defesa.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|89": {
+  "c": "D é a certa: cabe recurso em sentido estrito contra a decisão que não recebe a denúncia e contra a que declara extinta a punibilidade. Apelação, correição, carta testemunhável e recurso de ofício não são a via indicada para essas duas decisões.",
+  "p": "Rejeitou a denúncia ou extinguiu a punibilidade: recurso em sentido estrito (no Juizado, apelação).",
+  "d": [
+   "CPP|art. 581, I",
+   "CPP|art. 581, VIII"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 581, I",
+    "trecho": "que não receber a denúncia ou a queixa",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 581, VIII",
+    "trecho": "que decretar a prescrição ou julgar, por outro modo, extinta a\npunibilidade",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|90": {
+  "c": "O gabarito aponta II e III. I está errado porque a nulidade por inobservância da prevenção é relativa (Súmula 706). IV está errado porque é nulo o novo julgamento com jurado que já atuou no anterior (Súmula 206). II (entrevista reservada como nulidade relativa) segue a jurisprudência (confirmar). III é duvidoso: o CPP manda o juiz nomear defensor para apresentar a defesa quando ela não vem, o que indica que a peça é obrigatória.",
+  "p": "Conferir o item III antes de decorar: o art. 408 manda nomear defensor.",
+  "d": [
+   "STF|Súmula 706",
+   "STF|Súmula 206",
+   "CPP|art. 408"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "STF|Súmula 706",
+    "trecho": "STF Súmula 706: É relativa a nulidade decorrente da inobservância da competência penal por prevenção.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STF|Súmula 206",
+    "trecho": "STF Súmula 206: É nulo o julgamento ulterior pelo júri com a participação de jurado que funcionou em julgamento anterior do mesmo processo.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 408",
+    "trecho": "Não apresentada\na resposta no prazo legal, o juiz nomeará defensor para oferecê-la",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|91": {
+  "c": "C é a certa: a expedição da precatória não suspende a instrução. A erra porque a falta de intimação da expedição é nulidade relativa (Súmula 155); B porque, intimada a defesa da expedição, não é preciso intimar da data no juízo deprecado (Súmula 273 do STJ); D porque o interrogatório pode ser feito fora da sede; E porque a sentença não fica condicionada à devolução.",
+  "p": "Precatória não para o processo.",
+  "d": [
+   "CPP|art. 222, §1º",
+   "STF|Súmula 155",
+   "STJ|Súmula 273"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 222, §1º",
+    "trecho": "A expedição da precatória não suspenderá a instrução\ncriminal",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STF|Súmula 155",
+    "trecho": "STF Súmula 155: É relativa a nulidade do processo criminal por falta de intimação da expedição de precatória para inquirição de testemunha.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STJ|Súmula 273",
+    "trecho": "STJ Súmula 273: Intimada a defesa da expedição da carta precatória, torna-se desnecessária intimação da data da audiência no juízo deprecado.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|92": {
+  "c": "O gabarito é E: transação e suspensão condicional também se aplicam à ação penal privada, segundo o STJ (confirmar). A erra: no Juizado não há citação por edital, o caso vai ao juízo comum. B: a competência segue a pena máxima de até 2 anos, cumulada ou não com multa. C: na causa complexa o processo vai ao juízo comum e segue o rito do CPP, não o sumaríssimo. D: contra a rejeição cabe apelação em 10 dias.",
+  "p": "No Juizado, rejeição da denúncia se ataca por apelação, não por recurso em sentido estrito.",
+  "d": [
+   "Lei 9.099/1995|art. 61",
+   "Lei 9.099/1995|art. 66, parágrafo único",
+   "Lei 9.099/1995|art. 82",
+   "Lei 9.099/1995|art. 82, §1º"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Lei 9.099/1995|art. 61",
+    "trecho": "pena máxima não superior a 2 (dois) anos, cumulada ou não com multa",
+    "arquivo": "dados/fontes/lei_9099_1995_juizados.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9099.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 9.099/1995|art. 66, parágrafo único",
+    "trecho": "Não encontrado o acusado para ser citado",
+    "arquivo": "dados/fontes/lei_9099_1995_juizados.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9099.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 9.099/1995|art. 82",
+    "trecho": "Da decisão de rejeição da denúncia ou queixa e da sentença caberá apelação",
+    "arquivo": "dados/fontes/lei_9099_1995_juizados.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9099.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 9.099/1995|art. 82, §1º",
+    "trecho": "A apelação será interposta no prazo de dez dias",
+    "arquivo": "dados/fontes/lei_9099_1995_juizados.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9099.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|93": {
+  "c": "O gabarito é E: o habeas corpus pode apontar nulidade absoluta mesmo depois do trânsito em julgado (confirmar a posição do STF). A erra: não se discute custas em habeas corpus (Súmula 395). D e B tratam de situações em que a liberdade pode ou não estar em risco: não cabe contra pena de multa (Súmula 693). C: o habeas corpus não admite produção de provas.",
+  "p": "Sem risco à liberdade de ir e vir, não há habeas corpus.",
+  "d": [
+   "CPP|art. 648, VI",
+   "STF|Súmula 395",
+   "STF|Súmula 693"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 648, VI",
+    "trecho": "quando o processo for manifestamente nulo",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STF|Súmula 395",
+    "trecho": "STF Súmula 395: Não se conhece de recurso de \"habeas corpus\" cujo objeto seja resolver sôbre o ônus das custas, por não estar mais em causa a liberdade de locomoção.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STF|Súmula 693",
+    "trecho": "STF Súmula 693: Não cabe \"habeas corpus\" contra decisão condenatória a pena de multa, ou relativo a processo em curso por infração penal a que a pena pecuniária seja a única cominada.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|94": {
+  "c": "D é a certa: é válida a citação por edital que indica o dispositivo penal, mesmo sem transcrever a denúncia (Súmula 366). A erra: a carta rogatória suspende a prescrição. B: comparecendo o acusado, o processo apenas segue. C: sem comparecimento nem advogado, processo e prescrição ficam suspensos. E: na hora certa não há suspensão, nomeia-se defensor.",
+  "p": "Edital: suspende (art. 366). Hora certa: segue com defensor dativo.",
+  "d": [
+   "STF|Súmula 366",
+   "CPP|art. 368",
+   "CPP|art. 366",
+   "CPP|art. 362, parágrafo único"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STF|Súmula 366",
+    "trecho": "STF Súmula 366: Não é nula a citação por edital que indica o dispositivo da lei penal, embora não transcreva a denúncia ou queixa, ou não resuma os fatos em que se baseia.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 368",
+    "trecho": "sabido, será citado\nmediante carta rogatória, suspendendo-se o curso do prazo de prescrição",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 366",
+    "trecho": "Se o acusado, citado por edital, não comparecer, nem constituir\nadvogado",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 362, parágrafo único",
+    "trecho": "se o acusado\nnão comparecer, ser-lhe-á nomeado defensor dativo",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|29": {
+  "c": "Errado: a participação do membro do Ministério Público na investigação não gera impedimento nem suspeição para oferecer a denúncia (Súmula 234 do STJ). A primeira parte, sobre o poder de investigação, é verdadeira (Tema 184 do STF).",
+  "p": "Investigar e depois denunciar é permitido.",
+  "d": [
+   "STJ|Súmula 234",
+   "STF|Tema 184"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STJ|Súmula 234",
+    "trecho": "STJ Súmula 234: A participação de membro do Ministério Público na fase investigatória criminal não acarreta o seu impedimento ou suspeição para o oferecimento da denúncia.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STF|Tema 184",
+    "trecho": "STF Tema 184 [Trânsito em Julgado; RG: Há] (RE 593727): TESE: O Ministério Público dispõe de competência para promover, por autoridade própria, e por prazo razoável, investigações de natureza penal, desde que respeitados os direitos e garantias que assistem a qualquer indiciado ou a qualquer pessoa sob investigação do Estado, observadas, sempre, por seus agentes, as hipóteses de reserva constitucional de jurisdição e, também, as prerrogativas profissionais de que se acham investidos, em nosso País, os Advogados (Lei 8.906/1994, art. 7º, notadamente os incisos I, II, III, XI, XIII, XIV e XIX), sem prejuízo da possibilidade – sempre presente no Estado democrático de Direito – do permanente controle jurisdicional dos atos, necessariamente documentados (Súmula Vinculante 14), praticados pelos membros dessa Instituição.",
+    "arquivo": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "url": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|66": {
+  "c": "Errado: no crime contra a honra de servidor em razão das funções, a legitimidade é concorrente (queixa do ofendido ou denúncia condicionada à representação), e não só pública condicionada (Súmula 714).",
+  "p": "Decorar a palavra 'concorrente'.",
+  "d": [
+   "STF|Súmula 714"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STF|Súmula 714",
+    "trecho": "STF Súmula 714: É concorrente a legitimidade do ofendido, mediante queixa, e do Ministério Público, condicionada à representação do ofendido, para a ação penal por crime contra a honra de servidor público em razão do exercício de suas funções.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|89": {
+  "c": "Errado: a ação penal pública é função privativa do Ministério Público, e o juiz ou o delegado não podem iniciar processo sem acusação, nem em contravenção. Na inércia, cabe ação privada subsidiária, não 'ação sem demanda'.",
+  "p": "Processo de ofício ou por portaria não sobreviveu à Constituição de 1988.",
+  "d": [
+   "CF|art. 129, I"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CF|art. 129, I",
+    "trecho": "promover, privativamente, a ação penal pública",
+    "arquivo": "dados/fontes/cf_1988_constituicao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|90": {
+  "c": "O gabarito oficial marca Errado, mas a justificativa publicada pela banca, guardada nos fontes do projeto, diz Certo. A divergência precisa ser resolvida no site da Cebraspe. Pelo conteúdo, a sentença que aplica medida de segurança ao inimputável é absolutória (imprópria), mas a ação de prevenção também pode terminar sem absolvição formal ou com outro resultado (confirmar).",
+  "p": "Não decorar este item sem conferir o gabarito definitivo.",
+  "d": [
+   "CPP|art. 386, parágrafo único, III"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 386, parágrafo único, III",
+    "trecho": "aplicará medida de segurança, se cabível",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|91": {
+  "c": "Errado: a sentença do perdão judicial é declaratória da extinção da punibilidade (Súmula 18 do STJ). 'Sentença suicida' é o nome doutrinário da decisão cujo dispositivo contradiz a fundamentação, o que nada tem a ver com perdão judicial.",
+  "p": "Suicida = fundamentação e conclusão em choque.",
+  "d": [
+   "STJ|Súmula 18"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "STJ|Súmula 18",
+    "trecho": "STJ Súmula 18: A sentença concessiva do perdão judicial é declaratória da extinção da punibilidade, não subsistindo qualquer efeito condenatório.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|92": {
+  "c": "Errado: citados por edital, sem comparecimento nem advogado, o processo e a prescrição ficam suspensos; não se nomeia defensor para apresentar resposta antes disso, e o prazo da resposta só começa com o comparecimento.",
+  "p": "No edital, o prazo de resposta espera o réu aparecer.",
+  "d": [
+   "CPP|art. 366",
+   "CPP|art. 396, parágrafo único"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 366",
+    "trecho": "Se o acusado, citado por edital, não comparecer, nem constituir\nadvogado",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 396, parágrafo único",
+    "trecho": "No caso de citação por edital, o prazo para a\ndefesa começará a fluir",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|93": {
+  "c": "Errado: a antecipação de provas não é obrigatória nem se justifica só pelo decurso do tempo; precisa de fundamento concreto (Súmula 455). A preventiva também não decorre automaticamente da suspensão e depende das hipóteses legais, o que é problemático em contravenção.",
+  "p": "'Deverá antecipar' é o sinal de erro.",
+  "d": [
+   "CPP|art. 366",
+   "STJ|Súmula 455"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 366",
+    "trecho": "podendo\no juiz determinar a produção antecipada das provas consideradas urgentes",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STJ|Súmula 455",
+    "trecho": "STJ Súmula 455: A decisão que determina a produção antecipada de provas com base no art. 366 do CPP deve ser concretamente fundamentada, não a justificando unicamente o mero decurso do tempo.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|94": {
+  "c": "Errado: a suspensão da prescrição não é indefinida; é regulada pelo máximo da pena cominada (Súmula 415). A separação do processo em relação ao ausente é possível.",
+  "p": "Suspensão da prescrição tem teto.",
+  "d": [
+   "STJ|Súmula 415"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STJ|Súmula 415",
+    "trecho": "STJ Súmula 415: O período de suspensão do prazo prescricional é regulado pelo máximo da pena cominada.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|95": {
+  "c": "Certo: nos crimes de ação pública, o juiz pode condenar mesmo com pedido de absolvição do Ministério Público e reconhecer agravantes não alegadas.",
+  "p": "É a letra do art. 385, criticada pela doutrina, mas cobrada.",
+  "d": [
+   "CPP|art. 385"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 385",
+    "trecho": "o juiz poderá proferir sentença\ncondenatória, ainda que o Ministério Público tenha opinado pela absolvição",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|96": {
+  "c": "Errado: o prazo de 5 dias para apelar está certo, mas em processo de contravenção as razões são apresentadas em 3 dias, não em 8. Com violência doméstica, a Lei Maria da Penha afasta o rito do Juizado.",
+  "p": "Contravenção: razões em 3 dias.",
+  "d": [
+   "CPP|art. 593",
+   "CPP|art. 600"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 593",
+    "trecho": "Caberá apelação no prazo de 5 (cinco) dias",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 600",
+    "trecho": "terão o prazo de oito dias cada um para oferecer razões, salvo nos processos de\ncontravenção, em que o prazo será de três dias",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|98": {
+  "c": "Errado: o júri brasileiro não é escabinado (leigos e togados julgando juntos). É formado por um juiz togado, que preside, e 25 jurados, dos quais 7 compõem o conselho de sentença, que decide sozinho os fatos.",
+  "p": "Escabinado é modelo misto; o nosso é o júri.",
+  "d": [
+   "CPP|art. 447"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 447",
+    "trecho": "O Tribunal do Júri é composto por 1 (um) juiz togado",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|99": {
+  "c": "Errado: se o advogado falta sem justificativa e o réu não constitui outro, o julgamento é adiado uma vez; a Defensoria é intimada para o novo julgamento, e não nomeada para atuar na mesma sessão.",
+  "p": "A regra é adiar, não improvisar a defesa.",
+  "d": [
+   "CPP|art. 456, §1º",
+   "CPP|art. 456, §2º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 456, §1º",
+    "trecho": "o julgamento\nserá adiado somente uma vez",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 456, §2º",
+    "trecho": "o juiz intimará a Defensoria Pública para o novo julgamento",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|100": {
+  "c": "Errado: o réu pode calar, e a acusação não pode usar o silêncio como argumento contra ele nos debates, sob pena de nulidade.",
+  "p": "'Quem cala consente' é nulidade no plenário.",
+  "d": [
+   "CPP|art. 478, II"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 478, II",
+    "trecho": "ao silêncio do acusado ou à ausência de interrogatório",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|101": {
+  "c": "Certo pelo gabarito: com o reconhecimento de homicídio culposo, o juiz presidente passa a julgar. A doutrina chama de desclassificação própria ou imprópria conforme os jurados indiquem ou não o novo crime, e a classificação do nome varia entre autores (confirmar).",
+  "p": "O efeito legal é certo; o nome (própria/imprópria) é doutrina.",
+  "d": [
+   "CPP|art. 492, §1º"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 492, §1º",
+    "trecho": "Se houver desclassificação da infração para\noutra, de competência do juiz singular",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|102": {
+  "c": "Errado: os policiais responsáveis pela prisão ou pela investigação não podem estar presentes na audiência de custódia.",
+  "p": "Defensor sim, policiais da prisão não.",
+  "d": [
+   "Resolução CNJ 213/2015|art. 4º, parágrafo único"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Resolução CNJ 213/2015|art. 4º, parágrafo único",
+    "trecho": "É vedada a presença dos agentes policiais responsáveis pela prisão ou pela investigação",
+    "arquivo": "dados/fontes/res_cnj_213_2015_custodia.txt",
+    "url": "https://atos.cnj.jus.br/atos/detalhar/2234",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|103": {
+  "c": "Errado: a liberdade sem fiança concedida pela pobreza não é desvinculada; o preso fica sujeito às obrigações dos arts. 327 e 328 e, se for o caso, a outras cautelares.",
+  "p": "Sem fiança não significa sem obrigações.",
+  "d": [
+   "CPP|art. 350"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 350",
+    "trecho": "Nos casos em que couber fiança, o juiz, verificando a situação econômica do\npreso",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|104": {
+  "c": "Certo: na custódia o juiz não faz perguntas para produzir prova sobre o fato, mas deve perguntar sobre o tratamento recebido e sobre tortura e maus-tratos.",
+  "p": "Custódia olha a prisão, não o mérito.",
+  "d": [
+   "Resolução CNJ 213/2015|art. 8º, VI",
+   "Resolução CNJ 213/2015|art. 8º, VIII"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Resolução CNJ 213/2015|art. 8º, VI",
+    "trecho": "perguntar sobre o tratamento recebido em todos os locais",
+    "arquivo": "dados/fontes/res_cnj_213_2015_custodia.txt",
+    "url": "https://atos.cnj.jus.br/atos/detalhar/2234",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Resolução CNJ 213/2015|art. 8º, VIII",
+    "trecho": "abster-se de formular perguntas com finalidade de produzir prova",
+    "arquivo": "dados/fontes/res_cnj_213_2015_custodia.txt",
+    "url": "https://atos.cnj.jus.br/atos/detalhar/2234",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|25": {
+  "c": "B é a certa: competência pelo lugar da consumação (ou do último ato de execução na tentativa) e, quando a consumação ocorre fora do país, pelo último ato praticado no Brasil. A erra: a prevenção vale ainda que o ato seja anterior à denúncia. C: no estelionato por cheque sem fundos, vale o domicílio da vítima. D descreve a continência. E: a separação é facultativa.",
+  "p": "Cheque sem fundos mudou: domicílio da vítima.",
+  "d": [
+   "CPP|art. 70, caput e §1º",
+   "CPP|art. 70, §4º",
+   "CPP|art. 83",
+   "CPP|art. 80"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 70, caput e §1º",
+    "trecho": "A competência será, de regra, determinada pelo lugar em que se\nconsumar a infração, ou, no caso de tentativa, pelo lugar em que for praticado o último\nato de execução.\n§ 1o Se, iniciada a execução no território nacional,\na infração se consumar fora dele, a competência será determinada pelo lugar em que\ntiver sido praticado, no Brasil, o último ato de execução",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 70, §4º",
+    "trecho": "pelo local do\ndomicílio da vítima",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 83",
+    "trecho": "ainda que anterior ao oferecimento da denúncia ou da queixa",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 80",
+    "trecho": "Será facultativa a separação dos processos",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|26": {
+  "c": "A é a certa: sem autorização judicial ou fora das hipóteses legais, é ilícita a prova obtida abrindo carta ou pacote (Tema 1041 do STF, que ressalva o sistema prisional). B erra porque a prova ilícita pode beneficiar a defesa (doutrina); C porque o juiz pode indeferir provas irrelevantes; E porque a confissão é divisível e retratável.",
+  "p": "Confissão: divisível e retratável.",
+  "d": [
+   "STF|Tema 1041",
+   "CPP|art. 200",
+   "CPP|art. 400, §1º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STF|Tema 1041",
+    "trecho": "STF Tema 1041 [Trânsito em Julgado; RG: Há] (RE 1116949): TESE: (1) Sem autorização judicial ou fora das hipóteses legais, é ilícita a prova obtida mediante abertura de carta, telegrama, pacote ou meio análogo, salvo se ocorrida em estabelecimento penitenciário, quando houver fundados indícios da prática de atividades ilícitas; (2) Em relação a abertura de encomenda postada nos Correios, a prova obtida somente será lícita quando houver fundados indícios da prática de atividade ilícita, formalizando-se as providências adotadas para fins de controle administrativo ou judicial. OBS: Tese anteriormente definida: \"Sem autorização judicial ou fora das hipóteses legais, é ilícita a prova obtida mediante abertura de carta, telegrama, pacote ou meio análogo.\"",
+    "arquivo": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "url": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 200",
+    "trecho": "A confissão será divisível e retratável",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 400, §1º",
+    "trecho": "podendo o juiz indeferir as consideradas irrelevantes, impertinentes ou\nprotelatórias",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|27": {
+  "c": "E é a certa: no concurso de pessoas, o recurso de um réu aproveita aos outros quando fundado em motivo não pessoal, como a atipicidade (o celular não era produto de crime). A erra: o defensor não é obrigado a recorrer. B: prevalece, em regra, a vontade de recorrer da defesa técnica (Súmula 705). C: o Ministério Público nunca pode desistir, mas a defesa pode. D: o absolvido pode ter interesse em mudar o fundamento.",
+  "p": "Motivo objetivo se estende ao corréu.",
+  "d": [
+   "CPP|art. 580",
+   "CPP|art. 574",
+   "CPP|art. 576",
+   "STF|Súmula 705"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 580",
+    "trecho": "se fundado\nem motivos que não sejam de caráter exclusivamente pessoal, aproveitará aos\noutros",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 574",
+    "trecho": "Os recursos serão voluntários",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 576",
+    "trecho": "O Ministério Público não poderá desistir de recurso que haja\ninterposto",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STF|Súmula 705",
+    "trecho": "STF Súmula 705: A renúncia do réu ao direito de apelação, manifestada sem a assistência do defensor, não impede o conhecimento da apelação por este interposta.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|29": {
+  "c": "O gabarito é D: a interceptação exige crime punido com reclusão, mas a prova de crime punido com detenção descoberto por acaso pode ser usada. A parte 'sem qualquer ligação' depende da jurisprudência sobre encontro fortuito (confirmar). A erra: cabe pedido verbal em caso excepcional. B: o prazo é de 15 dias renovável, e se admitem renovações sucessivas, sem limite de uma só. C: aplica-se o juízo aparente. E: admite-se prova emprestada.",
+  "p": "Detenção não autoriza a interceptação, mas pode aparecer nela.",
+  "d": [
+   "Lei 9.296/1996|art. 2º, III",
+   "Lei 9.296/1996|art. 4º, §1º",
+   "Lei 9.296/1996|art. 5º",
+   "STF|Tema 661"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Lei 9.296/1996|art. 2º, III",
+    "trecho": "punida, no máximo, com pena de\ndetenção",
+    "arquivo": "dados/fontes/lei_9296_1996_interceptacao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9296.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 9.296/1996|art. 4º, §1º",
+    "trecho": "o juiz poderá admitir que o pedido seja formulado verbalmente",
+    "arquivo": "dados/fontes/lei_9296_1996_interceptacao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9296.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 9.296/1996|art. 5º",
+    "trecho": "renovável por\nigual tempo uma vez comprovada a indispensabilidade",
+    "arquivo": "dados/fontes/lei_9296_1996_interceptacao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9296.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STF|Tema 661",
+    "trecho": "STF Tema 661 [Trânsito em Julgado; RG: Há] (RE 625263): TESE: São lícitas as sucessivas renovações de interceptação telefônica, desde que, verificados os requisitos do artigo 2º da Lei nº 9.296/1996 e demonstrada a necessidade da medida diante de elementos concretos e a complexidade da investigação, a decisão judicial inicial e as prorrogações sejam devidamente motivadas, com justificativa legítima, ainda que sucinta, a embasar a continuidade das investigações.",
+    "arquivo": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "url": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|30": {
+  "c": "B é a alternativa do gabarito: o desaforamento cabe por interesse da ordem pública, dúvida sobre a imparcialidade do júri, segurança do acusado e excesso de serviço; o excesso de serviço tem regra própria (art. 428). A erra: pronúncia não se baseia só em testemunho indireto (Tema 1260). C e D contrariam a jurisprudência sobre alegações finais e leitura da pronúncia (confirmar). E contraria o entendimento que admite a absolvição em revisão criminal (confirmar).",
+  "p": "Excesso de serviço está no art. 428, separado das outras hipóteses.",
+  "d": [
+   "CPP|art. 427",
+   "CPP|art. 428",
+   "STJ|Tema 1260"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 427",
+    "trecho": "Se o interesse da ordem pública o reclamar ou houver dúvida\nsobre a imparcialidade do júri",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 428",
+    "trecho": "em razão do\ncomprovado excesso de serviço",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STJ|Tema 1260",
+    "trecho": "STJ Tema 1260 [Acórdão Publicado] (REsp 2048687/BA): TESE: 1. A pronúncia não pode se basear, exclusivamente, em elementos informativos do inquérito, ressalvadas as exceções contidas na parte final do 155, caput, do CPP (provas cautelares, não repetíveis e antecipadas). 2. O testemunho indireto ou de ouvir dizer é prova lícita e admissível no ordenamento jurídico brasileiro, mas, mesmo se produzido em juízo, não é suficiente, por si só, para atingir o standard probatório exigido para a decisão de pronúncia. 3. Em contextos de intimidação da prova, criminalidade organizada, facções criminosas, silenciamento imposto à vítima ou à testemunha e outras hipóteses objetivamente demonstradas de irrepetibilidade ou dificuldade substancial de produção da prova direta, o testemunho indireto qualificado poderá assumir maior relevo probatório, desde que submetido a controle judicial estrito e não dissociado das garantias do contraditório e da ampla defesa",
+    "arquivo": "dados/fontes/stj_temas_repetitivos.txt",
+    "url": "dados/fontes/stj_temas_repetitivos.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|84": {
+  "c": "E é a certa: cabe o acordo quando a vítima é mulher, desde que o caso não seja violência doméstica nem crime por razões do sexo feminino; a vítima é intimada da homologação e do descumprimento. A erra: não cabe em crime violento. B: o descumprimento pode justificar não oferecer a suspensão. C: quem foi beneficiado por transação nos 5 anos anteriores não tem direito. D: o juiz devolve ao Ministério Público para reformular, não ao procurador-geral.",
+  "p": "Vítima mulher não basta para vedar; o que veda é a violência doméstica ou de gênero.",
+  "d": [
+   "CPP|art. 28-A, §2º, IV",
+   "CPP|art. 28-A, §9º",
+   "CPP|art. 28-A, §2º, III",
+   "CPP|art. 28-A, §5º",
+   "CPP|art. 28-A, §11"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 28-A, §2º, IV",
+    "trecho": "praticados contra a mulher por razões da condição de sexo feminino",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 28-A, §9º",
+    "trecho": "A vítima\nserá intimada da homologação do acordo",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 28-A, §2º, III",
+    "trecho": "ter sido\no agente beneficiado nos 5 (cinco) anos anteriores",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 28-A, §5º",
+    "trecho": "devolverá os autos ao Ministério Público",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 28-A, §11",
+    "trecho": "poderá ser utilizado pelo Ministério Público como justificativa",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|85": {
+  "c": "O gabarito é A: pedir diligências manifestamente protelatórias com o prazo vencido equivale a inércia e abre a queixa subsidiária (posição doutrinária; confirmar). B erra: o Ministério Público pode repudiar a queixa e oferecer denúncia substitutiva, não arquivar. C descreve outra situação (arquivamento indireto). D e E contrariam a regra de arquivamento e de seus efeitos.",
+  "p": "Subsidiária exige inércia, e protelar pode ser inércia.",
+  "d": [
+   "CPP|art. 29"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 29",
+    "trecho": "Será admitida ação privada nos crimes\nde ação pública, se esta não for intentada no prazo legal, cabendo ao Ministério\nPúblico aditar a queixa, repudiá-la e oferecer denúncia substitutiva",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|86": {
+  "c": "O gabarito é D: na ação exclusivamente privada julgada no júri por conexão, a falta do defensor do querelante à sessão gera perempção (doutrina; confirmar). A erra: a falta de um querelante não atinge os outros. B: a audiência de conciliação anterior ao recebimento não gera perempção (confirmar). C: não se nomeia defensor para evitar a perempção. E: na subsidiária não há perempção; o Ministério Público retoma a ação.",
+  "p": "Perempção é só da ação exclusivamente privada.",
+  "d": [
+   "CPP|art. 60, III",
+   "CPP|art. 29"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 60, III",
+    "trecho": "quando o querelante deixar de comparecer, sem motivo justificado",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 29",
+    "trecho": "retomar a ação como parte principal",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|87": {
+  "c": "A é a certa: nenhum item está correto. I contraria a Súmula 708 (renunciando o único defensor, o réu deve ser intimado para constituir outro). II contraria a Súmula 337 do STJ (cabe a suspensão condicional na desclassificação e na procedência parcial). III contraria a Súmula 523 (falta de defesa é nulidade absoluta, mas a deficiência exige prova de prejuízo).",
+  "p": "Falta e deficiência de defesa têm efeitos diferentes.",
+  "d": [
+   "STF|Súmula 708",
+   "STJ|Súmula 337",
+   "STF|Súmula 523"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STF|Súmula 708",
+    "trecho": "STF Súmula 708: É nulo o julgamento da apelação se, após a manifestação nos autos da renúncia do único defensor, o réu não foi previamente intimado para constituir outro.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STJ|Súmula 337",
+    "trecho": "STJ Súmula 337: É cabível a suspensão condicional do processo na desclassificação do crime e na procedência parcial da pretensão punitiva.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STF|Súmula 523",
+    "trecho": "STF Súmula 523: No processo penal, a falta da defesa constitui nulidade absoluta, mas a sua deficiência só o anulará se houver prova de prejuízo para o réu.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|88": {
+  "c": "C é a certa: II e IV. Qualquer pessoa pode impetrar habeas corpus, e o STF admite o habeas corpus coletivo (confirmar o precedente). I erra: não cabe quando só há pena de multa (Súmula 693). III erra: a pena restritiva pode ser convertida em prisão, e o habeas corpus pode discutir ilegalidade que ameace a liberdade (confirmar).",
+  "p": "Só multa: sem habeas corpus.",
+  "d": [
+   "CPP|art. 654",
+   "STF|Súmula 693"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 654",
+    "trecho": "O habeas corpus poderá ser impetrado por qualquer pessoa",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STF|Súmula 693",
+    "trecho": "STF Súmula 693: Não cabe \"habeas corpus\" contra decisão condenatória a pena de multa, ou relativo a processo em curso por infração penal a que a pena pecuniária seja a única cominada.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|89": {
+  "c": "A é a certa: contra a impronúncia e a absolvição sumária cabe apelação. O recurso em sentido estrito é para a pronúncia.",
+  "p": "Vogal com vogal: Impronúncia e Absolvição, Apelação.",
+  "d": [
+   "CPP|art. 416"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 416",
+    "trecho": "Contra a sentença de impronúncia ou de absolvição sumária\ncaberá apelação",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|135": {
+  "c": "Errado: permitir que o juiz mande produzir prova de ofício, inclusive antes da ação penal, é traço inquisitorial, não acusatório.",
+  "p": "Juiz que busca prova se afasta do sistema acusatório.",
+  "d": [
+   "CPP|art. 156, I",
+   "CPP|art. 3º-A"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 156, I",
+    "trecho": "ordenar, mesmo antes de iniciada a ação penal, a produção antecipada de\nprovas",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 3º-A",
+    "trecho": "O\nprocesso penal terá estrutura acusatória",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|136": {
+  "c": "Errado pelo gabarito: a exigência de representação, por favorecer o réu, alcança fatos anteriores em certas fases, e não só os praticados depois (a extensão foi fixada pela jurisprudência; confirmar). Atenção: a Lei 15.397/2026 revogou o §5º do art. 171, e o estelionato voltou a ser tratado de outra forma; a resposta reflete a lei da época da prova.",
+  "p": "Lei nova revogou a regra cobrada: conferir o art. 171 atual.",
+  "d": [
+   "CF|art. 5º, XL"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CF|art. 5º, XL",
+    "trecho": "a lei penal não retroagirá, salvo para beneficiar o réu",
+    "arquivo": "dados/fontes/cf_1988_constituicao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|137": {
+  "c": "Certo: a falta de audiência de custódia, por si, não solta automaticamente o preso (posição do STF; confirmar), e a prisão preventiva não pode ser decretada de ofício, exigindo requerimento ou representação.",
+  "p": "Preventiva de ofício não existe mais.",
+  "d": [
+   "CPP|art. 311"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 311",
+    "trecho": "a requerimento do Ministério\nPúblico, do querelante ou do assistente, ou por representação da\nautoridade policial",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|138": {
+  "c": "Errado pelo gabarito: no Brasil como Estado requerido, aplica-se a lei processual brasileira ao ato. Há tratados de cooperação que permitem observar formalidades pedidas pelo Estado requerente, o que torna o item discutível (confirmar).",
+  "p": "Regra: lei do lugar do ato.",
+  "d": [
+   "CPP|art. 1º, I"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 1º, I",
+    "trecho": "os tratados, as convenções e regras de direito internacional",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|139": {
+  "c": "Certo pelo gabarito: a confissão feita para o acordo não serve como prova para condenar o corréu que não aderiu (doutrina e jurisprudência; confirmar). A lei apenas exige a confissão formal e circunstanciada para o acordo.",
+  "p": "Confissão negocial não vira prova contra terceiro.",
+  "d": [
+   "CPP|art. 28-A"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 28-A",
+    "trecho": "tendo o investigado confessado formal e\ncircunstancialmente a prática de infração penal",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|140": {
+  "c": "Errado: o juiz não pode obrigar o Ministério Público a oferecer o acordo; a recusa se discute remetendo o caso ao órgão superior do próprio Ministério Público.",
+  "p": "Controle da recusa é interno ao Ministério Público.",
+  "d": [
+   "CPP|art. 28-A, §14"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 28-A, §14",
+    "trecho": "poderá requerer a remessa dos autos a\nórgão superior",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|141": {
+  "c": "Certo pelo gabarito: o delegado pode propor a colaboração, e o STF passou a exigir a anuência do Ministério Público para a eficácia do acordo (confirmar a decisão do Plenário; há julgado anterior, na ADI 5508, que validou a atuação do delegado).",
+  "p": "Há duas decisões do STF em épocas diferentes: conferir a mais recente.",
+  "d": [],
+  "pend": 1,
+  "fontes": []
+ },
+ "2022 - DPE-RS - Defensor Público|142": {
+  "c": "Errado: a pronúncia deve verificar a materialidade e os indícios de autoria ou de participação; o partícipe também precisa de indícios.",
+  "p": "A lei fala em autoria 'ou de participação'.",
+  "d": [
+   "CPP|art. 413",
+   "CPP|art. 414"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 413",
+    "trecho": "da existência\nde indícios suficientes de autoria ou de participação",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 414",
+    "trecho": "o juiz,\nfundamentadamente, impronunciará o acusado",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|143": {
+  "c": "Certo: não comparecendo a testemunha intimada e arrolada como imprescindível, o juiz suspende e manda conduzi-la ou adia o julgamento para o primeiro dia desimpedido.",
+  "p": "Imprescindível exige pedido com endereço e intimação por mandado.",
+  "d": [
+   "CPP|art. 461, §1º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 461, §1º",
+    "trecho": "mandará conduzi-la ou adiará\no julgamento para o primeiro dia desimpedido",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|144": {
+  "c": "Errado: na primeira fase do júri, o inimputável só é absolvido sumariamente se a inimputabilidade for a única tese da defesa. Como há outra tese (coação moral irresistível), o juiz não pode aplicar a medida de segurança dessa forma, ainda que as partes concordem.",
+  "p": "Duas teses de defesa: vai ao júri.",
+  "d": [
+   "CPP|art. 415, parágrafo único"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 415, parágrafo único",
+    "trecho": "salvo quando esta\nfor a única tese defensiva",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|145": {
+  "c": "Errado: no processo penal, os prazos contam da data da intimação, e não da juntada do mandado (Súmula 710).",
+  "p": "Diferente do processo civil.",
+  "d": [
+   "STF|Súmula 710"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STF|Súmula 710",
+    "trecho": "STF Súmula 710: No processo penal, contam-se os prazos da data da intimação, e não da juntada aos autos do mandado ou da carta precatória ou de ordem.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|148": {
+  "c": "Certo: se a existência do crime depender de questão séria sobre o estado civil, a ação penal fica suspensa até o trânsito em julgado da sentença cível, sem prejuízo das testemunhas e provas urgentes. O art. 92 usa 'ficará suspenso', e o item fala em 'é permitido'.",
+  "p": "Estado civil: suspensão ligada à decisão cível definitiva.",
+  "d": [
+   "CPP|art. 92"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 92",
+    "trecho": "o curso da ação penal ficará suspenso até que no juízo cível seja a\ncontrovérsia dirimida",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|161": {
+  "c": "Certo pelo gabarito: o item afirma que a 'fundada suspeita' tem sido aplicada historicamente com perfilamento racial. É uma constatação sociológica, não uma regra legal; a lei só exige a fundada suspeita (confirmar os estudos e julgados).",
+  "p": "A lei não define o que é fundada suspeita.",
+  "d": [
+   "CPP|art. 244"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 244",
+    "trecho": "A busca pessoal independerá de mandado, no caso de prisão ou quando\nhouver fundada suspeita",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|25": {
+  "c": "A é a certa: legitimidade concorrente do ofendido (queixa) e do Ministério Público (condicionada à representação). 'De forma cumulativa' na alternativa deve ser lido como as duas vias abertas. As demais excluem uma das vias ou dispensam a representação.",
+  "p": "A palavra técnica é 'concorrente'.",
+  "d": [
+   "STF|Súmula 714"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STF|Súmula 714",
+    "trecho": "STF Súmula 714: É concorrente a legitimidade do ofendido, mediante queixa, e do Ministério Público, condicionada à representação do ofendido, para a ação penal por crime contra a honra de servidor público em razão do exercício de suas funções.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|26": {
+  "c": "D é a certa: recusado o acordo, a defesa pede a remessa ao órgão superior do Ministério Público, que decide; o juiz não pode obrigar. Que essa decisão superior não admite novo recurso é orientação doutrinária (confirmar).",
+  "p": "Juiz não oferece nem obriga a oferecer acordo.",
+  "d": [
+   "CPP|art. 28-A, §14"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 28-A, §14",
+    "trecho": "poderá requerer a remessa dos autos a\nórgão superior",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|27": {
+  "c": "B é a certa: o juiz presidente é o primeiro a perguntar; nas testemunhas de defesa, o defensor pergunta antes do Ministério Público e do assistente, mas depois do juiz.",
+  "p": "A pergunta é quem inicia, não qual parte vem primeiro.",
+  "d": [
+   "CPP|art. 473",
+   "CPP|art. 473, §1º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 473",
+    "trecho": "o juiz presidente, o Ministério Público, o\nassistente, o querelante e o defensor do acusado tomarão, sucessiva e\ndiretamente",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 473, §1º",
+    "trecho": "o defensor do acusado formulará as perguntas antes do\nMinistério Público",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|29": {
+  "c": "D é a certa: o testemunho indireto é lícito, mas sozinho não basta para a pronúncia (Tema 1260 do STJ).",
+  "p": "Ouvir dizer é admissível, mas insuficiente sozinho.",
+  "d": [
+   "STJ|Tema 1260"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STJ|Tema 1260",
+    "trecho": "STJ Tema 1260 [Acórdão Publicado] (REsp 2048687/BA): TESE: 1. A pronúncia não pode se basear, exclusivamente, em elementos informativos do inquérito, ressalvadas as exceções contidas na parte final do 155, caput, do CPP (provas cautelares, não repetíveis e antecipadas). 2. O testemunho indireto ou de ouvir dizer é prova lícita e admissível no ordenamento jurídico brasileiro, mas, mesmo se produzido em juízo, não é suficiente, por si só, para atingir o standard probatório exigido para a decisão de pronúncia. 3. Em contextos de intimidação da prova, criminalidade organizada, facções criminosas, silenciamento imposto à vítima ou à testemunha e outras hipóteses objetivamente demonstradas de irrepetibilidade ou dificuldade substancial de produção da prova direta, o testemunho indireto qualificado poderá assumir maior relevo probatório, desde que submetido a controle judicial estrito e não dissociado das garantias do contraditório e da ampla defesa",
+    "arquivo": "dados/fontes/stj_temas_repetitivos.txt",
+    "url": "dados/fontes/stj_temas_repetitivos.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|31": {
+  "c": "D é a certa: não cabe exceção de suspeição contra o delegado, embora ele deva se declarar suspeito; eventual vício do inquérito só anula algo se houver prejuízo (a lei usa 'deverão', e a alternativa, 'pode').",
+  "p": "Contra delegado não há exceção de suspeição.",
+  "d": [
+   "CPP|art. 107"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 107",
+    "trecho": "Não se poderá opor suspeição às autoridades policiais nos\natos do inquérito",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|42": {
+  "c": "B é a certa: o STF não conhece de habeas corpus contra decisão de relator que nega liminar em habeas corpus em tribunal superior (Súmula 691), salvo teratologia, o que o enunciado afasta.",
+  "p": "Súmula 691: sem ilegalidade flagrante, não conhece.",
+  "d": [
+   "STF|Súmula 691"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STF|Súmula 691",
+    "trecho": "STF Súmula 691: Não compete ao Supremo Tribunal Federal conhecer de \"habeas corpus\" impetrado contra decisão do Relator que, em habeas corpus requerido a tribunal superior, indefere a liminar.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|81": {
+  "c": "C é a certa: delegado e Ministério Público podem requisitar de órgãos públicos ou empresas privadas dados cadastrais de vítima ou suspeitos em crimes como o tráfico de pessoas. D erra: o STF admite renovações sucessivas da interceptação (Tema 661). B: a suspeição da autoridade não anula por si o inquérito. A e E tratam dos efeitos do arquivamento de modo incorreto.",
+  "p": "Dados cadastrais: requisição direta, sem juiz.",
+  "d": [
+   "CPP|art. 13-A",
+   "STF|Tema 661",
+   "CPP|art. 67, III",
+   "CPP|art. 67, I"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 13-A",
+    "trecho": "dados e\ninformações cadastrais da vítima ou de suspeitos",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STF|Tema 661",
+    "trecho": "STF Tema 661 [Trânsito em Julgado; RG: Há] (RE 625263): TESE: São lícitas as sucessivas renovações de interceptação telefônica, desde que, verificados os requisitos do artigo 2º da Lei nº 9.296/1996 e demonstrada a necessidade da medida diante de elementos concretos e a complexidade da investigação, a decisão judicial inicial e as prorrogações sejam devidamente motivadas, com justificativa legítima, ainda que sucinta, a embasar a continuidade das investigações.",
+    "arquivo": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "url": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 67, III",
+    "trecho": "a sentença absolutória que decidir que o fato imputado não constitui\ncrime",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 67, I",
+    "trecho": "o despacho de arquivamento do\ninquérito",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|82": {
+  "c": "E é a certa: cabe suspender o exercício da função pública quando houver justo receio de uso para praticar crimes, a pedido da autoridade policial ou das partes. A erra: excludente de ilicitude leva à liberdade provisória, não a relaxamento. B: para homem, exige ser o único responsável pelo filho. C: crime hediondo é inafiançável. D: preventiva exige crime doloso com pena máxima superior a 4 anos.",
+  "p": "Superior a 4 anos e doloso.",
+  "d": [
+   "CPP|art. 319, VI",
+   "CPP|art. 310, §1º",
+   "CPP|art. 318, VI",
+   "CPP|art. 313, I"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 319, VI",
+    "trecho": "suspensão do\nexercício de função pública",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 310, §1º",
+    "trecho": "em qualquer das condições constantes dos\nincisos I, II ou III do\ncaput do art. 23 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940\n(Código Penal), poderá, fundamentadamente, conceder ao acusado liberdade\nprovisória",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 318, VI",
+    "trecho": "homem, caso seja o único\nresponsável pelos cuidados do filho",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 313, I",
+    "trecho": "nos crimes dolosos punidos\ncom pena privativa de liberdade máxima superior a 4 (quatro) anos",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|83": {
+  "c": "O gabarito é D: o juiz do júri pode decretar a perda do cargo, inclusive de militar, quando o crime não tem relação com a atividade militar (jurisprudência do STJ; confirmar). As outras alternativas também se resolvem por julgados que não estão nas fontes do projeto (confirmar).",
+  "p": "Crime comum de militar julgado pelo júri pode gerar perda do cargo.",
+  "d": [],
+  "pend": 1,
+  "fontes": []
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|84": {
+  "c": "O gabarito é C: a intimação pessoal da Defensoria sobre o julgamento do habeas corpus só é necessária se houver pedido de sustentação oral. B erra porque a nulidade se sujeita a preclusão; A porque a sentença oral gravada dispensa transcrição; D porque o habeas corpus alcança cautelares diversas da prisão (confirmar essas posições).",
+  "p": "Quer ser avisado do julgamento do habeas corpus: peça a sustentação.",
+  "d": [],
+  "pend": 1,
+  "fontes": []
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|8": {
+  "c": "O gabarito é D: o habeas corpus pode controlar a duração razoável da investigação. Ele não serve para reexame de provas (A e E), para impugnar decreto geral sobre vacinação (B) nem como substituto de recurso ou revisão (C), segundo a jurisprudência (confirmar).",
+  "p": "Habeas corpus não revolve prova.",
+  "d": [
+   "CF|art. 5º, LXXVIII"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CF|art. 5º, LXXVIII",
+    "trecho": "a todos, no âmbito judicial e administrativo, são assegurados a \n\n razoável duração do processo",
+    "arquivo": "dados/fontes/cf_1988_constituicao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|46": {
+  "c": "A é a certa: na conexão entre crimes de mesma categoria de jurisdição, prevalece o lugar do crime com a pena mais grave, que é o roubo circunstanciado, em Ji-Paraná.",
+  "p": "Primeiro a pena mais grave; depois o número de infrações; por último a prevenção.",
+  "d": [
+   "CPP|art. 78, II, a"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 78, II, a",
+    "trecho": "preponderará a do lugar da infração, à qual for cominada a pena mais grave",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|47": {
+  "c": "E é a certa: a sentença que reconhece a inexistência material do fato impede a ação civil. Arquivamento, extinção da punibilidade e atipicidade não impedem.",
+  "p": "Só trava o cível a certeza de que o fato não existiu (ou excludentes específicas).",
+  "d": [
+   "CPP|art. 66",
+   "CPP|art. 67"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 66",
+    "trecho": "a\ninexistência material do fato",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 67",
+    "trecho": "Não impedirão igualmente a propositura da ação civil",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|48": {
+  "c": "B é a certa: a instalação pode ocorrer por operação policial disfarçada ou à noite, exceto na casa. A erra: exige penas máximas superiores a 4 anos. C: são 15 dias renováveis. D: o período noturno é possível. E: a gravação por um interlocutor pode ser usada pela defesa.",
+  "p": "'Superiores a 4', não 'igual ou superior'.",
+  "d": [
+   "Lei 9.296/1996|art. 8º-A, §2º",
+   "Lei 9.296/1996|art. 8º-A, II",
+   "Lei 9.296/1996|art. 8º-A, §3º",
+   "Lei 9.296/1996|art. 8º-A, §4º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 9.296/1996|art. 8º-A, §2º",
+    "trecho": "por meio de operação policial\ndisfarçada ou no período noturno, exceto na casa",
+    "arquivo": "dados/fontes/lei_9296_1996_interceptacao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9296.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 9.296/1996|art. 8º-A, II",
+    "trecho": "superiores a 4 (quatro) anos",
+    "arquivo": "dados/fontes/lei_9296_1996_interceptacao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9296.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 9.296/1996|art. 8º-A, §3º",
+    "trecho": "não poderá exceder o prazo de 15 (quinze) dias",
+    "arquivo": "dados/fontes/lei_9296_1996_interceptacao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9296.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 9.296/1996|art. 8º-A, §4º",
+    "trecho": "em matéria de defesa, quando demonstrada a integridade da\ngravação",
+    "arquivo": "dados/fontes/lei_9296_1996_interceptacao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9296.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|49": {
+  "c": "B é a certa: no júri, cabe apelação quando ocorre nulidade posterior à pronúncia.",
+  "p": "Antes da pronúncia a história é outra; depois, apelação.",
+  "d": [
+   "CPP|art. 593, III, a"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 593, III, a",
+    "trecho": "ocorrer\nnulidade posterior à pronúncia",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|50": {
+  "c": "O gabarito é E: não achado o acusado, o caso sai do Juizado para a vara comum, onde cabe edital, suspensão do processo e da prescrição e antecipação de provas urgentes; a oitiva antecipada de policiais pelo risco de esquecimento é jurisprudência (confirmar). D erra ao dizer que o juízo deve antecipar todas as provas testemunhais.",
+  "p": "Antecipação exige fundamento concreto (Súmula 455).",
+  "d": [
+   "Lei 9.099/1995|art. 66, parágrafo único",
+   "CPP|art. 366",
+   "STJ|Súmula 455"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Lei 9.099/1995|art. 66, parágrafo único",
+    "trecho": "Não encontrado o acusado para ser citado",
+    "arquivo": "dados/fontes/lei_9099_1995_juizados.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9099.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 366",
+    "trecho": "podendo\no juiz determinar a produção antecipada das provas consideradas urgentes",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STJ|Súmula 455",
+    "trecho": "STJ Súmula 455: A decisão que determina a produção antecipada de provas com base no art. 366 do CPP deve ser concretamente fundamentada, não a justificando unicamente o mero decurso do tempo.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|23": {
+  "c": "O gabarito é E: o policial civil vai ao júri, e o policial militar à justiça militar. Atenção: o enunciado não diz que a vítima era militar. Pela Constituição, homicídio doloso de militar contra civil é do júri; assim o gabarito só se sustenta em hipótese que o enunciado não informa. Conferir se houve anulação ou alteração.",
+  "p": "Militar que mata civil vai ao júri.",
+  "d": [
+   "CF|art. 125, §4º"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CF|art. 125, §4º",
+    "trecho": "ressalvada a competência do júri quando a \n\n vítima for civil",
+    "arquivo": "dados/fontes/cf_1988_constituicao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|24": {
+  "c": "A é a certa: com o indiciado solto, o inquérito tem 30 dias e, se o fato for de difícil elucidação, a autoridade pode pedir mais prazo para outras diligências.",
+  "p": "10 dias é o prazo do preso; 30, o do solto.",
+  "d": [
+   "CPP|art. 10",
+   "CPP|art. 10, §3º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 10",
+    "trecho": "no prazo de 10 dias, se o\nindiciado tiver sido preso em flagrante",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 10, §3º",
+    "trecho": "Quando o fato for de difícil elucidação, e o\nindiciado estiver solto",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|25": {
+  "c": "A é a certa: só o item II. A prova emprestada é admitida com contraditório, sem exigir identidade de partes (orientação do STJ; confirmar), e pode vir de outro inquérito.",
+  "p": "O essencial é o contraditório.",
+  "d": [
+   "CF|art. 5º, LV"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CF|art. 5º, LV",
+    "trecho": "são assegurados o contraditório e ampla defesa",
+    "arquivo": "dados/fontes/cf_1988_constituicao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|26": {
+  "c": "D é a certa: o assistente pode apelar quando o Ministério Público não recorre. A erra: podem atuar também o representante legal e os sucessores. B: o corréu não pode ser assistente. C: a lei não veda a Defensoria (confirmar a atuação). E: a assistência é da ação pública.",
+  "p": "Recurso do assistente é supletivo.",
+  "d": [
+   "CPP|art. 598",
+   "CPP|art. 268",
+   "CPP|art. 270",
+   "STF|Súmula 448"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 598",
+    "trecho": "não for interposta apelação pelo Ministério Público no prazo\nlegal",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 268",
+    "trecho": "como assistente\ndo Ministério Público, o ofendido ou seu representante legal",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 270",
+    "trecho": "O co-réu no mesmo processo não poderá intervir como assistente",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STF|Súmula 448",
+    "trecho": "STF Súmula 448: O prazo para o assistente recorrer, supletivamente, começa a correr imediatamente após o transcurso do prazo do Ministério Público.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|27": {
+  "c": "E é a certa: havendo fundadas razões, cabe busca domiciliar para colher elemento de convicção, inclusive em favor do réu. A erra: a lei fala em cartas abertas ou não (alcance limitado pela Constituição). B: busca domiciliar é reservada ao juiz. C: a busca pessoal no curso da domiciliar independe de mandado. D: pode ser à noite se o morador consentir.",
+  "p": "Busca também serve à defesa.",
+  "d": [
+   "CPP|art. 240, §1º, e",
+   "CPP|art. 244",
+   "CPP|art. 245",
+   "CF|art. 5º, XI"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 240, §1º, e",
+    "trecho": "descobrir objetos necessários à prova de infração ou à defesa do réu",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 244",
+    "trecho": "determinada no curso de busca domiciliar",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 245",
+    "trecho": "salvo se o morador\nconsentir que se realizem à noite",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CF|art. 5º, XI",
+    "trecho": "por determinação \n\n judicial",
+    "arquivo": "dados/fontes/cf_1988_constituicao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|28": {
+  "c": "C é a certa: cabe preventiva para garantir medidas protetivas em violência doméstica contra a mulher, sem exigir pena superior a 4 anos nem reincidência. A erra: o flagrante impróprio é admitido. B: em crime inafiançável a falta do mandado não impede a prisão. D descreve o flagrante presumido. E: há flagrante em crime permanente.",
+  "p": "Art. 313, III dispensa o patamar de pena.",
+  "d": [
+   "CPP|art. 313, III",
+   "CPP|art. 302, III",
+   "CPP|art. 287",
+   "CPP|art. 303"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 313, III",
+    "trecho": "para garantir a execução das medidas\nprotetivas de urgência",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 302, III",
+    "trecho": "é perseguido, logo após",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 287",
+    "trecho": "a falta de exibição do mandado não obstará\na prisão",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 303",
+    "trecho": "Nas infrações permanentes, entende-se o agente em flagrante delito",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|29": {
+  "c": "C é a certa: III e IV. Cabe recurso em sentido estrito contra a pronúncia e contra a desclassificação, e não há pedido de reconsideração de decisão colegiada (confirmar essa posição). I erra: reconsideração não suspende prazo. II erra: em recurso só da defesa, não se pode piorar a pena.",
+  "p": "Reformatio in pejus vale também para a multa.",
+  "d": [
+   "CPP|art. 581, IV",
+   "CPP|art. 581, II",
+   "CPP|art. 617"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 581, IV",
+    "trecho": "que pronunciar o réu",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 581, II",
+    "trecho": "que concluir pela incompetência do juízo",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 617",
+    "trecho": "não podendo, porém, ser agravada\na pena, quando somente o réu houver apelado da sentença",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|30": {
+  "c": "D é a certa: o recolhimento domiciliar noturno conta para detração mesmo sem monitoração eletrônica, somando-se as horas e convertendo em dias: 72 noites de 9 horas dão 648 horas, ou 27 dias (Tema 1155 do STJ).",
+  "p": "Soma as horas e divide por 24.",
+  "d": [
+   "STJ|Tema 1155"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STJ|Tema 1155",
+    "trecho": "STJ Tema 1155 [Trânsito em Julgado] (REsp 1977135/SC): TESE: 1) O período de recolhimento obrigatório noturno e nos dias de folga, por comprometer o status libertatis do acusado, deve ser reconhecido como período a ser detraído da pena privativa de liberdade e da medida de segurança, em homenagem aos princípios da proporcionalidade e do non bis in idem. 2) O monitoramento eletrônico associado, atribuição do Estado, não é condição indeclinável para a detração dos períodos de submissão a essas medidas cautelares, não se justificando distinção de tratamento ao investigado ao qual não é determinado e disponibilizado o aparelhamento. 3) As horas de recolhimento domiciliar noturno e nos dias de folga devem ser convertidas em dias para contagem da detração da pena. Se no cômputo total remanescer período menor que vinte e quatro horas, essa fração de dia deverá ser desprezada.",
+    "arquivo": "dados/fontes/stj_temas_repetitivos.txt",
+    "url": "dados/fontes/stj_temas_repetitivos.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ }
+}

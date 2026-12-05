@@ -1,0 +1,2119 @@
+{
+ "2018 - DPE-PE - Defensor Público|66": {
+  "c": "C (itens II e V). II: no crime falho (tentativa perfeita) o agente faz tudo o que podia e o resultado não vem. V: delito de circulação é o praticado com veículo. I erra: plurissubsistente é o crime cuja conduta se divide em vários atos; com vários agentes é plurissubjetivo. III erra: crime vago é o que tem sujeito passivo sem personalidade, como a coletividade. IV erra: crime a prazo é o que depende do decurso de um tempo. Classificações doutrinárias (confirmar).",
+  "p": "Plurissubsistente (atos) não é plurissubjetivo (agentes).",
+  "d": [],
+  "pend": 1,
+  "fontes": []
+ },
+ "2018 - DPE-PE - Defensor Público|67": {
+  "c": "C: para a majorante do tráfico interestadual basta a intenção demonstrada, sem cruzar a fronteira. A contraria a Súmula 522 (falsa identidade é típica). B contraria a Súmula 589 (não há insignificância contra a mulher no âmbito doméstico). D contraria a Súmula 582 (roubo consumado com a inversão da posse). E contraria a Súmula 567 (vigilância não torna o crime impossível).",
+  "p": "Todas as erradas invertem uma súmula do STJ.",
+  "d": [
+   "Súmula|STJ 587",
+   "Súmula|STJ 522",
+   "Súmula|STJ 589",
+   "Súmula|STJ 582",
+   "Súmula|STJ 567"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Súmula|STJ 587",
+    "trecho": "STJ Súmula 587: Para a incidência da majorante prevista no art. 40, V, da Lei n. 11.343/2006, é desnecessária a efetiva transposição de fronteiras entre estados da Federação, sendo suficiente a demonstração inequívoca da intenção de realizar o tráfico interestadual.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Súmula|STJ 522",
+    "trecho": "STJ Súmula 522: A conduta de atribuir-se falsa identidade perante autoridade policial é típica, ainda que em situação de alegada autodefesa.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Súmula|STJ 589",
+    "trecho": "STJ Súmula 589: É inaplicável o princípio da insignificância nos crimes ou contravenções penais praticados contra a mulher no âmbito das relações domésticas.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Súmula|STJ 582",
+    "trecho": "STJ Súmula 582: Consuma-se o crime de roubo com a inversão da posse do bem mediante emprego de violência ou grave ameaça, ainda que por breve tempo e em seguida à perseguição imediata ao agente e recuperação da coisa roubada, sendo prescindível a posse mansa e pacífica ou desvigiada.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Súmula|STJ 567",
+    "trecho": "STJ Súmula 567: Sistema de vigilância realizado por monitoramento eletrônico ou por existência de segurança no interior de estabelecimento comercial, por si só, não torna impossível a configuração do crime de furto.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|68": {
+  "c": "A: quem se omite diante da tortura, tendo o dever de evitá-la ou apurá-la, responde pela Lei de Tortura, inclusive quando a vítima presa sofre ato não previsto em lei (a omissão tem pena menor). B: a ação controlada em organização criminosa é previamente comunicada ao juiz. C: a interdição na lavagem de dinheiro é pelo dobro do tempo da pena (confirmar na Lei 9.613). D: na Lei 13.869/2019 os efeitos de perda do cargo e inabilitação (1 a 5 anos) não são automáticos e dependem de reincidência. E: o disparo é crime desde que não tenha por finalidade outro crime.",
+  "p": "A prova é de 2018; a lei de abuso de autoridade mudou em 2019.",
+  "d": [
+   "Lei 9.455/1997|art. 1, §2º",
+   "Lei 12.850/2013|art. 8, §1º",
+   "Lei 10.826/2003|art. 15",
+   "Lei 13.869/2019|art. 4, parágrafo único"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Lei 9.455/1997|art. 1, §2º",
+    "trecho": "evitá-las ou apurá-las, incorre na pena de detenção de um a quatro anos.",
+    "arquivo": "dados/fontes/lei_9455_1997_tortura.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9455.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 12.850/2013|art. 8, §1º",
+    "trecho": "comunicado ao juiz competente que, se for o caso, estabelecerá os seus limites e comunicará ao Ministério Público.",
+    "arquivo": "dados/fontes/lei_12850_2013_orcrim.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12850.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 10.826/2003|art. 15",
+    "trecho": "desde que essa conduta não tenha\ncomo finalidade a prática de outro crime:",
+    "arquivo": "dados/fontes/lei_10826_2003_armas.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 13.869/2019|art. 4, parágrafo único",
+    "trecho": "reincidência em crime de abuso de autoridade e não são automáticos, devendo ser declarados motivadamente na sentença.",
+    "arquivo": "dados/fontes/lei_13869_2019_abuso.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|71": {
+  "c": "B: a teoria ecológica ou da desorganização social, da Escola de Chicago, liga o crime a áreas da cidade. A inverte positivistas e clássicos. C: o labelling approach nega a causa ontológica e olha o controle social. D: o método dedutivo clássico vai do abstrato para o concreto. E: os clássicos defendiam princípios absolutos contra penas desproporcionais. Doutrina (confirmar).",
+  "p": "Muitas erradas apenas trocam as escolas de lugar.",
+  "d": [],
+  "pend": 1,
+  "fontes": []
+ },
+ "2018 - DPE-PE - Defensor Público|72": {
+  "c": "E (itens IV e V). IV: a retratação do Código Penal alcança calúnia e difamação, não a injúria. V: a retratação é do querelado e não se comunica aos demais. I erra: nenhuma pena passa da pessoa do condenado, e a multa não se cobra dos herdeiros. II inverte: anistia é por lei; indulto e graça, por decreto. III erra: receber indenização não é renúncia tácita.",
+  "p": "A multa é pena: morre com o agente.",
+  "d": [
+   "CP|art. 143",
+   "CP|art. 104, parágrafo único"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 143",
+    "trecho": "se retrata cabalmente da calúnia ou da\ndifamação, fica isento de pena.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 104, parágrafo único",
+    "trecho": "indenização do dano causado pelo crime.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|73": {
+  "c": "C: na tentativa branca a vítima não é atingida; na cruenta ela é ferida. A inverte desistência voluntária e arrependimento eficaz. B: o arrependimento posterior exige crime sem violência ou grave ameaça. D troca as frases: na desistência é 'posso, mas não quero'; na tentativa, 'quero, mas não posso'. E: a desistência voluntária é tentativa abandonada, não espécie de arrependimento eficaz.",
+  "p": "Fórmula de Frank: quero e não posso (tentativa); posso e não quero (desistência).",
+  "d": [
+   "CP|art. 15",
+   "CP|art. 16"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 15",
+    "trecho": "desiste de prosseguir na\nexecução ou impede que o resultado se produza, só responde pelos atos já praticados.(Redação dada pela Lei nº 7.209, de 11.7.1984)\nArrependimento posterior (Redação\ndada pela Lei nº 7.209, de 11.7.1984)\nArt.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 16",
+    "trecho": "sem violência ou grave ameaça à pessoa,\nreparado o dano ou restituída a coisa, até o recebimento da denúncia ou da queixa, por\nato voluntário do agente, a pena será reduzida de um a dois terços.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|74": {
+  "c": "A: na data da prova, o feminicídio era a forma qualificada do homicídio contra a mulher por razões da condição do sexo feminino (violência doméstica ou menosprezo e discriminação). Hoje é crime autônomo (art. 121-A, Lei 14.994/2024). B: o aumento por omissão de socorro é do homicídio culposo. C: o perdão judicial é do culposo. D: o período posterior ao parto era de três meses. E: violenta emoção logo após injusta provocação é causa de diminuição, não atenuante.",
+  "p": "Atenção à mudança: feminicídio agora está no art. 121-A.",
+  "d": [
+   "CP|art. 121-A",
+   "CP|art. 121, §1º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 121-A",
+    "trecho": "por razões da condição do sexo feminino:",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 121, §1º",
+    "trecho": "violenta emoção, logo em seguida a injusta provocação da vítima, o\njuiz pode reduzir a pena de um sexto a um terço.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|61": {
+  "c": "Certo: o Código adota a ubiquidade para o lugar do crime: conta o local da ação ou omissão e o do resultado produzido ou que deveria ser produzido.",
+  "p": "Lugar: ubiquidade. Tempo: atividade.",
+  "d": [
+   "CP|art. 6"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 6",
+    "trecho": "lugar em que ocorreu a ação\nou omissão, no todo ou em parte, bem como onde se produziu ou deveria produzir-se o\nresultado.(Redação dada pela Lei nº 7.209,\nde 1984)\nExtraterritorialidade (Redação dada pela\nLei nº 7.209, de 1984)\nArt.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|62": {
+  "c": "Certo: a causa relativamente independente que sozinha produz o resultado exclui a imputação; os fatos anteriores são imputados a quem os praticou.",
+  "p": "Só rompe o nexo se 'por si só' produziu o resultado.",
+  "d": [
+   "CP|art. 13, §1º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 13, §1º",
+    "trecho": "superveniência de causa relativamente independente exclui a\nimputação quando, por si só, produziu o resultado;",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|63": {
+  "c": "Certo: pela teoria limitada da culpabilidade, o erro sobre os pressupostos de fato de uma justificante é erro de tipo permissivo.",
+  "p": "Erro sobre a existência ou os limites da justificante é erro de proibição.",
+  "d": [
+   "CP|art. 20, §1º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 20, §1º",
+    "trecho": "situação de fato que, se existisse, tornaria a ação legítima.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|64": {
+  "c": "Errado: a confissão retratada em juízo não vale como atenuante quando não foi usada na condenação. Pela tese atual do STJ (Tema 1194), a atenuante independe do uso pelo juiz, mas a retratação a afasta, salvo se a confissão tiver servido à apuração.",
+  "p": "Retratação muda a resposta.",
+  "d": [
+   "STJ|Tema 1194"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STJ|Tema 1194",
+    "trecho": "STJ Tema 1194 [Trânsito em Julgado] (REsp 2001973/RS): TESE: 1. A atenuante genérica da confissão espontânea, prevista no art. 65, III, d , do Código Penal, é apta a abrandar a pena independentemente de ter sido utilizada na formação do convencimento do julgador e mesmo que existam outros elementos suficientes de prova, desde que não tenha havido retratação, exceto, neste último caso, que a confissão tenha servido à apuração dos fatos. 2. A atenuação deve ser aplicada em menor proporção e não poderá ser considerada preponderante no concurso com agravantes quando o fato confessado for tipificad",
+    "arquivo": "dados/fontes/stj_temas_repetitivos.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|65": {
+  "c": "Certo: o STJ entende que a condenação anterior por porte de droga para consumo próprio não gera reincidência, por ser desproporcional diante das penas do art. 28 (confirmar o julgado).",
+  "p": "O art. 28 não prevê prisão.",
+  "d": [
+   "Lei 11.343/2006|art. 28"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Lei 11.343/2006|art. 28",
+    "trecho": "Quem adquirir, guardar, tiver em depósito, transportar ou trouxer consigo, para consumo pessoal, drogas sem autorização ou em desacordo com determinação legal ou regulamentar será submetido às seguintes penas:",
+    "arquivo": "dados/fontes/lei_11343_2006_drogas.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|67": {
+  "c": "Errado: a sentença que concede perdão judicial declara extinta a punibilidade e não deixa nenhum efeito condenatório, nem reincidência.",
+  "p": "Nem para reincidência.",
+  "d": [
+   "Súmula|STJ 18",
+   "CP|art. 120"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Súmula|STJ 18",
+    "trecho": "STJ Súmula 18: A sentença concessiva do perdão judicial é declaratória da extinção da punibilidade, não subsistindo qualquer efeito condenatório.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 120",
+    "trecho": "não será\nconsiderada para efeitos de reincidência.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|68": {
+  "c": "Certo: no concurso de crimes a prescrição recai sobre cada um isoladamente; na continuidade, não se computa o acréscimo.",
+  "p": "Aumento do concurso não entra na conta da prescrição.",
+  "d": [
+   "CP|art. 119",
+   "Súmula|STF 497"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 119",
+    "trecho": "sobre a pena de cada um, isoladamente.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Súmula|STF 497",
+    "trecho": "STF Súmula 497: Quando se tratar de crime continuado, a prescrição regula-se pela pena imposta na sentença, não se computando o acréscimo decorrente da continuação.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|70": {
+  "c": "Errado: o privilégio no furto qualificado exige qualificadora de ordem objetiva, e o abuso de confiança é subjetiva.",
+  "p": "Abuso de confiança é a qualificadora subjetiva que barra o privilégio.",
+  "d": [
+   "Súmula|STJ 511"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Súmula|STJ 511",
+    "trecho": "STJ Súmula 511: É possível o reconhecimento do privilégio previsto no § 2º do art. 155 do CP nos casos de crime de furto qualificado, se estiverem presentes a primariedade do agente, o pequeno valor da coisa e a qualificadora for de ordem objetiva.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|71": {
+  "c": "Certo: o STJ firmou que o desacato continua sendo crime e não viola a liberdade de expressão do Pacto de São José (confirmar o julgado da Terceira Seção).",
+  "p": "Houve decisão de turma em sentido contrário, depois superada (confirmar).",
+  "d": [
+   "CP|art. 331"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 331",
+    "trecho": "Desacatar\nfuncionário público no exercício da função ou em razão dela:",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|72": {
+  "c": "Errado: CNH vencida não equivale a não ter permissão ou habilitação, e a majorante não se aplica por analogia. Além disso, a relação entre embriaguez e lesão culposa na direção mudou com a forma qualificada por embriaguez para lesão grave ou gravíssima (confirmar o enquadramento).",
+  "p": "Vencida não é inexistente.",
+  "d": [
+   "CTB|art. 302, §1º, I"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CTB|art. 302, §1º, I",
+    "trecho": "não possuir Permissão para Dirigir ou Carteira de Habilitação;",
+    "arquivo": "dados/fontes/lei_9503_1997_ctb.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|73": {
+  "c": "Errado: para o STJ, a arma comprovadamente inapta a disparar torna a conduta atípica (crime impossível); já a arma só desmuniciada continua típica (confirmar os julgados).",
+  "p": "Desmuniciada: crime. Inapta comprovada por perícia: não.",
+  "d": [],
+  "pend": 1,
+  "fontes": []
+ },
+ "2019 - DPE-DF - Defensor Público|74": {
+  "c": "Errado: a associação para o tráfico não é hedionda. O STJ aplica a ela, para o livramento, a regra especial do art. 44, parágrafo único, e a progressão não segue as frações dos hediondos.",
+  "p": "Associação não é tráfico equiparado.",
+  "d": [
+   "STJ|Tema 1355",
+   "Lei 11.343/2006|art. 44, parágrafo único"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STJ|Tema 1355",
+    "trecho": "STJ Tema 1355 [Trânsito em Julgado] (REsp 2073971/SP, REsp 2089938/SP): TESE: Por força da incidência do princípio da especialidade, aplica-se a fração de cumprimento de pena prevista no paragrafo único do art. 44 da Lei n. 11.343/2006 ao delito de associação para o tráfico de drogas, previsto no art. 35 dessa lei federal, para fins de deferimento do livramento condicional.",
+    "arquivo": "dados/fontes/stj_temas_repetitivos.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 11.343/2006|art. 44, parágrafo único",
+    "trecho": "cumprimento de dois terços da pena, vedada sua concessão ao reincidente específico.",
+    "arquivo": "dados/fontes/lei_11343_2006_drogas.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|13": {
+  "c": "D: os dois respondem pelo roubo majorado e pelo estupro qualificado pela idade da vítima (menor de 18 e maior de 14); B, que sabia do intento e vigiou, responde pelo estupro como partícipe. A e B isentam B do estupro. C e A erram a forma simples. E não distingue a participação. O enquadramento de quem vigia como partícipe ou coautor é discutido (confirmar).",
+  "p": "Vigiar sabendo do plano já é concorrer.",
+  "d": [
+   "CP|art. 213, §1º",
+   "CP|art. 29"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 213, §1º",
+    "trecho": "menor de 18 (dezoito)\nou maior de 14 (catorze) anos:",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 29",
+    "trecho": "concorre para o crime incide nas\npenas a este cominadas, na medida de sua culpabilidade.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|14": {
+  "c": "E: tratar o erro sobre os pressupostos de fato da justificante como erro de tipo é a marca da teoria limitada da culpabilidade. Na extremada, seria erro de proibição. As demais são teorias que não resolvem a questão nesses termos.",
+  "p": "Limitada: erro de fato na justificante é de tipo.",
+  "d": [
+   "CP|art. 20, §1º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 20, §1º",
+    "trecho": "situação de fato que, se existisse, tornaria a ação legítima.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|15": {
+  "c": "C: a extorsão é formal, consumando-se sem a vantagem. Roubo, furto e apropriação indébita exigem o resultado patrimonial; a fraude à execução também.",
+  "p": "Súmula 96 do STJ.",
+  "d": [
+   "Súmula|STJ 96"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Súmula|STJ 96",
+    "trecho": "STJ Súmula 96: O crime de extorsão consuma-se independentemente da obtenção da vantagem indevida.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|16": {
+  "c": "E: cabe suspensão condicional da pena (pena até 2 anos, não reincidente). B não cabe porque o roubo tem violência ou grave ameaça. A: não é o único benefício possível. C: a multa substitutiva também não cabe nesse crime. D: livramento exige pena de 2 anos ou mais.",
+  "p": "Crime violento: sem pena alternativa, mas pode haver sursis.",
+  "d": [
+   "CP|art. 77",
+   "CP|art. 44, I"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 77",
+    "trecho": "não superior a 2\n(dois) anos, poderá ser suspensa, por 2 (dois) a 4 (quatro) anos, desde que:",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 44, I",
+    "trecho": "violência ou grave ameaça à pessoa ou, qualquer que seja a pena\naplicada, se o crime for culposo;(Redação dada pela Lei nº 9.714, de 1998)\nII – o réu não for reincidente em crime doloso;",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|17": {
+  "c": "B: quem financia e também vende responde por tráfico com a causa de aumento do financiamento, e não pelo art. 36 em concurso.",
+  "p": "Autofinanciamento é majorante.",
+  "d": [
+   "Lei 11.343/2006|art. 40, VII"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 11.343/2006|art. 40, VII",
+    "trecho": "financiar ou custear a prática do crime.",
+    "arquivo": "dados/fontes/lei_11343_2006_drogas.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|18": {
+  "c": "B: o uso de meios de comunicação social eleva a pena para outra faixa própria, o que é qualificadora.",
+  "p": "Pena própria em novo patamar = qualificadora.",
+  "d": [
+   "Lei 7.716/1989|art. 20, §2º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 7.716/1989|art. 20, §2º",
+    "trecho": "por\nintermédio dos meios de comunicação social, de publicação em redes sociais,\nda rede mundial de computadores ou de publicação de qualquer natureza:",
+    "arquivo": "dados/fontes/lei_7716_1989_racismo.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7716.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|34": {
+  "c": "C: a resolução garante creche e pré-escola aos filhos de preso de 0 a 6 anos. A: nenhum preso exerce função disciplinar. B: o provisório pode alimentar-se às próprias expensas. D: sanções coletivas são proibidas. E: algemas não são instrumento de punição.",
+  "p": "Cuidado com 'em regra' e 'permitidas'.",
+  "d": [
+   "Resolução CNPCP 14/1994|art. 11",
+   "Resolução CNPCP 14/1994|art. 22",
+   "Resolução CNPCP 14/1994|art. 25"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Resolução CNPCP 14/1994|art. 11",
+    "trecho": "será garantido o atendimento em creches e\nem pré-escola.",
+    "arquivo": "dados/fontes/res_cnpcp_14_1994.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Resolução CNPCP 14/1994|art. 22",
+    "trecho": "Nenhum preso deverá desempenhar função ou tarefa disciplinar no estabelecimento\nprisional.",
+    "arquivo": "dados/fontes/res_cnpcp_14_1994.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Resolução CNPCP 14/1994|art. 25",
+    "trecho": "Não serão utilizados como instrumento de punição:",
+    "arquivo": "dados/fontes/res_cnpcp_14_1994.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|64": {
+  "c": "A: o patrocínio de interesse privado perante a administração fazendária é punido com reclusão de 1 a 4 anos e multa. As demais trocam a espécie ou os limites.",
+  "p": "É o crime funcional do art. 3º, III.",
+  "d": [
+   "Lei 8.137/1990|art. 3, III"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 8.137/1990|art. 3, III",
+    "trecho": "patrocinar, direta\nou indiretamente, interesse privado perante a administração fazendária, valendo-se da\nqualidade de funcionário público.",
+    "arquivo": "dados/fontes/lei_8137_1990_tributario.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8137.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|71": {
+  "c": "D: perseguir animal silvestre sem permissão tem pena de detenção e multa, cumulativas.",
+  "p": "Detenção E multa.",
+  "d": [
+   "Lei 9.605/1998|art. 29"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 9.605/1998|art. 29",
+    "trecho": "Matar, perseguir, caçar, apanhar, utilizar espécimes da fauna silvestre,\nnativos ou em rota migratória, sem a devida permissão, licença ou autorização da\nautoridade competente, ou em desacordo com a obtida:",
+    "arquivo": "dados/fontes/lei_9605_1998_ambiental.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|4": {
+  "c": "A: condenação definitiva que não gera reincidência pode ser maus antecedentes, e a eles não se aplica o prazo de cinco anos. B diz o contrário. C aceita condenação não definitiva. D mistura sentença não definitiva. E: após o trânsito já pode haver reincidência.",
+  "p": "O quinquênio é só da reincidência (Tema 150).",
+  "d": [
+   "STF|Tema 150",
+   "Súmula|STJ 444"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STF|Tema 150",
+    "trecho": "STF Tema 150 [Trânsito em Julgado; RG: Há] (RE 593818): TESE: Não se aplica ao reconhecimento dos maus antecedentes o prazo quinquenal de prescrição da reincidência, previsto no art. 64, I, do Código Penal, podendo o julgador, fundamentada e eventualmente, não promover qualquer incremento da pena-base em razão de condenações pretéritas, quando as considerar desimportantes, ou demasiadamente distanciadas no tempo, e, portanto, não necessárias à prevenção e repressão do crime, nos termos do comando do artigo 59, do Código Penal.",
+    "arquivo": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Súmula|STJ 444",
+    "trecho": "STJ Súmula 444: É vedada a utilização de inquéritos policiais e ações penais em curso para agravar a pena-base.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|76": {
+  "c": "E: Fernando errou a pontaria (aberratio ictus), respondendo como se atingisse o visado; achava, por erro, que seria atacado (legítima defesa putativa). Como o erro era evitável, pela teoria limitada fica excluído o dolo e resta o homicídio culposo. A e D tratam o erro como escusável. B fala em redução de pena do erro de proibição. C confunde com resultado diverso do pretendido.",
+  "p": "Precipitação = erro evitável.",
+  "d": [
+   "CP|art. 73",
+   "CP|art. 20, §1º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 73",
+    "trecho": "por acidente ou erro no uso dos meios de execução, o\nagente, ao invés de atingir a pessoa que pretendia ofender, atinge pessoa diversa,\nresponde como se tivesse praticado o crime contra aquela, atendendo-se ao disposto no §\n3º do art.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 20, §1º",
+    "trecho": "deriva de culpa e o fato é punível como crime culposo.(Redação dada pela Lei nº 7.209, de 11.7.1984)\nErro determinado por terceiro (Incluído\npela Lei nº 7.209, de 11.7.1984)\n§ 2º - Responde pelo crime o terceiro que determina o erro.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|77": {
+  "c": "D: obter dados e senhas da própria vítima, enganada por meio eletrônico, é fraude eletrônica (reclusão de 4 a 8 anos e multa), com aumento de 1/3 ao dobro por ser a vítima idosa. A representação é exigida, pois Alexandre não está nas exceções (só maior de 70, entre outras). E erra ao dispensá-la. ATENÇÃO: a Lei 15.397/2026 revogou o §5º do art. 171; hoje a representação não é mais exigida, e a resposta vale para a lei da época. B é furto mediante fraude, em que a vítima não entrega os dados enganada para dispor.",
+  "p": "A regra da representação mudou em 2026: confira antes de responder questões novas.",
+  "d": [
+   "CP|art. 171, §2º-A"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 171, §2º-A",
+    "trecho": "informações fornecidas pela vítima ou por terceiro\ninduzido a erro por meio de redes sociais, contatos telefônicos, envio de\ncorreio eletrônico fraudulento, duplicação de dispositivo eletrônico ou\naplicação de internet, ou por qualquer outro meio fraudulento análogo.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|78": {
+  "c": "A: na imputação objetiva em chave funcional (Jakobs), a conduta que frustra a expectativa social é imputável, e o crime de perigo abstrato dispensa resultado naturalístico. B, C, D e E atribuem às teorias conclusões que não lhes cabem. Questão doutrinária (confirmar).",
+  "p": "Embriaguez ao volante não exige perigo concreto.",
+  "d": [
+   "CTB|art. 306"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CTB|art. 306",
+    "trecho": "Conduzir veículo\nautomotor com capacidade psicomotora alterada em razão da influência de álcool\nou de outra substância psicoativa que determine dependência:",
+    "arquivo": "dados/fontes/lei_9503_1997_ctb.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|80": {
+  "c": "E (itens III, IV e V). III: baixa instrução é atenuante ambiental. IV: cometer o crime em domingo ou feriado é agravante. V: recolhimento domiciliar é pena restritiva da lei. I erra: o perdão ligado à espécie não ameaçada é para guarda doméstica. II erra: o aumento de metade é para espécie rara ou ameaçada, entre outras hipóteses.",
+  "p": "Domingo agrava.",
+  "d": [
+   "Lei 9.605/1998|art. 14, I",
+   "Lei 9.605/1998|art. 15, II, h",
+   "Lei 9.605/1998|art. 8, V",
+   "Lei 9.605/1998|art. 29, §2º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 9.605/1998|art. 14, I",
+    "trecho": "baixo grau de instrução ou escolaridade do agente;",
+    "arquivo": "dados/fontes/lei_9605_1998_ambiental.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 9.605/1998|art. 15, II, h",
+    "trecho": "em domingos ou feriados;",
+    "arquivo": "dados/fontes/lei_9605_1998_ambiental.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 9.605/1998|art. 8, V",
+    "trecho": "recolhimento domiciliar.",
+    "arquivo": "dados/fontes/lei_9605_1998_ambiental.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 9.605/1998|art. 29, §2º",
+    "trecho": "guarda doméstica de espécie silvestre não\nconsiderada ameaçada de extinção, pode o juiz, considerando as circunstâncias, deixar\nde aplicar a pena.",
+    "arquivo": "dados/fontes/lei_9605_1998_ambiental.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|81": {
+  "c": "C (itens I e II). I: a inafiançabilidade não impede a liberdade provisória sem fiança (posição discutida; confirmar no STF). II: a lei pune discriminação por religião. III erra: a perda do cargo não é automática.",
+  "p": "Efeitos da Lei 7.716 precisam ser declarados.",
+  "d": [
+   "Lei 7.716/1989|art. 1",
+   "Lei 7.716/1989|art. 18"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Lei 7.716/1989|art. 1",
+    "trecho": "religião ou\nprocedência nacional.",
+    "arquivo": "dados/fontes/lei_7716_1989_racismo.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7716.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 7.716/1989|art. 18",
+    "trecho": "não são automáticos,\ndevendo ser motivadamente declarados na sentença.",
+    "arquivo": "dados/fontes/lei_7716_1989_racismo.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7716.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|82": {
+  "c": "C: a perda do cargo, mandato ou função não é automática, é motivada e depende de reincidência em abuso de autoridade. A: o sujeito ativo é qualquer agente público, ainda que não servidor. B: o horário vedado é entre 21h e 5h. D: a ação é pública incondicionada. E: o crime de não comunicar a prisão exige que a omissão seja injustificada, o que a alternativa não diz.",
+  "p": "E está quase certa: falta 'injustificadamente'.",
+  "d": [
+   "Lei 13.869/2019|art. 4, parágrafo único",
+   "Lei 13.869/2019|art. 22, §1º, III",
+   "Lei 13.869/2019|art. 3",
+   "Lei 13.869/2019|art. 12"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 13.869/2019|art. 4, parágrafo único",
+    "trecho": "reincidência em crime de abuso de autoridade e não são automáticos, devendo ser declarados motivadamente na sentença.",
+    "arquivo": "dados/fontes/lei_13869_2019_abuso.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 13.869/2019|art. 22, §1º, III",
+    "trecho": "21h (vinte e uma horas) ou antes das 5h (cinco horas).",
+    "arquivo": "dados/fontes/lei_13869_2019_abuso.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 13.869/2019|art. 3",
+    "trecho": "ação penal pública incondicionada.",
+    "arquivo": "dados/fontes/lei_13869_2019_abuso.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 13.869/2019|art. 12",
+    "trecho": "Deixar injustificadamente de comunicar prisão em flagrante à autoridade judiciária no prazo legal:",
+    "arquivo": "dados/fontes/lei_13869_2019_abuso.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|95": {
+  "c": "E (nenhum item). I: não há forma culposa prevista. II: a suspensão do estabelecimento não é efeito automático. III: o crime sobre esses locais se refere aos abertos ao público.",
+  "p": "'Ainda que não abertos' derruba o III.",
+  "d": [
+   "Lei 7.716/1989|art. 18",
+   "Lei 7.716/1989|art. 9"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 7.716/1989|art. 18",
+    "trecho": "não são automáticos,\ndevendo ser motivadamente declarados na sentença.",
+    "arquivo": "dados/fontes/lei_7716_1989_racismo.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7716.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 7.716/1989|art. 9",
+    "trecho": "abertos ao público.",
+    "arquivo": "dados/fontes/lei_7716_1989_racismo.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7716.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|97": {
+  "c": "E: a associação para o tráfico não é hedionda nem equiparada. A: homicídio qualificado-privilegiado não é hediondo. B: epidemia com resultado morte é hediondo. D: tráfico privilegiado não é hediondo. C: o gabarito a considera falsa, mas atenção: desde a Lei 13.964/2019 o rol alcança a arma de uso proibido, e não a de uso restrito, de modo que a frase de C hoje parece verdadeira. Confirmar.",
+  "p": "ALERTA: a alternativa C pode também estar correta pela lei atual.",
+  "d": [
+   "Lei 8.072/1990|art. 1, VII",
+   "Lei 8.072/1990|art. 1, parágrafo único",
+   "STJ|Tema 1355"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Lei 8.072/1990|art. 1, VII",
+    "trecho": "epidemia com resultado morte (art.",
+    "arquivo": "dados/fontes/lei_8072_1990_hediondos.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8072.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 8.072/1990|art. 1, parágrafo único",
+    "trecho": "arma de fogo de uso proibido, previsto no\nart.",
+    "arquivo": "dados/fontes/lei_8072_1990_hediondos.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8072.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STJ|Tema 1355",
+    "trecho": "STJ Tema 1355 [Trânsito em Julgado] (REsp 2073971/SP, REsp 2089938/SP): TESE: Por força da incidência do princípio da especialidade, aplica-se a fração de cumprimento de pena prevista no paragrafo único do art. 44 da Lei n. 11.343/2006 ao delito de associação para o tráfico de drogas, previsto no art. 35 dessa lei federal, para fins de deferimento do livramento condicional.",
+    "arquivo": "dados/fontes/stj_temas_repetitivos.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|99": {
+  "c": "C: arrependimento com reparação espontânea do dano ambiental é circunstância atenuante. Sozinho, não gera substituição, sursis, menor potencial ofensivo nem exclui a ilicitude.",
+  "p": "Reparar atenua.",
+  "d": [
+   "Lei 9.605/1998|art. 14, II"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 9.605/1998|art. 14, II",
+    "trecho": "arrependimento do infrator, manifestado pela espontânea reparação do dano, ou\nlimitação significativa da degradação ambiental causada;",
+    "arquivo": "dados/fontes/lei_9605_1998_ambiental.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|100": {
+  "c": "D: ação controlada é retardar a intervenção, mantendo a observação, para agir no momento mais eficaz. As demais descrevem infiltração, captação ambiental, interceptação e acesso a registros.",
+  "p": "Retardar para colher melhor.",
+  "d": [
+   "Lei 12.850/2013|art. 8"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 12.850/2013|art. 8",
+    "trecho": "Consiste a ação controlada em retardar a intervenção policial ou administrativa relativa à ação praticada por organização criminosa ou a ela vinculada, desde que mantida sob observação e acompanhamento para que a medida legal se concretize no momento mais eficaz à formação de provas e obtenção de informações.",
+    "arquivo": "dados/fontes/lei_12850_2013_orcrim.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12850.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|121": {
+  "c": "Errado: o erro de tipo exclui o dolo, mas permite a punição por crime culposo, se previsto em lei.",
+  "p": "Erro evitável: sobra a culpa.",
+  "d": [
+   "CP|art. 20"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 20",
+    "trecho": "permite a punição por crime culposo, se previsto em lei.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|122": {
+  "c": "Certo: é a estrutura da imputação objetiva (risco proibido, realização no resultado e alcance de proteção da norma). Doutrina de Roxin (confirmar).",
+  "p": "Três degraus: risco, resultado, alcance.",
+  "d": [],
+  "pend": 1,
+  "fontes": []
+ },
+ "2022 - DPE-RS - Defensor Público|123": {
+  "c": "Certo (gabarito): sustenta-se que o erro de proibição no crime culposo só cabe na culpa consciente, em que o agente percebe o descuido e o julga lícito. Posição doutrinária (confirmar).",
+  "p": "Sem representar a conduta, não há como errar sobre sua licitude.",
+  "d": [],
+  "pend": 1,
+  "fontes": []
+ },
+ "2022 - DPE-RS - Defensor Público|124": {
+  "c": "Certo: o omissivo próprio se consuma com o não fazer, independentemente de resultado.",
+  "p": "No impróprio, ao contrário, responde-se pelo resultado.",
+  "d": [
+   "CP|art. 135"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 135",
+    "trecho": "Deixar de prestar assistência, quando possível fazê-lo sem risco pessoal, à criança\nabandonada ou extraviada, ou à pessoa inválida ou ferida, ao desamparo ou em grave e\niminente perigo;",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|125": {
+  "c": "Certo (gabarito): a descrição mistura a finalidade (finalismo) com a valoração da conduta; a afirmação de que o Código adota essa teoria é discutida na doutrina. Confirmar.",
+  "p": "Item doutrinário: estudar com cautela.",
+  "d": [],
+  "pend": 1,
+  "fontes": []
+ },
+ "2022 - DPE-RS - Defensor Público|126": {
+  "c": "Certo: aplica-se a lei mais grave vigente antes de cessar a continuidade ou a permanência.",
+  "p": "É a Súmula 711 do STF.",
+  "d": [
+   "Súmula|STF 711"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Súmula|STF 711",
+    "trecho": "STF Súmula 711: A lei penal mais grave aplica-se ao crime continuado ou ao crime permanente, se a sua vigência é anterior à cessação da continuidade ou da permanência.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|127": {
+  "c": "ATENÇÃO. O gabarito dá a substituição como plenamente admissível. O furto qualificado anterior é doloso, de modo que há reincidência em crime doloso; a lei só permite substituir ao reincidente se a medida for socialmente recomendável e a reincidência não for no mesmo crime. A condenação não ser pelo mesmo crime é só um dos requisitos; o 'plenamente' é discutível.",
+  "p": "Reincidente: precisa também ser socialmente recomendável.",
+  "d": [
+   "CP|art. 44, §3º"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 44, §3º",
+    "trecho": "socialmente\nrecomendável e a reincidência não se tenha operado em virtude da prática do mesmo\ncrime.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|128": {
+  "c": "Certo (gabarito): admite-se o tratamento ambulatorial ao inimputável de baixa periculosidade mesmo em crime punido com reclusão, por entendimento jurisprudencial que flexibiliza o texto do art. 97, o qual indica internação (confirmar o julgado do STJ).",
+  "p": "Lei diz internação; a jurisprudência flexibiliza.",
+  "d": [
+   "CP|art. 97"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 97",
+    "trecho": "o juiz determinará sua\ninternação (art.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|129": {
+  "c": "Errado: facada nas costas não é por si emboscada, e a mutilação depois da morte não qualifica por meio cruel (pode configurar outro crime, contra o cadáver).",
+  "p": "Crueldade exige sofrimento da vítima viva.",
+  "d": [
+   "CP|art. 121",
+   "CP|art. 211"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 121",
+    "trecho": "emboscada, ou mediante dissimulação ou outro recurso que dificulte ou\ntorne impossivel a defesa do ofendido;",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 211",
+    "trecho": "Destruir,\nsubtrair ou ocultar cadáver ou parte dele:",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|130": {
+  "c": "Certo: o privilégio, quando coexiste com qualificadora objetiva, afasta a hediondez, segundo a jurisprudência (confirmar o julgado).",
+  "p": "Homicídio híbrido não é hediondo.",
+  "d": [
+   "Lei 8.072/1990|art. 1, I"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Lei 8.072/1990|art. 1, I",
+    "trecho": "homicídio qualificado (art.",
+    "arquivo": "dados/fontes/lei_8072_1990_hediondos.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8072.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|131": {
+  "c": "Errado pelo gabarito, que admitiu a majorante do repouso noturno no furto qualificado. ALERTA: o STJ, em repetitivo (Tema 1087), decidiu que ela não incide no furto qualificado; hoje o item seria considerado certo. Além disso, a Lei 15.397/2026 mudou o art. 155: o aumento do repouso noturno passou a ser de metade.",
+  "p": "Tese posterior ou contemporânea à prova inverte a resposta.",
+  "d": [
+   "STJ|Tema 1087"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "STJ|Tema 1087",
+    "trecho": "STJ Tema 1087 [Acórdão Publicado - RE Pendente] (REsp 1888756/SP, REsp 1890981/SP, REsp 1891007/RJ): TESE: A causa de aumento prevista no § 1° do art. 155 do Código Penal (prática do crime de furto no período noturno) não incide no crime de furto na sua forma qualificada (§ 4°).",
+    "arquivo": "dados/fontes/stj_temas_repetitivos.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|132": {
+  "c": "Certo: no furto privilegiado o juiz pode aplicar só a multa, e a primariedade se verifica pela folha de antecedentes.",
+  "p": "Folha de antecedentes basta.",
+  "d": [
+   "CP|art. 155, §2º",
+   "Súmula|STJ 636"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 155, §2º",
+    "trecho": "aplicar\nsomente a pena de multa.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Súmula|STJ 636",
+    "trecho": "STJ Súmula 636: A folha de antecedentes criminais é documento suficiente a comprovar os maus antecedentes e a reincidência.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|133": {
+  "c": "Certo: quantidade e natureza da droga só podem pesar em uma das fases da dosimetria, evitando dupla punição.",
+  "p": "Ou na pena-base ou no redutor.",
+  "d": [
+   "STF|Tema 712"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STF|Tema 712",
+    "trecho": "STF Tema 712 [Trânsito em Julgado; RG: Há (com reafirmação de jurisprudência)] (ARE 666334): TESE: As circunstâncias da natureza e da quantidade da droga apreendida devem ser levadas em consideração apenas em uma das fases do cálculo da pena.",
+    "arquivo": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|134": {
+  "c": "Errado pelo gabarito, que seguia a redação anterior da Súmula 630 (exigia reconhecer a traficância). ALERTA: a súmula foi revista e agora admite a atenuante a quem confessa só a posse para uso, em proporção menor. Aqui Pedro admitiu guardar a droga para outrem; confirmar o alcance.",
+  "p": "Súmula 630 mudou: confira a redação atual.",
+  "d": [
+   "Súmula|STJ 630"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Súmula|STJ 630",
+    "trecho": "STJ Súmula 630: A incidência da atenuante da confissão espontânea no crime de tráfico ilícito de entorpecentes quando o acusado admitir a posse ou a propriedade para uso próprio, negando a prática do tráfico de drogas, deve ocorrer em proporção inferior à que seria devida no caso de confissão plena. (TERCEIRA SEÇÃO, julgado em 10/9/2025, DJEN de 2/12/2025) SÚMULA REVISADA: A Terceira Seção, na sessão ordinária de 10/09/2025, ao julgar o REsp 2.001.973/RS (tema repetitivo 1194), deliberou pela REVISÃO do enunciado da Súmula 630. REDAÇÃO ANTERIOR: A incidência da atenuante da confissão espontâne",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|150": {
+  "c": "Errado: depois do trânsito em julgado, quem aplica a lei penal mais benéfica é o juízo da execução, não o da condenação.",
+  "p": "Súmula 611 do STF.",
+  "d": [
+   "Súmula|STF 611",
+   "Lei 7.210/1984|art. 66, I"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Súmula|STF 611",
+    "trecho": "STF Súmula 611: Transitada em julgado a sentença condenatória, compete ao Juízo das execuções a aplicação de lei mais benigna.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 7.210/1984|art. 66, I",
+    "trecho": "aplicar aos casos\njulgados lei posterior que de qualquer modo favorecer o condenado;",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|17": {
+  "c": "A: o gabarito trata a injúria racial como imprescritível, conforme o STF equiparou ao racismo; depois a Lei 14.532/2023 levou o crime para a Lei 7.716/1989. As demais calculam prazos prescricionais que não se aplicam. Confirmar o julgado do STF.",
+  "p": "Hoje a injúria racial está na lei do racismo, com pena maior.",
+  "d": [
+   "Lei 7.716/1989|art. 2-A"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Lei 7.716/1989|art. 2-A",
+    "trecho": "Injuriar alguém, ofendendo-lhe a\ndignidade ou o decoro, em razão de raça, cor, etnia ou procedência nacional.",
+    "arquivo": "dados/fontes/lei_7716_1989_racismo.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7716.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|20": {
+  "c": "C: submeter pessoa sob seu poder, com violência, a intenso sofrimento como castigo é tortura, com aumento por a vítima ter mais de 60 anos.",
+  "p": "Castigo + intenso sofrimento = tortura, não maus-tratos.",
+  "d": [
+   "Lei 9.455/1997|art. 1, II",
+   "Lei 9.455/1997|art. 1, §4º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 9.455/1997|art. 1, II",
+    "trecho": "como forma de aplicar castigo pessoal ou medida de caráter preventivo.",
+    "arquivo": "dados/fontes/lei_9455_1997_tortura.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9455.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 9.455/1997|art. 1, §4º",
+    "trecho": "maior de 60 (sessenta) anos;",
+    "arquivo": "dados/fontes/lei_9455_1997_tortura.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9455.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|21": {
+  "c": "D: o gabarito aplica o arrependimento posterior, diminuição de um a dois terços pela reparação até o recebimento da denúncia em crime sem violência. A: no furto o pagamento não extingue a punibilidade. E: o crime já estava consumado. O enunciado fala em oferecimento da denúncia, não no recebimento, e o pagamento foi em duas parcelas (confirmar).",
+  "p": "O marco é o recebimento, não o oferecimento.",
+  "d": [
+   "CP|art. 16"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 16",
+    "trecho": "até o recebimento da denúncia ou da queixa, por\nato voluntário do agente, a pena será reduzida de um a dois terços.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|22": {
+  "c": "D: o art. 35 alcança também quem se associa para a prática reiterada do financiamento do tráfico. A: não é equiparado a hediondo. B: não exige apreensão de droga. C: exige estabilidade e permanência. E: bastam duas pessoas.",
+  "p": "Duas pessoas já formam a associação.",
+  "d": [
+   "Lei 11.343/2006|art. 35, parágrafo único",
+   "Lei 11.343/2006|art. 35"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 11.343/2006|art. 35, parágrafo único",
+    "trecho": "prática reiterada do crime definido no art. 36 desta Lei.",
+    "arquivo": "dados/fontes/lei_11343_2006_drogas.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 11.343/2006|art. 35",
+    "trecho": "duas ou mais pessoas para o fim de praticar, reiteradamente ou não, qualquer dos crimes previstos nos arts.",
+    "arquivo": "dados/fontes/lei_11343_2006_drogas.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|23": {
+  "c": "A: o STJ não admite usar atos infracionais para aumentar a pena-base, nem como antecedentes, reincidência, personalidade ou conduta social (confirmar o julgado).",
+  "p": "Ato infracional não é antecedente.",
+  "d": [],
+  "pend": 1,
+  "fontes": []
+ },
+ "2022 - DPE-SE - Defensor Público|24": {
+  "c": "D: subtrair os R$ 500 é roubo majorado; obrigar a entregar cartão e senha é extorsão qualificada pela restrição da liberdade, consumada mesmo sem o saque. Crimes de espécies diferentes: concurso material, sem continuidade.",
+  "p": "Extorsão não precisa do saque para consumar.",
+  "d": [
+   "Súmula|STJ 96",
+   "CP|art. 158, §3º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Súmula|STJ 96",
+    "trecho": "STJ Súmula 96: O crime de extorsão consuma-se independentemente da obtenção da vantagem indevida.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 158, §3º",
+    "trecho": "restrição da liberdade da vítima, e essa condição é\nnecessária para a obtenção da vantagem econômica, a pena é de reclusão,\nde 6 (seis) a 12 (doze) anos, além da multa;",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|28": {
+  "c": "E (gabarito): a banca aplica a competência pelo domicílio da vítima (Itabaiana), criada em 2021 para estelionatos por depósito, cheque sem fundos ou transferência. A compra foi paga com talão de outra praça, sem o enunciado dizer que o cheque não tinha fundos; o enquadramento é discutível (confirmar).",
+  "p": "A regra do domicílio vale para hipóteses listadas.",
+  "d": [
+   "CPP|art. 70, §4º"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 70, §4º",
+    "trecho": "domicílio da vítima, e, em caso de pluralidade de vítimas, a\ncompetência firmar-se-á pela prevenção.",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|30": {
+  "c": "E: a prestação pecuniária paga à vítima é descontada da reparação civil, e a vítima ainda pode buscar valor maior no cível.",
+  "p": "Deduz-se, não se soma.",
+  "d": [
+   "CP|art. 45, §1º",
+   "CPP|art. 63, parágrafo único"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 45, §1º",
+    "trecho": "deduzido do montante de\neventual condenação em ação de reparação civil, se coincidentes os beneficiários.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPP|art. 63, parágrafo único",
+    "trecho": "sem prejuízo da liquidação para a apuração do dano efetivamente\nsofrido.",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|32": {
+  "c": "A: com citação por rogatória de réu no exterior em lugar sabido, a prescrição fica suspensa até o cumprimento, que o gabarito traduz como a intimação do acusado. B, E: marcos diferentes. C e D negam a suspensão.",
+  "p": "Não é a juntada que encerra a suspensão.",
+  "d": [
+   "CPP|art. 368"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPP|art. 368",
+    "trecho": "suspendendo-se o curso do prazo de prescrição até o\nseu cumprimento.",
+    "arquivo": "dados/fontes/dl_3689_1941_cpp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|33": {
+  "c": "B: o tempo de prisão provisória e de internação é computado também na medida de segurança (detração). A: a sentença que a aplica ao inimputável é absolutória. C: o limite é a pena máxima abstrata do crime. D: extinta a punibilidade, não se impõe nem subsiste a medida. E: o gabarito rejeita a aplicação provisória como medida de segurança (há a internação provisória como cautelar).",
+  "p": "Detração vale para a medida de segurança.",
+  "d": [
+   "CP|art. 42",
+   "CP|art. 96, parágrafo único",
+   "Súmula|STJ 527"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 42",
+    "trecho": "na medida de\nsegurança, o tempo de prisão provisória, no Brasil ou no estrangeiro, o de prisão\nadministrativa e o de internação em qualquer dos estabelecimentos referidos no artigo\nanterior.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 96, parágrafo único",
+    "trecho": "não se impõe medida de segurança nem\nsubsiste a que tenha sido imposta.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Súmula|STJ 527",
+    "trecho": "STJ Súmula 527: O tempo de duração da medida de segurança não deve ultrapassar o limite máximo da pena abstratamente cominada ao delito praticado.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|39": {
+  "c": "E (gabarito): a execução pode ocorrer em juízo diverso do local da condenação, conforme o domicílio do condenado. A: não há substituição por duas multas. B: a duração, em regra, é a mesma da pena substituída. C: a execução provisória não é admitida (Súmula 643). D: o juízo pode ajustar a forma de cumprimento, não trocar livremente a pena. Confirmar.",
+  "p": "Restritiva só depois do trânsito.",
+  "d": [
+   "Súmula|STJ 643",
+   "CP|art. 55"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Súmula|STJ 643",
+    "trecho": "STJ Súmula 643: A execução da pena restritiva de direitos depende do trânsito em julgado da condenação.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 55",
+    "trecho": "mesma duração da pena privativa de liberdade\nsubstituída, ressalvado o disposto no § 4o do art.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|40": {
+  "c": "A: a violência doméstica impede a substituição por restritiva de direitos, mas não a suspensão condicional da pena. B: reincidência em crime doloso, o que inclui o preterdoloso, impede. C: para o maior de 70 o limite é de 4 anos. D e E: o sursis não se estende às restritivas nem à multa.",
+  "p": "Súmula 588 não fala de sursis.",
+  "d": [
+   "Súmula|STJ 588",
+   "CP|art. 80",
+   "CP|art. 77, §2º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Súmula|STJ 588",
+    "trecho": "STJ Súmula 588: A prática de crime ou contravenção penal contra a mulher com violência ou grave ameaça no ambiente doméstico impossibilita a substituição da pena privativa de liberdade por restritiva de direitos.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 80",
+    "trecho": "não se estende às penas restritivas de direitos\nnem à multa.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 77, §2º",
+    "trecho": "não superior a quatro anos, poderá ser suspensa, por quatro a seis anos, desde que o\ncondenado seja maior de setenta anos de idade, ou razões de saúde justifiquem a\nsuspensão.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|75": {
+  "c": "E: injúria racial e racismo diferem pelo bem jurídico (honra subjetiva x dignidade de um grupo) e, como formulado, pela ação penal. A: o STF estendeu a lei à homofobia e à transfobia. B: a suástica exige o fim de divulgar o nazismo. C: o art. 20 tem tipo aberto. D: o racismo é imprescritível. Depois da Lei 14.532/2023 a injúria racial passou à Lei 7.716/1989; confirmar o regime atual.",
+  "p": "A lei mudou depois da prova.",
+  "d": [
+   "Lei 7.716/1989|art. 20, §1º",
+   "Lei 7.716/1989|art. 2-A"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Lei 7.716/1989|art. 20, §1º",
+    "trecho": "para fins de\ndivulgação do nazismo.",
+    "arquivo": "dados/fontes/lei_7716_1989_racismo.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7716.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 7.716/1989|art. 2-A",
+    "trecho": "Injuriar alguém, ofendendo-lhe a\ndignidade ou o decoro, em razão de raça, cor, etnia ou procedência nacional.",
+    "arquivo": "dados/fontes/lei_7716_1989_racismo.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7716.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|76": {
+  "c": "C: a alteração súbita e fortuita que apenas diminuiu a capacidade de entender leva à condenação com pena reduzida, por analogia com a embriaguez acidental. A, B e D absolvem sem incapacidade total. E agrava sem preordenação.",
+  "p": "Capacidade reduzida reduz; só a total isenta.",
+  "d": [
+   "CP|art. 28, §2º"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 28, §2º",
+    "trecho": "não possuía, ao tempo da\nação ou da omissão, a plena capacidade de entender o caráter ilícito do fato ou de\ndeterminar-se de acordo com esse entendimento.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|78": {
+  "c": "C: praticada outra infração no período de prova, o juiz pode ordenar a prisão, ouvidos o Conselho Penitenciário e o MP, suspendendo o livramento até a decisão final. A: o STJ não limita a análise aos últimos 12 meses. B: a revogação obrigatória exige condenação a pena privativa de liberdade. D: o STJ exige 2/3 na associação (art. 44, parágrafo único). E: não há prorrogação automática sem decisão (Súmula 617).",
+  "p": "Súmula 617: sem suspensão no prazo, extingue-se.",
+  "d": [
+   "Lei 7.210/1984|art. 145",
+   "CP|art. 86",
+   "Súmula|STJ 617",
+   "STJ|Tema 1355"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 7.210/1984|art. 145",
+    "trecho": "suspendendo o curso do livramento condicional,\ncuja revogação, entretanto, ficará dependendo da decisão final.",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 86",
+    "trecho": "pena privativa de liberdade, em sentença irrecorrível:",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Súmula|STJ 617",
+    "trecho": "STJ Súmula 617: A ausência de suspensão ou revogação do livramento condicional antes do término do período de prova enseja a extinção da punibilidade pelo integral cumprimento da pena.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STJ|Tema 1355",
+    "trecho": "STJ Tema 1355 [Trânsito em Julgado] (REsp 2073971/SP, REsp 2089938/SP): TESE: Por força da incidência do princípio da especialidade, aplica-se a fração de cumprimento de pena prevista no paragrafo único do art. 44 da Lei n. 11.343/2006 ao delito de associação para o tráfico de drogas, previsto no art. 35 dessa lei federal, para fins de deferimento do livramento condicional.",
+    "arquivo": "dados/fontes/stj_temas_repetitivos.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|79": {
+  "c": "A (só o item I). I: quem trafica e custeia responde por tráfico majorado. II erra: não é preciso entrar no outro estado. III erra: a lei não exige o grau de pureza, nem na materialidade nem na dosimetria.",
+  "p": "Há dois itens numerados como II no caderno; o segundo é o III.",
+  "d": [
+   "Lei 11.343/2006|art. 40, VII",
+   "Súmula|STJ 587"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 11.343/2006|art. 40, VII",
+    "trecho": "financiar ou custear a prática do crime.",
+    "arquivo": "dados/fontes/lei_11343_2006_drogas.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Súmula|STJ 587",
+    "trecho": "STJ Súmula 587: Para a incidência da majorante prevista no art. 40, V, da Lei n. 11.343/2006, é desnecessária a efetiva transposição de fronteiras entre estados da Federação, sendo suficiente a demonstração inequívoca da intenção de realizar o tráfico interestadual.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|80": {
+  "c": "B (só o item II). II: prosseguir o interrogatório de quem quis defensor, sem ele, é abuso de autoridade, e a perda do cargo não é automática. I erra: o porte de arma de uso restrito não está no rol (só o de uso proibido). III erra: entregar a direção a quem está suspenso é crime de perigo abstrato.",
+  "p": "Súmula 575 dispensa perigo concreto.",
+  "d": [
+   "Lei 13.869/2019|art. 15, parágrafo único, II",
+   "Lei 13.869/2019|art. 4, parágrafo único",
+   "Lei 8.072/1990|art. 1, parágrafo único",
+   "Súmula|STJ 575"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 13.869/2019|art. 15, parágrafo único, II",
+    "trecho": "sem a presença de seu patrono.’\n‘Art.",
+    "arquivo": "dados/fontes/lei_13869_2019_abuso.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 13.869/2019|art. 4, parágrafo único",
+    "trecho": "não são automáticos, devendo ser declarados motivadamente na sentença.",
+    "arquivo": "dados/fontes/lei_13869_2019_abuso.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 8.072/1990|art. 1, parágrafo único",
+    "trecho": "arma de fogo de uso proibido, previsto no\nart.",
+    "arquivo": "dados/fontes/lei_8072_1990_hediondos.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8072.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Súmula|STJ 575",
+    "trecho": "STJ Súmula 575: Constitui crime a conduta de permitir, confiar ou entregar a direção de veículo automotor a pessoa que não seja habilitada, ou que se encontre em qualquer das situações previstas no art. 310 do CTB, independentemente da ocorrência de lesão ou de perigo de dano concreto na condução do veículo.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|89": {
+  "c": "A (gabarito): o agente infiltrado tem o direito de ter nome e dados preservados, salvo decisão judicial em contrário. B: a infiltração virtual dura até 6 meses, renovável até 720 dias. C: a lei exige que a prova não possa ser obtida de outro modo, mas a alternativa fala em anulabilidade sem essa base. D: o MP é ouvido antes da decisão sobre a representação. E: a sustação por risco cabe ao MP ou ao delegado, com ciência ao juiz.",
+  "p": "Prazo da infiltração virtual: 720 dias no total.",
+  "d": [
+   "Lei 12.850/2013|art. 14, III",
+   "Lei 12.850/2013|art. 10-A, §4º",
+   "Lei 12.850/2013|art. 12, §3º"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Lei 12.850/2013|art. 14, III",
+    "trecho": "ter seu nome, sua qualificação, sua imagem, sua voz e demais informações pessoais preservadas durante a investigação e o processo criminal, salvo se houver decisão judicial em contrário;",
+    "arquivo": "dados/fontes/lei_12850_2013_orcrim.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12850.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 12.850/2013|art. 10-A, §4º",
+    "trecho": "720 (setecentos e vinte) dias e seja\ncomprovada sua necessidade.",
+    "arquivo": "dados/fontes/lei_12850_2013_orcrim.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12850.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 12.850/2013|art. 12, §3º",
+    "trecho": "a operação será sustada mediante requisição do Ministério Público ou pelo delegado de polícia, dando-se imediata ciência ao Ministério Público e à autoridade judicial.",
+    "arquivo": "dados/fontes/lei_12850_2013_orcrim.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12850.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|90": {
+  "c": "D: a experiência dolorosa em animal vivo para fins científicos é punida quando há recursos alternativos; não havendo, é atípica. A: há tipo na lei ambiental. B: com cães e gatos a pena é de reclusão de 2 a 5 anos, e não é de menor potencial. C: a ADPF 640 proibiu o abate. E: matar animal silvestre tem tipo próprio.",
+  "p": "Leia o 'quando existirem recursos alternativos'.",
+  "d": [
+   "Lei 9.605/1998|art. 32, §1º",
+   "Lei 9.605/1998|art. 32, §1º-A"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 9.605/1998|art. 32, §1º",
+    "trecho": "quando existirem recursos alternativos.",
+    "arquivo": "dados/fontes/lei_9605_1998_ambiental.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 9.605/1998|art. 32, §1º-A",
+    "trecho": "reclusão,\nde 2 (dois) a 5 (cinco) anos, multa e proibição da guarda.",
+    "arquivo": "dados/fontes/lei_9605_1998_ambiental.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|91": {
+  "c": "C: o tráfico e o porte para consumo são crimes de perigo abstrato, e a pouca droga não leva à insignificância. A e B: a posse de munição de uso restrito não vira atípica automaticamente, sobretudo com maus antecedentes e contexto de tráfico. D: pequena quantidade não garante o privilégio, vedado a quem tem maus antecedentes. E: a balança não prova associação.",
+  "p": "Maus antecedentes barram o privilégio.",
+  "d": [
+   "Lei 11.343/2006|art. 33, §4º"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Lei 11.343/2006|art. 33, §4º",
+    "trecho": "de bons antecedentes, não se dedique às atividades criminosas nem integre organização criminosa.",
+    "arquivo": "dados/fontes/lei_11343_2006_drogas.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|92": {
+  "c": "E: embriaguez ao volante e lesão culposa são crimes autônomos, sem relação de meio e fim obrigatória (gabarito; confirmar a jurisprudência sobre consunção). A: motorista profissional também sofre a suspensão. B: suspensão de habilitação não atinge a locomoção para habeas corpus. C: a falta de habilitação aumenta a pena da lesão culposa, conforme o caso. D: a vedação de substituição é só para o homicídio com embriaguez, não para todo homicídio culposo.",
+  "p": "A vedação do art. 312-B tem condição: embriaguez.",
+  "d": [
+   "CTB|art. 312-B"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CTB|art. 312-B",
+    "trecho": "não se aplica o disposto no\ninciso I do\ncaput\ndo art. 44 do Decreto-Lei nº 2.848, de\n7 de dezembro de 1940 (Código Penal)\n.",
+    "arquivo": "dados/fontes/lei_9503_1997_ctb.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|96": {
+  "c": "E: o princípio da legalidade é herança central da Escola Clássica. Insignificância, ofensividade, adequação social e intervenção mínima são construções posteriores ou de outra origem (doutrina; confirmar).",
+  "p": "Clássicos: Beccaria e a lei prévia.",
+  "d": [
+   "CP|art. 1"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 1",
+    "trecho": "Não há crime sem lei anterior que o defina.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|97": {
+  "c": "D: lesão por eletricidade artificial (industrial) é eletroplessão; fulminação e fulguração se referem à eletricidade natural. As úlceras de Röntgen vêm de radiação, e a marca de Jellinek indica a entrada da corrente. Medicina legal (confirmar).",
+  "p": "Natural: fulminação ou fulguração; artificial: eletroplessão.",
+  "d": [],
+  "pend": 1,
+  "fontes": []
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|98": {
+  "c": "E: lesão incisa é produzida por instrumento cortante. Cortocontundente gera corte-contusa; perfurante, punctória; perfurocontundente, pérfuro-contusa; contundente, contusa. Medicina legal (confirmar).",
+  "p": "Incisa = cortante.",
+  "d": [],
+  "pend": 1,
+  "fontes": []
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|99": {
+  "c": "E: incapacidade para as ocupações habituais por mais de 30 dias (seis meses de recuperação) é lesão grave. Não é gravíssima, pois houve recuperação plena; 'contundente' é o tipo de instrumento.",
+  "p": "Recuperação plena afasta a gravíssima.",
+  "d": [
+   "CP|art. 129, §1º, I"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 129, §1º, I",
+    "trecho": "por mais de trinta dias;",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|100": {
+  "c": "C (gabarito): para a OMS, abortamento é a interrupção antes de 22 semanas, com produto de menos de 500 g ou 16,5 cm. Dado médico não conferido em fonte (confirmar).",
+  "p": "22 semanas e 500 g.",
+  "d": [],
+  "pend": 1,
+  "fontes": []
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|23": {
+  "c": "C: o juiz pode reduzir a multa onerosa até a décima parte, nos crimes tributários.",
+  "p": "Décima parte.",
+  "d": [
+   "Lei 8.137/1990|art. 10"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 8.137/1990|art. 10",
+    "trecho": "até a décima parte ou elevá-las ao décuplo.",
+    "arquivo": "dados/fontes/lei_8137_1990_tributario.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8137.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|26": {
+  "c": "A: inexigibilidade de conduta diversa exclui a culpabilidade. Estado de necessidade, estrito cumprimento e exercício regular excluem a ilicitude; o consentimento do ofendido, em regra, a ilicitude ou a tipicidade.",
+  "p": "Culpabilidade x ilicitude.",
+  "d": [
+   "CP|art. 22",
+   "CP|art. 23"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 22",
+    "trecho": "coação irresistível ou em estrita\nobediência a ordem, não manifestamente ilegal, de superior hierárquico, só é punível\no autor da coação ou da ordem.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 23",
+    "trecho": "em estado de necessidade;",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|28": {
+  "c": "E: uma ação com dois resultados queridos (desígnios autônomos) é concurso formal impróprio, com soma das penas.",
+  "p": "Quis os dois: soma.",
+  "d": [
+   "CP|art. 70"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 70",
+    "trecho": "desígnios autônomos, consoante o disposto no\nartigo anterior.(Redação dada pela Lei nº\n7.209, de 11.7.1984)\nParágrafo único - Não poderá a pena exceder a que seria cabível pela regra do art.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|29": {
+  "c": "D: o reincidente em crime doloso precisa cumprir mais da metade da pena.",
+  "p": "1/3 primário; 1/2 reincidente doloso; 2/3 hediondo.",
+  "d": [
+   "CP|art. 83, II"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 83, II",
+    "trecho": "cumprida mais da metade se o condenado for reincidente em crime doloso;",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|30": {
+  "c": "A: crime patrimonial contra irmão depende de representação. B e C: roubo e extorsão não têm o benefício. D: contra pessoa de 60 anos ou mais não se exige representação. E: contra o cônjuge na constância da sociedade o agente é isento de pena.",
+  "p": "Idoso e violência afastam as imunidades.",
+  "d": [
+   "CP|art. 182, II",
+   "CP|art. 183, III",
+   "CP|art. 181, I"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 182, II",
+    "trecho": "de\nirmão, legítimo ou ilegítimo;",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 183, III",
+    "trecho": "idade igual ou\nsuperior a 60 (sessenta) anos.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 181, I",
+    "trecho": "do\ncônjuge, na constância da sociedade conjugal;",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|31": {
+  "c": "D: obter ato libidinoso por fraude, com adolescente de 15 anos, é violação sexual mediante fraude. Não é estupro de vulnerável (limite de 14), não há violência para estupro, nem relação de superioridade do assédio.",
+  "p": "Engano, sem violência: art. 215.",
+  "d": [
+   "CP|art. 215"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 215",
+    "trecho": "mediante fraude ou outro meio que\nimpeça ou dificulte a livre manifestação de vontade da vítima:",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|32": {
+  "c": "C (gabarito): adquirir arma de uso permitido sem autorização é verbo do porte ilegal do art. 14. Posse (art. 12) é manter em casa ou trabalho; não há contrabando nem comércio sem atividade comercial.",
+  "p": "'Adquirir' está no art. 14.",
+  "d": [
+   "Lei 10.826/2003|art. 14"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 10.826/2003|art. 14",
+    "trecho": "Portar, deter, adquirir, fornecer, receber, ter em depósito,\ntransportar, ceder, ainda que gratuitamente, emprestar, remeter, empregar, manter sob\nguarda ou ocultar arma de fogo, acessório ou munição, de uso permitido, sem\nautorização e em desacordo com determinação legal ou regulamentar:",
+    "arquivo": "dados/fontes/lei_10826_2003_armas.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|39": {
+  "c": "B: a reclusão pode ser cumprida em regime aberto. A: o fechado é em segurança máxima ou média. C: entre 4 e 8 anos, o não reincidente começa no semiaberto. D: o trabalho externo é possível em obras públicas. E: no aberto, recolhe-se também nos dias de folga.",
+  "p": "Reclusão admite os três regimes.",
+  "d": [
+   "CP|art. 33",
+   "CP|art. 33, §1º, a",
+   "CP|art. 36, §1º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 33",
+    "trecho": "em regime fechado,\nsemi-aberto ou aberto.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 33, §1º, a",
+    "trecho": "segurança máxima ou média;",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 36, §1º",
+    "trecho": "permanecendo recolhido durante o\nperíodo noturno e nos dias de folga.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|42": {
+  "c": "E (gabarito): uma característica das restritivas de direitos é a subsidiariedade indicada pela doutrina; são autônomas e substitutivas e podem voltar a ser prisão. As demais não as caracterizam (confirmar a doutrina).",
+  "p": "Autônomas e substitutivas.",
+  "d": [
+   "CP|art. 44"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 44",
+    "trecho": "são autônomas e substituem as privativas de liberdade, quando:",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|82": {
+  "c": "E (gabarito): em Vigiar e Punir, Foucault mostra como a prisão se firmou como um mal que se julga não poder dispensar. A descreve outra obra; B, C e D atribuem ao autor posições que ele não defende. Filosofia (confirmar).",
+  "p": "Foucault critica a função disciplinar da prisão, que não é inócua.",
+  "d": [],
+  "pend": 1,
+  "fontes": []
+ },
+ "2024 - DPE-AC - Defensor Público|13": {
+  "c": "E: lei posterior que beneficia em parte e prejudica em outra não se combina; aplica-se por inteiro a que for mais favorável (o gabarito). A contraria a Súmula 711. B: a combinação de leis é vedada. C: mudança de jurisprudência não retroage como lei. D: a lei intermediária mais benéfica se aplica.",
+  "p": "Sem lex tertia.",
+  "d": [
+   "Súmula|STF 711",
+   "Súmula|STJ 501"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Súmula|STF 711",
+    "trecho": "STF Súmula 711: A lei penal mais grave aplica-se ao crime continuado ou ao crime permanente, se a sua vigência é anterior à cessação da continuidade ou da permanência.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Súmula|STJ 501",
+    "trecho": "STJ Súmula 501: É cabível a aplicação retroativa da Lei n. 11.343/2006, desde que o resultado da incidência das suas disposições, na íntegra, seja mais favorável ao réu do que o advindo da aplicação da Lei n. 6.368/1976, sendo vedada a combinação de leis.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|14": {
+  "c": "C: o susto concomitante ao disparo levou à morte por colapso: causa concomitante e relativamente independente, pois ligada à conduta. Não é absolutamente independente, já que sem os disparos não haveria o susto.",
+  "p": "Se nasce da conduta, é relativa.",
+  "d": [
+   "CP|art. 13"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 13",
+    "trecho": "Considera-se causa a ação ou omissão sem a qual o\nresultado não teria ocorrido.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|16": {
+  "c": "C: a medida de segurança não pode ultrapassar o máximo da pena abstrata do delito. As demais fixam prazos diferentes ou indeterminados.",
+  "p": "Súmula 527.",
+  "d": [
+   "Súmula|STJ 527"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Súmula|STJ 527",
+    "trecho": "STJ Súmula 527: O tempo de duração da medida de segurança não deve ultrapassar o limite máximo da pena abstratamente cominada ao delito praticado.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|17": {
+  "c": "A: a pena de 4 anos e a reincidência não específica permitem a substituição, se socialmente recomendável, havendo circunstâncias favoráveis. C nega por causa da reincidência. D e E dizem que a pena excede o limite, o que é falso para a substituição. B: a reincidência em crime doloso impede o sursis.",
+  "p": "Embriaguez ao volante é crime doloso.",
+  "d": [
+   "CP|art. 44, §3º",
+   "CP|art. 77, I"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 44, §3º",
+    "trecho": "socialmente\nrecomendável e a reincidência não se tenha operado em virtude da prática do mesmo\ncrime.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 77, I",
+    "trecho": "reincidente em crime doloso;",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|18": {
+  "c": "D (itens III e IV). III: há aumento no feminicídio contra gestante ou na presença, ainda que virtual, de ascendente. IV: a emboscada é objetiva e convive com o privilégio. I erra: o aumento por vítima maior de 60 é do homicídio doloso. II erra: a milícia é causa de aumento, não qualificadora.",
+  "p": "Hoje o feminicídio está no art. 121-A.",
+  "d": [
+   "CP|art. 121-A",
+   "CP|art. 121, §6º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 121-A",
+    "trecho": "física ou virtual de descendente ou de ascendente\nda vítima;",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 121, §6º",
+    "trecho": "milícia\nprivada, sob o pretexto de prestação de serviço de segurança, ou por grupo de\nextermínio.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|19": {
+  "c": "B (só o item III): o consultório é compartimento não aberto ao público, protegido como casa. Bar e recepção abertos ao público não são.",
+  "p": "Aberto ao público não é 'casa'.",
+  "d": [
+   "CP|art. 150, §4º, III",
+   "CP|art. 150, §5º, I"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 150, §4º, III",
+    "trecho": "compartimento não aberto ao público, onde alguém exerce profissão ou atividade.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 150, §5º, I",
+    "trecho": "enquanto aberta, salvo a\nrestrição do n.º II do parágrafo anterior;",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|20": {
+  "c": "C: o filho é isento de pena no furto contra o pai, salvo se o pai tiver 60 anos ou mais. A: a delação exige facilitar a libertação do sequestrado. B: fraude à execução é de ação privada. D: violência à pessoa qualifica o dano. E: contra a administração pública, o estelionato é de ação incondicionada (e, desde a Lei 15.397/2026, que revogou o §5º do art. 171, a regra geral também é essa).",
+  "p": "Qualificado sem violência ainda admite a imunidade.",
+  "d": [
+   "CP|art. 181, II",
+   "CP|art. 183, III",
+   "CP|art. 159, §4º",
+   "CP|art. 163, parágrafo único, I"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 181, II",
+    "trecho": "de\nascendente ou descendente, seja o parentesco legítimo ou ilegítimo, seja civil ou\nnatural.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 183, III",
+    "trecho": "idade igual ou\nsuperior a 60 (sessenta) anos.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 159, §4º",
+    "trecho": "facilitando a libertação do seqüestrado,\nterá sua pena reduzida de um a dois terços.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 163, parágrafo único, I",
+    "trecho": "com\nviolência à pessoa ou grave ameaça;",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|21": {
+  "c": "D: quem presta pronto e integral socorro não é preso em flagrante nem paga fiança. A: a transação é possível na lesão culposa, salvo nas exceções. B: entregar o veículo é crime próprio do art. 310. C: com álcool não há substituição no homicídio culposo. E: a prestação de serviços é aplicável.",
+  "p": "Socorrer afasta o flagrante.",
+  "d": [
+   "CTB|art. 301",
+   "CTB|art. 310",
+   "CTB|art. 312-B"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CTB|art. 301",
+    "trecho": "prestar pronto e integral socorro àquela.",
+    "arquivo": "dados/fontes/lei_9503_1997_ctb.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CTB|art. 310",
+    "trecho": "Permitir, confiar ou entregar a direção de veículo automotor a pessoa não\nhabilitada, com habilitação cassada ou com o direito de dirigir suspenso, ou, ainda, a\nquem, por seu estado de saúde, física ou mental, ou por embriaguez, não esteja em\ncondições de conduzi-lo com segurança:",
+    "arquivo": "dados/fontes/lei_9503_1997_ctb.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CTB|art. 312-B",
+    "trecho": "não se aplica o disposto no\ninciso I do\ncaput\ndo art. 44 do Decreto-Lei nº 2.848, de\n7 de dezembro de 1940 (Código Penal)\n.",
+    "arquivo": "dados/fontes/lei_9503_1997_ctb.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|22": {
+  "c": "C: o patrimônio da pessoa jurídica usada preponderantemente para ocultar crime ambiental é instrumento do crime e perde-se para o Fundo Penitenciário após a liquidação forçada. A: a PJ recebe penas, inclusive serviços à comunidade. B: a perícia pode ser feita no inquérito. D: a multa segue o Código Penal, podendo ser triplicada. E: agrava domingos e feriados, não 'fim de semana'.",
+  "p": "Domingo ou feriado, não sábado.",
+  "d": [
+   "Lei 9.605/1998|art. 24",
+   "Lei 9.605/1998|art. 18",
+   "Lei 9.605/1998|art. 15, II"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 9.605/1998|art. 24",
+    "trecho": "considerado instrumento do crime e como tal\nperdido em favor do Fundo Penitenciário Nacional.",
+    "arquivo": "dados/fontes/lei_9605_1998_ambiental.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 9.605/1998|art. 18",
+    "trecho": "poderá ser aumentada até três vezes,\ntendo em vista o valor da vantagem econômica auferida.",
+    "arquivo": "dados/fontes/lei_9605_1998_ambiental.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 9.605/1998|art. 15, II",
+    "trecho": "em domingos ou feriados;",
+    "arquivo": "dados/fontes/lei_9605_1998_ambiental.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ }
+}

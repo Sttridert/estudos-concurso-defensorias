@@ -1,0 +1,1266 @@
+{
+ "2018 - DPE-PE - Defensor Público|1": {
+  "c": "C: organização social é a pessoa privada sem fins lucrativos, voltada a ensino, pesquisa, tecnologia, meio ambiente, cultura ou saúde, que firma contrato de gestão. A: agência executiva é qualificação de autarquia ou fundação pública. B: fundação pública não é qualificação obtida por parceria. D: a OSCIP firma termo de parceria, não contrato de gestão. E: serviço social autônomo é criado por autorização legal, como o Sistema S.",
+  "p": "Contrato de gestão = organização social; termo de parceria = OSCIP.",
+  "d": [
+   "Lei 9.637/1998|art. 1º",
+   "Lei 9.637/1998|art. 5º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 9.637/1998|art. 1º",
+    "trecho": "O Poder Executivo poderá qualificar como organizações\nsociais pessoas jurídicas de direito privado, sem fins lucrativos, cujas atividades sejam\ndirigidas ao ensino, à pesquisa científica, ao desenvolvimento tecnológico, à\nproteção e preservação do meio ambiente, à cultura e à saúde, atendidos aos\nrequisitos previstos nesta Lei.",
+    "arquivo": "dados/fontes/lei_9637_1998_os.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9637.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 9.637/1998|art. 5º",
+    "trecho": "entende-se por contrato de\ngestão o instrumento firmado entre o Poder Público e a entidade qualificada como\norganização social, com vistas à formação de parceria entre as partes para fomento e\nexecução de atividades relativas às áreas relacionadas no art. 1o.",
+    "arquivo": "dados/fontes/lei_9637_1998_os.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9637.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|2": {
+  "c": "B: licença é ato vinculado, pois quem preenche os requisitos tem direito a ela. A: parecer é ato enunciativo, de opinião, e não constitui situação jurídica. C: autorização é discricionária e, em regra, precária. D: decisão de um só órgão colegiado não é ato complexo, que exige a vontade de órgãos diferentes. E: a cobrança de multa não é autoexecutória: se não paga, depende de execução judicial.",
+  "p": "A multa pode ser aplicada pela Administração, mas não cobrada à força por ela.",
+  "d": [],
+  "pend": 1,
+  "fontes": []
+ },
+ "2018 - DPE-PE - Defensor Público|3": {
+  "c": "C: não há PPP cujo único objeto seja fornecer mão de obra, fornecer e instalar equipamentos ou executar obra pública. A: a licitação é por concorrência ou diálogo competitivo, nunca convite. B: tarifa do usuário mais contraprestação pública é concessão patrocinada, não administrativa. D: a repartição de riscos inclui o caso fortuito, o fato do príncipe e a álea extraordinária. E: a administração não pode ter a maioria do capital votante da sociedade de propósito específico. Em 2018 a lei só previa concorrência; o diálogo competitivo veio com a Lei 14.133/2021.",
+  "p": "Patrocinada tem tarifa; na administrativa a Administração é a usuária.",
+  "d": [
+   "Lei 11.079/2004|art. 2º, §4º, III",
+   "Lei 11.079/2004|art. 2º, §1º",
+   "Lei 11.079/2004|art. 5º, III",
+   "Lei 11.079/2004|art. 9º, §4º",
+   "Lei 11.079/2004|art. 10"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 11.079/2004|art. 2º, §4º, III",
+    "trecho": "que tenha como objeto único o fornecimento de mão-de-obra, o fornecimento e instalação de equipamentos ou a execução de obra pública.",
+    "arquivo": "dados/fontes/lei_11079_2004_ppp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 11.079/2004|art. 2º, §1º",
+    "trecho": "Concessão patrocinada é a concessão de serviços públicos ou de obras públicas de que trata a\nLei nº 8.987, de 13 de fevereiro de 1995,\nquando envolver, adicionalmente à tarifa cobrada dos usuários contraprestação pecuniária do parceiro público ao parceiro privado.",
+    "arquivo": "dados/fontes/lei_11079_2004_ppp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 11.079/2004|art. 5º, III",
+    "trecho": "a repartição de riscos entre as partes, inclusive os referentes a caso fortuito, força maior, fato do príncipe e álea econômica extraordinária;",
+    "arquivo": "dados/fontes/lei_11079_2004_ppp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 11.079/2004|art. 9º, §4º",
+    "trecho": "Fica vedado à Administração Pública ser titular da maioria do capital votante das sociedades de que trata este Capítulo.",
+    "arquivo": "dados/fontes/lei_11079_2004_ppp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 11.079/2004|art. 10",
+    "trecho": "A contratação de parceria público-privada\nserá precedida de licitação na modalidade concorrência ou diálogo\ncompetitivo,",
+    "arquivo": "dados/fontes/lei_11079_2004_ppp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|5": {
+  "c": "D: as terras tradicionalmente ocupadas pelos indígenas pertencem à União; a classificação como bem de uso especial é a adotada pela doutrina majoritária (confirmar). A: a impenhorabilidade alcança os bens públicos em geral, inclusive os dominicais. B: o STJ entende que a ocupação irregular é mera detenção, sem direito a retenção ou indenização. C: as terras devolutas não compreendidas entre as da União são dos Estados, não dos municípios. E: o uso privativo é possível, por autorização, permissão ou concessão de uso.",
+  "p": "A Súmula 619 do STJ afasta retenção e indenização na ocupação de bem público.",
+  "d": [
+   "CF/88|art. 20, XI",
+   "CF/88|art. 26, IV",
+   "Súmula|STJ 619"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CF/88|art. 20, XI",
+    "trecho": "XI - as terras tradicionalmente ocupadas pelos índios.",
+    "arquivo": "dados/fontes/cf_1988_constituicao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CF/88|art. 26, IV",
+    "trecho": "IV - as terras devolutas não compreendidas entre as da União.",
+    "arquivo": "dados/fontes/cf_1988_constituicao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Súmula|STJ 619",
+    "trecho": "STJ Súmula 619: A ocupação indevida de bem público configura mera detenção, de natureza precária, insuscetível de retenção ou indenização por acessões e benfeitorias.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|1": {
+  "c": "Errado: a moralidade é princípio constitucional e a sua violação pode configurar improbidade; a Constituição prevê sanções próprias para o ato ímprobo. Depois da prova, a Lei 14.230/2021 passou a exigir dolo e, no art. 11, enquadramento em uma das condutas listadas; a só violação genérica de princípio não basta mais.",
+  "p": "A regra mudou em 2021: hoje o art. 11 tem lista fechada.",
+  "d": [
+   "CF/88|art. 37, §4º",
+   "Lei 8.429/1992|art. 11, caput"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CF/88|art. 37, §4º",
+    "trecho": "§ 4º Os atos de improbidade administrativa importarão a suspensão dos direitos \n\n políticos, a perda da função pública, a indisponibilidade dos bens e o \n\n ressarcimento ao erário",
+    "arquivo": "dados/fontes/cf_1988_constituicao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 8.429/1992|art. 11, caput",
+    "trecho": "atenta contra os princípios da administração pública a ação ou omissão dolosa\nque viole os deveres de honestidade, de imparcialidade e de legalidade,\ncaracterizada por uma das seguintes condutas:",
+    "arquivo": "dados/fontes/lei_8429_1992_improbidade.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|3": {
+  "c": "Errado: o STF fixou a imprescritibilidade apenas para o ressarcimento fundado em ato doloso tipificado na Lei de Improbidade; o culposo não está incluído.",
+  "p": "A palavra 'culposos' derruba o item.",
+  "d": [
+   "STF|Tema 897"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STF|Tema 897",
+    "trecho": "STF Tema 897 [Trânsito em Julgado; RG: Há] (RE 852475): TESE: São imprescritíveis as ações de ressarcimento ao erário fundadas na prática de ato doloso tipificado na Lei de Improbidade Administrativa.",
+    "arquivo": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|4": {
+  "c": "Errado: distribuir competências entre órgãos sem personalidade, dentro da mesma pessoa jurídica, é desconcentração. Descentralização transfere a atividade a outra pessoa.",
+  "p": "Desconcentração cria órgãos; descentralização envolve outra pessoa.",
+  "d": [],
+  "pend": 1,
+  "fontes": []
+ },
+ "2019 - DPE-DF - Defensor Público|5": {
+  "c": "Certo: a Lei 13.019/2014 prevê termo de colaboração (plano de iniciativa da Administração) e termo de fomento (plano proposto pela organização), ambos com repasse de recursos, e acordo de cooperação (sem repasse).",
+  "p": "Sem dinheiro público: acordo de cooperação.",
+  "d": [
+   "Lei 13.019/2014|art. 16",
+   "Lei 13.019/2014|art. 17",
+   "Lei 13.019/2014|art. 2º, VIII-A"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 13.019/2014|art. 16",
+    "trecho": "O termo de colaboração deve ser adotado pela administração pública para consecução de planos de trabalho de sua iniciativa, para celebração de parcerias com organizações da sociedade civil que envolvam a transferência de recursos financeiros.",
+    "arquivo": "dados/fontes/lei_13019_2014_mrosc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13019.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 13.019/2014|art. 17",
+    "trecho": "O termo de fomento deve ser adotado pela administração pública para consecução de planos de trabalho propostos por organizações da sociedade civil que envolvam a transferência de recursos financeiros.",
+    "arquivo": "dados/fontes/lei_13019_2014_mrosc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13019.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 13.019/2014|art. 2º, VIII-A",
+    "trecho": "VIII-A - acordo de cooperação: instrumento por meio do qual são formalizadas as parcerias estabelecidas pela administração pública com organizações da sociedade civil para a consecução de finalidades de interesse público e recíproco que não envolvam a transferência de recursos financeiros;",
+    "arquivo": "dados/fontes/lei_13019_2014_mrosc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13019.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|6": {
+  "c": "Errado: autarquia é criada por lei específica, e a criação de órgãos e entidades da administração é matéria de iniciativa reservada ao chefe do Executivo; deputado não pode iniciar o projeto. A extensão da reserva às entidades resulta da leitura do art. 61, §1º, II, com a jurisprudência (confirmar).",
+  "p": "Lei específica não basta: a iniciativa é do Executivo.",
+  "d": [
+   "CF/88|art. 37, XIX",
+   "CF/88|art. 61, §1º, II, e"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CF/88|art. 37, XIX",
+    "trecho": "somente por lei específica poderá ser criada autarquia",
+    "arquivo": "dados/fontes/cf_1988_constituicao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CF/88|art. 61, §1º, II, e",
+    "trecho": "criação e extinção de \n\n Ministérios e órgãos da administração pública",
+    "arquivo": "dados/fontes/cf_1988_constituicao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|9": {
+  "c": "Certo: cada Poder e esfera de governo tem regulamento específico sobre a avaliação da efetividade e da satisfação dos usuários, e a quantidade de manifestações é um dos aspectos avaliados.",
+  "p": "São cinco aspectos; a quantidade de manifestações é um deles.",
+  "d": [
+   "Lei 13.460/2017|art. 24",
+   "Lei 13.460/2017|art. 23, IV"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 13.460/2017|art. 24",
+    "trecho": "Regulamento específico de cada Poder e esfera de Governo disporá sobre a avaliação da efetividade e dos níveis de satisfação dos usuários.",
+    "arquivo": "dados/fontes/lei_13460_2017_usuarios.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 13.460/2017|art. 23, IV",
+    "trecho": "IV - quantidade de manifestações de usuários",
+    "arquivo": "dados/fontes/lei_13460_2017_usuarios.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|10": {
+  "c": "Errado: na desapropriação para reforma agrária é justamente a LC 76/1993 que permite pedir, na contestação, a desapropriação de todo o imóvel quando o remanescente ficar menor que a pequena propriedade rural. O item excluiu o caso em que a lei prevê o direito.",
+  "p": "O 'salvo se' inverte a regra.",
+  "d": [
+   "LC 76/1993|art. 4º, I"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "LC 76/1993|art. 4º, I",
+    "trecho": "Intentada a desapropriação parcial, o proprietário poderá requerer, na contestação, a desapropriação de todo o imóvel, quando a área remanescente ficar:\nI - reduzida a superfície inferior à da pequena propriedade rural",
+    "arquivo": "dados/fontes/lc_76_1993_desapropriacao_rural.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp76.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|14": {
+  "c": "Errado: o abuso de poder, nas modalidades excesso e desvio, pode ocorrer por ação ou por omissão; não é correto dizer que o excesso nunca se dá de forma omissiva. Base doutrinária (confirmar).",
+  "p": "Abuso de poder admite forma omissiva.",
+  "d": [],
+  "pend": 1,
+  "fontes": []
+ },
+ "2019 - DPE-DF - Defensor Público|15": {
+  "c": "Certo: admite-se a responsabilidade do Estado por omissão quando demonstrado o nexo causal direto e imediato entre a omissão e o dano. A formulação vem da jurisprudência do STF (confirmar o julgado).",
+  "p": "Sem nexo causal não há dever de indenizar.",
+  "d": [
+   "CF/88|art. 37, §6º"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CF/88|art. 37, §6º",
+    "trecho": "§ 6º As pessoas jurídicas de direito público e as de direito privado \n\n prestadoras de serviços públicos responderão pelos danos que seus agentes, \n\n nessa qualidade, causarem a terceiros",
+    "arquivo": "dados/fontes/cf_1988_constituicao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|59": {
+  "c": "Certo: reproduz a tese do STF no Tema 897.",
+  "p": "Imprescritível só o ressarcimento por ato doloso; o fundado em decisão de Tribunal de Contas é prescritível (Tema 899).",
+  "d": [
+   "STF|Tema 897",
+   "STF|Tema 899"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STF|Tema 897",
+    "trecho": "STF Tema 897 [Trânsito em Julgado; RG: Há] (RE 852475): TESE: São imprescritíveis as ações de ressarcimento ao erário fundadas na prática de ato doloso tipificado na Lei de Improbidade Administrativa.",
+    "arquivo": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STF|Tema 899",
+    "trecho": "STF Tema 899 [Trânsito em Julgado; RG: Há] (RE 636886): TESE: É prescritível a pretensão de ressarcimento ao erário fundada em decisão de Tribunal de Contas.",
+    "arquivo": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|44": {
+  "c": "ALERTA DE GABARITO. O gabarito é C (só I e II exigem dolo). Pelo texto atual da Lei 8.429/1992, porém, todas as improbidades são dolosas, inclusive a lesão ao erário, em que entra a conduta III (facilitar aquisição por preço superior ao de mercado); isso levaria a E. A banca parece ter seguido a redação anterior, em que o art. 10 admitia culpa. I e II são enriquecimento ilícito (art. 9º).",
+  "p": "Desde a Lei 14.230/2021 não há improbidade culposa.",
+  "d": [
+   "Lei 8.429/1992|art. 1º, §1º",
+   "Lei 8.429/1992|art. 10, caput"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Lei 8.429/1992|art. 1º, §1º",
+    "trecho": "as condutas dolosas tipificadas\nnos arts. 9º, 10 e 11 desta Lei, ressalvados tipos previstos em leis especiais.",
+    "arquivo": "dados/fontes/lei_8429_1992_improbidade.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 8.429/1992|art. 10, caput",
+    "trecho": "causa lesão ao erário qualquer ação ou omissão dolosa",
+    "arquivo": "dados/fontes/lei_8429_1992_improbidade.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|45": {
+  "c": "D: o gabarito admite enteado (II) e padrasto (III) e exclui sobrinho (I). O estatuto aplicável é o do Pará, que não foi conferido; a lei federal (Lei 8.112/1990) tem regra sobre padrasto, madrasta e enteado, citada só para comparação. Confirmar no estatuto estadual.",
+  "p": "Sobrinho não entra no rol federal, salvo como dependente que viva às expensas do servidor.",
+  "d": [
+   "Lei 8.112/1990|art. 83"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Lei 8.112/1990|art. 83",
+    "trecho": "por motivo de doença do cônjuge ou companheiro, dos pais, dos filhos, do\npadrasto ou madrasta e enteado, ou dependente que viva a suas expensas e conste\ndo seu assentamento funcional",
+    "arquivo": "dados/fontes/lei_8112_1990_servidores.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|46": {
+  "c": "B: encampação é a retomada do serviço durante a concessão, por interesse público, com lei autorizativa específica e indenização prévia. D: caducidade decorre de falta da concessionária. C: rescisão é a pedida pela concessionária, na via judicial. E: anulação decorre de ilegalidade. A: convalidação não extingue concessão.",
+  "p": "Encampação = interesse público; caducidade = culpa da concessionária.",
+  "d": [
+   "Lei 8.987/1995|art. 37"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 8.987/1995|art. 37",
+    "trecho": "Considera-se encampação a retomada do serviço pelo poder concedente durante o\nprazo da concessão, por motivo de interesse público, mediante lei autorizativa\nespecífica e após prévio pagamento da indenização, na forma do artigo anterior.",
+    "arquivo": "dados/fontes/lei_8987_1995_concessoes.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|48": {
+  "c": "E: as despesas administrativas da entidade de previdência complementar de patrocínio público são custeadas por patrocinador, participantes e assistidos. A: a contribuição normal do patrocinador não pode exceder a do participante. B: a contribuição definida vale para o plano oferecido ao servidor, mas a alternativa fala em benefícios 'exclusivamente' desse tipo, e o gabarito a rejeita (confirmar o alcance). C: o patrocinador não pode assumir encargos adicionais além dos previstos. D: a cobertura de invalidez não é a previsão obrigatória apontada.",
+  "p": "Patrocinador contribui no máximo igual ao participante.",
+  "d": [
+   "LC 108/2001|art. 7º",
+   "LC 108/2001|art. 6º, §1º"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "LC 108/2001|art. 7º",
+    "trecho": "A despesa administrativa da entidade de previdência\ncomplementar será custeada pelo patrocinador e pelos participantes e assistidos,\natendendo a limites e critérios estabelecidos pelo órgão regulador e fiscalizador.",
+    "arquivo": "dados/fontes/lei_108_lc_2001_previdencia.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp108.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LC 108/2001|art. 6º, §1º",
+    "trecho": "A contribuição normal do patrocinador para plano de benefícios, em\nhipótese alguma, excederá a do participante",
+    "arquivo": "dados/fontes/lei_108_lc_2001_previdencia.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp108.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|2": {
+  "c": "C: o abono de permanência equivale, no máximo, ao valor da contribuição previdenciária, até a idade da aposentadoria compulsória. B troca 'no máximo' por 'no mínimo'. A, D e E inventam percentuais.",
+  "p": "Depois da EC 103/2019 o abono é facultativo e tem teto, não valor fixo.",
+  "d": [
+   "CF/88|art. 40, §19"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CF/88|art. 40, §19",
+    "trecho": "poderá fazer jus a um abono de permanência equivalente, no máximo, \n\n ao valor da sua contribuição previdenciária, até completar a idade para \n\n aposentadoria",
+    "arquivo": "dados/fontes/cf_1988_constituicao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|17": {
+  "c": "D: a sociedade de economia mista tem forma obrigatória de sociedade anônima. A: autarquia exige lei específica; a criação por medida provisória não é aceita pelo gabarito (ponto de doutrina). B: a natureza dos bens segue a personalidade da fundação, não a origem privada do bem. C: há agências reguladoras estaduais e municipais. E: o Banco do Brasil é sociedade de economia mista; a Caixa é empresa pública.",
+  "p": "Caixa: empresa pública; Banco do Brasil: economia mista.",
+  "d": [
+   "Lei 13.303/2016|art. 5º"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Lei 13.303/2016|art. 5º",
+    "trecho": "A sociedade de economia mista será constituída sob a forma de sociedade anônima",
+    "arquivo": "dados/fontes/lei_13303_2016_estatais.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|18": {
+  "c": "B: as modalidades são pregão, concorrência, concurso, leilão e diálogo competitivo. A, C e E trazem tomada de preços ou convite, que não existem mais. D e E misturam hipóteses de contratação direta.",
+  "p": "Convite e tomada de preços não existem na Lei 14.133/2021.",
+  "d": [
+   "Lei 14.133/2021|art. 28"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 14.133/2021|art. 28",
+    "trecho": "ão modalidades de licitação:\nI -\npregão;\nII -\nconcorrência;\nIII\n- concurso;\nIV -\nleilão;\nV -\ndiálogo competitivo.",
+    "arquivo": "dados/fontes/lei_14133_2021_licitacoes.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|19": {
+  "c": "E: coisa tombada não pode, em caso nenhum, ser destruída, demolida ou mutilada. A: o tombamento de bem particular se processa com notificação e inscrição no Livro do Tombo, não se completando pela só publicação do decreto. B: o procedimento é administrativo. C: o tombamento não transfere a propriedade. D: em regra não há indenização. Há julgados que admitem tombamento por lei ou decreto como ato provisório (confirmar).",
+  "p": "Tombar não é desapropriar.",
+  "d": [
+   "DL 25/1937|art. 17",
+   "DL 25/1937|art. 10"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "DL 25/1937|art. 17",
+    "trecho": "As coisas tombadas não poderão, em caso nenhum ser destruidas, demolidas ou\nmutiladas",
+    "arquivo": "dados/fontes/dl_25_1937_tombamento.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0025.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "DL 25/1937|art. 10",
+    "trecho": "O tombamento dos bens, a que se refere o art. 6º desta lei, será considerado\nprovisório ou definitivo, conforme esteja o respectivo processo iniciado pela\nnotificação ou concluído pela inscrição dos referidos bens no competente Livro do\nTombo.",
+    "arquivo": "dados/fontes/dl_25_1937_tombamento.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0025.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|20": {
+  "c": "B: havendo impropriedade ou falta formal sem dano ao erário, as contas são aprovadas com ressalvas. A: aprovação simples pressupõe regularidade. D e E: rejeição com tomada de contas especial fica para os casos mais graves. C não é a solução prevista. O Decreto 6.170/2007 foi depois substituído pelo Decreto 11.531/2023 (confirmar a vigência).",
+  "p": "Falha só formal: ressalva, não rejeição.",
+  "d": [
+   "Decreto 6.170/2007|art. 10 (aprovação com ressalvas)"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Decreto 6.170/2007|art. 10 (aprovação com ressalvas)",
+    "trecho": "ressalvas, quando evidenciada impropriedade ou outra falta de natureza formal de\nque não resulte dano ao Erário",
+    "arquivo": "dados/fontes/decreto_6170_2007_convenios.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/decreto/d6170.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|21": {
+  "c": "C: o Estado responde pela morte de detento quando descumpre o dever específico de proteção; se não era possível agir para evitá-la, rompe-se o nexo causal. A: não é risco integral. B e E: a omissão também gera responsabilidade e o nexo é sempre exigido. D: o risco administrativo não se limita à omissão.",
+  "p": "A tese fala em 'inobservância do dever específico de proteção'; o rompimento do nexo está no julgado (confirmar o acórdão).",
+  "d": [
+   "STF|Tema 592"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STF|Tema 592",
+    "trecho": "STF Tema 592 [Trânsito em Julgado; RG: Há] (RE 841526): TESE: Em caso de inobservância do seu dever específico de proteção previsto no art. 5º, inciso XLIX, da Constituição Federal, o Estado é responsável pela morte de detento.",
+    "arquivo": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|60": {
+  "c": "Errado: o instrumento das organizações sociais é o contrato de gestão; o termo de parceria é o das OSCIPs.",
+  "p": "O começo do item pode estar certo; o erro é o instrumento.",
+  "d": [
+   "Lei 9.637/1998|art. 5º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 9.637/1998|art. 5º",
+    "trecho": "entende-se por contrato de\ngestão o instrumento firmado entre o Poder Público e a entidade qualificada como\norganização social, com vistas à formação de parceria entre as partes para fomento e\nexecução de atividades relativas às áreas relacionadas no art. 1o.",
+    "arquivo": "dados/fontes/lei_9637_1998_os.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9637.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|61": {
+  "c": "Certo (gabarito): OSCIPs podem ser organizações da sociedade civil e celebrar termo de colaboração ou de fomento, em regra após chamamento público. A lei exclui do seu regime os termos de parceria com OSCIP, que seguem a Lei 9.790/1999; a possibilidade de a OSCIP usar os instrumentos da Lei 13.019 é leitura doutrinária (confirmar).",
+  "p": "Chamamento público é a regra, com exceções legais.",
+  "d": [
+   "Lei 13.019/2014|art. 24"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Lei 13.019/2014|art. 24",
+    "trecho": "a celebração de termo de colaboração ou de fomento será precedida de chamamento público",
+    "arquivo": "dados/fontes/lei_13019_2014_mrosc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13019.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|62": {
+  "c": "Certo: a pessoa jurídica responde independentemente da responsabilização das pessoas naturais, e a sua responsabilização não exclui a delas.",
+  "p": "As responsabilidades são autônomas; a da empresa é objetiva.",
+  "d": [
+   "Lei 12.846/2013|art. 3º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 12.846/2013|art. 3º",
+    "trecho": "A responsabilização da pessoa jurídica não exclui a responsabilidade individual de seus dirigentes ou administradores ou de qualquer pessoa natural, autora, coautora ou partícipe do ato ilícito.\n§ 1º A pessoa jurídica será responsabilizada independentemente da responsabilização individual das pessoas naturais referidas no\ncaput",
+    "arquivo": "dados/fontes/lei_12846_2013_anticorrupcao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|63": {
+  "c": "Errado: a prova de que a empresa foi constituída para ocultar interesses ilícitos é uma das hipóteses da dissolução compulsória (a outra é o uso habitual da personalidade para ilícitos). Não é exigida para a suspensão das atividades.",
+  "p": "O item estende à suspensão um requisito da dissolução, e ainda omite a hipótese alternativa.",
+  "d": [
+   "Lei 12.846/2013|art. 19, §1º",
+   "Lei 12.846/2013|art. 19, II"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 12.846/2013|art. 19, §1º",
+    "trecho": "A dissolução compulsória da pessoa jurídica será determinada quando comprovado:\nI - ter sido a personalidade jurídica utilizada de forma habitual para facilitar ou promover a prática de atos ilícitos; ou\nII - ter sido constituída para ocultar ou dissimular interesses ilícitos ou a identidade dos beneficiários",
+    "arquivo": "dados/fontes/lei_12846_2013_anticorrupcao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 12.846/2013|art. 19, II",
+    "trecho": "II - suspensão ou interdição parcial de suas atividades;",
+    "arquivo": "dados/fontes/lei_12846_2013_anticorrupcao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|64": {
+  "c": "Certo: multa e publicação extraordinária da decisão são aplicadas fundamentadamente, isolada ou cumulativamente.",
+  "p": "Podem vir juntas ou separadas.",
+  "d": [
+   "Lei 12.846/2013|art. 6º, §1º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 12.846/2013|art. 6º, §1º",
+    "trecho": "As sanções serão aplicadas fundamentadamente, isolada ou cumulativamente",
+    "arquivo": "dados/fontes/lei_12846_2013_anticorrupcao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|65": {
+  "c": "Certo: recompor o equilíbrio econômico-financeiro diante de fato imprevisível evita a interrupção da execução e protege a continuidade do serviço. Fundamento doutrinário (confirmar).",
+  "p": "A teoria da imprevisão protege também o usuário do serviço.",
+  "d": [],
+  "pend": 1,
+  "fontes": []
+ },
+ "2022 - DPE-RS - Defensor Público|66": {
+  "c": "Errado: a iluminação pública não pode ser cobrada por taxa justamente por não ser específica e divisível; é serviço usufruído pela coletividade em geral (uti universi), não singular. A súmula traz a conclusão; o fundamento é o apontado pela jurisprudência.",
+  "p": "Serviço singular permite taxa; serviço universal não.",
+  "d": [
+   "Súmula|STF SV 41"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Súmula|STF SV 41",
+    "trecho": "STF Súmula Vinculante 41: O serviço de iluminação pública não pode ser remunerado mediante taxa.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|67": {
+  "c": "Certo: Secretários estaduais e municipais recebem subsídio por regra direta; as carreiras da AGU, Procuradorias e Defensoria também, assim como policiais e bombeiros militares.",
+  "p": "Subsídio é parcela única.",
+  "d": [
+   "CF/88|art. 39, §4º",
+   "CF/88|art. 135",
+   "CF/88|art. 144, §9º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CF/88|art. 39, §4º",
+    "trecho": "§ 4º O membro de Poder, o detentor de mandato eletivo, os Ministros de Estado \n\n e os Secretários Estaduais e Municipais serão remunerados exclusivamente por \n\n subsídio fixado em parcela única",
+    "arquivo": "dados/fontes/cf_1988_constituicao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CF/88|art. 135",
+    "trecho": "serão remunerados na forma \n\n do art. 39, § 4º.",
+    "arquivo": "dados/fontes/cf_1988_constituicao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CF/88|art. 144, §9º",
+    "trecho": "§ 9º A remuneração dos servidores policiais integrantes dos órgãos \n\n relacionados neste artigo será fixada na forma do § 4º do art. 39.",
+    "arquivo": "dados/fontes/cf_1988_constituicao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|68": {
+  "c": "Errado: a escola sabia das ameaças e nada fez; há omissão específica no dever de proteção, e o fato de terceiro não rompe o nexo. Entendimento da jurisprudência (confirmar o julgado).",
+  "p": "Ameaça avisada transforma o fato de terceiro em dano evitável.",
+  "d": [
+   "CF/88|art. 37, §6º"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CF/88|art. 37, §6º",
+    "trecho": "§ 6º As pessoas jurídicas de direito público e as de direito privado \n\n prestadoras de serviços públicos responderão pelos danos que seus agentes, \n\n nessa qualidade, causarem a terceiros",
+    "arquivo": "dados/fontes/cf_1988_constituicao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|69": {
+  "c": "Certo: o Estado responde objetivamente pelos atos de tabeliães e registradores, com dever de regresso nos casos de dolo ou culpa, sob pena de improbidade.",
+  "p": "O regresso aqui é dever, não faculdade.",
+  "d": [
+   "STF|Tema 777"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STF|Tema 777",
+    "trecho": "STF Tema 777 [Trânsito em Julgado; RG: Há] (RE 842846): TESE: O Estado responde, objetivamente, pelos atos dos tabeliães e registradores oficiais que, no exercício de suas funções, causem dano a terceiros, assentado o dever de regresso contra o responsável, nos casos de dolo ou culpa, sob pena de improbidade administrativa.",
+    "arquivo": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|70": {
+  "c": "Errado: crime praticado por foragido só gera responsabilidade objetiva se houver nexo causal direto entre a fuga e a conduta; três meses depois e com outros agentes, o nexo não está demonstrado.",
+  "p": "Olhe o intervalo de tempo entre a fuga e o crime.",
+  "d": [
+   "STF|Tema 362"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STF|Tema 362",
+    "trecho": "STF Tema 362 [Trânsito em Julgado; RG: Há] (RE 608880): TESE: Nos termos do artigo 37, § 6º, da Constituição Federal, não se caracteriza a responsabilidade civil objetiva do Estado por danos decorrentes de crime praticado por pessoa foragida do sistema prisional, quando não demonstrado o nexo causal direto entre o momento da fuga e a conduta praticada.",
+    "arquivo": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|71": {
+  "c": "Errado: o município desapropriou para um campo de pouso e fez um cemitério, outra finalidade pública (tredestinação lícita), o que não dá direito de retomar o imóvel. Além disso, bem incorporado à Fazenda Pública não é reivindicado; resolve-se em perdas e danos.",
+  "p": "Mudar para outra finalidade pública não é desvio ilícito.",
+  "d": [
+   "DL 3.365/1941|art. 35"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "DL 3.365/1941|art. 35",
+    "trecho": "Os bens expropriados, uma vez incorporados à Fazenda Pública,\nnão podem ser objeto de reivindicação, ainda que fundada em nulidade do processo de\ndesapropriação. Qualquer ação, julgada procedente, resolver-se-á em perdas e danos.",
+    "arquivo": "dados/fontes/dl_3365_1941_desapropriacao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|72": {
+  "c": "Errado: o gabarito considera constitucional a lei que dá passe livre a pessoas com deficiência no transporte coletivo interestadual, com apoio em solidariedade e inclusão, mesmo sem indicar a fonte de custeio. É entendimento atribuído ao STF (confirmar o julgado).",
+  "p": "Intervenção para inclusão social não viola, por si, a livre iniciativa.",
+  "d": [],
+  "pend": 1,
+  "fontes": []
+ },
+ "2022 - DPE-SE - Defensor Público|51": {
+  "c": "C: não se delega a decisão de recursos administrativos. Também não se delegam atos normativos e matérias de competência exclusiva. As demais alternativas não estão nesse rol.",
+  "p": "Decore o trio: norma, recurso, competência exclusiva.",
+  "d": [
+   "Lei 9.784/1999|art. 13"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 9.784/1999|art. 13",
+    "trecho": "Não podem ser objeto de delegação:\nI - a edição de atos de caráter normativo;\nII - a decisão de recursos administrativos;\nIII - as matérias de competência exclusiva do órgão ou autoridade.",
+    "arquivo": "dados/fontes/lei_9784_1999_processo_adm.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|52": {
+  "c": "A: o prazo decadencial de cinco anos para anular atos favoráveis protege a estabilidade das relações, isto é, a segurança jurídica. B, C, D e E não explicam a limitação no tempo.",
+  "p": "A decadência não corre em favor de quem agiu com má-fé comprovada.",
+  "d": [
+   "Lei 9.784/1999|art. 54"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 9.784/1999|art. 54",
+    "trecho": "O direito da Administração de anular os atos administrativos de que decorram efeitos favoráveis para os destinatários decai em cinco anos, contados da data em que foram praticados, salvo comprovada má-fé.",
+    "arquivo": "dados/fontes/lei_9784_1999_processo_adm.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|53": {
+  "c": "D: entidade é a unidade de atuação dotada de personalidade jurídica. Órgão não tem personalidade; Administração é o órgão ou entidade por meio do qual a Administração Pública atua; Administração Pública é o conjunto da direta e indireta.",
+  "p": "Personalidade jurídica = entidade.",
+  "d": [
+   "Lei 14.133/2021|art. 6º, II"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 14.133/2021|art. 6º, II",
+    "trecho": "entidade: unidade de atuação dotada de personalidade jurídica;",
+    "arquivo": "dados/fontes/lei_14133_2021_licitacoes.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|55": {
+  "c": "ALERTA DE GABARITO. O gabarito é D (itens I a IV, deixando fora a rescisão). A Lei 8.666/1993, aplicável a contrato de 2020, lista a rescisão unilateral entre as prerrogativas da Administração, junto com a aplicação de sanções, e prevê a exigência de garantia. Excluir a rescisão e incluir a anulação foge do texto: estude pela lei, em que a rescisão unilateral é cláusula exorbitante clássica.",
+  "p": "Não decore o gabarito sem notar que a rescisão unilateral é exorbitante.",
+  "d": [
+   "Lei 8.666/1993|art. 58, II",
+   "Lei 8.666/1993|art. 56"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Lei 8.666/1993|art. 58, II",
+    "trecho": "II - rescindi-los, unilateralmente,",
+    "arquivo": "dados/fontes/lei_8666_1993_licitacoes.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8666cons.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 8.666/1993|art. 56",
+    "trecho": "poderá ser exigida prestação de garantia",
+    "arquivo": "dados/fontes/lei_8666_1993_licitacoes.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8666cons.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|56": {
+  "c": "D: deslocar o servidor para outro local, sem mudar a situação funcional, é remoção. O estatuto de Sergipe não foi conferido; a definição federal citada serve só de comparação. Redistribuição desloca o cargo; transferência não é mais admitida; reversão é retorno do aposentado; disponibilidade é inatividade remunerada.",
+  "p": "Remoção move o servidor; redistribuição move o cargo.",
+  "d": [
+   "Lei 8.112/1990|art. 36"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Lei 8.112/1990|art. 36",
+    "trecho": "Remoção é o deslocamento do servidor, a pedido ou de ofício,\nno âmbito do mesmo quadro, com ou sem mudança de sede.",
+    "arquivo": "dados/fontes/lei_8112_1990_servidores.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|14": {
+  "c": "D: bens de uso especial servem à Administração, como os prédios das repartições. A e C: de uso comum e especial são inalienáveis enquanto afetados. B: edifícios destinados a serviço são de uso especial, não dominicais. E: a descrição de patrimônio como objeto de direito pessoal ou real é a dos dominicais.",
+  "p": "A alternativa E mistura a definição de dominicais com exemplos de uso comum.",
+  "d": [
+   "Código Civil|art. 99",
+   "Código Civil|art. 100"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Código Civil|art. 99",
+    "trecho": "São bens públicos:\nI - os de uso comum do povo, tais como rios, mares, estradas, ruas e praças;\nII - os de uso especial, tais como edifícios ou terrenos destinados a serviço ou\nestabelecimento da administração federal, estadual, territorial ou municipal, inclusive\nos de suas autarquias;\nIII - os dominicais, que constituem o patrimônio das pessoas jurídicas de direito\npúblico, como objeto de direito pessoal, ou real, de cada uma dessas entidades.",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Código Civil|art. 100",
+    "trecho": "Os bens públicos de uso comum do povo e os de uso especial são\ninalienáveis, enquanto conservarem a sua qualificação, na forma que a lei determinar.",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|15": {
+  "c": "D: o Estado pode responder por dano causado por lei declarada inconstitucional. B e E: a irresponsabilidade por ato legislativo não é absoluta. C: não se limita a atos do Executivo. A: atribui a causa à lei em ato praticado com base nela, formulação rejeitada pelo gabarito. Ponto de doutrina e jurisprudência (confirmar).",
+  "p": "Regra: não indeniza; exceções: lei inconstitucional e lei de efeitos concretos.",
+  "d": [],
+  "pend": 1,
+  "fontes": []
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|16": {
+  "c": "E: o mérito (conveniência e oportunidade) cabe à própria Administração. A: o Judiciário controla a legalidade. B: o mérito não é do Judiciário. C e D: o controle de legalidade não é exclusivo do Legislativo nem vedado a ele.",
+  "p": "A Administração revoga por mérito e anula por ilegalidade.",
+  "d": [
+   "Súmula|STF 473"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Súmula|STF 473",
+    "trecho": "STF Súmula 473: A administração pode anular seus próprios atos, quando eivados de vícios que os tornam ilegais, porque dêles não se originam direitos; ou revogá-los, por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|17": {
+  "c": "A: a estatal que explora atividade econômica sujeita-se ao regime das empresas privadas. B: a prestadora de serviço público tem regime com mais normas públicas. C, D e E são pessoas de regime público ou próprio.",
+  "p": "O art. 173 mira a atividade econômica.",
+  "d": [
+   "CF/88|art. 173, §1º, II"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CF/88|art. 173, §1º, II",
+    "trecho": "II - a sujeição ao regime jurídico próprio das empresas privadas, inclusive \n\n quanto aos direitos e obrigações civis, comerciais, trabalhistas e \n\n tributários;",
+    "arquivo": "dados/fontes/cf_1988_constituicao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|18": {
+  "c": "C: o exercício irregular das atribuições gera responsabilidade civil, penal e administrativa, que podem se cumular, por serem independentes. A, B e D excluem uma esfera sem base; E veda a cumulação, que é permitida. A lei citada é a federal, usada como modelo.",
+  "p": "Independência das instâncias.",
+  "d": [
+   "Lei 8.112/1990|art. 121",
+   "Lei 8.112/1990|art. 125"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 8.112/1990|art. 121",
+    "trecho": "O servidor responde civil, penal e\nadministrativamente",
+    "arquivo": "dados/fontes/lei_8112_1990_servidores.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 8.112/1990|art. 125",
+    "trecho": "As sanções civis, penais e\nadministrativas poderão cumular-se, sendo independentes entre si.",
+    "arquivo": "dados/fontes/lei_8112_1990_servidores.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|19": {
+  "c": "C: a boa-fé obriga tanto a Administração quanto o administrado. Legalidade, publicidade, segurança jurídica e interesse público dirigem-se sobretudo à Administração.",
+  "p": "A Lei 9.784 lista a boa-fé entre os deveres do administrado.",
+  "d": [
+   "Lei 9.784/1999|art. 4º, II"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 9.784/1999|art. 4º, II",
+    "trecho": "proceder com lealdade, urbanidade e boa-fé;",
+    "arquivo": "dados/fontes/lei_9784_1999_processo_adm.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|50": {
+  "c": "B: a desapropriação é aquisição originária; o bem passa livre de ônus, que se sub-rogam no preço. A, D e E: em regra há indenização (há a exceção do confisco do art. 243 da Constituição, que não alcança toda propriedade nociva). C: não exige descumprimento da função social.",
+  "p": "Ônus e direitos antigos vão para o preço.",
+  "d": [
+   "DL 3.365/1941|art. 31",
+   "DL 3.365/1941|art. 35"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "DL 3.365/1941|art. 31",
+    "trecho": "Ficam subrogados no preço quaisquer onus",
+    "arquivo": "dados/fontes/dl_3365_1941_desapropriacao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "DL 3.365/1941|art. 35",
+    "trecho": "Os bens expropriados, uma vez incorporados à Fazenda Pública,\nnão podem ser objeto de reivindicação, ainda que fundada em nulidade do processo de\ndesapropriação. Qualquer ação, julgada procedente, resolver-se-á em perdas e danos.",
+    "arquivo": "dados/fontes/dl_3365_1941_desapropriacao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|11": {
+  "c": "E: ato nulo deve ser anulado; com má-fé comprovada não corre o prazo decadencial de cinco anos. A e B falam em revogação, que é por conveniência. C: cassação é por descumprimento posterior de condições. D: a hipossuficiência não protege a má-fé.",
+  "p": "A má-fé afasta a decadência.",
+  "d": [
+   "Lei 9.784/1999|art. 54"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 9.784/1999|art. 54",
+    "trecho": "O direito da Administração de anular os atos administrativos de que decorram efeitos favoráveis para os destinatários decai em cinco anos, contados da data em que foram praticados, salvo comprovada má-fé.",
+    "arquivo": "dados/fontes/lei_9784_1999_processo_adm.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|12": {
+  "c": "C: a dispensa para coleta de resíduos recicláveis favorece associações ou cooperativas formadas exclusivamente de pessoas físicas de baixa renda; uma federação de associações não se enquadra. A: não é inexigibilidade. B e D: a dispensa é faculdade e não cria direito à contratação. E: a lei federal de normas gerais vale para municípios.",
+  "p": "Dispensa permite, não obriga.",
+  "d": [
+   "Lei 14.133/2021|art. 75, IV, j"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 14.133/2021|art. 75, IV, j",
+    "trecho": "coleta, processamento e comercialização de resíduos sólidos urbanos\nrecicláveis ou reutilizáveis, em áreas com sistema de coleta seletiva de\nlixo, realizados por associações ou cooperativas formadas exclusivamente de\npessoas físicas de baixa renda reconhecidas pelo poder público como\ncatadores de materiais recicláveis",
+    "arquivo": "dados/fontes/lei_14133_2021_licitacoes.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|14": {
+  "c": "D: legislar sobre desapropriação é competência privativa da União, e a lei municipal não pode criar a forma de indenização. A: a posse pode ser objeto de desapropriação. B: o tamanho não gera imunidade urbana. C: a indenização é controlável em juízo. E: há desapropriação urbana com títulos da dívida pública, como sanção pelo mau aproveitamento (art. 182, §4º, III), de modo que a proibição absoluta é falsa.",
+  "p": "Título da dívida só na desapropriação-sanção, nos termos da Constituição.",
+  "d": [
+   "CF/88|art. 22, II"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CF/88|art. 22, II",
+    "trecho": "II - desapropriação;",
+    "arquivo": "dados/fontes/cf_1988_constituicao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|15": {
+  "c": "C: agente político e servidor do Legislativo são agentes públicos para a lei. A: o patrimônio de entidade privada que recebe incentivo público também é protegido. B: o herdeiro não pratica o ato; só fica obrigado a reparar o dano ou o enriquecimento até o limite da herança. D: só há improbidade dolosa. E: pessoa jurídica pode responder. O 'qualquer' da C deve ser lido com os regimes próprios de alguns agentes (confirmar).",
+  "p": "Herdeiro: só obrigação de reparar, até o limite do que recebeu.",
+  "d": [
+   "Lei 8.429/1992|art. 2º",
+   "Lei 8.429/1992|art. 8º",
+   "Lei 8.429/1992|art. 1º, §6º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 8.429/1992|art. 2º",
+    "trecho": "o agente político, o servidor público",
+    "arquivo": "dados/fontes/lei_8429_1992_improbidade.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 8.429/1992|art. 8º",
+    "trecho": "O sucessor ou o herdeiro daquele que causar dano ao\nerário ou que se enriquecer ilicitamente estão sujeitos apenas à obrigação de\nrepará-lo até o limite do valor da herança ou do patrimônio transferido.",
+    "arquivo": "dados/fontes/lei_8429_1992_improbidade.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 8.429/1992|art. 1º, §6º",
+    "trecho": "sujeitos às\nsanções desta Lei os atos de improbidade praticados contra o patrimônio de\nentidade privada",
+    "arquivo": "dados/fontes/lei_8429_1992_improbidade.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|41": {
+  "c": "D: o regime público pode se estender a estatais que prestam exclusivamente serviço público próprio do Estado, sem concorrência. A: o consórcio pode ter personalidade pública ou privada. B: é tema de regulação tarifária não conferido (confirmar). C: escola dedicada a ensino formal não gratuito não pode ser OSCIP. E: inverte descentralização e desconcentração.",
+  "p": "A alternativa A erra ao exigir personalidade de direito público.",
+  "d": [
+   "Lei 11.107/2005|art. 6º",
+   "Lei 9.790/1999|art. 2º, VIII"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Lei 11.107/2005|art. 6º",
+    "trecho": "O consórcio público adquirirá personalidade jurídica:\nI – de direito público, no caso de constituir associação pública, mediante a vigência das leis de ratificação do protocolo de intenções;\nII – de direito privado, mediante o atendimento dos requisitos da legislação civil.",
+    "arquivo": "dados/fontes/lei_11107_2005_consorcios.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 9.790/1999|art. 2º, VIII",
+    "trecho": "as escolas privadas dedicadas ao ensino formal não gratuito",
+    "arquivo": "dados/fontes/lei_9790_1999_oscip.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9790.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|42": {
+  "c": "A: cinco anos, decadencial, contado do primeiro pagamento nos efeitos patrimoniais contínuos, salvo má-fé. B: não se renova a cada parcela. C: a má-fé afasta o prazo. D: há prazo. E: é decadência, não prescrição.",
+  "p": "Primeiro pagamento, não o último.",
+  "d": [
+   "Lei 9.784/1999|art. 54, §1º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 9.784/1999|art. 54, §1º",
+    "trecho": "O direito da Administração de anular os atos administrativos de que decorram efeitos favoráveis para os destinatários decai em cinco anos, contados da data em que foram praticados, salvo comprovada má-fé.\n§ 1o No caso de efeitos patrimoniais contínuos, o prazo de decadência contar-se-á da percepção do primeiro pagamento.",
+    "arquivo": "dados/fontes/lei_9784_1999_processo_adm.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|43": {
+  "c": "E: a avocação é excepcional, temporária e motivada. A: abuso de poder gera invalidação, não revogação. B: o STF admite delegar por lei o poder de polícia, inclusive a sanção, a estatal prestadora de serviço público sem concorrência. C: o poder normativo das agências depende dos parâmetros da lei; a alternativa admite o contrário. D: a OAB não presta contas ao TCU.",
+  "p": "Depois do Tema 532, a sanção de polícia também é delegável a essas pessoas.",
+  "d": [
+   "Lei 9.784/1999|art. 15",
+   "STF|Tema 532",
+   "STF|Tema 1054"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 9.784/1999|art. 15",
+    "trecho": "Será permitida, em caráter excepcional e por motivos relevantes devidamente justificados, a avocação temporária de competência atribuída a órgão hierarquicamente inferior.",
+    "arquivo": "dados/fontes/lei_9784_1999_processo_adm.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STF|Tema 532",
+    "trecho": "STF Tema 532 [Trânsito em Julgado; RG: Há] (RE 633782): TESE: É constitucional a delegação do poder de polícia, por meio de lei, a pessoas jurídicas de direito privado integrantes da Administração Pública indireta de capital social majoritariamente público que prestem exclusivamente serviço público de atuação própria do Estado e em regime não concorrencial.",
+    "arquivo": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STF|Tema 1054",
+    "trecho": "STF Tema 1054 [Trânsito em Julgado; RG: Há] (RE 1182189): TESE: O Conselho Federal e os Conselhos Seccionais da Ordem dos Advogados do Brasil não estão obrigados a prestar contas ao Tribunal de Contas da União nem a qualquer outra entidade externa.",
+    "arquivo": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|44": {
+  "c": "C: é a definição de concessão de serviço público. A: o poder concedente deve publicar ato justificando a outorga. B: PPP não pode ter como objeto único a obra pública. D: a precariedade é da permissão; a concessão não é precária. E: a lei permite receitas alternativas e acessórias.",
+  "p": "Concessão: prazo determinado; permissão: precária.",
+  "d": [
+   "Lei 8.987/1995|art. 2º, II",
+   "Lei 8.987/1995|art. 5º",
+   "Lei 11.079/2004|art. 2º, §4º, III",
+   "Lei 8.987/1995|art. 11"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 8.987/1995|art. 2º, II",
+    "trecho": "a delegação de sua\nprestação, feita pelo poder concedente, mediante licitação, na modalidade\nconcorrência ou diálogo competitivo, a pessoa jurídica ou consórcio de empresas\nque demonstre capacidade para seu desempenho, por sua conta e risco e por prazo\ndeterminado;",
+    "arquivo": "dados/fontes/lei_8987_1995_concessoes.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 8.987/1995|art. 5º",
+    "trecho": "O poder concedente publicará, previamente ao edital de\nlicitação, ato justificando a conveniência da outorga de concessão ou permissão,\ncaracterizando seu objeto, área e prazo.",
+    "arquivo": "dados/fontes/lei_8987_1995_concessoes.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 11.079/2004|art. 2º, §4º, III",
+    "trecho": "que tenha como objeto único o fornecimento de mão-de-obra, o fornecimento e instalação de equipamentos ou a execução de obra pública.",
+    "arquivo": "dados/fontes/lei_11079_2004_ppp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 8.987/1995|art. 11",
+    "trecho": "poderá o poder\nconcedente prever, em favor da concessionária, no edital de licitação, a possibilidade\nde outras fontes provenientes de receitas alternativas, complementares, acessórias ou de\nprojetos associados, com ou sem exclusividade",
+    "arquivo": "dados/fontes/lei_8987_1995_concessoes.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|45": {
+  "c": "D: é a definição legal de diálogo competitivo. A: a revogação exige fato superveniente comprovado. B: descreve a contratação integrada (projetos básico e executivo); na semi-integrada o contratado faz só o executivo. C: registro de preços é possível para obras e serviços de engenharia com projeto padronizado e necessidade frequente. E: imóvel vindo de decisão judicial ou dação em pagamento dispensa autorização legislativa.",
+  "p": "Integrada: básico e executivo; semi-integrada: só executivo.",
+  "d": [
+   "Lei 14.133/2021|art. 6º, XLII",
+   "Lei 14.133/2021|art. 71, §2º",
+   "Lei 14.133/2021|art. 6º, XXXII",
+   "Lei 14.133/2021|art. 76, §1º",
+   "Lei 14.133/2021|art. 85"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 14.133/2021|art. 6º, XLII",
+    "trecho": "diálogo competitivo: modalidade de licitação para contratação de obras,\nserviços e compras em que a Administração Pública realiza diálogos com\nlicitantes previamente selecionados mediante critérios objetivos, com o\nintuito de desenvolver uma ou mais alternativas capazes de atender às suas\nnecessidades, devendo os licitantes apresentar proposta final após o\nencerramento dos diálogos;",
+    "arquivo": "dados/fontes/lei_14133_2021_licitacoes.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 14.133/2021|art. 71, §2º",
+    "trecho": "motivo determinante para a revogação do processo licitatório deverá ser\nresultante de fato superveniente devidamente comprovado.",
+    "arquivo": "dados/fontes/lei_14133_2021_licitacoes.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 14.133/2021|art. 6º, XXXII",
+    "trecho": "contratação integrada: regime de contratação de obras e serviços de\nengenharia em que o contratado é responsável por elaborar e desenvolver os\nprojetos básico e executivo",
+    "arquivo": "dados/fontes/lei_14133_2021_licitacoes.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 14.133/2021|art. 76, §1º",
+    "trecho": "alienação de bens imóveis da Administração Pública cuja aquisição tenha\nsido derivada de procedimentos judiciais ou de dação em pagamento dispensará\nautorização legislativa e exigirá apenas avaliação prévia e licitação na\nmodalidade leilão.",
+    "arquivo": "dados/fontes/lei_14133_2021_licitacoes.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 14.133/2021|art. 85",
+    "trecho": "sistema de registro de preços, desde que atendidos os\nseguintes requisitos:\nI -\nexistência de projeto padronizado, sem complexidade técnica e operacional;\nII -\nnecessidade permanente ou frequente",
+    "arquivo": "dados/fontes/lei_14133_2021_licitacoes.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|46": {
+  "c": "E: os órgãos federais podem celebrar convênios ou contratos de repasse com entidades privadas sem fins lucrativos e serviços sociais autônomos (Decreto 11.531/2023, confirmar). A: o protocolo de intenções é ratificado por lei. B: descreve o acordo de adesão; no de cooperação técnica as condições são ajustadas de comum acordo. C: nesses regimes, a alteração por evento da matriz de riscos só cabe quando alocado à Administração. D: o comitê de resolução de disputas é admitido.",
+  "p": "Adesão: condições prontas; cooperação técnica: comum acordo.",
+  "d": [
+   "Lei 11.107/2005|art. 5º",
+   "Lei 14.133/2021|art. 133, IV",
+   "Lei 14.133/2021|art. 151"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Lei 11.107/2005|art. 5º",
+    "trecho": "O contrato de consórcio público será celebrado com a ratificação, mediante lei,",
+    "arquivo": "dados/fontes/lei_11107_2005_consorcios.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 14.133/2021|art. 133, IV",
+    "trecho": "por ocorrência de evento superveniente alocado na matriz de riscos como de\nresponsabilidade da Administração.",
+    "arquivo": "dados/fontes/lei_14133_2021_licitacoes.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 14.133/2021|art. 151",
+    "trecho": "poderão ser utilizados meios\nalternativos de prevenção e resolução de controvérsias, notadamente a\nconciliação, a mediação, o comitê de resolução de disputas e a arbitragem.",
+    "arquivo": "dados/fontes/lei_14133_2021_licitacoes.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|47": {
+  "c": "A: o STF decidiu que a revogação da modalidade culposa é irretroativa quanto à coisa julgada e à execução das penas. B: a nova regra alcança os atos culposos sem condenação transitada em julgado. C: o novo regime de prescrição não retroage. D: a pena é de demissão, não de suspensão. E: o inciso sobre acessibilidade foi revogado.",
+  "p": "Irretroativa diante da coisa julgada, mas alcança o processo sem trânsito.",
+  "d": [
+   "STF|Tema 1199",
+   "Lei 8.429/1992|art. 13, §3º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STF|Tema 1199",
+    "trecho": "STF Tema 1199 [Trânsito em Julgado; RG: Há] (ARE 843989): TESE: 1) É necessária a comprovação de responsabilidade subjetiva para a tipificação dos atos de improbidade administrativa, exigindo-se - nos artigos 9º, 10 e 11 da LIA - a presença do elemento subjetivo - DOLO; 2) A norma benéfica da Lei 14.230/2021 - revogação da modalidade culposa do ato de improbidade administrativa -, é IRRETROATIVA",
+    "arquivo": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 8.429/1992|art. 13, §3º",
+    "trecho": "Será apenado com a pena de demissão, sem prejuízo de outras sanções cabíveis, o\nagente público que se recusar a prestar a declaração dos bens a que se refere o\ncaput deste artigo dentro do prazo determinado ou que prestar declaração\nfalsa.",
+    "arquivo": "dados/fontes/lei_8429_1992_improbidade.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ }
+}

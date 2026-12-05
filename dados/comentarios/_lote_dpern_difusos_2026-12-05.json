@@ -1,0 +1,235 @@
+{
+ "2019 - DPE-DF - Defensor Público|129": {
+  "c": "Errado: na ação civil pública, o que torna o juízo prevento é a propositura da ação, e não o despacho que manda citar.",
+  "p": "Propositura, não despacho.",
+  "d": [
+   "Lei 7.347/1985|art. 2º, parágrafo único"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 7.347/1985|art. 2º, parágrafo único",
+    "trecho": "A propositura da ação prevenirá a jurisdição do juízo",
+    "arquivo": "dados/fontes/lei_7347_1985_acp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7347compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|131": {
+  "c": "Certo: a ação coletiva não gera litispendência com a individual. O autor individual só aproveita a decisão coletiva se pedir a suspensão do seu processo em 30 dias, contados da ciência.",
+  "p": "Sem litispendência, mas atenção aos 30 dias.",
+  "d": [
+   "CDC|art. 104"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 104",
+    "trecho": "não induzem litispendência para as ações individuais",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|132": {
+  "c": "Certo: havendo ação coletiva sobre macrolide, as ações individuais são suspensas à espera do julgamento coletivo (Temas 60 e 589 do STJ), mesmo sem concordância do autor individual.",
+  "p": "Em macrolide, a suspensão pode ser de ofício.",
+  "d": [
+   "STJ|Tema 60",
+   "STJ|Tema 589"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STJ|Tema 60",
+    "trecho": "STJ Tema 60 [Trânsito em Julgado] (REsp 1110549/RS): TESE: Ajuizada ação coletiva atinente a macro-lide geradora de processos multitudinários, suspendem-se as ações individuais, no aguardo do julgamento da ação coletiva.",
+    "arquivo": "dados/fontes/stj_temas_repetitivos.txt",
+    "url": "dados/fontes/stj_temas_repetitivos.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STJ|Tema 589",
+    "trecho": "STJ Tema 589 [Trânsito em Julgado] (REsp 1353801/RS): TESE: Ajuizada ação coletiva atinente a macro-lide geradora de processos multitudinários, suspendem-se as ações individuais, no aguardo do julgamento da ação coletiva.",
+    "arquivo": "dados/fontes/stj_temas_repetitivos.txt",
+    "url": "dados/fontes/stj_temas_repetitivos.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|139": {
+  "c": "Errado: o dano ambiental por pichação de propaganda partidária não é matéria eleitoral; a competência é da Justiça Estadual (conflito de competência citado na justificativa da banca; confirmar).",
+  "p": "Partido político no polo não torna a causa eleitoral.",
+  "d": [],
+  "pend": 1,
+  "fontes": []
+ },
+ "2019 - DPE-DF - Defensor Público|140": {
+  "c": "Certo: a ação civil pública é proposta no foro do local do dano, com competência funcional.",
+  "p": "Local do dano.",
+  "d": [
+   "Lei 7.347/1985|art. 2º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 7.347/1985|art. 2º",
+    "trecho": "As ações previstas nesta Lei serão propostas no foro do local onde ocorrer o dano",
+    "arquivo": "dados/fontes/lei_7347_1985_acp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7347compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|83": {
+  "c": "D é a certa: II e III. A Defensoria atua também por vulnerabilidades que não são só econômicas (orientação do STJ; confirmar). Na ação popular, a pessoa jurídica pode passar a atuar ao lado do autor se for útil ao interesse público. I erra porque o inquérito civil é peça informativa, sem contraditório obrigatório, e seus vícios não contaminam a ação (confirmar).",
+  "p": "A pessoa jurídica pode 'mudar de lado'.",
+  "d": [
+   "Lei 4.717/1965|art. 6º, §3º",
+   "Lei 7.347/1985|art. 5º, II"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Lei 4.717/1965|art. 6º, §3º",
+    "trecho": "poderá atuar ao lado do autor, desde que isso se afigure útil ao interesse público",
+    "arquivo": "dados/fontes/lei_4717_1965_acao_popular.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 7.347/1985|art. 5º, II",
+    "trecho": "a Defensoria Pública",
+    "arquivo": "dados/fontes/lei_7347_1985_acp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7347compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|85": {
+  "c": "A é a certa: na ação civil pública, fica prevento o juízo da primeira ação proposta.",
+  "p": "Regra própria: propositura, não citação.",
+  "d": [
+   "Lei 7.347/1985|art. 2º, parágrafo único"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 7.347/1985|art. 2º, parágrafo único",
+    "trecho": "A propositura da ação prevenirá a jurisdição do juízo",
+    "arquivo": "dados/fontes/lei_7347_1985_acp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7347compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|48": {
+  "c": "E é a certa pelo gabarito: a reconvenção pode ser admitida se as partes tiverem legitimidade, pois o CPC permite reconvir contra o substituto processual, havendo conexão. A é ampla demais; B contraria a lei; C e D restringem sem base legal. A aplicação ao processo coletivo é construção doutrinária (confirmar).",
+  "p": "Contra o substituto, na qualidade de substituto.",
+  "d": [
+   "CPC|art. 343",
+   "CPC|art. 343, §5º"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CPC|art. 343",
+    "trecho": "conexa com a ação principal ou com o fundamento da defesa",
+    "arquivo": "dados/fontes/lei_13105_2015_cpc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPC|art. 343, §5º",
+    "trecho": "a reconvenção deverá ser proposta em face do autor, também na qualidade de substituto processual",
+    "arquivo": "dados/fontes/lei_13105_2015_cpc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|86": {
+  "c": "C é a certa: a ação civil pública cabe por danos à honra e à dignidade de grupos raciais, étnicos ou religiosos e à ordem urbanística. Não cabe para pretensões sobre tributos, FGTS ou fundos cujos beneficiários possam ser individualizados.",
+  "p": "FGTS e tributos ficam de fora.",
+  "d": [
+   "Lei 7.347/1985|art. 1º, VII",
+   "Lei 7.347/1985|art. 1º, VI",
+   "Lei 7.347/1985|art. 1º, parágrafo único"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 7.347/1985|art. 1º, VII",
+    "trecho": "à honra e à dignidade de grupos raciais, étnicos ou religiosos. (Incluído",
+    "arquivo": "dados/fontes/lei_7347_1985_acp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7347compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 7.347/1985|art. 1º, VI",
+    "trecho": "à ordem urbanística",
+    "arquivo": "dados/fontes/lei_7347_1985_acp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7347compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 7.347/1985|art. 1º, parágrafo único",
+    "trecho": "Não será cabível ação civil pública para veicular pretensões que envolvam tributos",
+    "arquivo": "dados/fontes/lei_7347_1985_acp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7347compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|87": {
+  "c": "A é a certa: a ação popular segue o procedimento ordinário, com as modificações da própria lei.",
+  "p": "Ordinário, com ajustes.",
+  "d": [
+   "Lei 4.717/1965|art. 7º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 4.717/1965|art. 7º",
+    "trecho": "A ação obedecerá ao procedimento ordinário",
+    "arquivo": "dados/fontes/lei_4717_1965_acao_popular.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|78": {
+  "c": "A é a certa: só o I. A ação civil pública está na Constituição para proteger direitos como o meio ambiente, de terceira geração. II erra porque o STF declarou inconstitucional limitar a coisa julgada ao território do juiz (Tema 1075). III erra porque não cabe ação civil pública sobre tributos, e a contribuição de iluminação pública é um deles.",
+  "p": "Território não limita a coisa julgada.",
+  "d": [
+   "CF|art. 129, III",
+   "STF|Tema 1075",
+   "Lei 7.347/1985|art. 1º, parágrafo único"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CF|art. 129, III",
+    "trecho": "promover o inquérito civil e a ação civil pública",
+    "arquivo": "dados/fontes/cf_1988_constituicao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STF|Tema 1075",
+    "trecho": "STF Tema 1075 [Trânsito em Julgado; RG: Há] (RE 1101937): TESE: I - É inconstitucional a redação do art. 16 da Lei 7.347/1985, alterada pela Lei 9.494/1997, sendo repristinada sua redação original. II - Em se tratando de ação civil pública de efeitos nacionais ou regionais, a competência deve observar o art. 93, II, da Lei 8.078/1990 (Código de Defesa do Consumidor). III - Ajuizadas múltiplas ações civis públicas de âmbito nacional ou regional e fixada a competência nos termos do item II, firma-se a prevenção do juízo que primeiro conheceu de uma delas, para o julgamento de todas as demandas conexas.",
+    "arquivo": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "url": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 7.347/1985|art. 1º, parágrafo único",
+    "trecho": "Não será cabível ação civil pública para veicular pretensões que envolvam tributos",
+    "arquivo": "dados/fontes/lei_7347_1985_acp.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7347compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ }
+}

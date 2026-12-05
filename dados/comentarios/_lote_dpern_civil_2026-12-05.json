@@ -1,0 +1,2461 @@
+{
+ "2018 - DPE-PE - Defensor Público|6": {
+  "c": "E é a certa: a insolvência ou o encerramento irregular, sozinhos, não presumem abuso; é preciso desvio de finalidade ou confusão patrimonial (Tema 1210 do STJ). A erra: no CDC basta a pessoa jurídica ser obstáculo ao ressarcimento. B: o Código Civil adota a teoria maior. C: a desconsideração inversa é admitida. D: não se exige falência.",
+  "p": "Código Civil: teoria maior. CDC: teoria menor.",
+  "d": [
+   "STJ|Tema 1210",
+   "CDC|art. 28, §5º",
+   "CC|art. 50, §3º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STJ|Tema 1210",
+    "trecho": "STJ Tema 1210 [Trânsito em Julgado] (REsp 1873187/SP, REsp 1873811/SP): TESE: Nas relações jurídicas de direito civil e empresarial, a desconsideração da personalidade jurídica requer a efetiva comprovação de abuso da personalidade jurídica, caracterizado por desvio de finalidade ou por confusão patrimonial, nos termos exigidos pelo art. 50 do Código Civil (Teoria Maior), sendo insuficiente a mera inexistência de bens penhoráveis e/ou de encerramento irregular das atividades da sociedade empresária.",
+    "arquivo": "dados/fontes/stj_temas_repetitivos.txt",
+    "url": "dados/fontes/stj_temas_repetitivos.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 28, §5º",
+    "trecho": "obstáculo ao ressarcimento de prejuízos causados aos consumidores",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 50, §3º",
+    "trecho": "extensão das\nobrigações de sócios ou de administradores à pessoa jurídica",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|7": {
+  "c": "B é a certa: há lesão, pois alguém sob premente necessidade assumiu prestação manifestamente desproporcional. A erra: o prazo é de quatro anos. C: o negócio pode ser mantido com suplemento do valor. D: não houve indução em erro (dolo). E: estado de perigo envolve salvar pessoa de grave dano, não patrimônio.",
+  "p": "Lesão: necessidade ou inexperiência. Estado de perigo: risco à pessoa.",
+  "d": [
+   "CC|art. 157",
+   "CC|art. 157, §2º",
+   "CC|art. 178",
+   "CC|art. 156"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 157",
+    "trecho": "sob premente necessidade, ou por\ninexperiência, se obriga a prestação manifestamente desproporcional",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 157, §2º",
+    "trecho": "se for oferecido\nsuplemento suficiente",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 178",
+    "trecho": "É de quatro anos o prazo de decadência",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 156",
+    "trecho": "da necessidade de\nsalvar-se, ou a pessoa de sua família, de grave dano",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|8": {
+  "c": "O gabarito é E: a perda de sinal muito alto (150 de 200 mil) pode ser reduzida para evitar enriquecimento sem causa (posição do STJ; confirmar). C erra porque o Código permite indenização suplementar se houver prova de prejuízo maior. D nega a redução; A e B criam condições que a lei não prevê.",
+  "p": "Sinal excessivo pode ser reduzido como a cláusula penal.",
+  "d": [
+   "CC|art. 413",
+   "CC|art. 419"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 413",
+    "trecho": "A penalidade deve ser reduzida eqüitativamente pelo juiz",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 419",
+    "trecho": "A parte inocente pode pedir indenização suplementar",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|9": {
+  "c": "A é a certa: os pais respondem pelos atos dos filhos menores sob sua autoridade, independentemente de culpa própria. C erra: a absolvição por falta de provas não impede a ação civil. D: não há regresso contra descendente incapaz. E: dano estético e moral se acumulam (Súmula 387). B ignora as regras que suspendem a prescrição (processo penal pendente).",
+  "p": "Pai não cobra de volta do filho.",
+  "d": [
+   "CC|art. 932, I",
+   "CC|art. 933",
+   "CC|art. 934",
+   "CC|art. 200",
+   "STJ|Súmula 387"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 932, I",
+    "trecho": "os pais, pelos filhos menores que estiverem sob sua autoridade",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 933",
+    "trecho": "ainda que não\nhaja culpa de sua parte, responderão pelos atos praticados",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 934",
+    "trecho": "salvo se o causador do dano for descendente seu",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 200",
+    "trecho": "não correrá a prescrição antes da respectiva sentença definitiva",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STJ|Súmula 387",
+    "trecho": "STJ Súmula 387: É lícita a cumulação das indenizações de dano estético e dano moral.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|10": {
+  "c": "E é a certa: quem constrói em terreno alheio perde a construção para o dono, mas, estando de boa-fé, é indenizado. A erra: se a construção superar consideravelmente o valor do terreno, o construtor adquire o solo mediante indenização. B: cabe ação contra o fraudador. C inverte a regra geral. D: não se completaram os cinco anos da usucapião especial.",
+  "p": "Boa-fé: perde, mas é indenizado.",
+  "d": [
+   "CC|art. 1.255",
+   "CC|art. 1.255, parágrafo único",
+   "CC|art. 1.240"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 1.255",
+    "trecho": "perde, em proveito\ndo proprietário, as sementes, plantas e construções",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 1.255, parágrafo único",
+    "trecho": "exceder consideravelmente o valor\ndo terreno",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 1.240",
+    "trecho": "por cinco anos ininterruptamente e sem oposição",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|11": {
+  "c": "C é a certa: usucapião familiar. Imóvel urbano de até 250 m², abandono do lar pelo companheiro, posse exclusiva por dois anos e nenhum outro imóvel: Francisca adquire a propriedade integral. As demais ignoram o prazo de dois anos ou tratam o caso como partilha.",
+  "p": "Usucapião familiar: 2 anos, 250 m².",
+  "d": [
+   "CC|art. 1.240-A"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 1.240-A",
+    "trecho": "Aquele\nque exercer, por 2 (dois) anos ininterruptamente e sem oposição, posse\ndireta, com exclusividade",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|13": {
+  "c": "D é a certa: a união entre pessoas do mesmo sexo é entidade familiar, julgada na vara de família (decisão do STF na ADPF 132 e ADI 4277, não localizada nas fontes; confirmar). A erra ao vedar o casamento; B e C negam a proteção; E contraria a equiparação sucessória entre cônjuge e companheiro (Tema 498).",
+  "p": "Companheiro herda como cônjuge.",
+  "d": [
+   "STF|Tema 498"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "STF|Tema 498",
+    "trecho": "STF Tema 498 [Trânsito em Julgado; RG: Há] (RE 646721): TESE: É inconstitucional a distinção de regimes sucessórios entre cônjuges e companheiros prevista no art. 1.790 do CC/2002, devendo ser aplicado, tanto nas hipóteses de casamento quanto nas de união estável, o regime do art. 1.829 do CC/2002. (A mesma tese foi fixada para o Tema 809).",
+    "arquivo": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "url": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|14": {
+  "c": "D é a certa: na comunhão parcial sem bens particulares, o cônjuge não concorre com o descendente (fica só com a meação), mas tem o direito real de habitação. As demais lhe dão herança sobre bem comum ou exigem registro para a habitação.",
+  "p": "Comunhão parcial: concorre só nos bens particulares.",
+  "d": [
+   "CC|art. 1.829, I",
+   "CC|art. 1.831"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 1.829, I",
+    "trecho": "o autor da\nherança não houver deixado bens particulares",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 1.831",
+    "trecho": "o direito real de\nhabitação relativamente ao imóvel destinado à residência da família",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|15": {
+  "c": "B é a certa: benfeitorias voluptuárias não são indenizadas, mas podem ser retiradas se não afetarem a estrutura. A erra: o bem de família do fiador de locação é penhorável (Súmula 549). C: a renúncia à indenização de benfeitorias é válida (Súmula 335). D: as necessárias são indenizáveis mesmo sem autorização, salvo ajuste. E: o CDC não rege a locação.",
+  "p": "Locação não é relação de consumo.",
+  "d": [
+   "Lei 8.245/1991|art. 36",
+   "Lei 8.245/1991|art. 35",
+   "STJ|Súmula 549",
+   "STJ|Súmula 335"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 8.245/1991|art. 36",
+    "trecho": "As benfeitorias voluptuárias não serão indenizáveis",
+    "arquivo": "dados/fontes/lei_8245_1991_locacoes.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 8.245/1991|art. 35",
+    "trecho": "as benfeitorias necessárias introduzidas pelo locatário, ainda que não autorizadas pelo locador",
+    "arquivo": "dados/fontes/lei_8245_1991_locacoes.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STJ|Súmula 549",
+    "trecho": "STJ Súmula 549: É válida a penhora de bem de família pertencente a fiador de contrato de locação.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STJ|Súmula 335",
+    "trecho": "STJ Súmula 335: Nos contratos de locação, é válida a cláusula de renúncia à indenização das benfeitorias e ao direito de retenção.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2018 - DPE-PE - Defensor Público|60": {
+  "c": "D é a certa: itens I e II. O III erra porque a ordem econômica tem como princípios tanto a propriedade privada quanto a sua função social; o direito de propriedade é garantido.",
+  "p": "Função social não elimina a propriedade.",
+  "d": [
+   "CF|art. 170, II",
+   "CF|art. 170, III"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CF|art. 170, II",
+    "trecho": "propriedade privada",
+    "arquivo": "dados/fontes/cf_1988_constituicao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CF|art. 170, III",
+    "trecho": "função social da propriedade",
+    "arquivo": "dados/fontes/cf_1988_constituicao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|31": {
+  "c": "Certo pelo gabarito: o dono do animal responde, salvo culpa da vítima ou força maior. A inclusão do fato exclusivo de terceiro como excludente vem da doutrina, pois a lei não o menciona (confirmar).",
+  "p": "A lei cita só culpa da vítima e força maior.",
+  "d": [
+   "CC|art. 936"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 936",
+    "trecho": "se não\nprovar culpa da vítima ou força maior",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|32": {
+  "c": "Certo: o dano moral coletivo dispensa a prova de dor ou abalo psíquico, ligados ao indivíduo (orientação do STJ citada pela banca; confirmar).",
+  "p": "Dano coletivo é presumido pela gravidade da conduta.",
+  "d": [],
+  "pend": 1,
+  "fontes": []
+ },
+ "2019 - DPE-DF - Defensor Público|33": {
+  "c": "Errado: o STJ entendeu que roubo e sequestro em estabelecimento de apoio da rodovia são fortuito externo, e a concessionária não responde (REsp 1.749.941, citado na justificativa da banca; confirmar).",
+  "p": "Roubo armado fora da atividade: fortuito externo.",
+  "d": [],
+  "pend": 1,
+  "fontes": []
+ },
+ "2019 - DPE-DF - Defensor Público|34": {
+  "c": "Certo: o condomínio edilício pode adotar a multipropriedade em parte ou na totalidade das unidades, por previsão na instituição ou deliberação da maioria absoluta.",
+  "p": "Maioria absoluta basta.",
+  "d": [
+   "CC|art. 1.358-O",
+   "CC|art. 1.358-O, II"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 1.358-O",
+    "trecho": "poderá adotar o regime de multipropriedade em parte\nou na totalidade de suas unidades autônomas",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 1.358-O, II",
+    "trecho": "deliberação da maioria absoluta dos condôminos",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|35": {
+  "c": "Errado: a multipropriedade pode ser instituída por ato entre vivos ou por testamento, registrado no cartório de imóveis.",
+  "p": "Testamento também serve.",
+  "d": [
+   "CC|art. 1.358-F"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 1.358-F",
+    "trecho": "por ato entre vivos ou testamento",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|36": {
+  "c": "Certo pelo gabarito: o credor de alimentos pode penhorar o bem de família, mas ficam resguardados os direitos do coproprietário que forma com o devedor união estável ou casamento, salvo se ambos responderem pela dívida.",
+  "p": "Protege-se a parte do cônjuge, não o devedor.",
+  "d": [
+   "Lei 8.009/1990|art. 3º, III"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 8.009/1990|art. 3º, III",
+    "trecho": "pelo credor da pensão alimentícia, resguardados os direitos",
+    "arquivo": "dados/fontes/lei_8009_1990_bem_de_familia.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8009.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|37": {
+  "c": "Errado: o próprio oficial retifica, de ofício ou a requerimento, sem prévia autorização judicial ou parecer do Ministério Público, os erros como a falta do município de nascimento ou naturalidade.",
+  "p": "Retificação simples é direta no cartório.",
+  "d": [
+   "Lei 6.015/1973|art. 110"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 6.015/1973|art. 110",
+    "trecho": "independentemente de prévia\nautorização judicial ou manifestação do Ministério Público",
+    "arquivo": "dados/fontes/lei_6015_1973_registros_publicos.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|38": {
+  "c": "Errado: durante o prazo contratual o locador não pode reaver o imóvel, mesmo pagando multa. Quem pode devolver pagando multa é o locatário.",
+  "p": "A multa é saída só do locatário.",
+  "d": [
+   "Lei 8.245/1991|art. 4º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 8.245/1991|art. 4º",
+    "trecho": "não poderá o locador reaver o imóvel alugado",
+    "arquivo": "dados/fontes/lei_8245_1991_locacoes.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|39": {
+  "c": "Errado: o quadro-resumo trata das consequências do desfazimento do contrato, seja por distrato, seja por inadimplemento do adquirente ou do incorporador, e não só por culpa do adquirente.",
+  "p": "Desfazimento tem várias causas.",
+  "d": [
+   "Lei 4.591/1964|art. 35-A, VI"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 4.591/1964|art. 35-A, VI",
+    "trecho": "as consequências do desfazimento do contrato",
+    "arquivo": "dados/fontes/lei_4591_1964_incorporacoes.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l4591.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|42": {
+  "c": "Errado: ascendentes, descendentes e cônjuge, provada a qualidade de herdeiros, entram na posse sem dar garantia.",
+  "p": "Herdeiro necessário não precisa de garantia.",
+  "d": [
+   "CC|art. 30, §2º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 30, §2º",
+    "trecho": "poderão, independentemente de garantia, entrar na posse dos\nbens do ausente",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|43": {
+  "c": "Errado pelo gabarito: o art. 404 inclui atualização, juros, custas e honorários, mas o marco dos juros não é o 'descumprimento contratual' em qualquer caso: na falta de mora definida, contam da citação (confirmar a leitura da banca).",
+  "p": "Atenção ao termo inicial dos juros.",
+  "d": [
+   "CC|art. 404",
+   "CC|art. 405"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 404",
+    "trecho": "atualização monetária",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 405",
+    "trecho": "Contam-se os juros de mora desde a citação inicial",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|44": {
+  "c": "Certo: a reserva de domínio é escrita e precisa de registro no domicílio do comprador para valer contra terceiros.",
+  "p": "Sem registro, só vale entre as partes.",
+  "d": [
+   "CC|art. 522"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 522",
+    "trecho": "depende de\nregistro no domicílio do comprador para valer contra terceiros",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|54": {
+  "c": "Certo: o despacho que ordena a citação interrompe a prescrição, retroagindo à propositura se o autor cumprir o que lhe cabe.",
+  "p": "Basta o despacho, não a citação efetiva.",
+  "d": [
+   "CC|art. 202, I",
+   "CPC|art. 240, §1º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 202, I",
+    "trecho": "por despacho do juiz, mesmo incompetente, que ordenar a citação",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPC|art. 240, §1º",
+    "trecho": "retroagirá à data de propositura da ação",
+    "arquivo": "dados/fontes/lei_13105_2015_cpc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|106": {
+  "c": "Errado: a guarda por terceiros não afasta o dever dos pais de prestar alimentos nem o direito de visita.",
+  "p": "Guarda não extingue o poder familiar.",
+  "d": [
+   "ECA|art. 33, §4º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "ECA|art. 33, §4º",
+    "trecho": "assim como o dever de prestar alimentos",
+    "arquivo": "dados/fontes/lei_8069_1990_eca.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8069.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|111": {
+  "c": "Errado: pela jurisprudência do STJ, o dano moral coletivo dispensa a prova de prejuízo concreto ou abalo às crianças (confirmar o julgado).",
+  "p": "Coletivo: presumido.",
+  "d": [],
+  "pend": 1,
+  "fontes": []
+ },
+ "2019 - DPE-DF - Defensor Público|128": {
+  "c": "Errado: o STJ trata o dano moral coletivo como categoria autônoma, que não se identifica com dor, sofrimento ou abalo psíquico (confirmar o julgado).",
+  "p": "O item inverte a tese.",
+  "d": [
+   "CDC|art. 6º, VI"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 6º, VI",
+    "trecho": "prevenção e reparação de danos patrimoniais e morais, individuais, coletivos e difusos",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|143": {
+  "c": "Errado: os sócios provam a sociedade por escrito, e o contrato não registrado é prova escrita; os terceiros podem provar por qualquer modo.",
+  "p": "Falta de registro não apaga a prova.",
+  "d": [
+   "CC|art. 987"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 987",
+    "trecho": "mas os terceiros podem prová-la de qualquer\nmodo",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|144": {
+  "c": "Errado: a sociedade sem registro (em comum) não tem personalidade jurídica, então não há o que desconsiderar; os sócios já respondem diretamente.",
+  "p": "Sem personalidade, não há desconsideração.",
+  "d": [
+   "CC|art. 985",
+   "CC|art. 990"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 985",
+    "trecho": "A sociedade adquire personalidade jurídica com a inscrição",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 990",
+    "trecho": "Todos os sócios respondem solidária e ilimitadamente pelas obrigações\nsociais",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|145": {
+  "c": "Certo: todos respondem solidária e ilimitadamente, mas só quem contratou pela sociedade perde o benefício de ordem.",
+  "p": "Quem assinou não pode pedir que executem antes os bens sociais.",
+  "d": [
+   "CC|art. 990"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 990",
+    "trecho": "excluído do benefício de ordem",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|146": {
+  "c": "Errado: há, sim, um patrimônio especial formado pelos bens e dívidas sociais, de que os sócios são titulares em comum.",
+  "p": "Existe patrimônio especial.",
+  "d": [
+   "CC|art. 988"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 988",
+    "trecho": "Os bens e dívidas sociais constituem patrimônio especial",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|149": {
+  "c": "Errado: na limitada com capital integralizado, nenhum sócio responde pelas obrigações da sociedade só por ser sócio, nem o administrador.",
+  "p": "Administrar não cria responsabilidade subsidiária.",
+  "d": [
+   "CC|art. 1.052"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 1.052",
+    "trecho": "a responsabilidade de cada sócio é restrita\nao valor de suas quotas",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|150": {
+  "c": "Certo: o empresário casado pode vender imóvel do patrimônio da empresa sem outorga conjugal, qualquer que seja o regime.",
+  "p": "Imóvel da empresa dispensa outorga.",
+  "d": [
+   "CC|art. 978"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 978",
+    "trecho": "pode, sem necessidade de outorga conjugal",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|151": {
+  "c": "Certo: para admitir sócios, o empresário individual pede a transformação do registro em sociedade empresária.",
+  "p": "Transforma-se o registro, sem encerrar a atividade.",
+  "d": [
+   "CC|art. 968, §3º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 968, §3º",
+    "trecho": "poderá solicitar ao Registro Público de Empresas\nMercantis a transformação de seu registro",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|152": {
+  "c": "Certo: a filial em outra jurisdição é inscrita lá, com prova da inscrição originária, e averbada no registro da sede.",
+  "p": "Inscreve na filial e averba na sede.",
+  "d": [
+   "CC|art. 969"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 969",
+    "trecho": "neste deverá também\ninscrevê-la, com a prova da inscrição originária",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|7": {
+  "c": "O gabarito é D: horas extras entram na base da pensão fixada em percentual (orientação do STJ; confirmar). A erra: a taxa de associação não obriga o não associado antes da Lei 13.465/2017 (Tema 492). B: o adimplemento substancial não vale para toda alienação fiduciária (confirmar). C: no seguro de vida a embriaguez não exime a seguradora (Súmula 620). E: o direito à indenização moral se transmite (Súmula 642).",
+  "p": "Seguro de vida: embriaguez não exclui.",
+  "d": [
+   "STF|Tema 492",
+   "STJ|Súmula 620",
+   "STJ|Súmula 642"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "STF|Tema 492",
+    "trecho": "STF Tema 492 [Trânsito em Julgado; RG: Há] (RE 695911): TESE: É inconstitucional a cobrança por parte de associação de taxa de manutenção e conservação de loteamento imobiliário urbano de proprietário não associado até o advento da Lei nº 13.465/17, ou de anterior lei municipal que discipline a questão, a partir da qual se torna possível a cotização dos proprietários de imóveis, titulares de direitos ou moradores em loteamentos de acesso controlado, que i) já possuindo lote, adiram ao ato constitutivo das entidades equiparadas a administradoras de imóveis ou (ii) sendo novos adquirentes de lotes, o ato constitutivo da obrigação esteja registrado no competente Registro de Imóveis.",
+    "arquivo": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "url": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STJ|Súmula 620",
+    "trecho": "STJ Súmula 620: A embriaguez do segurado não exime a seguradora do pagamento da indenização prevista em contrato de seguro de vida.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STJ|Súmula 642",
+    "trecho": "STJ Súmula 642: O direito à indenização por danos morais transmite-se com o falecimento do titular, possuindo os herdeiros da vítima legitimidade ativa para ajuizar ou prosseguir a ação indenizatória.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|8": {
+  "c": "D é a certa: o julgamento favorável a um credor solidário aproveita aos demais, sem prejuízo das exceções pessoais; o desfavorável não os atinge.",
+  "p": "Só o resultado bom se estende.",
+  "d": [
+   "CC|art. 274"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 274",
+    "trecho": "O julgamento contrário a um dos credores solidários não atinge os\ndemais",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|9": {
+  "c": "O gabarito é C: o direito de habitação recai sobre o único imóvel residencial a inventariar, seja comum ou particular, em qualquer regime (leitura do STJ sobre o art. 1.831; confirmar). A e B exigem regime; D e E exigem que o viúvo não tenha outro imóvel, o que a lei não pede.",
+  "p": "Qualquer regime de bens.",
+  "d": [
+   "CC|art. 1.831"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 1.831",
+    "trecho": "qualquer que seja o regime de bens",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|10": {
+  "c": "B é a certa: o possuidor de boa-fé é indenizado pelas benfeitorias necessárias e úteis e pode levantar as voluptuárias não pagas, sem detrimento da coisa. As demais trocam as categorias.",
+  "p": "Voluptuária: levanta se não paga.",
+  "d": [
+   "CC|art. 1.219"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 1.219",
+    "trecho": "direito à indenização das benfeitorias\nnecessárias e úteis",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|11": {
+  "c": "E é a certa: só se pode cobrar aluguel antecipado na locação para temporada ou quando o contrato não tem garantia.",
+  "p": "Duas exceções.",
+  "d": [
+   "Lei 8.245/1991|art. 20",
+   "Lei 8.245/1991|art. 42"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 8.245/1991|art. 20",
+    "trecho": "e da locação para temporada, o locador não poderá exigir o pagamento antecipado do aluguel",
+    "arquivo": "dados/fontes/lei_8245_1991_locacoes.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 8.245/1991|art. 42",
+    "trecho": "Não estando a locação garantida por qualquer das modalidades",
+    "arquivo": "dados/fontes/lei_8245_1991_locacoes.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|12": {
+  "c": "D é a certa: I, II e III. A doação ao nascituro vale com aceitação do representante; o registro cria a pessoa jurídica; o estimatório se aperfeiçoa com a entrega. O IV erra: a cessão não depende de anuência do devedor, só de notificação para ter eficácia contra ele.",
+  "p": "Cessão: notificar, não pedir licença.",
+  "d": [
+   "CC|art. 542",
+   "CC|art. 45",
+   "CC|art. 534",
+   "CC|art. 290"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 542",
+    "trecho": "A doação feita ao nascituro valerá, sendo aceita pelo seu representante\nlegal",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 45",
+    "trecho": "Começa a existência legal das pessoas jurídicas de direito privado com a\ninscrição",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 534",
+    "trecho": "o consignante entrega bens móveis ao\nconsignatário",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 290",
+    "trecho": "não tem eficácia em relação ao devedor, senão\nquando a este notificada",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|65": {
+  "c": "O gabarito é B: módulo rural e módulo fiscal têm em comum serem expressos em hectares. O módulo rural se liga à propriedade familiar e é apurado para cada imóvel; o fiscal é fixado por município. As outras alternativas trocam essas definições (conferir o regulamento do Estatuto da Terra).",
+  "p": "Rural: por imóvel. Fiscal: por município.",
+  "d": [
+   "Estatuto da Terra|art. 4º, III"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Estatuto da Terra|art. 4º, III",
+    "trecho": "III - \"Módulo Rural\", a área fixada nos termos do inciso anterior",
+    "arquivo": "dados/fontes/lei_4504_1964_estatuto_da_terra.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l4504.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|26": {
+  "c": "O gabarito é D: o dever de indenizar por ato praticado em cumprimento de dever nasce independentemente da vontade quanto ao efeito, e a banca o classifica como ato-fato jurídico (classificação doutrinária; confirmar).",
+  "p": "Classificação de doutrina, não de lei.",
+  "d": [],
+  "pend": 1,
+  "fontes": []
+ },
+ "2022 - DPE-PI - Defensor Público|27": {
+  "c": "D é a certa: casamento em comunhão universal em 2003 exige pacto antenupcial, pois o regime legal é a comunhão parcial. A e B erram porque a sucessão segue a lei do domicílio do falecido e a capacidade para suceder, a do domicílio do herdeiro. C e E generalizam a competência e a lei brasileiras.",
+  "p": "Comunhão universal: só com pacto.",
+  "d": [
+   "CC|art. 1.640, parágrafo único",
+   "LINDB|art. 10",
+   "LINDB|art. 10, §2º"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 1.640, parágrafo único",
+    "trecho": "pacto antenupcial por escritura pública",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LINDB|art. 10",
+    "trecho": "obedece à lei do país em que",
+    "arquivo": "dados/fontes/dl_4657_1942_lindb.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LINDB|art. 10, §2º",
+    "trecho": "regula a capacidade para suceder",
+    "arquivo": "dados/fontes/dl_4657_1942_lindb.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|28": {
+  "c": "E é a certa: cobrar parte da dívida de um devedor solidário não extingue a solidariedade; o outro continua obrigado pelo que faltar (a alternativa diz 'dívida inteira', que se entende abatido o recebido). A erra: ação contra um não é renúncia. B: o pagamento parcial e a remissão aproveitam aos outros até onde alcançam. C: juros da mora recaem sobre todos. D: não se compensa crédito do codevedor.",
+  "p": "Escolher um não libera o outro.",
+  "d": [
+   "CC|art. 275, parágrafo único",
+   "CC|art. 277",
+   "CC|art. 280"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 275, parágrafo único",
+    "trecho": "Não importará renúncia da solidariedade a propositura de ação",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 277",
+    "trecho": "senão até à concorrência da quantia paga ou\nrelevada",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 280",
+    "trecho": "Todos os devedores respondem pelos juros da mora",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|29": {
+  "c": "D é a certa: a fiança pode ser combinada entre credor e fiador sem o consentimento do devedor. A erra: a fiança é por escrito. B: no contrato aleatório o preço pode ser devido mesmo sem a colheita. C: a insolvência permite reter a prestação ou exigir garantia, não anular. E: o arrependimento não tira a comissão do corretor.",
+  "p": "Devedor não precisa concordar com a fiança.",
+  "d": [
+   "CC|art. 820",
+   "CC|art. 819",
+   "CC|art. 725"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 820",
+    "trecho": "ainda que sem consentimento do devedor",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 819",
+    "trecho": "A fiança dar-se-á por escrito",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 725",
+    "trecho": "em virtude\nde arrependimento das partes",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|30": {
+  "c": "D é a certa: fixado prazo para aceitar, o silêncio do donatário ciente vale como aceitação, se a doação não tiver encargo. A erra: bem móvel dispensa escritura. C: não vale a reversão em favor de terceiro. E: não se renuncia antecipadamente à revogação por ingratidão. B vale para doação pura a absolutamente incapaz, e aqui há caráter de pagamento e gratificação.",
+  "p": "Silêncio com prazo e sem encargo = aceite.",
+  "d": [
+   "CC|art. 539",
+   "CC|art. 547, parágrafo único",
+   "CC|art. 556",
+   "CC|art. 543"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 539",
+    "trecho": "se a doação não for sujeita a encargo",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 547, parágrafo único",
+    "trecho": "Não prevalece cláusula de reversão em favor de terceiro",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 556",
+    "trecho": "Não se pode renunciar antecipadamente o direito de revogar a liberalidade",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 543",
+    "trecho": "dispensa-se a aceitação, desde\nque se trate de doação pura",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|31": {
+  "c": "C é a certa: I e IV. O II erra porque a propriedade do solo abrange o espaço aéreo e o subsolo úteis; o III, porque jazidas e minas não se incluem.",
+  "p": "Dez anos com moradia: usucapião sem título.",
+  "d": [
+   "CC|art. 1.228",
+   "CC|art. 1.229",
+   "CC|art. 1.230",
+   "CC|art. 1.238, parágrafo único"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 1.228",
+    "trecho": "O proprietário tem a faculdade de usar, gozar e dispor da coisa",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 1.229",
+    "trecho": "A propriedade do solo abrange a do espaço aéreo e subsolo",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 1.230",
+    "trecho": "A propriedade do solo não abrange as jazidas",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 1.238, parágrafo único",
+    "trecho": "reduzir-se-á a dez anos se o\npossuidor houver estabelecido no imóvel a sua moradia habitual",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|32": {
+  "c": "D é a certa: o parentesco que não vem da consanguinidade, como o da adoção, é civil.",
+  "p": "Natural ou civil.",
+  "d": [
+   "CC|art. 1.593"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 1.593",
+    "trecho": "O parentesco é natural ou civil",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|33": {
+  "c": "E é a certa: a tutela é para menores cujos pais faleceram, são ausentes ou perderam o poder familiar. As demais hipóteses são de curatela.",
+  "p": "Menor: tutela. Maior: curatela.",
+  "d": [
+   "CC|art. 1.728",
+   "CC|art. 1.767"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 1.728",
+    "trecho": "Os filhos menores são postos em tutela",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 1.767",
+    "trecho": "Estão sujeitos a curatela",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|34": {
+  "c": "A é a certa: aberta a sucessão, a herança se transmite desde logo aos herdeiros. B erra: o inventário em cartório exige advogado ou defensor. C descreve a testamentária. D: abre-se no último domicílio. E: a ordem legal de inventariante começa pelo cônjuge ou companheiro.",
+  "p": "Saisine: transmissão imediata.",
+  "d": [
+   "CC|art. 1.784",
+   "CC|art. 1.785",
+   "CPC|art. 610, §2º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 1.784",
+    "trecho": "a herança transmite-se, desde logo",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 1.785",
+    "trecho": "A sucessão abre-se no lugar do último domicílio do falecido",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CPC|art. 610, §2º",
+    "trecho": "assistidas por advogado ou por defensor público",
+    "arquivo": "dados/fontes/lei_13105_2015_cpc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|35": {
+  "c": "B é a certa: alimentos seguem a necessidade de quem pede e a possibilidade de quem paga. A erra: não há prazo mínimo para revisão. C: são recíprocos. D: incluem viver de modo compatível com a condição social. E: a obrigação se transmite aos herdeiros do devedor.",
+  "p": "Binômio necessidade e possibilidade.",
+  "d": [
+   "CC|art. 1.694, §1º",
+   "CC|art. 1.700",
+   "CC|art. 1.696"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 1.694, §1º",
+    "trecho": "na proporção das necessidades\ndo reclamante e dos recursos da pessoa obrigada",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 1.700",
+    "trecho": "A obrigação de prestar alimentos transmite-se aos herdeiros do devedor",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 1.696",
+    "trecho": "é recíproco entre pais e filhos",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|36": {
+  "c": "A é a certa: letra ou algarismo isolado pode ser marca se tiver forma distintiva. Brasões e medalhas, indicação geográfica, expressão só de propaganda e termo técnico ligado ao produto não são registráveis.",
+  "p": "Forma distintiva salva a letra isolada.",
+  "d": [
+   "Lei 9.279/1996|art. 124, II",
+   "Lei 9.279/1996|art. 124, I",
+   "Lei 9.279/1996|art. 124, VII"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 9.279/1996|art. 124, II",
+    "trecho": "salvo quando revestidos de suficiente forma distintiva",
+    "arquivo": "dados/fontes/lei_9279_1996_propriedade_industrial.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 9.279/1996|art. 124, I",
+    "trecho": "brasão, armas, medalha, bandeira",
+    "arquivo": "dados/fontes/lei_9279_1996_propriedade_industrial.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 9.279/1996|art. 124, VII",
+    "trecho": "sinal ou expressão empregada apenas como meio de propaganda",
+    "arquivo": "dados/fontes/lei_9279_1996_propriedade_industrial.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|37": {
+  "c": "C é a certa: marca mista combina elementos nominativos e figurativos, ou nominativos estilizados (conceito usado pelo INPI; confirmar). A e B trocam marca coletiva e de certificação. D: a notoriamente conhecida é protegida no seu ramo. E: o alto renome protege em todos os ramos.",
+  "p": "Alto renome: todos os ramos. Notória: o próprio ramo.",
+  "d": [
+   "Lei 9.279/1996|art. 123, II",
+   "Lei 9.279/1996|art. 123, III",
+   "Lei 9.279/1996|art. 125",
+   "Lei 9.279/1996|art. 126"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Lei 9.279/1996|art. 123, II",
+    "trecho": "marca de certificação",
+    "arquivo": "dados/fontes/lei_9279_1996_propriedade_industrial.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 9.279/1996|art. 123, III",
+    "trecho": "marca coletiva: aquela usada para identificar produtos ou serviços",
+    "arquivo": "dados/fontes/lei_9279_1996_propriedade_industrial.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 9.279/1996|art. 125",
+    "trecho": "em todos os ramos de atividade",
+    "arquivo": "dados/fontes/lei_9279_1996_propriedade_industrial.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 9.279/1996|art. 126",
+    "trecho": "em seu ramo de atividade",
+    "arquivo": "dados/fontes/lei_9279_1996_propriedade_industrial.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|38": {
+  "c": "D é a certa: com exclusividade de zona, a comissão incide sobre todos os negócios ali realizados, mesmo os feitos diretamente pelo representado ou por terceiros.",
+  "p": "Zona exclusiva: tudo que se vender lá.",
+  "d": [
+   "Lei 4.886/1965|art. 31"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 4.886/1965|art. 31",
+    "trecho": "ainda\nque diretamente pelo representado ou por intermédio de terceiros",
+    "arquivo": "dados/fontes/lei_4886_1965_representacao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l4886.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|54": {
+  "c": "O gabarito é B: a banca admite examinar se o idoso cumpriu sua função parental antes de impor alimentos aos filhos (tese ligada à solidariedade familiar; confirmar). A erra: a Constituição prevê o amparo dos pais pelos filhos. C: o acordo pode ser feito fora do juízo. D e E: a obrigação é solidária e o idoso escolhe de quem cobrar.",
+  "p": "No Estatuto, o idoso escolhe o filho.",
+  "d": [
+   "Estatuto da Pessoa Idosa|art. 12",
+   "CF|art. 229",
+   "Estatuto da Pessoa Idosa|art. 13"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Estatuto da Pessoa Idosa|art. 12",
+    "trecho": "A obrigação alimentar é solidária,\npodendo a pessoa idosa optar entre os prestadores",
+    "arquivo": "dados/fontes/lei_10741_2003_estatuto_pessoa_idosa.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CF|art. 229",
+    "trecho": "os filhos maiores têm o dever de ajudar e \n\n amparar os pais",
+    "arquivo": "dados/fontes/cf_1988_constituicao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Estatuto da Pessoa Idosa|art. 13",
+    "trecho": "perante o Promotor de Justiça ou\nDefensor Público",
+    "arquivo": "dados/fontes/lei_10741_2003_estatuto_pessoa_idosa.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|61": {
+  "c": "A é a certa: os bancos respondem objetivamente pelo fortuito interno, como fraudes de terceiros (Súmula 479). B erra: o constrangimento na cobrança é crime no CDC. C: juros não se revisam só pela perda do emprego. D: o usuário continua consumidor. E: o registro negativo dura no máximo cinco anos.",
+  "p": "Fraude bancária é fortuito interno.",
+  "d": [
+   "STJ|Súmula 479",
+   "CDC|art. 43, §1º",
+   "CDC|art. 71"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "STJ|Súmula 479",
+    "trecho": "STJ Súmula 479: As instituições financeiras respondem objetivamente pelos danos gerados por fortuito interno relativo a fraudes e delitos praticados por terceiros no âmbito de operações bancárias.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 43, §1º",
+    "trecho": "período superior a cinco anos",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 71",
+    "trecho": "Utilizar, na cobrança de dívidas, de ameaça, coação, constrangimento físico ou moral",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|81": {
+  "c": "Certo: a remissão de dívida feita por devedor insolvente é ato gratuito que os credores quirografários podem anular.",
+  "p": "Perdoar dívida também é fraude contra credores.",
+  "d": [
+   "CC|art. 158"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 158",
+    "trecho": "remissão de dívida, se os\npraticar o devedor já insolvente",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|82": {
+  "c": "Errado: a ameaça do exercício normal de um direito não é coação.",
+  "p": "Nem o simples temor reverencial.",
+  "d": [
+   "CC|art. 153"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 153",
+    "trecho": "Não se considera coação a ameaça do exercício normal de um direito",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|83": {
+  "c": "Errado: a condição impossível, quando resolutiva, é considerada não escrita; invalida o negócio só quando suspensiva.",
+  "p": "Suspensiva invalida; resolutiva se apaga.",
+  "d": [
+   "CC|art. 123, I",
+   "CC|art. 124"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 123, I",
+    "trecho": "quando suspensivas",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 124",
+    "trecho": "Têm-se por inexistentes as condições impossíveis, quando resolutivas",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|84": {
+  "c": "Errado: a compra e venda por instrumento particular pode converter-se em outro negócio, como promessa de compra e venda; a escritura só é essencial para imóveis acima de 30 salários mínimos.",
+  "p": "Negócio nulo pode ser convertido.",
+  "d": [
+   "CC|art. 170",
+   "CC|art. 108"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 170",
+    "trecho": "contiver os requisitos de outro",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 108",
+    "trecho": "superior a trinta vezes o maior salário mínimo",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|85": {
+  "c": "Certo pelo gabarito: no seguro de automóvel, a embriaguez gera presunção relativa de agravamento do risco (orientação do STJ; confirmar). Atenção: os artigos de seguro do Código Civil foram revogados pela Lei 15.040/2024, que passou a reger o tema. Hoje a perda da garantia exige agravamento intencional e relevante.",
+  "p": "O segurado pode provar que o álcool não causou o acidente.",
+  "d": [
+   "Lei 15.040/2024|art. 13"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Lei 15.040/2024|art. 13",
+    "trecho": "não deve agravar intencionalmente e de forma relevante o risco",
+    "arquivo": "dados/fontes/lei_15040_2024_seguros.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l15040.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|86": {
+  "c": "Errado: quem paga a indenização sub-roga-se nos direitos do segurado contra o causador do dano. Atenção: os artigos de seguro do Código Civil foram revogados pela Lei 15.040/2024, que passou a reger o tema. A sub-rogação continua prevista.",
+  "p": "Pagou, sub-rogou.",
+  "d": [
+   "STF|Súmula 188",
+   "Lei 15.040/2024|art. 94"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "STF|Súmula 188",
+    "trecho": "STF Súmula 188: O segurador tem ação regressiva contra o causador do dano, pelo que efetivamente pagou, até ao limite previsto no contrato de seguro.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 15.040/2024|art. 94",
+    "trecho": "pelas indenizações pagas nos seguros de dano",
+    "arquivo": "dados/fontes/lei_15040_2024_seguros.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l15040.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|87": {
+  "c": "Certo pelo gabarito: provando o segurado que o acidente ocorreria mesmo sem a embriaguez, a seguradora continua obrigada (orientação do STJ; confirmar). Atenção: os artigos de seguro do Código Civil foram revogados pela Lei 15.040/2024, que passou a reger o tema.",
+  "p": "Sem nexo, há cobertura.",
+  "d": [
+   "Lei 15.040/2024|art. 13"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "Lei 15.040/2024|art. 13",
+    "trecho": "não deve agravar intencionalmente e de forma relevante o risco",
+    "arquivo": "dados/fontes/lei_15040_2024_seguros.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l15040.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|88": {
+  "c": "Errado: Fábio fez 18 anos em janeiro de 2018, quando acabou o poder familiar e a prescrição passou a correr. Prestações alimentares prescrevem em dois anos, de modo que as vencidas até dezembro de 2018 já estão prescritas.",
+  "p": "Alimentos: dois anos.",
+  "d": [
+   "CC|art. 197, II",
+   "CC|art. 206, §2º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 197, II",
+    "trecho": "durante o poder familiar",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 206, §2º",
+    "trecho": "a pretensão para haver prestações alimentares",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|89": {
+  "c": "Certo: servir na Força Nacional não suspende a prescrição; a lei fala em ausentes do País a serviço público e em Forças Armadas em tempo de guerra.",
+  "p": "Outro estado não é fora do País.",
+  "d": [
+   "CC|art. 198, III"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 198, III",
+    "trecho": "contra os que se acharem servindo nas Forças Armadas, em tempo de guerra",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|90": {
+  "c": "Errado: aluguéis prescrevem em três anos. Os vencidos até dezembro de 2016 prescreveram em dezembro de 2019, e Fábio já tinha mais de 16 anos, idade a partir da qual a prescrição corre.",
+  "p": "Prescrição só não corre contra o absolutamente incapaz.",
+  "d": [
+   "CC|art. 206, §3º, I",
+   "CC|art. 198, I"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 206, §3º, I",
+    "trecho": "a pretensão relativa a aluguéis de prédios urbanos ou rústicos",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 198, I",
+    "trecho": "contra os incapazes de que trata o art. 3",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|91": {
+  "c": "Certo: se a assembleia não trata de despesas extraordinárias e o condômino locador não vai, o inquilino pode votar.",
+  "p": "Só nas despesas ordinárias.",
+  "d": [
+   "Lei 4.591/1964|art. 24, §4º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 4.591/1964|art. 24, §4º",
+    "trecho": "o locatário\npoderá votar, caso o condômino-locador a ela não compareça",
+    "arquivo": "dados/fontes/lei_4591_1964_incorporacoes.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l4591.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|92": {
+  "c": "Errado: na locação da vaga, os condôminos têm preferência sobre estranhos por força da lei, em condições iguais, sem depender da convenção.",
+  "p": "Preferência legal.",
+  "d": [
+   "CC|art. 1.338"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 1.338",
+    "trecho": "qualquer dos condôminos a estranhos",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|93": {
+  "c": "Errado: o possuidor, como o inquilino, tem ação própria contra interferências prejudiciais ao sossego vindas do vizinho.",
+  "p": "Proprietário ou possuidor.",
+  "d": [
+   "CC|art. 1.277"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 1.277",
+    "trecho": "O proprietário ou o possuidor de um prédio tem o direito de fazer cessar\nas interferências",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|94": {
+  "c": "Certo: os alimentos fixados sobre os rendimentos alcançam o décimo terceiro e o terço de férias (orientação do STJ em recurso repetitivo; confirmar).",
+  "p": "13º e terço entram.",
+  "d": [],
+  "pend": 1,
+  "fontes": []
+ },
+ "2022 - DPE-RS - Defensor Público|95": {
+  "c": "Certo: sem acordo e com ambos aptos, a guarda é compartilhada, salvo se um deles não a quiser ou houver risco de violência.",
+  "p": "Compartilhada é a regra.",
+  "d": [
+   "CC|art. 1.584, §2º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 1.584, §2º",
+    "trecho": "será aplicada a guarda compartilhada",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|96": {
+  "c": "Errado: os companheiros podem, por contrato escrito, escolher regime diverso da comunhão parcial.",
+  "p": "Contrato de convivência.",
+  "d": [
+   "CC|art. 1.725"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 1.725",
+    "trecho": "salvo contrato escrito entre os companheiros",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|116": {
+  "c": "Certo pelo gabarito: o CDC adota a teoria menor e permite desconsiderar quando a personalidade for obstáculo ao ressarcimento, bastando a insolvência, sem prova de abuso (leitura do STJ sobre o art. 28, §5º; confirmar).",
+  "p": "No consumo, insolvência basta.",
+  "d": [
+   "CDC|art. 28, §5º"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 28, §5º",
+    "trecho": "obstáculo ao ressarcimento de prejuízos causados aos consumidores",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|1": {
+  "c": "E é a certa: o servidor tem domicílio necessário onde exerce permanentemente as funções. A erra: o do município é onde funciona a administração. B: cada estabelecimento é domicílio para os atos nele praticados. C: o necessário não exclui o voluntário. D: o do incapaz é o do representante.",
+  "p": "Domicílio do incapaz segue o representante.",
+  "d": [
+   "CC|art. 76, parágrafo único",
+   "CC|art. 75, III",
+   "CC|art. 75, §1º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 76, parágrafo único",
+    "trecho": "o lugar em que exercer permanentemente suas funções",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 75, III",
+    "trecho": "onde funcione a administração municipal",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 75, §1º",
+    "trecho": "para os atos nele praticados",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|2": {
+  "c": "E é a certa: confusão patrimonial é a ausência de separação de fato entre os patrimônios. A erra: grupo econômico por si não basta. B: a inversa é admitida. C: expandir ou mudar a atividade não é desvio. D: encerramento irregular sem bens não basta.",
+  "p": "Texto do art. 50.",
+  "d": [
+   "CC|art. 50, §2º",
+   "CC|art. 50, §4º",
+   "CC|art. 50, §5º",
+   "STJ|Tema 1210"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 50, §2º",
+    "trecho": "ausência de separação de\nfato entre os patrimônios",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 50, §4º",
+    "trecho": "A mera existência de grupo econômico",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 50, §5º",
+    "trecho": "a mera expansão ou a\nalteração da finalidade original",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STJ|Tema 1210",
+    "trecho": "STJ Tema 1210 [Trânsito em Julgado] (REsp 1873187/SP, REsp 1873811/SP): TESE: Nas relações jurídicas de direito civil e empresarial, a desconsideração da personalidade jurídica requer a efetiva comprovação de abuso da personalidade jurídica, caracterizado por desvio de finalidade ou por confusão patrimonial, nos termos exigidos pelo art. 50 do Código Civil (Teoria Maior), sendo insuficiente a mera inexistência de bens penhoráveis e/ou de encerramento irregular das atividades da sociedade empresária.",
+    "arquivo": "dados/fontes/stj_temas_repetitivos.txt",
+    "url": "dados/fontes/stj_temas_repetitivos.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|3": {
+  "c": "C é a certa: materiais de demolição voltam a ser móveis. A e B continuam imóveis (removidos com unidade ou separados para reemprego). D: o direito à sucessão aberta é imóvel. E: energias com valor econômico são móveis.",
+  "p": "Demolição: móvel. Reemprego: imóvel.",
+  "d": [
+   "CC|art. 84",
+   "CC|art. 81, II",
+   "CC|art. 80, II",
+   "CC|art. 83, I"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 84",
+    "trecho": "os provenientes da\ndemolição de algum prédio",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 81, II",
+    "trecho": "para nele se reempregarem",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 80, II",
+    "trecho": "o direito à sucessão aberta",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 83, I",
+    "trecho": "as energias que tenham valor econômico",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|5": {
+  "c": "C é a certa: erro, dolo, coação, estado de perigo, lesão e fraude contra credores tornam o negócio anulável. As outras são hipóteses de nulidade.",
+  "p": "Vício do consentimento: anulável.",
+  "d": [
+   "CC|art. 171, II",
+   "CC|art. 166, VI"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 171, II",
+    "trecho": "estado de perigo, lesão ou fraude\ncontra credores",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 166, VI",
+    "trecho": "tiver por objetivo fraudar lei imperativa",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|6": {
+  "c": "O gabarito é A: a função social limita a autonomia da vontade, pois a liberdade de contratar se exerce nos limites dela. Parte da doutrina também a relaciona com a relatividade dos efeitos (confirmar).",
+  "p": "Liberdade contratual tem limite social.",
+  "d": [
+   "CC|art. 421"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 421",
+    "trecho": "nos limites da\nfunção social do contrato",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|7": {
+  "c": "D é a certa: cartularidade exige a existência do documento para exercer o direito. Literalidade, autonomia e abstração dizem outras coisas.",
+  "p": "Cártula = o papel.",
+  "d": [
+   "CC|art. 887"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 887",
+    "trecho": "documento necessário ao exercício do direito literal\ne autônomo",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|8": {
+  "c": "C é a certa: os sócios respondem solidariamente pela integralização do capital. A erra: a limitada pode ter um só sócio. D: a administração dada a todos não se estende aos novos. E: não se admite contribuição em serviços.",
+  "p": "Solidariedade até integralizar.",
+  "d": [
+   "CC|art. 1.052",
+   "CC|art. 1.052, §1º",
+   "CC|art. 1.055, §2º",
+   "CC|art. 1.060, parágrafo único"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 1.052",
+    "trecho": "todos respondem solidariamente pela\nintegralização do capital social",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 1.052, §1º",
+    "trecho": "pode ser constituída por 1 (uma) ou mais\npessoas",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 1.055, §2º",
+    "trecho": "contribuição que consista em prestação de\nserviços",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 1.060, parágrafo único",
+    "trecho": "não se\nestende de pleno direito",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|9": {
+  "c": "E é a certa: o incapaz sem representante recebe curador especial.",
+  "p": "Irmã sem tutela não representa.",
+  "d": [
+   "CPC|art. 72, I"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CPC|art. 72, I",
+    "trecho": "incapaz, se não tiver representante legal",
+    "arquivo": "dados/fontes/lei_13105_2015_cpc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|60": {
+  "c": "E é a certa: quem está com o poder familiar suspenso não está apto a exercê-lo, o que afasta a guarda compartilhada. As condutas das alternativas A a D podem levar à perda ou suspensão, mas o afastamento da compartilhada depende da aptidão.",
+  "p": "Compartilhada exige os dois aptos.",
+  "d": [
+   "CC|art. 1.584, §2º"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 1.584, §2º",
+    "trecho": "aptos a exercer o poder\nfamiliar",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|27": {
+  "c": "B é a certa: com sublocação total, a preferência é primeiro da sublocatária (Rosa) e depois do locatário, com 30 dias para aceitar.",
+  "p": "Sublocação total inverte a ordem.",
+  "d": [
+   "Lei 8.245/1991|art. 30",
+   "Lei 8.245/1991|art. 28"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 8.245/1991|art. 30",
+    "trecho": "a preferência ao sublocatário e, em seguida, ao locatário",
+    "arquivo": "dados/fontes/lei_8245_1991_locacoes.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 8.245/1991|art. 28",
+    "trecho": "sua aceitação integral à proposta, no prazo de trinta dias",
+    "arquivo": "dados/fontes/lei_8245_1991_locacoes.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|28": {
+  "c": "B é a certa: é nulo o negócio com motivo determinante comum ilícito ou objeto indeterminável. Incapacidade relativa e coação geram anulabilidade.",
+  "p": "Motivo ilícito comum: nulo.",
+  "d": [
+   "CC|art. 166, III",
+   "CC|art. 166, II",
+   "CC|art. 171, I"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 166, III",
+    "trecho": "o motivo determinante, comum a ambas as partes, for ilícito",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 166, II",
+    "trecho": "impossível ou indeterminável o seu objeto",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 171, I",
+    "trecho": "por incapacidade relativa do agente",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|29": {
+  "c": "E é a certa: a prescrição não corre entre pai e filho durante o poder familiar; começa aos 18 anos e é de três anos para reparação civil.",
+  "p": "Conta dos 18.",
+  "d": [
+   "CC|art. 197, II",
+   "CC|art. 206, §3º, V"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 197, II",
+    "trecho": "durante o poder familiar",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 206, §3º, V",
+    "trecho": "a pretensão de reparação civil",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|30": {
+  "c": "A é a certa: I e II. Mútuo é de coisa fungível e comodato, de não fungível; no mútuo de dinheiro sem prazo, são 30 dias. O III erra: a prestação de serviço vai até quatro anos e a assinatura a rogo pede duas testemunhas. O IV erra: o despedido sem justa causa recebe a retribuição vencida e metade do restante.",
+  "p": "Quatro anos; metade.",
+  "d": [
+   "CC|art. 579",
+   "CC|art. 586",
+   "CC|art. 592, II",
+   "CC|art. 598",
+   "CC|art. 595",
+   "CC|art. 603"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 579",
+    "trecho": "empréstimo gratuito de coisas não fungíveis",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 586",
+    "trecho": "O mútuo é o empréstimo de coisas fungíveis",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 592, II",
+    "trecho": "se for de dinheiro",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 598",
+    "trecho": "por mais de quatro\nanos",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 595",
+    "trecho": "subscrito por duas\ntestemunhas",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 603",
+    "trecho": "por metade a que lhe tocaria",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|31": {
+  "c": "B é a certa pela lei: casamento de maior de 70 anos segue a separação obrigatória. Atenção: depois da prova, o STF decidiu que o casal pode afastar esse regime por escritura pública (Tema 1236); hoje a palavra 'obrigatoriamente' precisa dessa ressalva.",
+  "p": "Tema 1236: o regime pode ser afastado.",
+  "d": [
+   "CC|art. 1.641, II",
+   "STF|Tema 1236"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 1.641, II",
+    "trecho": "da pessoa maior de 70 (setenta) anos",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STF|Tema 1236",
+    "trecho": "STF Tema 1236 [Trânsito em Julgado; RG: Há] (ARE 1309642): TESE: Nos casamentos e uniões estáveis envolvendo pessoa maior de 70 anos, o regime de separação de bens previsto no art. 1.641, II, do Código Civil, pode ser afastado por expressa manifestação de vontade das partes, mediante escritura pública.",
+    "arquivo": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "url": "dados/fontes/stf_repercussao_geral_completa.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|33": {
+  "c": "D é a certa: a filial em outra jurisdição é inscrita lá e averbada na sede. A erra: serviços também contam. B: atividade intelectual só é empresa se for elemento de empresa. C: o incapaz pode continuar a empresa, representado ou assistido. E: a inscrição é obrigatória, mas não define quem é empresário.",
+  "p": "Quem caracteriza o empresário é a atividade.",
+  "d": [
+   "CC|art. 969",
+   "CC|art. 966, parágrafo único",
+   "CC|art. 974"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 969",
+    "trecho": "neste deverá também\ninscrevê-la, com a prova da inscrição originária",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 966, parágrafo único",
+    "trecho": "constituir elemento de empresa",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 974",
+    "trecho": "continuar a empresa",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|34": {
+  "c": "B é a certa: salvo ajuste, o adquirente se sub-roga nos contratos de exploração que não tenham caráter pessoal. A erra: estabelecimento é o conjunto de bens, não o local. C: pode ser virtual. D: é objeto de direitos, não sujeito. E: a proibição de concorrência é de cinco anos.",
+  "p": "Trespasse: 5 anos sem concorrer.",
+  "d": [
+   "CC|art. 1.148",
+   "CC|art. 1.142",
+   "CC|art. 1.143",
+   "CC|art. 1.147"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 1.148",
+    "trecho": "nos contratos estipulados para exploração do estabelecimento",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 1.142",
+    "trecho": "todo complexo de bens organizado",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 1.143",
+    "trecho": "objeto unitário de direitos",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 1.147",
+    "trecho": "nos cinco anos subseqüentes à transferência",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|35": {
+  "c": "E é a certa: a duplicata é nominativa à ordem, causal e de modelo vinculado (classificação doutrinária; confirmar). A troca sacador e sacado; B ignora que há nominativos 'não à ordem'; C chama a duplicata de livre; D classifica pela estrutura, e não pela hipótese de emissão.",
+  "p": "Duplicata: causal e vinculada.",
+  "d": [
+   "CC|art. 887"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 887",
+    "trecho": "documento necessário ao exercício do direito literal\ne autônomo",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|36": {
+  "c": "B é a certa: o pagamento é feito no tabelionato, no valor declarado, com emolumentos e despesas. A erra: a falta de aceite se protesta antes do vencimento. C: títulos em moeda estrangeira podem ser protestados. D: não se protesta por falta de pagamento contra sacado não aceitante. E: o tabelião não examina prescrição.",
+  "p": "Tabelião não julga prescrição.",
+  "d": [
+   "Lei 9.492/1997|art. 19",
+   "Lei 9.492/1997|art. 21, §5º",
+   "Lei 9.492/1997|art. 9º, parágrafo único",
+   "Lei 9.492/1997|art. 10"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 9.492/1997|art. 19",
+    "trecho": "será feito diretamente no Tabelionato\ncompetente",
+    "arquivo": "dados/fontes/lei_9492_1997_protesto.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9492.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 9.492/1997|art. 21, §5º",
+    "trecho": "contra o sacado não aceitante",
+    "arquivo": "dados/fontes/lei_9492_1997_protesto.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9492.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 9.492/1997|art. 9º, parágrafo único",
+    "trecho": "Qualquer irregularidade\nformal",
+    "arquivo": "dados/fontes/lei_9492_1997_protesto.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9492.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 9.492/1997|art. 10",
+    "trecho": "em moeda estrangeira",
+    "arquivo": "dados/fontes/lei_9492_1997_protesto.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9492.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|37": {
+  "c": "C é a certa: na conta de participação, só o sócio ostensivo exerce a atividade, em nome próprio. A erra: o ex-sócio responde por obrigações anteriores à averbação. B: a exclusão extrajudicial exige previsão no contrato. D: o contrato pode ser particular ou público. E: a limitada pode ser unipessoal.",
+  "p": "Participante não aparece.",
+  "d": [
+   "CC|art. 991",
+   "CC|art. 1.085",
+   "CC|art. 997",
+   "CC|art. 1.052, §1º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 991",
+    "trecho": "unicamente pelo sócio ostensivo",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 1.085",
+    "trecho": "a exclusão por justa causa",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 997",
+    "trecho": "particular ou público",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 1.052, §1º",
+    "trecho": "pode ser constituída por 1 (uma) ou mais\npessoas",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|20": {
+  "c": "O gabarito é D: é nula a cláusula que fixa o preço do arrendamento em quantidade fixa de produtos ou seu equivalente (orientação do STJ ligada ao regulamento do Estatuto da Terra; confirmar).",
+  "p": "Preço do arrendamento é em dinheiro.",
+  "d": [],
+  "pend": 1,
+  "fontes": []
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|52": {
+  "c": "C é a certa: o direito à sucessão aberta é imóvel por lei. A erra: direitos reais sobre imóveis são imóveis. B: materiais para reemprego continuam imóveis. D: o solo é imóvel por natureza. E: a edificação removida com unidade continua imóvel.",
+  "p": "Herança aberta é imóvel.",
+  "d": [
+   "CC|art. 80, II",
+   "CC|art. 80, I",
+   "CC|art. 81, I",
+   "CC|art. 79"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 80, II",
+    "trecho": "o direito à sucessão aberta",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 80, I",
+    "trecho": "os direitos reais sobre imóveis",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 81, I",
+    "trecho": "conservando a sua unidade",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 79",
+    "trecho": "São bens imóveis o solo",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|53": {
+  "c": "C é a certa: é a autonomia da vontade que permite às partes se vincularem. Os outros princípios limitam ou corrigem essa liberdade (classificação doutrinária).",
+  "p": "Autonomia cria o vínculo.",
+  "d": [
+   "CC|art. 421"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 421",
+    "trecho": "nos limites da\nfunção social do contrato",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|55": {
+  "c": "D é a certa: decoração e paisagismo das áreas comuns são despesas extraordinárias, do locador. As demais são ordinárias, do locatário.",
+  "p": "Extraordinária: locador.",
+  "d": [
+   "Lei 8.245/1991|art. 22, parágrafo único",
+   "Lei 8.245/1991|art. 23, §1º"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 8.245/1991|art. 22, parágrafo único",
+    "trecho": "decoração e paisagismo nas partes de uso comum",
+    "arquivo": "dados/fontes/lei_8245_1991_locacoes.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 8.245/1991|art. 23, §1º",
+    "trecho": "salários, encargos trabalhistas",
+    "arquivo": "dados/fontes/lei_8245_1991_locacoes.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8245.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|56": {
+  "c": "C é a certa: banco empresta quantia a ser devolvida com encargos é mútuo bancário. Fomento, depósito, desconto e fiança têm outra estrutura.",
+  "p": "Emprestou dinheiro: mútuo.",
+  "d": [
+   "CC|art. 586"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 586",
+    "trecho": "O mútuo é o empréstimo de coisas fungíveis",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|1": {
+  "c": "E é a certa: atingida a maioridade, a pessoa pode mudar o prenome direto no cartório, sem motivar e sem decisão judicial.",
+  "p": "Sem motivo e sem prazo.",
+  "d": [
+   "Lei 6.015/1973|art. 56"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "Lei 6.015/1973|art. 56",
+    "trecho": "independentemente de\ndecisão judicial",
+    "arquivo": "dados/fontes/lei_6015_1973_registros_publicos.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|2": {
+  "c": "A é a certa: a prescrição atinge a pretensão, que é de direito material, e impede a cobrança judicial e extrajudicial (posição recente do STJ; confirmar).",
+  "p": "Prescreveu: nem cobrança por fora.",
+  "d": [
+   "CC|art. 189"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 189",
+    "trecho": "a qual se extingue,\npela prescrição",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|3": {
+  "c": "O gabarito é D: a cláusula penal compensatória é exigível desde o inadimplemento absoluto culposo, quando o vencimento não depende de notificação prévia da resolução (entendimento do STJ; confirmar).",
+  "p": "Compensatória: inadimplemento absoluto.",
+  "d": [
+   "CC|art. 408"
+  ],
+  "pend": 1,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 408",
+    "trecho": "culposamente, deixe de cumprir a obrigação",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|4": {
+  "c": "B é a certa: quando o fato precisa ser apurado no crime, a prescrição civil não corre antes da sentença penal definitiva; depois, são três anos para a reparação civil.",
+  "p": "Espera o crime e depois três anos.",
+  "d": [
+   "CC|art. 200",
+   "CC|art. 206, §3º, V"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 200",
+    "trecho": "não correrá a prescrição antes da respectiva sentença definitiva",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 206, §3º, V",
+    "trecho": "a pretensão de reparação civil",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|5": {
+  "c": "C é a certa: comoriência é a morte na mesma ocasião sem poder saber quem morreu primeiro; não exige mesmo local nem relação sucessória.",
+  "p": "Mesma ocasião, não mesmo lugar.",
+  "d": [
+   "CC|art. 8"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 8",
+    "trecho": "falecerem na mesma ocasião, não\nse podendo averiguar",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|6": {
+  "c": "B é a certa: tratando-se de morto, têm legitimidade o cônjuge e os parentes em linha reta ou colateral até o quarto grau.",
+  "p": "Não é o espólio.",
+  "d": [
+   "CC|art. 12, parágrafo único"
+  ],
+  "pend": 0,
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 12, parágrafo único",
+    "trecho": "ou\ncolateral até o quarto grau",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ }
+}
