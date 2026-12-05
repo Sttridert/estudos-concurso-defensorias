@@ -116,6 +116,22 @@ MANIFESTO_CEBRASPE = RAIZ / "dados" / "coleta" / "provas_cebraspe_manifesto.json
 
 
 class TestLeitorCebraspe(unittest.TestCase):
+    def test_item_cortado_no_pe_da_coluna_nao_vira_texto_de_apoio(self):
+        linhas = ["Com base na lei, julgue os seguintes itens.",
+                  "1 Camilo foi denunciado por furto.",
+                  "Ainda na fase policial, foi preso. Nesse caso, o juiz",
+                  "poderá descontar o tempo.", "",
+                  "A respeito de incidentes, julgue os seguintes itens.",
+                  "2 Carlos foi denunciado por roubo.",
+                  "Durante a instrução, houve sequestro. Nessa situação, cabem",
+                  "embargos.",
+                  "3 O sequestro corre em autos apartados."]
+        itens = CB.separar_certo_errado(linhas, 3)
+        self.assertTrue(itens[0]["item"].endswith("poderá descontar o tempo."))
+        self.assertTrue(itens[1]["item"].endswith("cabem embargos."))
+        self.assertEqual(itens[1]["comando"], "A respeito de incidentes, julgue os seguintes itens.")
+        self.assertEqual((itens[1]["apoio"], itens[2]["apoio"]), ("", ""))
+
     def test_gabarito_com_letras_coladas_e_anulada(self):
         txt = ("Questão   1  2 3 4 5 6 7 8 9 10 11 12\nGabarito  E  ACBDBEEDABX\n"
                "Questão   13 14 15 16 17 18 19 20 21 22 23 24\nGabarito\n          C  EDCCDDEDDCD\n")

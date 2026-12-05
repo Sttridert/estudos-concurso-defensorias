@@ -53,8 +53,8 @@ def main():
                 continue
             if r[4] != gab:
                 avisos.append(f"{p['nome']} item {n}: gabarito do banco ({r[4]}) difere do lido ({gab}); mantido o do banco")
-            if r[2] == "anulada":
-                sit = "anulada"        # a situação do banco manda (anulação conferida na ingestão)
+            if r[2] in ("anulada", "desatualizada"):
+                sit = r[2]             # a situação do banco manda (anulação conferida na ingestão; desatualizada marcada pelo usuário)
                 motivo = r[3]
             plano.append((r[0], p["nome"], n, r[1], enun, r[2], sit, r[3], motivo, bruto))
         textos[p["nome"]] = [{"ordem": i + 1, "autoria": b["autoria"], "q_ini": b["q_ini"], "q_fim": b["q_fim"], "texto": b["texto"], "fonte": FONTE}

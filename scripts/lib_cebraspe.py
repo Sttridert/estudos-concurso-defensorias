@@ -286,6 +286,19 @@ def separar_multipla(linhas):
 
 
 # ---------- itens Certo/Errado ----------
+CONCLUSAO = re.compile(r"(?:^|[.!?]\s+)(Nesse caso|Nessa situação|Nessa hipótese|Nesse sentido|Nesse contexto),")
+COMANDO = re.compile(r"julg|assinale|próximos? ite|seguintes? ite|itens? a seguir", re.I)
+
+
+def _resto_do_item(entre):
+    """Quantas linhas, no começo do trecho entre dois itens, ainda são do item anterior. Acontece quando a 1.ª frase de um item
+    "situação + conclusão" fecha no pé da coluna: o resto vem sem linha em branco antes, não tem comando e traz a conclusão
+    ("Nesse caso, ...", "Nessa situação, ..."). Fora disso devolve 0 (é comando ou texto de apoio do bloco seguinte)."""
+    n = next((k for k, x in enumerate(entre) if not x.strip()), len(entre))
+    trecho = " ".join(x.strip() for x in entre[:n])
+    return n if n and CONCLUSAO.search(trecho) and not COMANDO.search(trecho) else 0
+
+
 def separar_certo_errado(linhas, n_esperado, eh_just=None):
     """Itens numerados ('1 texto'). Linhas entre itens que NÃO continuam o item anterior são comando ('julgue...') ou texto de apoio.
     Devolve lista de {numero, item, comando, apoio, justificativa, cabecalho}."""
@@ -321,6 +334,13 @@ def separar_certo_errado(linhas, n_esperado, eh_just=None):
         m = re.match(r"^(\d{1,3})\s+([A-ZÀ-Ú“\"].*)$", s)
         if m and int(m.group(1)) not in vistos and 1 <= int(m.group(1)) <= n_esperado:
             esperado = int(m.group(1))
+            if atual is not None and eh_just is None:
+                k = _resto_do_item(entre)
+                if k:
+                    atual["item"] += entre[:k]
+                    entre = entre[k:]
+                    if not any(x.strip() for x in entre):
+                        entre, pendente_apoio = [], ""
             if entre:
                 pendente_apoio = fecha_entre() or ""
             atual = {"numero": esperado, "item": [m.group(2)], "comando": comando, "apoio": pendente_apoio, "justificativa": [], "cabecalho": cab, "estado": "item"}

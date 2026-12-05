@@ -1,0 +1,40 @@
+{
+ "2022 - DPE-PI - Defensor Público|77": {
+  "c": "Questão desatualizada. Resposta da época: D. Obter dados e senhas da própria vítima, enganada por meio eletrônico, era (e é) fraude eletrônica, com aumento de pena por ser a vítima idosa; e a ação dependia de representação, porque Alexandre, com 64 anos, não estava nas exceções. E errava ao dispensá-la; B é furto mediante fraude, em que a vítima não entrega os dados enganada para dispor. O que mudou: a Lei 15.397/2026 revogou o §5º do art. 171, e hoje a representação não é mais exigida.",
+  "p": "A regra da representação mudou em 2026: confira antes de responder questões novas.",
+  "d": [
+   "CP|art. 171, §2º-A"
+  ],
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-05",
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 171, §2º-A",
+    "trecho": "informações fornecidas pela vítima ou por terceiro\ninduzido a erro por meio de redes sociais, contatos telefônicos, envio de\ncorreio eletrônico fraudulento, duplicação de dispositivo eletrônico ou\naplicação de internet, ou por qualquer outro meio fraudulento análogo.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|136": {
+  "c": "Questão desatualizada. Resposta da época: Errado, porque a exigência de representação criada em 2020, por favorecer o réu, alcançava também fatos anteriores em certas fases, e não só os posteriores (extensão fixada pela jurisprudência; confirmar). O que mudou: a Lei 15.397/2026 revogou o §5º do art. 171, e hoje o estelionato não depende mais de representação por essa regra.",
+  "p": "Lei nova revogou a regra cobrada: conferir o art. 171 atual.",
+  "d": [
+   "CF|art. 5º, XL"
+  ],
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-05",
+  "fontes": [
+   {
+    "dispositivo": "CF|art. 5º, XL",
+    "trecho": "a lei penal não retroagirá, salvo para beneficiar o réu",
+    "arquivo": "dados/fontes/cf_1988_constituicao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "2022 - DPE-AM - Analista Jurídico (2)|47": {
+  "c": "Não será concedida fiança em caso de prisão civil ou militar (CPP, art. 324, III). A, B, C e E tratam de crimes afiançáveis (homicídio culposo, furto simples, receptação e dano qualificado). Os crimes inafiançáveis estão na CF (art. 5º, XLII, XLIII e XLIV) e no art. 323 do CPP: racismo, tortura, tráfico, terrorismo, hediondos e ação de grupos armados contra a ordem constitucional. O delegado pode arbitrar fiança para infrações com pena máxima de até 4 anos (art. 322). ATENÇÃO: a Lei 15.397/2026 elevou a pena máxima do furto simples e da receptação para 6 anos; hoje o delegado não arbitra fiança nesses dois crimes (acima de 4 anos, cabe ao juiz). Continuam afiançáveis, e o gabarito não muda.",
+  "p": "Procurar o crime inafiançável entre as alternativas e não notar que a vedação do art. 324 é de outra natureza (prisão civil ou militar).",
+  "d": [
+   "CPP|art. 324, III",
+   "CPP|art. 323",
+   "CPP|art. 322",
+   "CP|art. 155",
+   "CP|art. 180"
+  ],
+  "pend": 0,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-11-16",
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 155",
+    "trecho": "Pena – reclusão, de 1\n(um) a 6 (seis) anos, e multa.\n(Redação dada pela Lei nº\n15.397, de 2026)",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-11-20"
+   },
+   {
+    "dispositivo": "CP|art. 180",
+    "trecho": "Pena –\nreclusão, de 2 (dois) a 6 (seis) anos, e multa.\n(Redação dada pela Lei nº\n15.397, de 2026)",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-11-20"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|16": {
+  "c": "E: cabe suspensão condicional da pena (pena até 2 anos, não reincidente). B não cabe porque o roubo tem violência ou grave ameaça. A: não é o único benefício possível. C: a multa substitutiva também não cabe nesse crime. D: livramento exige pena de 2 anos ou mais. ATENÇÃO: a Lei 15.397/2026 elevou a pena mínima do roubo para 6 anos; a pena do enunciado (1 ano e 4 meses por tentativa) reflete a lei anterior.",
+  "p": "Crime violento: sem pena alternativa, mas pode haver sursis.",
+  "d": [
+   "CP|art. 77",
+   "CP|art. 44, I",
+   "CP|art. 157"
+  ],
+  "pend": 0,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-05",
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 77",
+    "trecho": "não superior a 2\n(dois) anos, poderá ser suspensa, por 2 (dois) a 4 (quatro) anos, desde que:",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 44, I",
+    "trecho": "violência ou grave ameaça à pessoa ou, qualquer que seja a pena\naplicada, se o crime for culposo;(Redação dada pela Lei nº 9.714, de 1998)\nII – o réu não for reincidente em crime doloso;",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 157",
+    "trecho": "Pena – reclusão, de 6 (seis) a 10\n(dez) anos, e multa.\n(Redação dada pela Lei nº\n15.397, de 2026)",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-11-20"
+   }
+  ]
+ },
+ "2025 - DPE-SP - Analista de Defensoria|53": {
+  "c": "O acórdão da apelação foi desfavorável ao réu no ponto do regime. Com 4 anos e primariedade, o regime inicial seria o aberto (CP, art. 33, § 2º, c), e a fixação do semiaberto contraria lei federal. Cabem recurso especial, por violação do art. 33 do CP, e, havendo questão constitucional, extraordinário, interpostos perante o presidente ou vice-presidente do Tribunal de Justiça. B: os embargos infringentes (CPP, art. 609, parágrafo único) só cabem contra voto vencido favorável ao réu; aqui o voto vencido era contrário ao réu. C: o julgamento estendido do CPC (art. 942) não foi adotado no processo penal pelo STJ. D: o habeas corpus não se dirige ao presidente do Tribunal. E: a pena e o regime não estão adequados. ATENÇÃO: a Lei 15.397/2026 elevou a pena mínima do roubo para 6 anos; a pena de 4 anos do enunciado só é possível, pela pena-base, em fatos anteriores à mudança.",
+  "p": "Pensar em embargos infringentes porque o acórdão foi por maioria, sem notar que o voto vencido era contra o réu.",
+  "d": [
+   "CP|art. 33, § 2º, c",
+   "CPP|art. 609, parágrafo único",
+   "CF|art. 105, III, a",
+   "CPC|art. 942",
+   "CP|art. 157"
+  ],
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-11-16",
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 157",
+    "trecho": "Pena – reclusão, de 6 (seis) a 10\n(dez) anos, e multa.\n(Redação dada pela Lei nº\n15.397, de 2026)",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-11-20"
+   }
+  ]
+ }
+}

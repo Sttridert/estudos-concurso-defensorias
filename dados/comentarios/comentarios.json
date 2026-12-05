@@ -10123,18 +10123,35 @@
   "fontes": []
  },
  "2022 - DPE-AM - Analista Jurídico (2)|47": {
-  "c": "Não será concedida fiança em caso de prisão civil ou militar (CPP, art. 324, III). A, B, C e E tratam de crimes afiançáveis (homicídio culposo, furto simples, receptação e dano qualificado). Os crimes inafiançáveis estão na CF (art. 5º, XLII, XLIII e XLIV) e no art. 323 do CPP: racismo, tortura, tráfico, terrorismo, hediondos e ação de grupos armados contra a ordem constitucional. O delegado pode arbitrar fiança para infrações com pena máxima de até 4 anos (art. 322).",
+  "c": "Não será concedida fiança em caso de prisão civil ou militar (CPP, art. 324, III). A, B, C e E tratam de crimes afiançáveis (homicídio culposo, furto simples, receptação e dano qualificado). Os crimes inafiançáveis estão na CF (art. 5º, XLII, XLIII e XLIV) e no art. 323 do CPP: racismo, tortura, tráfico, terrorismo, hediondos e ação de grupos armados contra a ordem constitucional. O delegado pode arbitrar fiança para infrações com pena máxima de até 4 anos (art. 322). ATENÇÃO: a Lei 15.397/2026 elevou a pena máxima do furto simples e da receptação para 6 anos; hoje o delegado não arbitra fiança nesses dois crimes (acima de 4 anos, cabe ao juiz). Continuam afiançáveis, e o gabarito não muda.",
   "p": "Procurar o crime inafiançável entre as alternativas e não notar que a vedação do art. 324 é de outra natureza (prisão civil ou militar).",
   "d": [
    "CPP|art. 324, III",
    "CPP|art. 323",
-   "CPP|art. 322"
+   "CPP|art. 322",
+   "CP|art. 155",
+   "CP|art. 180"
   ],
   "estado": "rascunho",
-  "pend": 0,
+  "pend": 1,
   "autor": "IA (Claude)",
-  "atualizado_em": "2026-11-16",
-  "fontes": []
+  "atualizado_em": "2026-12-05",
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 155",
+    "trecho": "Pena – reclusão, de 1\n(um) a 6 (seis) anos, e multa.\n(Redação dada pela Lei nº\n15.397, de 2026)",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-11-20"
+   },
+   {
+    "dispositivo": "CP|art. 180",
+    "trecho": "Pena –\nreclusão, de 2 (dois) a 6 (seis) anos, e multa.\n(Redação dada pela Lei nº\n15.397, de 2026)",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-11-20"
+   }
+  ]
  },
  "2022 - DPE-AM - Analista Jurídico (2)|48": {
   "c": "O art. 595 do CPP, que mandava julgar deserta a apelação do réu que fugisse depois de recorrer, foi revogado pela Lei 12.403/2011. Hoje o recurso da defesa é conhecido mesmo que o condenado não se recolha à prisão nem tenha sido intimado pessoalmente; o recurso é também interposto pela Defensoria. As alternativas A, B, C e D criam condições que a lei não prevê.",
@@ -11084,11 +11101,12 @@
   ]
  },
  "2022 - DPE-PA - Defensor Público|16": {
-  "c": "E: cabe suspensão condicional da pena (pena até 2 anos, não reincidente). B não cabe porque o roubo tem violência ou grave ameaça. A: não é o único benefício possível. C: a multa substitutiva também não cabe nesse crime. D: livramento exige pena de 2 anos ou mais.",
+  "c": "E: cabe suspensão condicional da pena (pena até 2 anos, não reincidente). B não cabe porque o roubo tem violência ou grave ameaça. A: não é o único benefício possível. C: a multa substitutiva também não cabe nesse crime. D: livramento exige pena de 2 anos ou mais. ATENÇÃO: a Lei 15.397/2026 elevou a pena mínima do roubo para 6 anos; a pena do enunciado (1 ano e 4 meses por tentativa) reflete a lei anterior.",
   "p": "Crime violento: sem pena alternativa, mas pode haver sursis.",
   "d": [
    "CP|art. 77",
-   "CP|art. 44, I"
+   "CP|art. 44, I",
+   "CP|art. 157"
   ],
   "estado": "rascunho",
   "pend": 0,
@@ -11108,6 +11126,13 @@
     "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
     "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
     "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 157",
+    "trecho": "Pena – reclusão, de 6 (seis) a 10\n(dez) anos, e multa.\n(Redação dada pela Lei nº\n15.397, de 2026)",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-11-20"
    }
   ]
  },
@@ -15246,7 +15271,7 @@
   ]
  },
  "2022 - DPE-PI - Defensor Público|77": {
-  "c": "D: obter dados e senhas da própria vítima, enganada por meio eletrônico, é fraude eletrônica (reclusão de 4 a 8 anos e multa), com aumento de 1/3 ao dobro por ser a vítima idosa. A representação é exigida, pois Alexandre não está nas exceções (só maior de 70, entre outras). E erra ao dispensá-la. ATENÇÃO: a Lei 15.397/2026 revogou o §5º do art. 171; hoje a representação não é mais exigida, e a resposta vale para a lei da época. B é furto mediante fraude, em que a vítima não entrega os dados enganada para dispor.",
+  "c": "Questão desatualizada. Resposta da época: D. Obter dados e senhas da própria vítima, enganada por meio eletrônico, era (e é) fraude eletrônica, com aumento de pena por ser a vítima idosa; e a ação dependia de representação, porque Alexandre, com 64 anos, não estava nas exceções. E errava ao dispensá-la; B é furto mediante fraude, em que a vítima não entrega os dados enganada para dispor. O que mudou: a Lei 15.397/2026 revogou o §5º do art. 171, e hoje a representação não é mais exigida.",
   "p": "A regra da representação mudou em 2026: confira antes de responder questões novas.",
   "d": [
    "CP|art. 171, §2º-A"
@@ -17960,7 +17985,7 @@
   ]
  },
  "2022 - DPE-RS - Defensor Público|136": {
-  "c": "Errado pelo gabarito: a exigência de representação, por favorecer o réu, alcança fatos anteriores em certas fases, e não só os praticados depois (a extensão foi fixada pela jurisprudência; confirmar). Atenção: a Lei 15.397/2026 revogou o §5º do art. 171, e o estelionato voltou a ser tratado de outra forma; a resposta reflete a lei da época da prova.",
+  "c": "Questão desatualizada. Resposta da época: Errado, porque a exigência de representação criada em 2020, por favorecer o réu, alcançava também fatos anteriores em certas fases, e não só os posteriores (extensão fixada pela jurisprudência; confirmar). O que mudou: a Lei 15.397/2026 revogou o §5º do art. 171, e hoje o estelionato não depende mais de representação por essa regra.",
   "p": "Lei nova revogou a regra cobrada: conferir o art. 171 atual.",
   "d": [
    "CF|art. 5º, XL"
@@ -30041,19 +30066,28 @@
   "fontes": []
  },
  "2025 - DPE-SP - Analista de Defensoria|53": {
-  "c": "O acórdão da apelação foi desfavorável ao réu no ponto do regime. Com 4 anos e primariedade, o regime inicial seria o aberto (CP, art. 33, § 2º, c), e a fixação do semiaberto contraria lei federal. Cabem recurso especial, por violação do art. 33 do CP, e, havendo questão constitucional, extraordinário, interpostos perante o presidente ou vice-presidente do Tribunal de Justiça. B: os embargos infringentes (CPP, art. 609, parágrafo único) só cabem contra voto vencido favorável ao réu; aqui o voto vencido era contrário ao réu. C: o julgamento estendido do CPC (art. 942) não foi adotado no processo penal pelo STJ. D: o habeas corpus não se dirige ao presidente do Tribunal. E: a pena e o regime não estão adequados.",
+  "c": "O acórdão da apelação foi desfavorável ao réu no ponto do regime. Com 4 anos e primariedade, o regime inicial seria o aberto (CP, art. 33, § 2º, c), e a fixação do semiaberto contraria lei federal. Cabem recurso especial, por violação do art. 33 do CP, e, havendo questão constitucional, extraordinário, interpostos perante o presidente ou vice-presidente do Tribunal de Justiça. B: os embargos infringentes (CPP, art. 609, parágrafo único) só cabem contra voto vencido favorável ao réu; aqui o voto vencido era contrário ao réu. C: o julgamento estendido do CPC (art. 942) não foi adotado no processo penal pelo STJ. D: o habeas corpus não se dirige ao presidente do Tribunal. E: a pena e o regime não estão adequados. ATENÇÃO: a Lei 15.397/2026 elevou a pena mínima do roubo para 6 anos; a pena de 4 anos do enunciado só é possível, pela pena-base, em fatos anteriores à mudança.",
   "p": "Pensar em embargos infringentes porque o acórdão foi por maioria, sem notar que o voto vencido era contra o réu.",
   "d": [
    "CP|art. 33, § 2º, c",
    "CPP|art. 609, parágrafo único",
    "CF|art. 105, III, a",
-   "CPC|art. 942"
+   "CPC|art. 942",
+   "CP|art. 157"
   ],
   "estado": "rascunho",
   "pend": 1,
   "autor": "IA (Claude)",
-  "atualizado_em": "2026-11-16",
-  "fontes": []
+  "atualizado_em": "2026-12-05",
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 157",
+    "trecho": "Pena – reclusão, de 6 (seis) a 10\n(dez) anos, e multa.\n(Redação dada pela Lei nº\n15.397, de 2026)",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-11-20"
+   }
+  ]
  },
  "2025 - DPE-SP - Analista de Defensoria|54": {
   "c": "Se o Ministério Público pede a liberdade provisória na audiência de custódia, o juiz não pode decretar a preventiva por conta própria: a Súmula 676 do STJ (Terceira Seção, 11/12/2024) diz que, em razão da Lei 13.964/2019, não é mais possível ao juiz, de ofício, decretar ou converter a prisão em flagrante em preventiva (CPP, arts. 3º-A, 310 e 311). A: o juiz está, sim, vinculado nesse caso. C e D: o art. 28 do CPP trata do arquivamento do inquérito, não do pedido de liberdade. E: o juiz não deve reabrir a palavra para pressionar o Ministério Público.",
