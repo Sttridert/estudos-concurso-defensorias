@@ -1,0 +1,625 @@
+{
+ "2018 - DPE-PE - Defensor Público|2": {
+  "c": "B: licença é ato vinculado, pois quem preenche os requisitos tem direito a ela. A: parecer é ato enunciativo, de opinião, e não constitui situação jurídica. C: autorização é discricionária e, em regra, precária. D: decisão de um só órgão colegiado não é ato complexo, que exige a vontade de órgãos diferentes. E: a cobrança de multa não é autoexecutória: se não paga, depende de execução judicial. Ficou dúvida neste comentário: confirmar na fonte antes de memorizar.",
+  "p": "A multa pode ser aplicada pela Administração, mas não cobrada à força por ela.",
+  "d": [],
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-05",
+  "fontes": []
+ },
+ "2018 - DPE-PE - Defensor Público|19": {
+  "c": "Gabarito C. Na colisão entre direitos fundamentais usa-se a ponderação guiada pelo princípio da concordância prática (ou harmonização): nenhum direito é sacrificado por inteiro; busca-se a otimização de ambos. A (força normativa) e E (efeito integrador) são outros princípios de interpretação constitucional de Canotilho/Hesse; B (dignidade) é fundamento, não critério de solução da colisão; D (eficiência) é princípio da administração (art. 37). Questão de doutrina: sem dispositivo único. Ficou dúvida neste comentário: confirmar na fonte antes de memorizar.",
+  "p": "Todos os nomes são princípios de interpretação reais; o que pergunta é qual serve à colisão de direitos.",
+  "d": [],
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-03",
+  "fontes": []
+ },
+ "2018 - DPE-PE - Defensor Público|72": {
+  "c": "E (itens IV e V). IV: a retratação do Código Penal alcança calúnia e difamação, não a injúria. V: a retratação é do querelado e não se comunica aos demais. I erra: nenhuma pena passa da pessoa do condenado, e a multa não se cobra dos herdeiros. II inverte: anistia é por lei; indulto e graça, por decreto. III erra: receber indenização não é renúncia tácita. Ficou dúvida neste comentário: confirmar na fonte antes de memorizar.",
+  "p": "A multa é pena: morre com o agente.",
+  "d": [
+   "CP|art. 143",
+   "CP|art. 104, parágrafo único"
+  ],
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-05",
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 143",
+    "trecho": "se retrata cabalmente da calúnia ou da\ndifamação, fica isento de pena.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 104, parágrafo único",
+    "trecho": "indenização do dano causado pelo crime.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|4": {
+  "c": "Errado: distribuir competências entre órgãos sem personalidade, dentro da mesma pessoa jurídica, é desconcentração. Descentralização transfere a atividade a outra pessoa. Ficou dúvida neste comentário: confirmar na fonte antes de memorizar.",
+  "p": "Desconcentração cria órgãos; descentralização envolve outra pessoa.",
+  "d": [],
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-05",
+  "fontes": []
+ },
+ "2019 - DPE-DF - Defensor Público|58": {
+  "c": "Errado, segundo o gabarito: não se exige a comprovação individual da hipossuficiência dos interessados para a Defensoria propor ação civil pública sobre direitos individuais homogêneos; basta que haja, em tese, pessoas necessitadas entre os beneficiários (orientação do STF no tema 607; o entendimento do STJ citado no item deve ser conferido). Ficou dúvida neste comentário: confirmar na fonte antes de memorizar.",
+  "p": "\"Em tese\" dispensa prova individual.",
+  "d": [
+   "STF|Tema 607"
+  ],
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-04",
+  "fontes": [
+   {
+    "dispositivo": "STF|Tema 607",
+    "trecho": "A Defensoria Pública tem legitimidade para a propositura de ação civil pública que vise a promover a tutela judicial de direitos difusos ou coletivos de que sejam titulares, em tese, pessoas necessitadas.",
+    "arquivo": "dados/fontes/stf_temas_repercussao_geral.txt",
+    "url": "https://portal.stf.jus.br/repercussaogeral/teses.asp",
+    "consultado_em": "2026-12-04"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|91": {
+  "c": "Errado: a sentença do perdão judicial é declaratória da extinção da punibilidade (Súmula 18 do STJ). 'Sentença suicida' é o nome doutrinário da decisão cujo dispositivo contradiz a fundamentação, o que nada tem a ver com perdão judicial. Ficou dúvida neste comentário: confirmar na fonte antes de memorizar.",
+  "p": "Suicida = fundamentação e conclusão em choque.",
+  "d": [
+   "STJ|Súmula 18"
+  ],
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-05",
+  "fontes": [
+   {
+    "dispositivo": "STJ|Súmula 18",
+    "trecho": "STJ Súmula 18: A sentença concessiva do perdão judicial é declaratória da extinção da punibilidade, não subsistindo qualquer efeito condenatório.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2019 - DPE-DF - Defensor Público|133": {
+  "c": "Errado: para quem fala em legitimação autônoma para a condução do processo, trata-se de uma terceira categoria, que não se confunde com a extraordinária (classificação doutrinária). Ficou dúvida neste comentário: confirmar na fonte antes de memorizar.",
+  "p": "Autônoma não é extraordinária.",
+  "d": [],
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-05",
+  "fontes": []
+ },
+ "2022 - DPE-PA - Defensor Público|49": {
+  "c": "Certa a letra D: cabe ao dependente promover a própria inscrição quando requerer o benefício (Lei 8.213/91, art. 17, § 1º). A: separada judicialmente, sem receber ajuda, Maria não se enquadra como dependente de João. B: a dependência do filho inválido é presumida. C: a filiação da empregada doméstica é automática com o trabalho, não depende do 1º pagamento. E: dependente não se filia; apenas é inscrito no requerimento. Ficou dúvida neste comentário: confirmar na fonte antes de memorizar.",
+  "p": "Dependente se inscreve só na hora de pedir o benefício.",
+  "d": [
+   "Lei 8.213/91|art. 17, § 1º"
+  ],
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-04",
+  "fontes": [
+   {
+    "dispositivo": "Lei 8.213/91|art. 17, § 1º",
+    "trecho": "Incumbe ao dependente promover a sua inscrição quando do requerimento do benefício a que estiver habilitado",
+    "arquivo": "dados/fontes/lei_8213_1991_beneficios.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+    "consultado_em": "2026-12-04"
+   }
+  ]
+ },
+ "2022 - DPE-PA - Defensor Público|50": {
+  "c": "Certa a letra C: o segurado facultativo mantém a qualidade por até 6 meses após cessar as contribuições (art. 15, VI). A: quem está trabalhando é segurado. B: em gozo de benefício a qualidade se mantém sem contribuir. D: 36 meses só com os acréscimos legais (mais de 120 contribuições e desemprego comprovado), não alcançados com 8 anos. E: com seis contribuições, Pedro não cumpre a carência. Ficou dúvida neste comentário: confirmar na fonte antes de memorizar.",
+  "p": "Facultativo: 6 meses de período de graça.",
+  "d": [
+   "Lei 8.213/91|art. 15, VI"
+  ],
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-04",
+  "fontes": [
+   {
+    "dispositivo": "Lei 8.213/91|art. 15, VI",
+    "trecho": "até 6 (seis) meses após a cessação das contribuições, o segurado facultativo",
+    "arquivo": "dados/fontes/lei_8213_1991_beneficios.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+    "consultado_em": "2026-12-04"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|17": {
+  "c": "D: a sociedade de economia mista tem forma obrigatória de sociedade anônima. A: autarquia exige lei específica; a criação por medida provisória não é aceita pelo gabarito (ponto de doutrina). B: a natureza dos bens segue a personalidade da fundação, não a origem privada do bem. C: há agências reguladoras estaduais e municipais. E: o Banco do Brasil é sociedade de economia mista; a Caixa é empresa pública. Ficou dúvida neste comentário: confirmar na fonte antes de memorizar.",
+  "p": "Caixa: empresa pública; Banco do Brasil: economia mista.",
+  "d": [
+   "Lei 13.303/2016|art. 5º"
+  ],
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-05",
+  "fontes": [
+   {
+    "dispositivo": "Lei 13.303/2016|art. 5º",
+    "trecho": "A sociedade de economia mista será constituída sob a forma de sociedade anônima",
+    "arquivo": "dados/fontes/lei_13303_2016_estatais.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|27": {
+  "c": "D é a certa: casamento em comunhão universal em 2003 exige pacto antenupcial, pois o regime legal é a comunhão parcial. A e B erram porque a sucessão segue a lei do domicílio do falecido e a capacidade para suceder, a do domicílio do herdeiro. C e E generalizam a competência e a lei brasileiras. Ficou dúvida neste comentário: confirmar na fonte antes de memorizar.",
+  "p": "Comunhão universal: só com pacto.",
+  "d": [
+   "CC|art. 1.640, parágrafo único",
+   "LINDB|art. 10",
+   "LINDB|art. 10, §2º"
+  ],
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-05",
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 1.640, parágrafo único",
+    "trecho": "pacto antenupcial por escritura pública",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LINDB|art. 10",
+    "trecho": "obedece à lei do país em que",
+    "arquivo": "dados/fontes/dl_4657_1942_lindb.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LINDB|art. 10, §2º",
+    "trecho": "regula a capacidade para suceder",
+    "arquivo": "dados/fontes/dl_4657_1942_lindb.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|28": {
+  "c": "E é a certa: cobrar parte da dívida de um devedor solidário não extingue a solidariedade; o outro continua obrigado pelo que faltar (a alternativa diz 'dívida inteira', que se entende abatido o recebido). A erra: ação contra um não é renúncia. B: o pagamento parcial e a remissão aproveitam aos outros até onde alcançam. C: juros da mora recaem sobre todos. D: não se compensa crédito do codevedor. Ficou dúvida neste comentário: confirmar na fonte antes de memorizar.",
+  "p": "Escolher um não libera o outro.",
+  "d": [
+   "CC|art. 275, parágrafo único",
+   "CC|art. 277",
+   "CC|art. 280"
+  ],
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-05",
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 275, parágrafo único",
+    "trecho": "Não importará renúncia da solidariedade a propositura de ação",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 277",
+    "trecho": "senão até à concorrência da quantia paga ou\nrelevada",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CC|art. 280",
+    "trecho": "Todos os devedores respondem pelos juros da mora",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-PI - Defensor Público|60": {
+  "c": "C é a certa pelo gabarito: quando o problema sai do produto e causa dano à pessoa, como o dano moral, há fato do produto. A: mau funcionamento é vício. B: os prazos de 30 e 90 dias são decadenciais. D: o vício do CDC difere do vício redibitório. E: no fato, o comerciante é que responde de forma subsidiária ou condicionada. Ficou dúvida neste comentário: confirmar na fonte antes de memorizar.",
+  "p": "Vício fica no produto; fato atinge a pessoa.",
+  "d": [
+   "CDC|art. 12",
+   "CDC|art. 13",
+   "CDC|art. 26",
+   "CDC|art. 27"
+  ],
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-05",
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 12",
+    "trecho": "pela reparação dos danos causados aos consumidores por defeitos",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 13",
+    "trecho": "O comerciante é igualmente responsável",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 26",
+    "trecho": "O direito de reclamar pelos vícios aparentes ou de fácil constatação caduca em",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 27",
+    "trecho": "Prescreve em cinco anos",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|115": {
+  "c": "Errado pelo gabarito: para o superendividamento o CDC prevê o processo de repactuação de dívidas, com plano de pagamento e preservação do mínimo existencial, e não uma ação revisional comum. Ficou dúvida neste comentário: confirmar na fonte antes de memorizar.",
+  "p": "Repactuação, não revisional.",
+  "d": [
+   "CDC|art. 104-A",
+   "CDC|art. 54-A, §1º"
+  ],
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-05",
+  "fontes": [
+   {
+    "dispositivo": "CDC|art. 104-A",
+    "trecho": "processo de repactuação de dívidas",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CDC|art. 54-A, §1º",
+    "trecho": "sem comprometer seu mínimo existencial",
+    "arquivo": "dados/fontes/lei_8078_1990_cdc.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|124": {
+  "c": "Certo: o omissivo próprio se consuma com o não fazer, independentemente de resultado. Ficou dúvida neste comentário: confirmar na fonte antes de memorizar.",
+  "p": "No impróprio, ao contrário, responde-se pelo resultado.",
+  "d": [
+   "CP|art. 135"
+  ],
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-05",
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 135",
+    "trecho": "Deixar de prestar assistência, quando possível fazê-lo sem risco pessoal, à criança\nabandonada ou extraviada, ou à pessoa inválida ou ferida, ao desamparo ou em grave e\niminente perigo;",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-RS - Defensor Público|129": {
+  "c": "Errado: facada nas costas não é por si emboscada, e a mutilação depois da morte não qualifica por meio cruel (pode configurar outro crime, contra o cadáver). Ficou dúvida neste comentário: confirmar na fonte antes de memorizar.",
+  "p": "Crueldade exige sofrimento da vítima viva.",
+  "d": [
+   "CP|art. 121",
+   "CP|art. 211"
+  ],
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-05",
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 121",
+    "trecho": "emboscada, ou mediante dissimulação ou outro recurso que dificulte ou\ntorne impossivel a defesa do ofendido;",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "CP|art. 211",
+    "trecho": "Destruir,\nsubtrair ou ocultar cadáver ou parte dele:",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|47": {
+  "c": "Certa, segundo o gabarito, a letra C: cabe mandado de injunção quando o exercício do direito depende de norma regulamentadora ausente (art. 5º, LXXI; Lei 13.300/2016, art. 2º). A: editada a norma, em regra o pedido fica prejudicado. B: a lei fala em falta total ou parcial que torne inviável o exercício. D: o Judiciário não fixa índice de revisão (tema 624). E: controle de norma existente se faz por outras ações. Ficou dúvida neste comentário: confirmar na fonte antes de memorizar.",
+  "p": "Injunção supre falta de norma, não corrige norma.",
+  "d": [
+   "CF/88|art. 5º, LXXI",
+   "STF|Tema 624"
+  ],
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-04",
+  "fontes": [
+   {
+    "dispositivo": "CF/88|art. 5º, LXXI",
+    "trecho": "sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais",
+    "arquivo": "dados/fontes/cf_1988_constituicao.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "consultado_em": "2026-12-03"
+   },
+   {
+    "dispositivo": "STF|Tema 624",
+    "trecho": "O Poder Judiciário não possui competência para determinar ao Poder Executivo a apresentação de projeto de lei que vise a promover a revisão geral anual da remuneração dos servidores públicos, tampouco para fixar o respectivo índice de correção.",
+    "arquivo": "dados/fontes/stf_temas_repercussao_geral.txt",
+    "url": "https://portal.stf.jus.br/repercussaogeral/teses.asp",
+    "consultado_em": "2026-12-04"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|56": {
+  "c": "D: deslocar o servidor para outro local, sem mudar a situação funcional, é remoção. O estatuto de Sergipe não foi conferido; a definição federal citada serve só de comparação. Redistribuição desloca o cargo; transferência não é mais admitida; reversão é retorno do aposentado; disponibilidade é inatividade remunerada. Ficou dúvida neste comentário: confirmar na fonte antes de memorizar.",
+  "p": "Remoção move o servidor; redistribuição move o cargo.",
+  "d": [
+   "Lei 8.112/1990|art. 36"
+  ],
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-05",
+  "fontes": [
+   {
+    "dispositivo": "Lei 8.112/1990|art. 36",
+    "trecho": "Remoção é o deslocamento do servidor, a pedido ou de ofício,\nno âmbito do mesmo quadro, com ou sem mudança de sede.",
+    "arquivo": "dados/fontes/lei_8112_1990_servidores.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-SE - Defensor Público|60": {
+  "c": "E é a certa: quem está com o poder familiar suspenso não está apto a exercê-lo, o que afasta a guarda compartilhada. As condutas das alternativas A a D podem levar à perda ou suspensão, mas o afastamento da compartilhada depende da aptidão. Ficou dúvida neste comentário: confirmar na fonte antes de memorizar.",
+  "p": "Compartilhada exige os dois aptos.",
+  "d": [
+   "CC|art. 1.584, §2º"
+  ],
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-05",
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 1.584, §2º",
+    "trecho": "aptos a exercer o poder\nfamiliar",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|76": {
+  "c": "C: a alteração súbita e fortuita que apenas diminuiu a capacidade de entender leva à condenação com pena reduzida, por analogia com a embriaguez acidental. A, B e D absolvem sem incapacidade total. E agrava sem preordenação. Ficou dúvida neste comentário: confirmar na fonte antes de memorizar.",
+  "p": "Capacidade reduzida reduz; só a total isenta.",
+  "d": [
+   "CP|art. 28, §2º"
+  ],
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-05",
+  "fontes": [
+   {
+    "dispositivo": "CP|art. 28, §2º",
+    "trecho": "não possuía, ao tempo da\nação ou da omissão, a plena capacidade de entender o caráter ilícito do fato ou de\ndeterminar-se de acordo com esse entendimento.",
+    "arquivo": "dados/fontes/decreto_lei_2848_1940_codigo_penal.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|89": {
+  "c": "A (gabarito): o agente infiltrado tem o direito de ter nome e dados preservados, salvo decisão judicial em contrário. B: a infiltração virtual dura até 6 meses, renovável até 720 dias. C: a lei exige que a prova não possa ser obtida de outro modo, mas a alternativa fala em anulabilidade sem essa base. D: o MP é ouvido antes da decisão sobre a representação. E: a sustação por risco cabe ao MP ou ao delegado, com ciência ao juiz. Ficou dúvida neste comentário: confirmar na fonte antes de memorizar.",
+  "p": "Prazo da infiltração virtual: 720 dias no total.",
+  "d": [
+   "Lei 12.850/2013|art. 14, III",
+   "Lei 12.850/2013|art. 10-A, §4º",
+   "Lei 12.850/2013|art. 12, §3º"
+  ],
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-05",
+  "fontes": [
+   {
+    "dispositivo": "Lei 12.850/2013|art. 14, III",
+    "trecho": "ter seu nome, sua qualificação, sua imagem, sua voz e demais informações pessoais preservadas durante a investigação e o processo criminal, salvo se houver decisão judicial em contrário;",
+    "arquivo": "dados/fontes/lei_12850_2013_orcrim.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12850.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 12.850/2013|art. 10-A, §4º",
+    "trecho": "720 (setecentos e vinte) dias e seja\ncomprovada sua necessidade.",
+    "arquivo": "dados/fontes/lei_12850_2013_orcrim.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12850.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Lei 12.850/2013|art. 12, §3º",
+    "trecho": "a operação será sustada mediante requisição do Ministério Público ou pelo delegado de polícia, dando-se imediata ciência ao Ministério Público e à autoridade judicial.",
+    "arquivo": "dados/fontes/lei_12850_2013_orcrim.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12850.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2022 - DPE-TO - Defensor Público Substituto|91": {
+  "c": "C: o tráfico e o porte para consumo são crimes de perigo abstrato, e a pouca droga não leva à insignificância. A e B: a posse de munição de uso restrito não vira atípica automaticamente, sobretudo com maus antecedentes e contexto de tráfico. D: pequena quantidade não garante o privilégio, vedado a quem tem maus antecedentes. E: a balança não prova associação. Ficou dúvida neste comentário: confirmar na fonte antes de memorizar.",
+  "p": "Maus antecedentes barram o privilégio.",
+  "d": [
+   "Lei 11.343/2006|art. 33, §4º"
+  ],
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-05",
+  "fontes": [
+   {
+    "dispositivo": "Lei 11.343/2006|art. 33, §4º",
+    "trecho": "de bons antecedentes, não se dedique às atividades criminosas nem integre organização criminosa.",
+    "arquivo": "dados/fontes/lei_11343_2006_drogas.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11343.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|43": {
+  "c": "O gabarito é A: a execução da condenação e da absolvição imprópria começa de ofício, sem depender do Ministério Público (a lei diz que o procedimento judicial pode começar de ofício). B: a citação com prazo para pagar é da multa, não regra geral. C: a restritiva depende do trânsito em julgado (Súmula 643). D e E: multa e medida de segurança também aguardam o trânsito. Ficou dúvida neste comentário: confirmar na fonte antes de memorizar.",
+  "p": "Medida de segurança só com trânsito.",
+  "d": [
+   "LEP|art. 195",
+   "STJ|Súmula 643",
+   "LEP|art. 164",
+   "LEP|art. 171"
+  ],
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-05",
+  "fontes": [
+   {
+    "dispositivo": "LEP|art. 195",
+    "trecho": "O procedimento\njudicial iniciar-se-á de ofício",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STJ|Súmula 643",
+    "trecho": "STJ Súmula 643: A execução da pena restritiva de direitos depende do trânsito em julgado da condenação.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LEP|art. 164",
+    "trecho": "com trânsito em julgado, que valerá como título\nexecutivo judicial",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LEP|art. 171",
+    "trecho": "Transitada em\njulgado a sentença que aplicar medida de segurança",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|44": {
+  "c": "O gabarito é B: a falta grave só afeta o indulto se o decreto presidencial assim previr (a Súmula 535 diz que ela não interrompe o prazo). A erra: perde-se até 1/3. C: a regressão é decidida pelo juiz, com oitiva do preso. D: o isolamento não passa de 30 dias e não se renova assim. E: não interrompe o prazo do livramento (Súmula 441). Ficou dúvida neste comentário: confirmar na fonte antes de memorizar.",
+  "p": "O decreto pode impor condição ligada à falta.",
+  "d": [
+   "STJ|Súmula 535",
+   "STJ|Súmula 441",
+   "LEP|art. 127",
+   "LEP|art. 58"
+  ],
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-05",
+  "fontes": [
+   {
+    "dispositivo": "STJ|Súmula 535",
+    "trecho": "STJ Súmula 535: A prática de falta grave não interrompe o prazo para fim de comutação de pena ou indulto.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "STJ|Súmula 441",
+    "trecho": "STJ Súmula 441: A falta grave não interrompe o prazo para obtenção de livramento condicional.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LEP|art. 127",
+    "trecho": "revogar até 1/3 (um terço) do tempo remido",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "LEP|art. 58",
+    "trecho": "não\npoderão exceder a 30 (trinta) dias",
+    "arquivo": "dados/fontes/lei_7210_1984_lep.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2023 - DPE-RO - Defensor Público Substituto|53": {
+  "c": "C é a certa: é a autonomia da vontade que permite às partes se vincularem. Os outros princípios limitam ou corrigem essa liberdade (classificação doutrinária). Ficou dúvida neste comentário: confirmar na fonte antes de memorizar.",
+  "p": "Autonomia cria o vínculo.",
+  "d": [
+   "CC|art. 421"
+  ],
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-05",
+  "fontes": [
+   {
+    "dispositivo": "CC|art. 421",
+    "trecho": "nos limites da\nfunção social do contrato",
+    "arquivo": "dados/fontes/lei_10406_2002_codigo_civil.txt",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|13": {
+  "c": "E: lei posterior que beneficia em parte e prejudica em outra não se combina; aplica-se por inteiro a que for mais favorável (o gabarito). A contraria a Súmula 711. B: a combinação de leis é vedada. C: mudança de jurisprudência não retroage como lei. D: a lei intermediária mais benéfica se aplica. Ficou dúvida neste comentário: confirmar na fonte antes de memorizar.",
+  "p": "Sem lex tertia.",
+  "d": [
+   "Súmula|STF 711",
+   "Súmula|STJ 501"
+  ],
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-05",
+  "fontes": [
+   {
+    "dispositivo": "Súmula|STF 711",
+    "trecho": "STF Súmula 711: A lei penal mais grave aplica-se ao crime continuado ou ao crime permanente, se a sua vigência é anterior à cessação da continuidade ou da permanência.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   },
+   {
+    "dispositivo": "Súmula|STJ 501",
+    "trecho": "STJ Súmula 501: É cabível a aplicação retroativa da Lei n. 11.343/2006, desde que o resultado da incidência das suas disposições, na íntegra, seja mais favorável ao réu do que o advindo da aplicação da Lei n. 6.368/1976, sendo vedada a combinação de leis.",
+    "arquivo": "dados/fontes/sumulas_stf_stj_compilacao_usuario.txt",
+    "url": "",
+    "consultado_em": "2026-12-05"
+   }
+  ]
+ },
+ "2024 - DPE-AC - Defensor Público|75": {
+  "c": "Certa, segundo o gabarito, a letra B: a exigência e a demissão violam a Convenção contra a Discriminação Racial, com possíveis consequências cíveis e penais. A, C, D e E restringem a proteção ou a responsabilidade. Ficou dúvida neste comentário: confirmar na fonte antes de memorizar.",
+  "p": "Racismo religioso pode ser crime.",
+  "d": [],
+  "pend": 1,
+  "autor": "IA (Claude)",
+  "atualizado_em": "2026-12-04",
+  "fontes": []
+ }
+}
