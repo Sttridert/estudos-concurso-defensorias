@@ -67,7 +67,7 @@ def chip(texto, fill, sz=17):
 
 
 def p(runs="", after=0, before=0, line=276, jc=None, ind=None, keep_next=False, top=None, bottom=None, bullet=False,
-      style=None, bookmark=None, keep_lines=False, pagina_nova=False, tab_dir=None):
+      style=None, bookmark=None, keep_lines=False, pagina_nova=False, tab_dir=None, tab_lider="dot"):
     ppr = ""
     if style: ppr += f'<w:pStyle w:val="{style}"/>'
     if keep_next: ppr += '<w:keepNext w:val="1"/>'
@@ -79,7 +79,7 @@ def p(runs="", after=0, before=0, line=276, jc=None, ind=None, keep_next=False, 
         if top: ppr += f'<w:top w:color="{top[0]}" w:space="{top[2]}" w:sz="{top[1]}" w:val="single"/>'
         if bottom: ppr += f'<w:bottom w:color="{bottom[0]}" w:space="{bottom[2]}" w:sz="{bottom[1]}" w:val="single"/>'
         ppr += "</w:pBdr>"
-    if tab_dir: ppr += f'<w:tabs><w:tab w:val="right" w:leader="dot" w:pos="{tab_dir}"/></w:tabs>'
+    if tab_dir: ppr += f'<w:tabs><w:tab w:val="right" w:leader="{tab_lider}" w:pos="{tab_dir}"/></w:tabs>'
     ppr += f'<w:spacing w:after="{after}" w:before="{before}" w:line="{line}" w:lineRule="auto"/>'
     if bullet: ppr += '<w:ind w:left="300" w:right="0" w:hanging="220"/>'
     elif ind: ppr += f'<w:ind w:left="{ind}" w:firstLine="0"/>'
@@ -227,19 +227,29 @@ def caixa_texto_base(base):
     return c
 
 
-def cartao(cor, tinta, rot, titulo_txt, sub_txt, enunciado, alternativas, aviso=None, resp=None, base=None):
+def cartao(cor, tinta, rot, titulo_txt, sub_txt, enunciado, alternativas, aviso=None, resp=None, base=None, codigo=None):
     """cartao de questao em tabela: cabecalho colorido com o NUMERO a esquerda (rot = capitulo.sequencia), enunciado e
     alternativas; logo abaixo, a linha de RESPOSTA E COMENTARIOS (modelo v2: o usuario le de cima para baixo, responde e
     depois olha a linha de baixo) e a linha 'Meu resultado'. resp = {tipo, catalogo_xml, edital_xml, marcas, detalhe, comentario, pegadinha,
     dispositivos, gab} ou None. Nenhuma resposta aparece acima da linha de resposta."""
     cab = p(r(f" {rot} ", b=True, color=cor, sz=22, hl="white") + r("   " + titulo_txt, b=True, color="ffffff", sz=21) + r("   " + sub_txt, color="ffffff", sz=17)
-            + (r("   " + aviso + " ", b=True, color=RED, sz=17, shd="ffffff") if aviso else ""), keep_next=True)   # cabeçalho não fica sozinho no fim da página
+            + (r("   " + aviso + " ", b=True, color=RED, sz=17, shd="ffffff") if aviso else "")
+            + (tab() + r(codigo, b=True, color="ffffff", sz=17) if codigo else ""),     # código único da questão, no canto direito
+            keep_next=True, tab_dir=(LARGURA - 280) if codigo else None, tab_lider="none")   # cabeçalho não fica sozinho no fim da página
     linhas = tr(tc(cab, LARGURA, fill=cor, borda=cor, valign="center", span=2))
     if base:   # texto-base da questao (Lingua Portuguesa): linha propria, antes do enunciado
         linhas += tr(tc(caixa_texto_base(base), LARGURA, span=2, fill=BG, mar=(100, 140, 80, 140)), nao_quebrar=False)
     corpo = p(rt(enunciado, sz=21), after=100)
-    for letra, txt in zip("ABCDE", alternativas):
-        corpo += p(r(f"({letra})  ", b=True, color=GREY, sz=20) + rt(txt, color="3d444d", sz=20), after=50)
+    # item Certo/Errado (Cebraspe): o banco guarda A = Certo e B = Errado, sem C a E; aqui só aparecem as duas opções, com o gabarito por extenso
+    certo_errado = len(alternativas) >= 2 and alternativas[0] == "Certo" and alternativas[1] == "Errado" and not any(alternativas[2:])
+    if certo_errado:
+        for letra, txt in (("C", "Certo"), ("E", "Errado")):
+            corpo += p(r(f"({letra})  ", b=True, color=GREY, sz=20) + rt(txt, color="3d444d", sz=20), after=50)
+        if resp and resp.get("gab") in ("A", "B"):
+            resp = dict(resp, gab={"A": "Certo", "B": "Errado"}[resp["gab"]])
+    else:
+        for letra, txt in zip("ABCDE", alternativas):
+            corpo += p(r(f"({letra})  ", b=True, color=GREY, sz=20) + rt(txt, color="3d444d", sz=20), after=50)
     linhas += tr(tc(corpo, LARGURA, span=2, mar=(120, 140, 100, 140)), nao_quebrar=False)
     if resp:
         nome_tag, cor_tag = tag_de(resp.get("tipo"))

@@ -273,7 +273,7 @@ def main():
             runs += L.r(texto[:k], **cinza) + L.r(t_["t"], b=True, color=L.VINHO, sz=17, shd="f4dde3") + L.r(texto[k + len(t_["t"]):], **cinza)
         return runs + L.r(origem_bloco, **cinza)
 
-    rows = con.execute("""select q.id,q.numero,q.situacao,q.gabarito,q.enunciado,q.alt_a,q.alt_b,q.alt_c,q.alt_d,q.alt_e,
+    rows = con.execute("""select q.id,q.codigo,q.numero,q.situacao,q.gabarito,q.enunciado,q.alt_a,q.alt_b,q.alt_c,q.alt_d,q.alt_e,
         p.nome as prova,p.ano,p.instituicao,p.cargo,p.tipo_caderno,p.banca,p.carreira,
         cl.ponto_id,cl.ponto2_id,cl.detalhe,cl.tipo_cobranca,q.disciplina_id as disc_origem,p.gabarito_status,
         co.texto as c_texto,co.pegadinha as c_peg,co.dispositivos as c_disp,co.pendente_confirmacao as c_pend,
@@ -516,7 +516,7 @@ def main():
                 primeiro = False
                 k += 1
                 rot = f"{n_cap}.{k}"
-                sub = f"FCC {q['ano']} · {q['cargo']}"      # sem o tipo do caderno (decisão do usuário, 20/11/2026)
+                sub = f"{q['banca'] or 'FCC'} {q['ano']} · {q['cargo']}"      # banca da própria prova (Cebraspe não pode sair como FCC); sem o tipo do caderno (decisão do usuário, 20/11/2026)
                 pc2 = cod_ponto[q["ponto2_id"]] if q["ponto2_id"] else None
                 cat_xml = catalogo_xml(pc, pc2)
                 ed_xml = edital_xml(q, pc) if real else None
@@ -536,7 +536,7 @@ def main():
                         "tipo": q["tipo_cobranca"], "catalogo_xml": cat_xml, "edital_xml": ed_xml, "detalhe": q["detalhe"] or "", "comentario": q["c_texto"] or "",
                         "pegadinha": q["c_peg"] or "", "dispositivos": "; ".join(x.replace("|", ", ") for x in ds), "gab": gab}
                 X.append(L.cartao(COR, TINTA, rot, f"{q['ano']}  ·  {sig(q['instituicao'])}  ·  Questão {q['numero']}", sub,
-                                  limpa(q["enunciado"]), [limpa(q[f"alt_{x}"]) for x in "abcde"], aviso="ANULADA" if q["situacao"] == "anulada" else "DESATUALIZADA" if q["situacao"] == "desatualizada" else ("TEXTO A CONFERIR" if q["situacao"] == "revisar_texto" else None), resp=resp, base=base_de(q, n_cap, rot)))
+                                  limpa(q["enunciado"]), [limpa(q[f"alt_{x}"]) for x in "abcde"], aviso="ANULADA" if q["situacao"] == "anulada" else "DESATUALIZADA" if q["situacao"] == "desatualizada" else ("TEXTO A CONFERIR" if q["situacao"] == "revisar_texto" else None), resp=resp, base=base_de(q, n_cap, rot), codigo=q["codigo"]))
 
     for c in ordem_q:
         n_cap = cap_de[c]
