@@ -38,12 +38,6 @@ prova;numero;ponto;ponto2;tipo_cobranca;detalhe;confianca;origem;revisada;assunt
 2019 - DPE-DF - Defensor Público;128;CV12.04;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2019 - DPE-DF - Defensor Público;143;CV02.04;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe (encaixe de disciplina sem catálogo);0;;2026-12-02T22:58:59
 2019 - DPE-DF - Defensor Público;144;CV02.05;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe (encaixe de disciplina sem catálogo);0;;2026-12-02T22:58:59
-2019 - DPE-DF - Defensor Público;145;CV02.04;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe (encaixe de disciplina sem catálogo);0;;2026-12-02T22:58:59
-2019 - DPE-DF - Defensor Público;146;CV02.04;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe (encaixe de disciplina sem catálogo);0;;2026-12-02T22:58:59
-2019 - DPE-DF - Defensor Público;149;CV02.04;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe (encaixe de disciplina sem catálogo);0;;2026-12-02T22:58:59
-2019 - DPE-DF - Defensor Público;150;CV14.03;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe (encaixe de disciplina sem catálogo);0;;2026-12-02T22:58:59
-2019 - DPE-DF - Defensor Público;151;CV02.04;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe (encaixe de disciplina sem catálogo);0;;2026-12-02T22:58:59
-2019 - DPE-DF - Defensor Público;152;CV17.01;;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe (encaixe de disciplina sem catálogo);0;;2026-12-02T22:58:59
 2021 - DPE-AM - Defensor Público;49;CV02.01;;lei_seca;Ausência;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2021 - DPE-AM - Defensor Público;51;CV02.03;;jurisprudencia;Direito ao esquecimento e reparação por programa televisivo;media;IA (rascunho) 14/11/2026;0;;2026-11-14T16:13:40
 2021 - DPE-AM - Defensor Público;52;CV13.05;CV17.01;lei_seca;Adjudicação compulsória;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
@@ -55,7 +49,6 @@ prova;numero;ponto;ponto2;tipo_cobranca;detalhe;confianca;origem;revisada;assunt
 2021 - DPE-BA - Defensor Público;48;CV02.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C: reclassificação com os catálogos de Consumidor e Difusos;0;;2026-12-02T23:49:37
 2021 - DPE-BA - Defensor Público;50;CV04.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C: reclassificação com os catálogos de Consumidor e Difusos;0;;2026-12-02T23:49:37
 2021 - DPE-BA - Defensor Público;51;CV13.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C: reclassificação com os catálogos de Consumidor e Difusos;0;;2026-12-02T23:49:37
-2021 - DPE-BA - Defensor Público;52;CV05.02;;lei_seca;;baixa;IA (rascunho) 02/12/2026 | grupo C: reclassificação com os catálogos de Consumidor e Difusos;0;;2026-12-02T23:49:37
 2021 - DPE-BA - Defensor Público;54;CV15.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C: reclassificação com os catálogos de Consumidor e Difusos;0;;2026-12-02T23:49:37
 2021 - DPE-BA - Defensor Público;56;CV13.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C: reclassificação com os catálogos de Consumidor e Difusos;0;;2026-12-02T23:49:37
 2021 - DPE-BA - Defensor Público;58;CV17.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C: reclassificação com os catálogos de Consumidor e Difusos;0;;2026-12-02T23:49:37
@@ -68,7 +61,6 @@ prova;numero;ponto;ponto2;tipo_cobranca;detalhe;confianca;origem;revisada;assunt
 2021 - DPE-GO - Defensor Público;35;CV15.06;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C: reclassificação com os catálogos de Consumidor e Difusos;0;;2026-12-02T23:49:37
 2021 - DPE-GO - Defensor Público;36;CV06.01;DC05.02;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C: reclassificação com os catálogos de Consumidor e Difusos;0;;2026-12-02T23:49:37
 2021 - DPE-GO - Defensor Público;39;CV02.04;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C: reclassificação com os catálogos de Consumidor e Difusos;0;;2026-12-02T23:49:37
-2021 - DPE-GO - Defensor Público;40;CV05.02;;lei_seca;;baixa;IA (rascunho) 02/12/2026 | grupo C: reclassificação com os catálogos de Consumidor e Difusos;0;;2026-12-02T23:49:37
 2021 - DPE-GO - Defensor Público;42;CV03.02;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C: reclassificação com os catálogos de Consumidor e Difusos;0;;2026-12-02T23:49:37
 2021 - DPE-GO - Defensor Público;43;CV15.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C: reclassificação com os catálogos de Consumidor e Difusos;0;;2026-12-02T23:49:37
 2021 - DPE-GO - Defensor Público;44;CV13.06;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C: reclassificação com os catálogos de Consumidor e Difusos;0;;2026-12-02T23:49:37
@@ -84,6 +76,17 @@ prova;numero;ponto;ponto2;tipo_cobranca;detalhe;confianca;origem;revisada;assunt
 2021 - DPE-RR - Defensor Público;46;CV01.01;CV14.02;lei_seca;Lei aplicável ao casamento de estrangeiros;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2021 - DPE-RR - Defensor Público;47;CV04.01;;lei_seca;Ato-fato jurídico;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2021 - DPE-RR - Defensor Público;48;CV06.01;CV08.01;lei_seca;Onerosidade excessiva em locação;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
+2021 - DPE-SC - Defensor Público;41;CV15.06;;lei_seca;;alta;IA (rascunho) 10/12/2026 | destino das questões de Empresarial com disciplina errada, aprovado pelo usuário;0;;2026-12-10T00:50:51
+2021 - DPE-SC - Defensor Público;42;CV13.03;CV17.02;caso_concreto;;alta;IA (rascunho) 10/12/2026 | destino das questões de Empresarial com disciplina errada, aprovado pelo usuário;0;;2026-12-10T00:50:51
+2021 - DPE-SC - Defensor Público;43;CV14.01;CV17.05;caso_concreto;;media;IA (rascunho) 10/12/2026 | destino das questões de Empresarial com disciplina errada, aprovado pelo usuário;0;;2026-12-10T00:50:51
+2021 - DPE-SC - Defensor Público;44;CV13.04;;caso_concreto;;alta;IA (rascunho) 10/12/2026 | destino das questões de Empresarial com disciplina errada, aprovado pelo usuário;0;;2026-12-10T00:50:51
+2021 - DPE-SC - Defensor Público;45;CV15.03;CV15.05;caso_concreto;;alta;IA (rascunho) 10/12/2026 | destino das questões de Empresarial com disciplina errada, aprovado pelo usuário;0;;2026-12-10T00:50:51
+2021 - DPE-SC - Defensor Público;47;CV12.04;;caso_concreto;;alta;IA (rascunho) 10/12/2026 | destino das questões de Empresarial com disciplina errada, aprovado pelo usuário;0;;2026-12-10T00:50:51
+2021 - DPE-SC - Defensor Público;48;CV02.03;DH13.05;jurisprudencia;;media;IA (rascunho) 10/12/2026 | destino das questões de Empresarial com disciplina errada, aprovado pelo usuário;0;;2026-12-10T00:50:51
+2021 - DPE-SC - Defensor Público;49;CV03.01;;doutrina;;media;IA (rascunho) 10/12/2026 | destino das questões de Empresarial com disciplina errada, aprovado pelo usuário;0;;2026-12-10T00:50:51
+2021 - DPE-SC - Defensor Público;50;CV15.04;;caso_concreto;;alta;IA (rascunho) 10/12/2026 | destino das questões de Empresarial com disciplina errada, aprovado pelo usuário;0;;2026-12-10T00:50:51
+2021 - DPE-SC - Defensor Público;51;CV14.03;CV16.03;caso_concreto;;baixa;IA (rascunho) 10/12/2026 | destino das questões de Empresarial com disciplina errada, aprovado pelo usuário;0;;2026-12-10T00:50:51
+2021 - DPE-SC - Defensor Público;52;CV17.02;;lei_seca;;media;IA (rascunho) 10/12/2026 | destino das questões de Empresarial com disciplina errada, aprovado pelo usuário;0;;2026-12-10T00:50:51
 2022 - DPE-AM - Analista Jurídico;31;CV02.04;;lei_seca;Pessoas jurídicas de direito privado;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2022 - DPE-AM - Analista Jurídico;32;CV04.01;CV07.01;lei_seca;Dolo e anulação na compra e venda;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2022 - DPE-AM - Analista Jurídico;33;CV13.01;;lei_seca;Composse;media;IA (rascunho) 14/11/2026;0;;2026-11-14T16:13:40
@@ -120,7 +123,6 @@ prova;numero;ponto;ponto2;tipo_cobranca;detalhe;confianca;origem;revisada;assunt
 2022 - DPE-CE - Defensor Público;32;CV17.03;CV15.04;lei_seca;Acolhimento familiar (ECA);media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2022 - DPE-CE - Defensor Público;33;CV15.07;;lei_seca;Planejamento familiar e laqueadura;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2022 - DPE-MT - Defensor Público;1;CV02.03;CV17.01;lei_seca;Alteração de prenome;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
-2022 - DPE-MT - Defensor Público;2;CV02.04;;lei_seca;Sociedade limitada unipessoal;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2022 - DPE-MT - Defensor Público;3;CV10.02;;lei_seca;Fiança;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2022 - DPE-MT - Defensor Público;4;CV16.01;;lei_seca;Aceitação e renúncia de herança;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2022 - DPE-MT - Defensor Público;5;CV17.03;;lei_seca;Violência doméstica (Lei Maria da Penha);media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
@@ -180,8 +182,6 @@ prova;numero;ponto;ponto2;tipo_cobranca;detalhe;confianca;origem;revisada;assunt
 2022 - DPE-SE - Defensor Público;4;CV04.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2022 - DPE-SE - Defensor Público;5;CV04.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2022 - DPE-SE - Defensor Público;6;CV06.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
-2022 - DPE-SE - Defensor Público;7;CV05.02;;lei_seca;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe (encaixe de disciplina sem catálogo);0;;2026-12-02T22:58:59
-2022 - DPE-SE - Defensor Público;8;CV02.04;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe (encaixe de disciplina sem catálogo);0;;2026-12-02T22:58:59
 2022 - DPE-SE - Defensor Público;9;CV15.06;CV15.07;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2022 - DPE-SE - Defensor Público;60;CV15.05;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2022 - DPE-SE - Defensor Público;92;CV13.03;CV17.02;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
@@ -192,11 +192,7 @@ prova;numero;ponto;ponto2;tipo_cobranca;detalhe;confianca;origem;revisada;assunt
 2022 - DPE-TO - Defensor Público Substituto;30;CV08.03;CV08.02;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2022 - DPE-TO - Defensor Público Substituto;31;CV14.03;CV14.05;caso_concreto;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2022 - DPE-TO - Defensor Público Substituto;32;CV16.04;;doutrina;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
-2022 - DPE-TO - Defensor Público Substituto;33;CV02.04;;lei_seca;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe (encaixe de disciplina sem catálogo);0;;2026-12-02T22:58:59
-2022 - DPE-TO - Defensor Público Substituto;34;CV03.01;;lei_seca;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe (encaixe de disciplina sem catálogo);0;;2026-12-02T22:58:59
-2022 - DPE-TO - Defensor Público Substituto;35;CV05.02;;lei_seca;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe (encaixe de disciplina sem catálogo);0;;2026-12-02T22:58:59
 2022 - DPE-TO - Defensor Público Substituto;36;CV17.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe (encaixe de disciplina sem catálogo);0;;2026-12-02T22:58:59
-2022 - DPE-TO - Defensor Público Substituto;37;CV02.04;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe (encaixe de disciplina sem catálogo);0;;2026-12-02T22:58:59
 2022 - DPE-TO - Defensor Público Substituto;43;CV08.01;PC14.06;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2023 - DPE-AM - Analista Jurídico;31;CV04.01;;lei_seca;Omissão dolosa;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2023 - DPE-AM - Analista Jurídico;32;CV13.04;;lei_seca;Multipropriedade;media;IA (rascunho) 14/11/2026;0;;2026-11-14T16:13:40
@@ -220,6 +216,12 @@ prova;numero;ponto;ponto2;tipo_cobranca;detalhe;confianca;origem;revisada;assunt
 2023 - DPE-RO - Defensor Público Substituto;55;CV08.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2023 - DPE-RO - Defensor Público Substituto;56;CV08.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2023 - DPE-RO - Defensor Público Substituto;74;CV17.05;CO19.01;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
+2023 - DPE-SP - Defensor Público;33;CV14.03;;caso_concreto;;alta;IA (rascunho) 10/12/2026 | destino das questões de Empresarial com disciplina errada, aprovado pelo usuário;0;;2026-12-10T00:50:51
+2023 - DPE-SP - Defensor Público;34;CV17.02;;lei_seca;Lei de Terras (Lei 601/1850);baixa;IA (rascunho) 10/12/2026 | destino indicado pelo usuário;0;;2026-12-10T00:53:47
+2023 - DPE-SP - Defensor Público;35;CV13.03;;jurisprudencia;;alta;IA (rascunho) 10/12/2026 | destino das questões de Empresarial com disciplina errada, aprovado pelo usuário;0;;2026-12-10T00:50:51
+2023 - DPE-SP - Defensor Público;37;CV02.04;;lei_seca;Cooperativa: exclusão de cooperado;media;IA (rascunho) 10/12/2026 | destino indicado pelo usuário;0;;2026-12-10T00:53:06
+2023 - DPE-SP - Defensor Público;38;CV16.03;CV14.03;caso_concreto;;media;IA (rascunho) 10/12/2026 | destino das questões de Empresarial com disciplina errada, aprovado pelo usuário;0;;2026-12-10T00:50:51
+2023 - DPE-SP - Defensor Público;40;CV05.05;;lei_seca;;alta;IA (rascunho) 10/12/2026 | destino das questões de Empresarial com disciplina errada, aprovado pelo usuário;0;;2026-12-10T00:50:51
 2024 - DPE-AC - Defensor Público;1;CV02.03;CV17.01;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2024 - DPE-AC - Defensor Público;2;CV04.05;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2024 - DPE-AC - Defensor Público;3;CV05.04;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
@@ -228,7 +230,6 @@ prova;numero;ponto;ponto2;tipo_cobranca;detalhe;confianca;origem;revisada;assunt
 2024 - DPE-AC - Defensor Público;6;CV02.03;CV12.04;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2024 - DPE-AC - Defensor Público;84;CV13.03;CO18.04;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe (encaixe de disciplina sem catálogo);0;;2026-12-02T22:58:59
 2025 - DPE-AM - Defensor Público;49;CV03.02;CV10.02;jurisprudencia;"FORA DO BLOCO: questão de Direito Civil rotulada como Criminologia; bem de família do fiador";media;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:43:20
-2025 - DPE-AM - Defensor Público;50;CV02.04;;caso_concreto;"FORA DO BLOCO: Direito Civil/Empresarial rotulado como Criminologia; sociedade limitada (sem catálogo de Empresarial); confirmar";baixa;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:43:20
 2025 - DPE-AM - Defensor Público;51;CV15.04;CV12.01;jurisprudencia;"FORA DO BLOCO: Direito Civil rotulado como Criminologia; abandono afetivo";media;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:43:20
 2025 - DPE-AM - Defensor Público;52;CV14.05;CV14.03;caso_concreto;"FORA DO BLOCO: Direito Civil rotulado como Criminologia; regime de bens na união estável";alta;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:43:20
 2025 - DPE-AM - Defensor Público;53;CV15.06;;jurisprudencia;"FORA DO BLOCO: Direito Civil rotulado como Criminologia; cessação dos alimentos";alta;IA (rascunho) 20/11/2026 | piloto grupo C;0;;2026-11-20T18:43:20

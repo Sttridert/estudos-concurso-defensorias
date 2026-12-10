@@ -1,0 +1,1008 @@
+{
+ "perfil": {
+  "id": 18,
+  "nome": "Direito Civil · Defensor Público Substituto · Cebraspe · DPE-RN 2026",
+  "banca": "Cebraspe",
+  "carreira": "Defensoria Pública",
+  "cargo": "Defensor Público Substituto",
+  "ano_referencia": 2026,
+  "meia_vida": 8,
+  "pesos": {
+   "A": 1.0,
+   "B": 0.5,
+   "C": 0.25
+  }
+ },
+ "modo": "pontos",
+ "universo": {
+  "id": null,
+  "nome": "Defensoria Cebraspe",
+  "filtro": {
+   "bancas": [
+    "Cebraspe"
+   ],
+   "carreiras": [
+    "Defensoria Pública"
+   ]
+  }
+ },
+ "n_total": 147,
+ "n_validas": 140,
+ "n_anuladas_ou_fora": 7,
+ "n_provas": 9,
+ "provas_por_grupo": {
+  "A": 2,
+  "B": 7,
+  "C": 0
+ },
+ "soma_pesos": 56.22,
+ "n_efetivo": 120.5,
+ "K_assuntos": 24,
+ "assuntos": {
+  "AD02": {
+   "nome": "Organização administrativa",
+   "n": 5.0,
+   "peso": 2.0,
+   "p": 3.6,
+   "lo": 1.4,
+   "hi": 8.6,
+   "provas": 4,
+   "grupo": "Cai às vezes"
+  },
+  "AD09": {
+   "nome": "Bens públicos",
+   "n": 2.0,
+   "peso": 0.96,
+   "p": 1.7,
+   "lo": 0.5,
+   "hi": 5.9,
+   "provas": 2,
+   "grupo": "Cai às vezes"
+  },
+  "CA03": {
+   "nome": "Convivência familiar e comunitária",
+   "n": 8.0,
+   "peso": 3.21,
+   "p": 5.7,
+   "lo": 2.8,
+   "hi": 11.4,
+   "provas": 5,
+   "grupo": "Cai às vezes"
+  },
+  "CV01": {
+   "nome": "Lei de Introdução e noções gerais",
+   "n": 0.5,
+   "peso": 0.18,
+   "p": 0.3,
+   "lo": 0.0,
+   "hi": 3.7,
+   "provas": 1,
+   "grupo": "Cai pouco"
+  },
+  "CV02": {
+   "nome": "Pessoas",
+   "n": 9.0,
+   "peso": 3.03,
+   "p": 5.4,
+   "lo": 2.6,
+   "hi": 11.0,
+   "provas": 5,
+   "grupo": "Cai às vezes"
+  },
+  "CV03": {
+   "nome": "Bens",
+   "n": 4.0,
+   "peso": 1.82,
+   "p": 3.2,
+   "lo": 1.2,
+   "hi": 8.1,
+   "provas": 4,
+   "grupo": "Cai às vezes"
+  },
+  "CV04": {
+   "nome": "Fatos, atos e negócios jurídicos",
+   "n": 15.5,
+   "peso": 5.93,
+   "p": 10.5,
+   "lo": 6.2,
+   "hi": 17.3,
+   "provas": 8,
+   "grupo": "Cai muito"
+  },
+  "CV05": {
+   "nome": "Obrigações",
+   "n": 3.0,
+   "peso": 1.05,
+   "p": 1.9,
+   "lo": 0.5,
+   "hi": 6.2,
+   "provas": 4,
+   "grupo": "Cai às vezes"
+  },
+  "CV06": {
+   "nome": "Contratos em geral",
+   "n": 2.0,
+   "peso": 1.12,
+   "p": 2.0,
+   "lo": 0.6,
+   "hi": 6.4,
+   "provas": 2,
+   "grupo": "Cai às vezes"
+  },
+  "CV07": {
+   "nome": "Contratos em espécie: transferência de propriedade",
+   "n": 4.0,
+   "peso": 1.33,
+   "p": 2.4,
+   "lo": 0.8,
+   "hi": 6.9,
+   "provas": 3,
+   "grupo": "Cai às vezes"
+  },
+  "CV08": {
+   "nome": "Contratos em espécie: uso e gozo",
+   "n": 10.0,
+   "peso": 5.66,
+   "p": 10.1,
+   "lo": 5.9,
+   "hi": 16.7,
+   "provas": 6,
+   "grupo": "Cai muito"
+  },
+  "CV09": {
+   "nome": "Contratos em espécie: prestação de atividade",
+   "n": 1.0,
+   "peso": 0.35,
+   "p": 0.6,
+   "lo": 0.1,
+   "hi": 4.2,
+   "provas": 1,
+   "grupo": "Cai às vezes"
+  },
+  "CV10": {
+   "nome": "Contratos em espécie: garantia e risco",
+   "n": 3.0,
+   "peso": 1.06,
+   "p": 1.9,
+   "lo": 0.6,
+   "hi": 6.2,
+   "provas": 1,
+   "grupo": "Cai às vezes"
+  },
+  "CV12": {
+   "nome": "Responsabilidade civil",
+   "n": 7.5,
+   "peso": 2.39,
+   "p": 4.2,
+   "lo": 1.8,
+   "hi": 9.5,
+   "provas": 4,
+   "grupo": "Cai às vezes"
+  },
+  "CV13": {
+   "nome": "Direito das coisas",
+   "n": 16.0,
+   "peso": 5.47,
+   "p": 9.7,
+   "lo": 5.6,
+   "hi": 16.3,
+   "provas": 7,
+   "grupo": "Cai muito"
+  },
+  "CV14": {
+   "nome": "Direito de família: casamento e união estável",
+   "n": 6.0,
+   "peso": 2.32,
+   "p": 4.1,
+   "lo": 1.8,
+   "hi": 9.3,
+   "provas": 4,
+   "grupo": "Cai às vezes"
+  },
+  "CV15": {
+   "nome": "Direito de família: parentesco e proteção",
+   "n": 9.0,
+   "peso": 3.09,
+   "p": 5.5,
+   "lo": 2.6,
+   "hi": 11.1,
+   "provas": 4,
+   "grupo": "Cai às vezes"
+  },
+  "CV16": {
+   "nome": "Direito das sucessões",
+   "n": 3.5,
+   "peso": 1.17,
+   "p": 2.1,
+   "lo": 0.6,
+   "hi": 6.5,
+   "provas": 4,
+   "grupo": "Cai às vezes"
+  },
+  "CV17": {
+   "nome": "Legislação civil especial e direito imobiliário",
+   "n": 14.0,
+   "peso": 6.88,
+   "p": 12.2,
+   "lo": 7.5,
+   "hi": 19.3,
+   "provas": 7,
+   "grupo": "Cai muito"
+  },
+  "DC02": {
+   "nome": "Relação jurídica de consumo",
+   "n": 1.0,
+   "peso": 0.35,
+   "p": 0.6,
+   "lo": 0.1,
+   "hi": 4.2,
+   "provas": 1,
+   "grupo": "Cai às vezes"
+  },
+  "DC03": {
+   "nome": "Responsabilidade do fornecedor",
+   "n": 1.0,
+   "peso": 0.35,
+   "p": 0.6,
+   "lo": 0.1,
+   "hi": 4.2,
+   "provas": 1,
+   "grupo": "Cai às vezes"
+  },
+  "DH13": {
+   "nome": "Igualdade e não discriminação",
+   "n": 6.5,
+   "peso": 3.07,
+   "p": 5.5,
+   "lo": 2.6,
+   "hi": 11.1,
+   "provas": 4,
+   "grupo": "Cai às vezes"
+  },
+  "DH14": {
+   "nome": "Grupos vulnerabilizados",
+   "n": 2.0,
+   "peso": 1.06,
+   "p": 1.9,
+   "lo": 0.6,
+   "hi": 6.2,
+   "provas": 2,
+   "grupo": "Cai às vezes"
+  },
+  "PE13": {
+   "nome": "Legislação penal especial",
+   "n": 6.5,
+   "peso": 2.36,
+   "p": 4.2,
+   "lo": 1.8,
+   "hi": 9.4,
+   "provas": 4,
+   "grupo": "Cai às vezes"
+  }
+ },
+ "n_assuntos_80pct": 12,
+ "cobranca_pct": {
+  "lei_seca": 59.8,
+  "caso_concreto": 21.7,
+  "jurisprudencia": 17.1,
+  "lei/tratado": 1.4
+ },
+ "retro_assuntos": {
+  "k": 4,
+  "temporal": [
+   {
+    "prova": "2022 - DPE-TO - Defensor Público Substituto",
+    "n": 15.0,
+    "acertos": 4.5,
+    "pct": 30.0
+   },
+   {
+    "prova": "2023 - DPE-RO - Defensor Público Substituto",
+    "n": 10.0,
+    "acertos": 6.0,
+    "pct": 60.0
+   }
+  ],
+  "loo": [
+   {
+    "prova": "2022 - DPE-TO - Defensor Público Substituto",
+    "n": 15.0,
+    "acertos": 8.0,
+    "pct": 53.3
+   },
+   {
+    "prova": "2023 - DPE-RO - Defensor Público Substituto",
+    "n": 10.0,
+    "acertos": 6.0,
+    "pct": 60.0
+   }
+  ],
+  "media_temporal": 42.0,
+  "media_loo": 56.0,
+  "acaso": 16.7
+ },
+ "K_pontos": 54,
+ "pontos": {
+  "DH14.04": {
+   "texto": "Saúde mental e política antimanicomial",
+   "assunto": "DH14",
+   "n": 2.0,
+   "peso": 1.06,
+   "p": 1.9,
+   "lo": 0.6,
+   "hi": 6.2,
+   "provas": 2,
+   "grupo": "Cai às vezes"
+  },
+  "DH13.05": {
+   "texto": "LGBTQIA+, orientação sexual e identidade de gênero",
+   "assunto": "DH13",
+   "n": 3.0,
+   "peso": 1.77,
+   "p": 3.1,
+   "lo": 1.2,
+   "hi": 8.0,
+   "provas": 2,
+   "grupo": "Cai às vezes"
+  },
+  "PE13.02": {
+   "texto": "Violência doméstica (Lei Maria da Penha)",
+   "assunto": "PE13",
+   "n": 6.5,
+   "peso": 2.36,
+   "p": 4.2,
+   "lo": 1.8,
+   "hi": 9.4,
+   "provas": 4,
+   "grupo": "Cai às vezes"
+  },
+  "AD02.05": {
+   "texto": "Terceiro setor e entidades paraestatais",
+   "assunto": "AD02",
+   "n": 5.0,
+   "peso": 2.0,
+   "p": 3.6,
+   "lo": 1.4,
+   "hi": 8.6,
+   "provas": 4,
+   "grupo": "Cai às vezes"
+  },
+  "AD09.01": {
+   "texto": "Bens públicos: conceito, classificação e regime jurídico",
+   "assunto": "AD09",
+   "n": 2.0,
+   "peso": 0.96,
+   "p": 1.7,
+   "lo": 0.5,
+   "hi": 5.9,
+   "provas": 2,
+   "grupo": "Cai às vezes"
+  },
+  "CV01.01": {
+   "texto": "Lei de Introdução às normas do Direito Brasileiro",
+   "assunto": "CV01",
+   "n": 0.5,
+   "peso": 0.18,
+   "p": 0.3,
+   "lo": 0.0,
+   "hi": 3.7,
+   "provas": 1,
+   "grupo": "Cai às vezes"
+  },
+  "CV02.01": {
+   "texto": "Personalidade e capacidade da pessoa natural",
+   "assunto": "CV02",
+   "n": 1.5,
+   "peso": 0.48,
+   "p": 0.9,
+   "lo": 0.2,
+   "hi": 4.6,
+   "provas": 2,
+   "grupo": "Cai às vezes"
+  },
+  "CV02.03": {
+   "texto": "Direitos da personalidade",
+   "assunto": "CV02",
+   "n": 2.5,
+   "peso": 1.05,
+   "p": 1.9,
+   "lo": 0.5,
+   "hi": 6.2,
+   "provas": 3,
+   "grupo": "Cai às vezes"
+  },
+  "CV02.04": {
+   "texto": "Pessoa jurídica",
+   "assunto": "CV02",
+   "n": 1.0,
+   "peso": 0.27,
+   "p": 0.5,
+   "lo": 0.1,
+   "hi": 4.0,
+   "provas": 1,
+   "grupo": "Cai às vezes"
+  },
+  "CV03.01": {
+   "texto": "Bens: classificação",
+   "assunto": "CV03",
+   "n": 2.0,
+   "peso": 1.12,
+   "p": 2.0,
+   "lo": 0.6,
+   "hi": 6.4,
+   "provas": 2,
+   "grupo": "Cai às vezes"
+  },
+  "CV04.01": {
+   "texto": "Negócio jurídico: existência e validade",
+   "assunto": "CV04",
+   "n": 3.0,
+   "peso": 1.41,
+   "p": 2.5,
+   "lo": 0.9,
+   "hi": 7.1,
+   "provas": 3,
+   "grupo": "Cai às vezes"
+  },
+  "CV04.04": {
+   "texto": "Atos ilícitos e abuso do direito",
+   "assunto": "CV04",
+   "n": 1.0,
+   "peso": 0.35,
+   "p": 0.6,
+   "lo": 0.1,
+   "hi": 4.2,
+   "provas": 1,
+   "grupo": "Cai às vezes"
+  },
+  "CV04.05": {
+   "texto": "Prescrição e decadência",
+   "assunto": "CV04",
+   "n": 7.5,
+   "peso": 2.85,
+   "p": 5.1,
+   "lo": 2.4,
+   "hi": 10.6,
+   "provas": 6,
+   "grupo": "Cai muito"
+  },
+  "CV05.01": {
+   "texto": "Modalidades das obrigações",
+   "assunto": "CV05",
+   "n": 1.0,
+   "peso": 0.35,
+   "p": 0.6,
+   "lo": 0.1,
+   "hi": 4.2,
+   "provas": 2,
+   "grupo": "Cai às vezes"
+  },
+  "CV05.03": {
+   "texto": "Inadimplemento e mora",
+   "assunto": "CV05",
+   "n": 1.0,
+   "peso": 0.27,
+   "p": 0.5,
+   "lo": 0.1,
+   "hi": 4.0,
+   "provas": 1,
+   "grupo": "Cai às vezes"
+  },
+  "CV06.01": {
+   "texto": "Princípios contratuais",
+   "assunto": "CV06",
+   "n": 2.0,
+   "peso": 1.12,
+   "p": 2.0,
+   "lo": 0.6,
+   "hi": 6.4,
+   "provas": 2,
+   "grupo": "Cai às vezes"
+  },
+  "CV07.01": {
+   "texto": "Compra e venda",
+   "assunto": "CV07",
+   "n": 2.0,
+   "peso": 0.63,
+   "p": 1.1,
+   "lo": 0.2,
+   "hi": 5.0,
+   "provas": 2,
+   "grupo": "Cai às vezes"
+  },
+  "CV07.03": {
+   "texto": "Doação",
+   "assunto": "CV07",
+   "n": 2.0,
+   "peso": 0.71,
+   "p": 1.3,
+   "lo": 0.3,
+   "hi": 5.2,
+   "provas": 2,
+   "grupo": "Cai às vezes"
+  },
+  "CV08.01": {
+   "texto": "Locação de coisas e Lei do Inquilinato",
+   "assunto": "CV08",
+   "n": 7.0,
+   "peso": 3.83,
+   "p": 6.8,
+   "lo": 3.5,
+   "hi": 12.8,
+   "provas": 5,
+   "grupo": "Cai muito"
+  },
+  "CV08.02": {
+   "texto": "Comodato",
+   "assunto": "CV08",
+   "n": 1.0,
+   "peso": 0.53,
+   "p": 0.9,
+   "lo": 0.2,
+   "hi": 4.7,
+   "provas": 2,
+   "grupo": "Cai às vezes"
+  },
+  "CV08.03": {
+   "texto": "Mútuo",
+   "assunto": "CV08",
+   "n": 2.0,
+   "peso": 1.3,
+   "p": 2.3,
+   "lo": 0.8,
+   "hi": 6.8,
+   "provas": 3,
+   "grupo": "Cai às vezes"
+  },
+  "CV09.06": {
+   "texto": "Agência e distribuição",
+   "assunto": "CV09",
+   "n": 1.0,
+   "peso": 0.35,
+   "p": 0.6,
+   "lo": 0.1,
+   "hi": 4.2,
+   "provas": 1,
+   "grupo": "Cai às vezes"
+  },
+  "CV10.01": {
+   "texto": "Seguro",
+   "assunto": "CV10",
+   "n": 3.0,
+   "peso": 1.06,
+   "p": 1.9,
+   "lo": 0.6,
+   "hi": 6.2,
+   "provas": 1,
+   "grupo": "Cai às vezes"
+  },
+  "CV12.01": {
+   "texto": "Pressupostos da responsabilidade civil",
+   "assunto": "CV12",
+   "n": 1.0,
+   "peso": 0.56,
+   "p": 1.0,
+   "lo": 0.2,
+   "hi": 4.8,
+   "provas": 2,
+   "grupo": "Cai às vezes"
+  },
+  "CV13.01": {
+   "texto": "Posse",
+   "assunto": "CV13",
+   "n": 0.5,
+   "peso": 0.18,
+   "p": 0.3,
+   "lo": 0.0,
+   "hi": 3.7,
+   "provas": 1,
+   "grupo": "Cai às vezes"
+  },
+  "CV13.02": {
+   "texto": "Propriedade",
+   "assunto": "CV13",
+   "n": 5.0,
+   "peso": 2.12,
+   "p": 3.8,
+   "lo": 1.6,
+   "hi": 8.8,
+   "provas": 3,
+   "grupo": "Cai às vezes"
+  },
+  "CV13.04": {
+   "texto": "Condomínio e direitos de vizinhança",
+   "assunto": "CV13",
+   "n": 5.0,
+   "peso": 1.61,
+   "p": 2.9,
+   "lo": 1.0,
+   "hi": 7.6,
+   "provas": 2,
+   "grupo": "Cai às vezes"
+  },
+  "CV14.05": {
+   "texto": "União estável e concubinato",
+   "assunto": "CV14",
+   "n": 5.0,
+   "peso": 1.79,
+   "p": 3.2,
+   "lo": 1.2,
+   "hi": 8.0,
+   "provas": 3,
+   "grupo": "Cai às vezes"
+  },
+  "CV15.01": {
+   "texto": "Parentesco e filiação",
+   "assunto": "CV15",
+   "n": 1.0,
+   "peso": 0.35,
+   "p": 0.6,
+   "lo": 0.1,
+   "hi": 4.2,
+   "provas": 1,
+   "grupo": "Cai às vezes"
+  },
+  "CV15.06": {
+   "texto": "Alimentos",
+   "assunto": "CV15",
+   "n": 4.5,
+   "peso": 1.58,
+   "p": 2.8,
+   "lo": 1.0,
+   "hi": 7.5,
+   "provas": 4,
+   "grupo": "Cai às vezes"
+  },
+  "CV15.07": {
+   "texto": "Tutela e curatela",
+   "assunto": "CV15",
+   "n": 2.5,
+   "peso": 0.8,
+   "p": 1.4,
+   "lo": 0.4,
+   "hi": 5.5,
+   "provas": 3,
+   "grupo": "Cai às vezes"
+  },
+  "CV16.01": {
+   "texto": "Herança e vocação hereditária",
+   "assunto": "CV16",
+   "n": 1.5,
+   "peso": 0.56,
+   "p": 1.0,
+   "lo": 0.2,
+   "hi": 4.8,
+   "provas": 2,
+   "grupo": "Cai às vezes"
+  },
+  "CV16.03": {
+   "texto": "Sucessão legítima",
+   "assunto": "CV16",
+   "n": 2.0,
+   "peso": 0.6,
+   "p": 1.1,
+   "lo": 0.2,
+   "hi": 4.9,
+   "provas": 2,
+   "grupo": "Cai às vezes"
+  },
+  "CV17.01": {
+   "texto": "Registros públicos",
+   "assunto": "CV17",
+   "n": 3.0,
+   "peso": 1.54,
+   "p": 2.7,
+   "lo": 1.0,
+   "hi": 7.4,
+   "provas": 3,
+   "grupo": "Cai às vezes"
+  },
+  "CA03.05": {
+   "texto": "Adoção",
+   "assunto": "CA03",
+   "n": 8.0,
+   "peso": 3.21,
+   "p": 5.7,
+   "lo": 2.8,
+   "hi": 11.4,
+   "provas": 5,
+   "grupo": "Cai muito"
+  },
+  "CV02.02": {
+   "texto": "Domicílio",
+   "assunto": "CV02",
+   "n": 1.0,
+   "peso": 0.35,
+   "p": 0.6,
+   "lo": 0.1,
+   "hi": 4.2,
+   "provas": 1,
+   "grupo": "Cai às vezes"
+  },
+  "CV02.05": {
+   "texto": "Desconsideração da personalidade jurídica",
+   "assunto": "CV02",
+   "n": 3.0,
+   "peso": 0.88,
+   "p": 1.6,
+   "lo": 0.4,
+   "hi": 5.7,
+   "provas": 3,
+   "grupo": "Cai às vezes"
+  },
+  "CV03.02": {
+   "texto": "Bem de família",
+   "assunto": "CV03",
+   "n": 2.0,
+   "peso": 0.69,
+   "p": 1.2,
+   "lo": 0.3,
+   "hi": 5.2,
+   "provas": 2,
+   "grupo": "Cai às vezes"
+  },
+  "CV04.02": {
+   "texto": "Eficácia do negócio jurídico",
+   "assunto": "CV04",
+   "n": 1.0,
+   "peso": 0.35,
+   "p": 0.6,
+   "lo": 0.1,
+   "hi": 4.2,
+   "provas": 1,
+   "grupo": "Cai às vezes"
+  },
+  "CV04.03": {
+   "texto": "Defeitos do negócio jurídico",
+   "assunto": "CV04",
+   "n": 3.0,
+   "peso": 0.96,
+   "p": 1.7,
+   "lo": 0.5,
+   "hi": 5.9,
+   "provas": 2,
+   "grupo": "Cai às vezes"
+  },
+  "CV05.04": {
+   "texto": "Juros, cláusula penal e arras",
+   "assunto": "CV05",
+   "n": 1.0,
+   "peso": 0.42,
+   "p": 0.7,
+   "lo": 0.1,
+   "hi": 4.4,
+   "provas": 1,
+   "grupo": "Cai às vezes"
+  },
+  "CV12.02": {
+   "texto": "Espécies de responsabilidade civil",
+   "assunto": "CV12",
+   "n": 3.0,
+   "peso": 0.8,
+   "p": 1.4,
+   "lo": 0.4,
+   "hi": 5.5,
+   "provas": 2,
+   "grupo": "Cai às vezes"
+  },
+  "CV12.04": {
+   "texto": "Reparação do dano",
+   "assunto": "CV12",
+   "n": 3.5,
+   "peso": 1.03,
+   "p": 1.8,
+   "lo": 0.5,
+   "hi": 6.1,
+   "provas": 2,
+   "grupo": "Cai às vezes"
+  },
+  "CV13.03": {
+   "texto": "Usucapião",
+   "assunto": "CV13",
+   "n": 2.0,
+   "peso": 0.55,
+   "p": 1.0,
+   "lo": 0.2,
+   "hi": 4.8,
+   "provas": 2,
+   "grupo": "Cai às vezes"
+  },
+  "CV13.06": {
+   "texto": "Direito do promitente comprador",
+   "assunto": "CV13",
+   "n": 2.5,
+   "peso": 0.66,
+   "p": 1.2,
+   "lo": 0.3,
+   "hi": 5.1,
+   "provas": 2,
+   "grupo": "Cai às vezes"
+  },
+  "CV13.08": {
+   "texto": "Alienação fiduciária",
+   "assunto": "CV13",
+   "n": 1.0,
+   "peso": 0.35,
+   "p": 0.6,
+   "lo": 0.1,
+   "hi": 4.2,
+   "provas": 1,
+   "grupo": "Cai às vezes"
+  },
+  "CV14.03": {
+   "texto": "Regime de bens",
+   "assunto": "CV14",
+   "n": 1.0,
+   "peso": 0.53,
+   "p": 0.9,
+   "lo": 0.2,
+   "hi": 4.7,
+   "provas": 2,
+   "grupo": "Cai às vezes"
+  },
+  "CV15.05": {
+   "texto": "Guarda e convivência",
+   "assunto": "CV15",
+   "n": 1.0,
+   "peso": 0.35,
+   "p": 0.6,
+   "lo": 0.1,
+   "hi": 4.2,
+   "provas": 1,
+   "grupo": "Cai às vezes"
+  },
+  "CV17.02": {
+   "texto": "Parcelamento do solo e Estatuto da Cidade",
+   "assunto": "CV17",
+   "n": 8.0,
+   "peso": 3.9,
+   "p": 6.9,
+   "lo": 3.6,
+   "hi": 12.9,
+   "provas": 5,
+   "grupo": "Cai muito"
+  },
+  "CV17.05": {
+   "texto": "Planos de saúde",
+   "assunto": "CV17",
+   "n": 2.0,
+   "peso": 1.19,
+   "p": 2.1,
+   "lo": 0.7,
+   "hi": 6.5,
+   "provas": 2,
+   "grupo": "Cai às vezes"
+  },
+  "CV17.06": {
+   "texto": "Declaração de direitos de liberdade econômica",
+   "assunto": "CV17",
+   "n": 1.0,
+   "peso": 0.25,
+   "p": 0.4,
+   "lo": 0.0,
+   "hi": 3.9,
+   "provas": 1,
+   "grupo": "Cai às vezes"
+  },
+  "DH13.03": {
+   "texto": "Violência contra a mulher",
+   "assunto": "DH13",
+   "n": 3.5,
+   "peso": 1.3,
+   "p": 2.3,
+   "lo": 0.8,
+   "hi": 6.8,
+   "provas": 3,
+   "grupo": "Cai às vezes"
+  },
+  "DC02.04": {
+   "texto": "Contratos bancários e financeiros",
+   "assunto": "DC02",
+   "n": 1.0,
+   "peso": 0.35,
+   "p": 0.6,
+   "lo": 0.1,
+   "hi": 4.2,
+   "provas": 1,
+   "grupo": "Cai às vezes"
+  },
+  "DC03.05": {
+   "texto": "Desconsideração da personalidade jurídica no CDC",
+   "assunto": "DC03",
+   "n": 1.0,
+   "peso": 0.35,
+   "p": 0.6,
+   "lo": 0.1,
+   "hi": 4.2,
+   "provas": 1,
+   "grupo": "Cai às vezes"
+  }
+ },
+ "pontos_com_1_questao": 19,
+ "pontos_sem_questao": [
+  "CV01.02",
+  "CV01.03",
+  "CV04.06",
+  "CV05.02",
+  "CV05.05",
+  "CV05.06",
+  "CV05.07",
+  "CV06.02",
+  "CV06.03",
+  "CV06.04",
+  "CV07.02",
+  "CV09.01",
+  "CV09.02",
+  "CV09.03",
+  "CV09.04",
+  "CV09.05",
+  "CV09.07",
+  "CV09.08",
+  "CV10.02",
+  "CV11.01",
+  "CV11.02",
+  "CV12.03",
+  "CV13.05",
+  "CV13.07",
+  "CV14.01",
+  "CV14.02",
+  "CV14.04",
+  "CV15.02",
+  "CV15.03",
+  "CV15.04",
+  "CV15.08",
+  "CV16.02",
+  "CV16.04",
+  "CV16.05",
+  "CV16.06",
+  "CV17.03",
+  "CV17.04",
+  "DC02.05",
+  "DC05.05",
+  "PC10.07"
+ ],
+ "good_turing_pontos_pct": 13.6,
+ "retro_pontos": {
+  "k": 10,
+  "temporal": [
+   {
+    "prova": "2022 - DPE-TO - Defensor Público Substituto",
+    "n": 15.0,
+    "acertos": 4.5,
+    "pct": 30.0
+   },
+   {
+    "prova": "2023 - DPE-RO - Defensor Público Substituto",
+    "n": 10.0,
+    "acertos": 5.0,
+    "pct": 50.0
+   }
+  ],
+  "loo": [
+   {
+    "prova": "2022 - DPE-TO - Defensor Público Substituto",
+    "n": 15.0,
+    "acertos": 6.0,
+    "pct": 40.0
+   },
+   {
+    "prova": "2023 - DPE-RO - Defensor Público Substituto",
+    "n": 10.0,
+    "acertos": 5.0,
+    "pct": 50.0
+   }
+  ],
+  "media_temporal": 38.0,
+  "media_loo": 44.0,
+  "acaso": 18.5
+ },
+ "avisos": [
+  "O perfil pede o órgão DPE-RN, mas o banco não tem prova de Defensor Público Substituto · Cebraspe desse órgão: usei a regra de estudo geral (grupo A = mesmo cargo e banca, qualquer órgão).",
+  "Menos de 5 provas do grupo A: teste retroativo é ruído (Guia 1, seção 8)."
+ ],
+ "grupos_desc": {
+  "A": "mesma carreira, banca e cargo",
+  "B": "mesma carreira e banca, outro cargo",
+  "C": "outra banca ou outra carreira"
+ }
+}

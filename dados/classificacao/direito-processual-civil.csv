@@ -30,8 +30,6 @@ prova;numero;ponto;ponto2;tipo_cobranca;detalhe;confianca;origem;revisada;assunt
 2019 - DPE-DF - Defensor Público;56;PC11.02;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2019 - DPE-DF - Defensor Público;57;PC16.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2019 - DPE-DF - Defensor Público;60;PC13.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
-2019 - DPE-DF - Defensor Público;147;PC10.03;;caso_concreto;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe (encaixe de disciplina sem catálogo);0;;2026-12-02T22:58:59
-2019 - DPE-DF - Defensor Público;148;PC10.03;;caso_concreto;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe (encaixe de disciplina sem catálogo);0;;2026-12-02T22:58:59
 2019 - DPE-DF - Defensor Público;176;PC04.06;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2019 - DPE-DF - Defensor Público;177;PC04.06;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2021 - DPE-AM - Defensor Público;65;PC10.01;;caso_concreto;Cumprimento provisório de sentença;media;IA (rascunho) 14/11/2026;0;;2026-11-14T16:14:34
@@ -140,7 +138,6 @@ prova;numero;ponto;ponto2;tipo_cobranca;detalhe;confianca;origem;revisada;assunt
 2022 - DPE-PB - Defensor Público;22;PC06.01;;lei_seca;Tutela de evidência;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2022 - DPE-PB - Defensor Público;23;PC11.01;PC14.03;lei_seca;Efeitos da apelação em ação de família;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
 2022 - DPE-PB - Defensor Público;24;PC17.01;;lei_seca;Competência do Juizado Especial Cível;media;IA (rascunho) 14/11/2026 | migrada v1 para v2;0;;2026-11-20T17:28:01
-2022 - DPE-PI - Defensor Público;39;PC10.03;;jurisprudencia;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe (encaixe de disciplina sem catálogo);0;;2026-12-02T22:58:59
 2022 - DPE-PI - Defensor Público;40;PC02.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2022 - DPE-PI - Defensor Público;41;PC04.06;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2022 - DPE-PI - Defensor Público;42;PC04.06;PC05.01;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
@@ -178,7 +175,6 @@ prova;numero;ponto;ponto2;tipo_cobranca;detalhe;confianca;origem;revisada;assunt
 2022 - DPE-SE - Defensor Público;45;PC16.01;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2022 - DPE-SE - Defensor Público;95;PC04.06;;jurisprudencia;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2022 - DPE-TO - Defensor Público Substituto;25;PC10.03;CO17.01;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe (encaixe de disciplina sem catálogo);0;;2026-12-02T22:58:59
-2022 - DPE-TO - Defensor Público Substituto;38;PC10.03;;lei_seca;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe (encaixe de disciplina sem catálogo);0;;2026-12-02T22:58:59
 2022 - DPE-TO - Defensor Público Substituto;39;PC04.01;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2022 - DPE-TO - Defensor Público Substituto;40;PC09.01;;lei_seca;;baixa;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35
 2022 - DPE-TO - Defensor Público Substituto;41;PC04.03;;lei_seca;;media;IA (rascunho) 02/12/2026 | grupo C Cebraspe;0;;2026-12-02T22:36:35

@@ -141,6 +141,13 @@
     "^DIREITOS? DIFUSOS E COLETIVOS\\b"
    ],
    "extrair_edital_real": true
+  },
+  {
+   "sigla": "EMP",
+   "nome": "Direito Empresarial",
+   "prefixo": "EM",
+   "padroes_titulo": [],
+   "extrair_edital_real": false
   }
  ]
 }

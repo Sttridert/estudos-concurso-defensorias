@@ -1,0 +1,409 @@
+{
+ "slug": "direito-empresarial",
+ "disciplina": "Direito Empresarial",
+ "prefixo": "EM",
+ "versao_base": "(nova)",
+ "versao_alvo": "v1",
+ "criado_em": "2026-12-10T00:39:55",
+ "estado": "rascunho",
+ "do_zero": true,
+ "assuntos": [
+  {
+   "uid": "n:1ee19e99",
+   "antigo": null,
+   "nome": "Fundamentos e teoria da empresa",
+   "descricao": "Evolução do direito comercial e teoria da empresa (confirmar)",
+   "pre_requisito": null,
+   "pontos": [
+    {
+     "uid": "n:32e84608",
+     "antigo": null,
+     "texto": "Evolução e teoria da empresa",
+     "descricao": "Atos de comércio, teoria da empresa e abrangência do direito empresarial",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:357ff701",
+     "antigo": null,
+     "texto": "Direito empresarial na Constituição",
+     "descricao": "Livre iniciativa, função social da empresa e proteção da vulnerabilidade do empresário",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:30642dd2",
+     "antigo": null,
+     "texto": "Ato empresarial e atividade econômica",
+     "descricao": "Empresa como atividade, ato empresarial e financiamento da atividade",
+     "origem": "rascunho do zero (IA; confirmar)"
+    }
+   ]
+  },
+  {
+   "uid": "n:ad96a663",
+   "antigo": null,
+   "nome": "Empresário",
+   "descricao": "Arts. 966 a 972 do Código Civil (confirmar)",
+   "pre_requisito": null,
+   "pontos": [
+    {
+     "uid": "n:d5c03de5",
+     "antigo": null,
+     "texto": "Conceito, requisitos e capacidade do empresário",
+     "descricao": "Atividade econômica organizada, profissionalismo, impedimentos e capacidade",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:331ede1b",
+     "antigo": null,
+     "texto": "Empresário individual e EIRELI",
+     "descricao": "Responsabilidade do empresário individual; EIRELI e sua transformação em sociedade limitada unipessoal (confirmar a Lei 14.382/2022)",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:057fc039",
+     "antigo": null,
+     "texto": "Empresário irregular",
+     "descricao": "Falta de registro e consequências",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:9ddc415a",
+     "antigo": null,
+     "texto": "Prepostos do empresário",
+     "descricao": "Gerente, contabilista e demais auxiliares",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:ce0900bc",
+     "antigo": null,
+     "texto": "Pequeno empresário, microempresa e empresa de pequeno porte",
+     "descricao": "Tratamento diferenciado da LC 123/2006 (confirmar)",
+     "origem": "rascunho do zero (IA; confirmar)"
+    }
+   ]
+  },
+  {
+   "uid": "n:a70f509e",
+   "antigo": null,
+   "nome": "Registro de empresa",
+   "descricao": "Lei 8.934/1994 e arts. 967 a 971 do Código Civil (confirmar)",
+   "pre_requisito": null,
+   "pontos": [
+    {
+     "uid": "n:cb81e3a7",
+     "antigo": null,
+     "texto": "Órgãos do registro de empresa",
+     "descricao": "Sistema nacional, Junta Comercial e DREI",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:7f5a9cde",
+     "antigo": null,
+     "texto": "Atos de registro de empresa",
+     "descricao": "Inscrição, arquivamento e averbação, inclusive de filial em outra jurisdição",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:165145e7",
+     "antigo": null,
+     "texto": "Processo decisório do registro",
+     "descricao": "Análise, exigências e recursos",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:c1d67242",
+     "antigo": null,
+     "texto": "Inatividade da empresa",
+     "descricao": "Cancelamento por inatividade",
+     "origem": "rascunho do zero (IA; confirmar)"
+    }
+   ]
+  },
+  {
+   "uid": "n:ecc189af",
+   "antigo": null,
+   "nome": "Estabelecimento e institutos complementares",
+   "descricao": "Arts. 1.142 a 1.195 do Código Civil (confirmar)",
+   "pre_requisito": null,
+   "pontos": [
+    {
+     "uid": "n:038adb66",
+     "antigo": null,
+     "texto": "Estabelecimento empresarial",
+     "descricao": "Conceito, trespasse, filial e proteção do ponto",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:2c0d2c1b",
+     "antigo": null,
+     "texto": "Nome empresarial",
+     "descricao": "Firma, denominação e proteção",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:1a4a4dd9",
+     "antigo": null,
+     "texto": "Escrituração e livros empresariais",
+     "descricao": "Livros obrigatórios, balanço e valor probatório",
+     "origem": "rascunho do zero (IA; confirmar)"
+    }
+   ]
+  },
+  {
+   "uid": "n:d0beff0a",
+   "antigo": null,
+   "nome": "Sociedades: teoria geral",
+   "descricao": "Arts. 981 a 1.038 do Código Civil (confirmar)",
+   "pre_requisito": null,
+   "pontos": [
+    {
+     "uid": "n:79fb2167",
+     "antigo": null,
+     "texto": "Personificação da sociedade",
+     "descricao": "Sociedade personificada e não personificada, desconsideração da personalidade",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:5f340599",
+     "antigo": null,
+     "texto": "Classificação das sociedades",
+     "descricao": "Simples e empresária, contratual e institucional, de pessoas e de capital",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:c2a6aa82",
+     "antigo": null,
+     "texto": "Ato constitutivo e registro da sociedade",
+     "descricao": "Contrato social, requisitos e inscrição",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:958e9d8f",
+     "antigo": null,
+     "texto": "Sociedades não personificadas",
+     "descricao": "Sociedade em comum e sociedade em conta de participação",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:ca4b3c66",
+     "antigo": null,
+     "texto": "Sociedade simples",
+     "descricao": "Direitos e deveres dos sócios, administração e responsabilidade",
+     "origem": "rascunho do zero (IA; confirmar)"
+    }
+   ]
+  },
+  {
+   "uid": "n:8fadf567",
+   "antigo": null,
+   "nome": "Sociedades: tipos societários",
+   "descricao": "Arts. 1.039 a 1.092 do Código Civil e Lei 6.404/1976 (confirmar)",
+   "pre_requisito": null,
+   "pontos": [
+    {
+     "uid": "n:09e7322f",
+     "antigo": null,
+     "texto": "Sociedade em nome coletivo e em comandita simples",
+     "descricao": "Responsabilidade dos sócios",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:96ae7ea5",
+     "antigo": null,
+     "texto": "Sociedade limitada",
+     "descricao": "Capital, quotas, administração, deliberações e responsabilidade",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:e85d8ebf",
+     "antigo": null,
+     "texto": "Sociedade anônima",
+     "descricao": "Constituição, ações, órgãos e acionistas",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:128199e7",
+     "antigo": null,
+     "texto": "Dissolução, liquidação, transformação, fusão e cisão",
+     "descricao": "Operações societárias",
+     "origem": "rascunho do zero (IA; confirmar)"
+    }
+   ]
+  },
+  {
+   "uid": "n:30d8ea3c",
+   "antigo": null,
+   "nome": "Títulos de crédito",
+   "descricao": "Arts. 887 a 926 do Código Civil e leis especiais (confirmar)",
+   "pre_requisito": null,
+   "pontos": [
+    {
+     "uid": "n:8dfa61fa",
+     "antigo": null,
+     "texto": "Teoria geral dos títulos de crédito",
+     "descricao": "Conceito, características e princípios",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:cdfce332",
+     "antigo": null,
+     "texto": "Endosso e aval",
+     "descricao": "Circulação do título e garantia",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:f158965a",
+     "antigo": null,
+     "texto": "Letra de câmbio e nota promissória",
+     "descricao": "Requisitos, aceite e pagamento",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:d5b18d4b",
+     "antigo": null,
+     "texto": "Cheque",
+     "descricao": "Emissão, apresentação, sustação e prescrição",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:e7724c31",
+     "antigo": null,
+     "texto": "Duplicata",
+     "descricao": "Emissão, aceite e protesto",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:1f0e98b0",
+     "antigo": null,
+     "texto": "Títulos de crédito especiais",
+     "descricao": "Comercial, industrial, rural, imobiliário, bancário e à exportação",
+     "origem": "rascunho do zero (IA; confirmar)"
+    }
+   ]
+  },
+  {
+   "uid": "n:97b1db0d",
+   "antigo": null,
+   "nome": "Recuperação e falência: recuperação",
+   "descricao": "Lei 11.101/2005 (confirmar)",
+   "pre_requisito": null,
+   "pontos": [
+    {
+     "uid": "n:6acf1397",
+     "antigo": null,
+     "texto": "Disposições gerais e verificação de créditos",
+     "descricao": "Sujeitos, créditos e classificação",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:020ca10d",
+     "antigo": null,
+     "texto": "Recuperação judicial",
+     "descricao": "Pedido, plano, assembleia e cumprimento",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:e84db33d",
+     "antigo": null,
+     "texto": "Recuperação extrajudicial",
+     "descricao": "Requisitos e homologação",
+     "origem": "rascunho do zero (IA; confirmar)"
+    }
+   ]
+  },
+  {
+   "uid": "n:22288f20",
+   "antigo": null,
+   "nome": "Recuperação e falência: falência",
+   "descricao": "Lei 11.101/2005 (confirmar)",
+   "pre_requisito": null,
+   "pontos": [
+    {
+     "uid": "n:f5958736",
+     "antigo": null,
+     "texto": "Pedido de falência e sentença",
+     "descricao": "Legitimidade, hipóteses e efeitos",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:5830451f",
+     "antigo": null,
+     "texto": "Efeitos da falência",
+     "descricao": "Atos anteriores, ineficácia e revogação, obrigações contratuais",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:c4947fc0",
+     "antigo": null,
+     "texto": "Realização do ativo e encerramento",
+     "descricao": "Pagamento dos credores e extinção das obrigações do falido",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:065eac3c",
+     "antigo": null,
+     "texto": "Convolação da recuperação judicial em falência",
+     "descricao": "Hipóteses e consequências",
+     "origem": "rascunho do zero (IA; confirmar)"
+    }
+   ]
+  },
+  {
+   "uid": "n:075c50fe",
+   "antigo": null,
+   "nome": "Concorrência e propriedade industrial",
+   "descricao": "Confirmar leis aplicáveis",
+   "pre_requisito": null,
+   "pontos": [
+    {
+     "uid": "n:0c432813",
+     "antigo": null,
+     "texto": "Defesa da concorrência e concentração empresarial",
+     "descricao": "Lei 12.529/2011 (confirmar)",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:a0780737",
+     "antigo": null,
+     "texto": "Propriedade industrial",
+     "descricao": "Marcas, patentes e desenhos industriais, Lei 9.279/1996 (confirmar; nenhum edital da base cita)",
+     "origem": "rascunho do zero (IA; confirmar)"
+    }
+   ]
+  },
+  {
+   "uid": "n:9c2460ce",
+   "antigo": null,
+   "nome": "Contratos empresariais",
+   "descricao": "Confirmar; nenhum edital da base cita",
+   "pre_requisito": null,
+   "pontos": [
+    {
+     "uid": "n:bde76b4c",
+     "antigo": null,
+     "texto": "Contratos empresariais em geral",
+     "descricao": "Particularidades dos contratos entre empresários (confirmar)",
+     "origem": "rascunho do zero (IA; confirmar)"
+    },
+    {
+     "uid": "n:52346832",
+     "antigo": null,
+     "texto": "Contratos mercantis típicos",
+     "descricao": "Representação comercial, distribuição, franquia e outros (confirmar)",
+     "origem": "rascunho do zero (IA; confirmar)"
+    }
+   ]
+  }
+ ],
+ "lixeira": [],
+ "lixeira_assuntos": [],
+ "base_v1": {
+  "assuntos": {},
+  "pontos": {}
+ },
+ "historico": {
+  "passado": [],
+  "futuro": []
+ },
+ "atualizado_em": "2026-12-10T00:39:55"
+}
