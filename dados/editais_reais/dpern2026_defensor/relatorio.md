@@ -1,6 +1,6 @@
 # Relatório da classificação do edital — dpern2026_defensor
 
-Gerado em 2026-12-03 · estado: rascunho da IA (a conferir pelo usuário)
+Gerado em 2026-12-10 · estado: rascunho da IA (a conferir pelo usuário)
 
 ## Resumo por disciplina do edital
 
@@ -8,7 +8,7 @@ Gerado em 2026-12-03 · estado: rascunho da IA (a conferir pelo usuário)
 |---|---|---|---|---|---|
 | Direito Constitucional | 179 | 0 | 43 | 27 | 0 |
 | Direito Administrativo | 157 | 0 | 23 | 2 | 0 |
-| Direito Civil | 293 | 0 | 30 | 13 | 0 |
+| Direito Civil | 293 | 0 | 30 | 30 | 0 |
 | Direito Processual Civil | 105 | 0 | 30 | 9 | 0 |
 | Direito Penal | 118 | 0 | 6 | 8 | 0 |
 | Direito Processual Penal | 101 | 0 | 16 | 4 | 0 |
@@ -33,6 +33,23 @@ Gerado em 2026-12-03 · estado: rascunho da IA (a conferir pelo usuário)
 - CONST-169 «Pessoas em situação de rua: bases, diretrizes e instrumentos constitucionais.» → DH14.07 (Direitos Humanos: Pessoas em situação de rua e vulnerabilidade social)
 - CIV-034 «Internação psiquiátrica involuntária.» → DH14.04 (Direitos Humanos: Saúde mental e política antimanicomial)
 - CIV-058 «Bens públicos.» → AD09.01 (Direito Administrativo: Bens públicos: conceito, classificação e regime jurídico)
+- CIV-154 «Direito de empresa.» → EM01.01 (Direito Empresarial: Evolução e teoria da empresa)
+- CIV-155 «O Direito de Empresa no Código Civil.» → EM01.01 (Direito Empresarial: Evolução e teoria da empresa)
+- CIV-156 «Da Empresa e Do Empresário.» → EM02.01 (Direito Empresarial: Conceito, requisitos e capacidade do empresário)
+- CIV-157 «Ato empresarial.» → EM01.03 (Direito Empresarial: Ato empresarial e atividade econômica)
+- CIV-158 «Da Sociedade Empresarial.» → EM05.02 (Direito Empresarial: Classificação das sociedades)
+- CIV-159 «Sociedade não personificada.» → EM05.04 (Direito Empresarial: Sociedades não personificadas)
+- CIV-160 «Sociedade Personificada.» → EM05.01 (Direito Empresarial: Personificação da sociedade)
+- CIV-161 «Sociedade Simples.» → EM05.05 (Direito Empresarial: Sociedade simples)
+- CIV-162 «Sociedade em nome coletivo.» → EM06.01 (Direito Empresarial: Sociedade em nome coletivo e em comandita simples)
+- CIV-163 «Sociedade em comandita simples.» → EM06.01 (Direito Empresarial: Sociedade em nome coletivo e em comandita simples)
+- CIV-164 «Sociedade Limitada.» → EM06.02 (Direito Empresarial: Sociedade limitada)
+- CIV-166 «Sociedades Coligadas.» → EM05.02 (Direito Empresarial: Classificação das sociedades)
+- CIV-167 «Registro das sociedades.» → EM05.03 (Direito Empresarial: Ato constitutivo e registro da sociedade)
+- CIV-168 «Transformação, incorporação, fusão e liquidação.» → EM06.04 (Direito Empresarial: Dissolução, liquidação, transformação, fusão e cisão)
+- CIV-169 «Do Estabelecimento.» → EM04.01 (Direito Empresarial: Estabelecimento empresarial)
+- CIV-170 «Nome Empresarial.» → EM04.02 (Direito Empresarial: Nome empresarial)
+- CIV-171 «Dos Prepostos.» → EM02.04 (Direito Empresarial: Prepostos do empresário)
 - CIV-224 «Discriminação em razão de orientação sexual.» → DH13.05 (Direitos Humanos: LGBTQIA+, orientação sexual e identidade de gênero)
 - CIV-286 «Lei de violência doméstica (Lei nº 11.340/2006).» → PE13.02 (Direito Penal: Violência doméstica (Lei Maria da Penha))
 - PENAL-020 «Prisão e polícia em perspectiva histórica.» → CR05.02 (Criminologia: Encarceramento e prisionização)
@@ -50,6 +67,7 @@ Nenhuma.
 - **Direito Administrativo** (4): AD10.04 Regime previdenciário dos servidores públicos; AD12.05 Tombamento; AD15.03 Anticorrupção e integridade; AD16.01 Atribuições administrativas e atendimento ao público na Defensoria
 - **Direito Civil** (2): CV11.02 Outros contratos nomeados; CV13.03 Usucapião
 - **Direito Constitucional** (5): CO01.02 Conceito e classificação das Constituições; CO05.04 Tutela coletiva; CO10.04 Controles administrativos; CO17.03 Precatórios; CO22.04 Pessoas com deficiência
+- **Direito Empresarial** (26): EM01.02 Direito empresarial na Constituição; EM02.02 Empresário individual e EIRELI; EM02.03 Empresário irregular; EM02.05 Pequeno empresário, microempresa e empresa de pequeno porte; EM03.01 Órgãos do registro de empresa; EM03.03 Processo decisório do registro; EM03.04 Inatividade da empresa; EM04.03 Escrituração e livros empresariais; EM06.03 Sociedade anônima; EM07.01 Teoria geral dos títulos de crédito; EM07.02 Endosso e aval; EM07.03 Letra de câmbio e nota promissória; EM07.04 Cheque; EM07.05 Duplicata; EM07.06 Títulos de crédito especiais; EM08.01 Disposições gerais e verificação de créditos; EM08.02 Recuperação judicial; EM08.03 Recuperação extrajudicial; EM09.01 Pedido de falência e sentença; EM09.02 Efeitos da falência; EM09.03 Realização do ativo e encerramento; EM09.04 Convolação da recuperação judicial em falência; EM10.01 Defesa da concorrência e concentração empresarial; EM10.02 Propriedade industrial; EM11.01 Contratos empresariais em geral; EM11.02 Contratos mercantis típicos
 - **Direito Penal** (28): PE02.04 Conflito aparente de normas; PE03.02 Evolução da teoria do delito; PE03.03 Bem jurídico-penal; PE04.01 Tipo penal e tipicidade; PE04.03 Resultado e relação de causalidade; PE04.04 Imputação objetiva; PE05.02 Excludentes de ilicitude; PE06.03 Potencial consciência da ilicitude e erro de proibição; PE06.04 Inexigibilidade de conduta diversa; PE07.02 Autoria e participação; PE08.03 Penas restritivas de direitos; PE08.04 Pena de multa; PE08.05 Medida de segurança; PE09.02 Reincidência e antecedentes; PE10.02 Livramento condicional; PE10.04 Reabilitação; PE11.02 Prescrição; PE13.01 Lei de Drogas; PE13.03 Crimes hediondos; PE13.04 Estatuto do Desarmamento; PE13.06 Crimes de trânsito; PE13.08 Crimes ambientais; PE13.09 Crimes de preconceito de raça ou de cor; PE13.10 Abuso de autoridade; PE13.11 Contravenções penais; PE13.12 Lavagem de dinheiro; PE13.13 Lei antiterrorismo; PE13.14 Crimes do Estatuto da Criança e do Adolescente
 - **Direito Processual Civil** (10): PC05.03 Formação, suspensão e extinção do processo; PC05.04 Nulidades; PC07.04 Reconvenção; PC07.05 Revelia; PC08.01 Providências preliminares; PC08.04 Audiência de instrução e julgamento; PC09.02 Coisa julgada; PC09.03 Liquidação de sentença; PC10.03 Responsabilidade patrimonial e penhora; PC13.01 Ação rescisória
 - **Direito Processual Penal** (7): PP04.03 Conexão e continência; PP04.04 Competência por prerrogativa de função; PP06.02 Provas ilícitas; PP16.02 Apelação; PP16.03 Recurso em sentido estrito; PP16.04 Embargos e agravos; PP16.05 Recursos extraordinário e especial
@@ -66,10 +84,10 @@ Nenhuma.
 Cada um precisa de uma destas decisões em `decisoes.txt`: uma frase que o cobre (`=>` ou `COBRE`) ou `FORA codigo | motivo`. Até lá a apostila os marca "a conferir no edital".
 
 - **Direito Administrativo**: AD10.04 Regime previdenciário dos servidores públicos (3 q.); AD12.05 Tombamento (1 q.); AD15.03 Anticorrupção e integridade (3 q.); AD16.01 Atribuições administrativas e atendimento ao público na Defensoria (0 q.)
-- **Direito Civil**: CV11.02 Outros contratos nomeados (0 q.); CV13.03 Usucapião (7 q.)
+- **Direito Civil**: CV11.02 Outros contratos nomeados (0 q.); CV13.03 Usucapião (9 q.)
 - **Direito Constitucional**: CO01.02 Conceito e classificação das Constituições (1 q.); CO05.04 Tutela coletiva (0 q.); CO10.04 Controles administrativos (0 q.); CO17.03 Precatórios (0 q.); CO22.04 Pessoas com deficiência (0 q.)
 - **Direito Penal**: PE02.04 Conflito aparente de normas (0 q.); PE03.02 Evolução da teoria do delito (0 q.); PE03.03 Bem jurídico-penal (0 q.); PE04.01 Tipo penal e tipicidade (2 q.); PE04.03 Resultado e relação de causalidade (3 q.); PE04.04 Imputação objetiva (1 q.); PE05.02 Excludentes de ilicitude (5 q.); PE06.03 Potencial consciência da ilicitude e erro de proibição (1 q.); PE06.04 Inexigibilidade de conduta diversa (1 q.); PE07.02 Autoria e participação (0 q.); PE08.03 Penas restritivas de direitos (13 q.); PE08.04 Pena de multa (1 q.); PE08.05 Medida de segurança (3 q.); PE09.02 Reincidência e antecedentes (9 q.); PE10.02 Livramento condicional (2 q.); PE10.04 Reabilitação (0 q.); PE11.02 Prescrição (17 q.); PE13.01 Lei de Drogas (18 q.); PE13.03 Crimes hediondos (6 q.); PE13.04 Estatuto do Desarmamento (5 q.); PE13.06 Crimes de trânsito (5 q.); PE13.08 Crimes ambientais (8 q.); PE13.09 Crimes de preconceito de raça ou de cor (6 q.); PE13.10 Abuso de autoridade (7 q.); PE13.11 Contravenções penais (0 q.); PE13.12 Lavagem de dinheiro (1 q.); PE13.13 Lei antiterrorismo (0 q.); PE13.14 Crimes do Estatuto da Criança e do Adolescente (0 q.)
-- **Direito Processual Civil**: PC05.03 Formação, suspensão e extinção do processo (0 q.); PC05.04 Nulidades (5 q.); PC07.04 Reconvenção (0 q.); PC07.05 Revelia (0 q.); PC08.01 Providências preliminares (5 q.); PC08.04 Audiência de instrução e julgamento (0 q.); PC09.02 Coisa julgada (1 q.); PC09.03 Liquidação de sentença (1 q.); PC10.03 Responsabilidade patrimonial e penhora (10 q.); PC13.01 Ação rescisória (4 q.)
+- **Direito Processual Civil**: PC05.03 Formação, suspensão e extinção do processo (0 q.); PC05.04 Nulidades (5 q.); PC07.04 Reconvenção (0 q.); PC07.05 Revelia (0 q.); PC08.01 Providências preliminares (5 q.); PC08.04 Audiência de instrução e julgamento (0 q.); PC09.02 Coisa julgada (1 q.); PC09.03 Liquidação de sentença (1 q.); PC10.03 Responsabilidade patrimonial e penhora (6 q.); PC13.01 Ação rescisória (4 q.)
 - **Direito Processual Penal**: PP04.03 Conexão e continência (1 q.); PP04.04 Competência por prerrogativa de função (0 q.); PP06.02 Provas ilícitas (1 q.); PP16.02 Apelação (1 q.); PP16.03 Recurso em sentido estrito (1 q.); PP16.04 Embargos e agravos (0 q.); PP16.05 Recursos extraordinário e especial (1 q.)
 - **Direito da Criança e do Adolescente**: CA01.02 Evolução histórica do direito da criança e do adolescente (0 q.); CA02.03 Direito à educação, cultura, esporte e lazer (10 q.); CA02.04 Profissionalização e proteção no trabalho (0 q.); CA03.04 Guarda e tutela (4 q.); CA03.06 Capacidade civil, emancipação e responsabilidade civil (3 q.); CA04.04 Assistência social e socioassistencial (5 q.); CA05.02 Medidas aplicáveis aos pais ou responsável (1 q.); CA05.04 Escuta especializada e depoimento especial (4 q.); CA06.05 SINASE: organização e competências (1 q.); CA08.02 Infrações administrativas previstas no Estatuto (0 q.)
 - **Direito do Consumidor**: DC02.06 Serviços públicos e serviços essenciais (5 q.); DC02.07 Profissionais liberais (3 q.); DC03.06 Dano moral do consumidor (3 q.); DC03.07 Teoria do desvio produtivo do consumidor (1 q.); DC05.04 Direito de arrependimento (5 q.)

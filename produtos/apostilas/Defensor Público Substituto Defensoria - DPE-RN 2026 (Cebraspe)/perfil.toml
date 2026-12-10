@@ -84,10 +84,10 @@ id = 18
 disciplina = "Direito Civil"
 bloco = "CIV"
 nome = "Direito Civil · Defensor Público Substituto · Cebraspe · DPE-RN 2026"
-confirmado_em = "2026-12-03"
+confirmado_em = "2026-12-10"
 confirmado_hash = "7a7953e507398ae5"
-confirmado_catalogo = "a55b486e9c7a3bc5"
-confirmado_edital = "12b37c75c3caaec9"
+confirmado_catalogo = "c1b5800c37e7386e"
+confirmado_edital = "2016f6daf5c0b018"
 
 [[apostila]]
 id = 19
